@@ -1,0 +1,13 @@
+digraph "Newspaper::Newspaper"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Newspaper::Newspaper",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor da classe Newspaper com todos os parâmetros."];
+  Node1 -> Node2 [id="edge3_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Newspaper::updateItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#a238b615b94a862bc37579eeb6a3f82a0",tooltip="Atualiza um jornal."];
+  Node2 -> Node3 [id="edge4_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Newspaper::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#ad415331f9afdac1a120d8997a23999e4",tooltip="Método para exibir o menu de gestão de jornais."];
+}

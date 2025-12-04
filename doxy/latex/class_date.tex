@@ -1,0 +1,243 @@
+\doxysection{ReferÃªncia Ã  classe Date}
+\hypertarget{class_date}{}\label{class_date}\index{Date@{Date}}
+
+
+Classe para manipulação de datas.  
+
+
+
+
+{\ttfamily \#include $<$usefull.\+h$>$}
+
+\doxysubsubsection*{Membros pÃºblicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_date_a4e59ed4ba66eec61c27460c5d09fa1bd}{Date}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão que inicializa a data atual. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date_ac56ef1a34434d2d8393e166af89e445d}{Date}} (string)
+\begin{DoxyCompactList}\small\item\em Construtor que inicializa a data a partir de uma string no formato "{}dd-\/mm-\/aaaa"{}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date_ad1681dbf884ecb551623b7237fae2296}{Date}} (\mbox{\hyperlink{class_date}{Date}} \&)
+\begin{DoxyCompactList}\small\item\em Construtor de cópia. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date_ae2790e336c95f0b15e7a13418beeca6c}{Date}} (float)
+\begin{DoxyCompactList}\small\item\em Construtor que inicializa a data com base em um número de dias. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date_ade4b469433b7966cc034cbcc6799233b}{\texorpdfstring{$\sim$}{\string~}\+Date}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_date_a6836ebf599fcfde2c21068074995326c}{\+\_\+date}} (char opt)
+\begin{DoxyCompactList}\small\item\em Retorna o dia, mês ou ano da data. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_date_a3ceacc8efa10d7d028cd495795da3bb6}{\+\_\+date}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a data no formato "{}dd-\/mm-\/aaaa"{}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_date_aac550f4cabb06d83c27e3149f5c4f28c}{valid}} ()
+\begin{DoxyCompactList}\small\item\em Verifica se a data é válida. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_date_a30bfd54119c8be41c2a4b8f24c2f72fe}{days\+\_\+since\+\_\+start}} ()
+\begin{DoxyCompactList}\small\item\em Calcula o número de dias desde o início do calendário (01-\/01-\/0000). \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_date_acfd4b18c84124a64ca93b7c5a1ac553f}{operator-\/}} (\mbox{\hyperlink{class_date}{Date}} \&other)
+\begin{DoxyCompactList}\small\item\em Sobrecarga do operador de subtração para calcular a diferença entre duas datas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Classe para manipulação de datas. 
+
+Esta classe permite criar, manipular e validar datas. 
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00039}{39}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o dos Construtores \& Destrutor}
+\Hypertarget{class_date_a4e59ed4ba66eec61c27460c5d09fa1bd}\index{Date@{Date}!Date@{Date}}
+\index{Date@{Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{Date()}{Date()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily \label{class_date_a4e59ed4ba66eec61c27460c5d09fa1bd} 
+Date\+::\+Date (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Construtor padrão que inicializa a data atual. 
+
+Construtor padrão da classe \doxylink{class_date}{Date}.
+
+Inicializa a data com o dia, mês e ano atuais. 
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00185}{185}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_ac56ef1a34434d2d8393e166af89e445d}\index{Date@{Date}!Date@{Date}}
+\index{Date@{Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{Date()}{Date()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily \label{class_date_ac56ef1a34434d2d8393e166af89e445d} 
+Date\+::\+Date (\begin{DoxyParamCaption}\item[{string}]{str\+\_\+date}{}\end{DoxyParamCaption})}
+
+
+
+Construtor que inicializa a data a partir de uma string no formato "{}dd-\/mm-\/aaaa"{}. 
+
+Construtor da classe \doxylink{class_date}{Date} a partir de uma string.
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em str\+\_\+date} & String no formato "{}dd-\/mm-\/aaaa"{}. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00202}{202}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_ad1681dbf884ecb551623b7237fae2296}\index{Date@{Date}!Date@{Date}}
+\index{Date@{Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{Date()}{Date()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily \label{class_date_ad1681dbf884ecb551623b7237fae2296} 
+Date\+::\+Date (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_date}{Date}} \&}]{s\+\_\+date}{}\end{DoxyParamCaption})}
+
+
+
+Construtor de cópia. 
+
+Construtor de cópia da classe \doxylink{class_date}{Date}.
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em s\+\_\+date} & Objeto \doxylink{class_date}{Date} a ser copiado. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00223}{223}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_ae2790e336c95f0b15e7a13418beeca6c}\index{Date@{Date}!Date@{Date}}
+\index{Date@{Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{Date()}{Date()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily \label{class_date_ae2790e336c95f0b15e7a13418beeca6c} 
+Date\+::\+Date (\begin{DoxyParamCaption}\item[{float}]{dead\+\_\+line}{}\end{DoxyParamCaption})}
+
+
+
+Construtor que inicializa a data com base em um número de dias. 
+
+Construtor da classe \doxylink{class_date}{Date} a partir de um número de dias.
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em dead\+\_\+line} & Número de dias a partir da data atual. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00241}{241}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_ade4b469433b7966cc034cbcc6799233b}\index{Date@{Date}!````~Date@{\texorpdfstring{$\sim$}{\string~}Date}}
+\index{````~Date@{\texorpdfstring{$\sim$}{\string~}Date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Date()}{\string~Date()}}
+{\footnotesize\ttfamily \label{class_date_ade4b469433b7966cc034cbcc6799233b} 
+Date\+::\texorpdfstring{$\sim$}{\string~}\+Date (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destrutor. 
+
+Destrutor da classe \doxylink{class_date}{Date}. 
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00263}{263}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{class_date_a3ceacc8efa10d7d028cd495795da3bb6}\index{Date@{Date}!\_date@{\_date}}
+\index{\_date@{\_date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{\_date()}{\_date()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_date_a3ceacc8efa10d7d028cd495795da3bb6} 
+string Date\+::\+\_\+date (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna a data no formato "{}dd-\/mm-\/aaaa"{}. 
+
+\begin{DoxyReturn}{Retorna}
+A data formatada como string. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00287}{287}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_a6836ebf599fcfde2c21068074995326c}\index{Date@{Date}!\_date@{\_date}}
+\index{\_date@{\_date}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{\_date()}{\_date()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_date_a6836ebf599fcfde2c21068074995326c} 
+int Date\+::\+\_\+date (\begin{DoxyParamCaption}\item[{char}]{opt}{}\end{DoxyParamCaption})}
+
+
+
+Retorna o dia, mês ou ano da data. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em opt} & Caractere que indica o que retornar\+: \textquotesingle{}d\textquotesingle{} para dia, \textquotesingle{}m\textquotesingle{} para mês, \textquotesingle{}y\textquotesingle{} para ano. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O valor correspondente ao caractere fornecido. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00274}{274}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_a30bfd54119c8be41c2a4b8f24c2f72fe}\index{Date@{Date}!days\_since\_start@{days\_since\_start}}
+\index{days\_since\_start@{days\_since\_start}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{days\_since\_start()}{days\_since\_start()}}
+{\footnotesize\ttfamily \label{class_date_a30bfd54119c8be41c2a4b8f24c2f72fe} 
+int Date\+::days\+\_\+since\+\_\+start (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Calcula o número de dias desde o início do calendário (01-\/01-\/0000). 
+
+\begin{DoxyReturn}{Retorna}
+O número de dias desde o início do calendário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00312}{312}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_acfd4b18c84124a64ca93b7c5a1ac553f}\index{Date@{Date}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}}
+{\footnotesize\ttfamily \label{class_date_acfd4b18c84124a64ca93b7c5a1ac553f} 
+int Date\+::operator-\/ (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_date}{Date}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Sobrecarga do operador de subtração para calcular a diferença entre duas datas. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em other} & Outra data para comparar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+A diferença em dias entre as duas datas. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00330}{330}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{class_date_aac550f4cabb06d83c27e3149f5c4f28c}\index{Date@{Date}!valid@{valid}}
+\index{valid@{valid}!Date@{Date}}
+\doxysubsubsection{\texorpdfstring{valid()}{valid()}}
+{\footnotesize\ttfamily \label{class_date_aac550f4cabb06d83c27e3149f5c4f28c} 
+bool Date\+::valid (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se a data é válida. 
+
+\begin{DoxyReturn}{Retorna}
+{\ttfamily true} se a data for válida, {\ttfamily false} caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00295}{295}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+
+
+A documentaÃ§Ã£o para esta classe foi gerada a partir dos seguintes ficheiros\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/header/\mbox{\hyperlink{usefull_8h}{usefull.\+h}}\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/source/\mbox{\hyperlink{usefull_8cpp}{usefull.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,984 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="item_8h" kind="file" language="C++">
+    <compoundname>item.h</compoundname>
+    <includes local="no">functional</includes>
+    <includes refid="settings_8h" local="yes">./settings.h</includes>
+    <includes refid="usefull_8h" local="yes">./usefull.h</includes>
+    <includedby refid="book_8h" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h</includedby>
+    <includedby refid="magazine_8h" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/magazine.h</includedby>
+    <includedby refid="newspaper_8h" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h</includedby>
+    <includedby refid="loan_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp</includedby>
+    <includedby refid="reservation_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp</includedby>
+    <incdepgraph>
+      <node id="6">
+        <label>./gen_list.h</label>
+        <link refid="gen__list_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h</label>
+        <link refid="item_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>./library.h</label>
+        <link refid="library_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>./settings.h</label>
+        <link refid="settings_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>./usefull.h</label>
+        <link refid="usefull_8h"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>algorithm</label>
+      </node>
+      <node id="12">
+        <label>conio.h</label>
+      </node>
+      <node id="8">
+        <label>fstream</label>
+      </node>
+      <node id="2">
+        <label>functional</label>
+      </node>
+      <node id="11">
+        <label>iostream</label>
+      </node>
+      <node id="18">
+        <label>sstream</label>
+      </node>
+      <node id="15">
+        <label>stdio.h</label>
+      </node>
+      <node id="16">
+        <label>stdlib.h</label>
+      </node>
+      <node id="17">
+        <label>string</label>
+      </node>
+      <node id="19">
+        <label>time.h</label>
+      </node>
+      <node id="5">
+        <label>type_traits</label>
+      </node>
+      <node id="7">
+        <label>typeinfo</label>
+      </node>
+      <node id="9">
+        <label>vector</label>
+      </node>
+      <node id="13">
+        <label>windows.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h</label>
+        <link refid="book_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h</label>
+        <link refid="educational_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h</label>
+        <link refid="item_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/magazine.h</label>
+        <link refid="magazine_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h</label>
+        <link refid="newspaper_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h</label>
+        <link refid="scientific_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h</label>
+        <link refid="scifi_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</label>
+        <link refid="book_8cpp"/>
+      </node>
+      <node id="5">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</label>
+        <link refid="educational_8cpp"/>
+      </node>
+      <node id="6">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</label>
+        <link refid="gen__list_8cpp"/>
+      </node>
+      <node id="7">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</label>
+        <link refid="item_8cpp"/>
+      </node>
+      <node id="8">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</label>
+        <link refid="library_8cpp"/>
+      </node>
+      <node id="9">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp</label>
+        <link refid="loan_8cpp"/>
+      </node>
+      <node id="15">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/magazine.cpp</label>
+        <link refid="magazine_8cpp"/>
+      </node>
+      <node id="16">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp</label>
+        <link refid="newspaper_8cpp"/>
+      </node>
+      <node id="18">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp</label>
+        <link refid="reservation_8cpp"/>
+      </node>
+      <node id="10">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</label>
+        <link refid="scientific_8cpp"/>
+      </node>
+      <node id="11">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</label>
+        <link refid="scifi_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="class_item" prot="public">Item</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="item_8h_1a90bf6ee2b13fdab496905231e8da92bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpItemCod</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>cmpItemCod</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Compara o código de dois itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se os códigos forem iguais, 0 caso contrário.</para>
+</simplesect>
+<parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna a diferença entre os códigos dos itens. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="176" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp" bodystart="142" bodyend="145" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" declline="176" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1aa12268281f91428b82dcd16feb0a6960" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpItemTitle</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>cmpItemTitle</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Compara o título de dois itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se os títulos forem iguais, 0 caso contrário.</para>
+</simplesect>
+<parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna o resultado da comparação dos títulos. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="187" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp" bodystart="156" bodyend="160" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" declline="187" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1a1a1f2952ac86ba26e6f396bf3e8e33aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpItemAuthor</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>cmpItemAuthor</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Compara o autor de dois itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se os autores forem iguais, 0 caso contrário.</para>
+</simplesect>
+<parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna o resultado da comparação dos autores. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="198" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp" bodystart="171" bodyend="175" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" declline="198" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1a6376edeb446b04f35446eef9bc733614" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpItemPubDate</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>cmpItemPubDate</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Compara a data de publicação de dois itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se as datas forem iguais, 0 caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="209" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" bodystart="209" bodyend="209"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1af388ca3f141e6c9cedaf9dadea591f03" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int countItembyAuthor</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>countItembyAuthor</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Conta os itens de um autor específico. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se os autores forem iguais e o item estiver disponível, 0 caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="220" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" bodystart="220" bodyend="227"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1a20a2339f2bccef277fbe3b30071c4b80" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpPubDate</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>cmpPubDate</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Compara a data de publicação de dois itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se as datas forem iguais, 0 caso contrário.</para>
+</simplesect>
+<parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna a diferença entre as datas de publicação. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="238" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp" bodystart="186" bodyend="190" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" declline="238" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1ad0a3d7b870ddd8e99a8d9d7976054c24" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int countItembyPubDate</definition>
+        <argsstring>(T *var1, T *var2)</argsstring>
+        <name>countItembyPubDate</name>
+        <param>
+          <type>T *</type>
+          <declname>var1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>var2</declname>
+        </param>
+        <briefdescription>
+<para>Conta os itens com uma data de publicação específica. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>var2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 1 se as datas forem iguais e o item estiver disponível, 0 caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="249" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" bodystart="249" bodyend="255"/>
+      </memberdef>
+      <memberdef kind="function" id="item_8h_1a61b0149a4bc9f6a7e6f4c07c99b22e42" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int compareItens</definition>
+        <argsstring>(T *i1, T *i2)</argsstring>
+        <name>compareItens</name>
+        <param>
+          <type>T *</type>
+          <declname>i1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>i2</declname>
+        </param>
+        <briefdescription>
+<para>Compara dois itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>i1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>i2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Retorna 0 (função a ser desenvolvida). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" line="266" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" bodystart="266" bodyend="268"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Ficheiro de cabeçalho para a classe <ref refid="class_item" kindref="compound">Item</ref>. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Este ficheiro contém a declaração da classe <ref refid="class_item" kindref="compound">Item</ref>, que representa um item genérico numa biblioteca. A classe inclui funcionalidades para gerir itens, como adicionar, remover, listar, pesquisar e atualizar itens.</para>
+<para><simplesect kind="author"><para>Hugo Freitas - PV23018 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>ITEM_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ITEM_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;functional&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="settings_8h" kindref="compound">./settings.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="usefull_8h" kindref="compound">./usefull.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal">std;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="class_item" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_item_1af380456d00434fc74f5973beb8eb03bd" kindref="member">Item</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" kindref="member">Library</ref></highlight></codeline>
+<codeline lineno="30"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cod;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>title;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>author;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_date" kindref="compound">Date</ref>*<sp/>pub_date;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>available;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>last_cod;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item_1a297720c02984eab37332ae795d22189d" kindref="member">Item</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item_1a297720c02984eab37332ae795d22189d" kindref="member">Item</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item_1a297720c02984eab37332ae795d22189d" kindref="member">Item</ref>(<ref refid="class_date" kindref="compound">Date</ref>*<sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item_1a297720c02984eab37332ae795d22189d" kindref="member">Item</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item_1a297720c02984eab37332ae795d22189d" kindref="member">Item</ref>();</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item_1a297720c02984eab37332ae795d22189d" kindref="member">Item</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/><ref refid="class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b" kindref="member">~Item</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal"><sp/>pub_date;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/><ref refid="class_settings" kindref="compound">Settings</ref>*<sp/><ref refid="class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7" kindref="member">_settings</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>cerr<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;No<sp/>static<sp/>func<sp/>available!&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>endl;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>NULL;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Getters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>cod;<sp/>}<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="106" refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>title;<sp/>}<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="107" refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>author;<sp/>}<sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="108" refid="class_item_1a3258f782c22e97ceb307619653d7a6da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_date" kindref="compound">Date</ref>*<sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>pub_date;<sp/>}<sp/><sp/></highlight></codeline>
+<codeline lineno="109" refid="class_item_1a7c457e0701550211592c60add2d6665e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7c457e0701550211592c60add2d6665e" kindref="member">_available</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>available;<sp/>}<sp/></highlight></codeline>
+<codeline lineno="110" refid="class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b" kindref="member">_last_cod</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>last_cod;<sp/>}<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Setters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8" kindref="member">_cod</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>val)<sp/>{<sp/>cod<sp/>=<sp/>val;<sp/>}<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="114" refid="class_item_1a366c886c201df24eec7bf4c8907fbdf1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a366c886c201df24eec7bf4c8907fbdf1" kindref="member">_title</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>val)<sp/>{<sp/>title<sp/>=<sp/>val;<sp/>}<sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115" refid="class_item_1a582513cb9b0d791d6a1076754df52279" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a582513cb9b0d791d6a1076754df52279" kindref="member">_author</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>val)<sp/>{<sp/>author<sp/>=<sp/>val;<sp/>}<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116" refid="class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee" kindref="member">_pub_date</ref>(<ref refid="class_date" kindref="compound">Date</ref>*<sp/>val)<sp/>{<sp/>pub_date<sp/>=<sp/>val;<sp/>}<sp/></highlight></codeline>
+<codeline lineno="117" refid="class_item_1ab569a2cff4d5b31631fd03cc25b44db0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1ab569a2cff4d5b31631fd03cc25b44db0" kindref="member">_available</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>val)<sp/>{<sp/>available<sp/>=<sp/>val;<sp/>}</highlight></codeline>
+<codeline lineno="118" refid="class_item_1a26ab70ab49ad40ae7643f46caf1d066b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a26ab70ab49ad40ae7643f46caf1d066b" kindref="member">_last_cod</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>val)<sp/>{<sp/>last_cod<sp/>=<sp/>val;<sp/>}<sp/></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="class_item_1a8de933ee60a03e19ec2df5d653f9bc47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a8de933ee60a03e19ec2df5d653f9bc47" kindref="member">file_data</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>to_string(cod)<sp/>+<sp/></highlight><highlight class="charliteral">&apos;\t&apos;</highlight><highlight class="normal"><sp/>+<sp/>title<sp/>+<sp/></highlight><highlight class="charliteral">&apos;\t&apos;</highlight><highlight class="normal"><sp/>+<sp/>author<sp/>+<sp/></highlight><highlight class="charliteral">&apos;\t&apos;</highlight><highlight class="normal"><sp/>+<sp/>pub_date-&gt;_date()<sp/>+<sp/></highlight><highlight class="charliteral">&apos;\t&apos;</highlight><highlight class="normal"><sp/>+<sp/>to_string(available);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70" kindref="member">show_data</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>data<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Item<sp/>nº<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>cod<sp/>&lt;&lt;<sp/></highlight><highlight class="charliteral">&apos;\n&apos;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Title:&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>title<sp/>&lt;&lt;<sp/></highlight><highlight class="charliteral">&apos;\n&apos;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Author:&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>author<sp/>&lt;&lt;<sp/></highlight><highlight class="charliteral">&apos;\n&apos;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Publication<sp/>Date:&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>pub_date<sp/>&lt;&lt;<sp/></highlight><highlight class="charliteral">&apos;\n&apos;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>data</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Available:&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>(available<sp/>?<sp/></highlight><highlight class="stringliteral">&quot;Yes&quot;</highlight><highlight class="normal"><sp/>:<sp/></highlight><highlight class="stringliteral">&quot;No&quot;</highlight><highlight class="normal">)<sp/>&lt;&lt;<sp/>endl;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a207f1afe651804710d5a5689c1922eb5" kindref="member">_menu</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Métodos<sp/>virtuais<sp/>para<sp/>gestão de<sp/>itens</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="class_item_1ad33c5bc591b8dd865d9e431d5e048063" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1ad33c5bc591b8dd865d9e431d5e048063" kindref="member">addItem</ref>()<sp/>{}<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="152" refid="class_item_1a6eb69782b50148c1c32b47afa364dbd5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a6eb69782b50148c1c32b47afa364dbd5" kindref="member">removeItem</ref>()<sp/>{}<sp/></highlight></codeline>
+<codeline lineno="153" refid="class_item_1a39b7c146849600f8ca400fd808882806" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a39b7c146849600f8ca400fd808882806" kindref="member">listItem</ref>()<sp/>{}<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="154" refid="class_item_1a8812b971d37a358aea23dd89f3804de0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a8812b971d37a358aea23dd89f3804de0" kindref="member">searchItem</ref>()<sp/>{}<sp/></highlight></codeline>
+<codeline lineno="155" refid="class_item_1ac9b498dd097f6ed506494af9d555889e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1ac9b498dd097f6ed506494af9d555889e" kindref="member">updateItem</ref>()<sp/>{}<sp/></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">template</highlight><highlight class="normal">&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_item_1a9e4b11a7dece84064b9d2cbe29656f19" kindref="member">g_editItem</ref>();</highlight></codeline>
+<codeline lineno="164"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>region<sp/>searchFuncs</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1a90bf6ee2b13fdab496905231e8da92bd" kindref="member">cmpItemCod</ref>(T*<sp/>i1,<sp/>T*<sp/>i2);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1aa12268281f91428b82dcd16feb0a6960" kindref="member">cmpItemTitle</ref>(T*<sp/>i1,<sp/>T*<sp/>i2);</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1a1a1f2952ac86ba26e6f396bf3e8e33aa" kindref="member">cmpItemAuthor</ref>(T*<sp/>i1,<sp/>T*<sp/>i2);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="209" refid="item_8h_1a6376edeb446b04f35446eef9bc733614" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1a6376edeb446b04f35446eef9bc733614" kindref="member">cmpItemPubDate</ref>(T*<sp/>i1,<sp/>T*<sp/>i2)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>1;<sp/>}</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="220" refid="item_8h_1af388ca3f141e6c9cedaf9dadea591f03" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1af388ca3f141e6c9cedaf9dadea591f03" kindref="member">countItembyAuthor</ref>(T*<sp/>i1,<sp/>T*<sp/>i2)<sp/>{</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>author1<sp/>=<sp/>i1-&gt;_author();</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>author2<sp/>=<sp/>i2-&gt;_author();</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>notAuthor<sp/>=<sp/><ref refid="item_8h_1a1a1f2952ac86ba26e6f396bf3e8e33aa" kindref="member">cmpItemAuthor</ref>(author1,<sp/>author2);</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>notAuthor</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>?<sp/>notAuthor</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>!(i2-&gt;_item()-&gt;_available());</highlight></codeline>
+<codeline lineno="227"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1a20a2339f2bccef277fbe3b30071c4b80" kindref="member">cmpPubDate</ref>(T*<sp/>i1,<sp/>T*<sp/>i2);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="249" refid="item_8h_1ad0a3d7b870ddd8e99a8d9d7976054c24" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1ad0a3d7b870ddd8e99a8d9d7976054c24" kindref="member">countItembyPubDate</ref>(T*<sp/>var1,<sp/>T*<sp/>var2)<sp/>{</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_item" kindref="compound">Item</ref>*<sp/>i1<sp/>=<sp/>(<ref refid="class_item" kindref="compound">Item</ref>*)var1,<sp/>*<sp/>i2<sp/>=<sp/>(<ref refid="class_item" kindref="compound">Item</ref>*)var2;</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>notDate<sp/>=<sp/>(int)(i1-&gt;<ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>()<sp/>-<sp/>i2-&gt;_pub_date());</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>notDate</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>?<sp/>notDate</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>!(i2-&gt;_available());</highlight></codeline>
+<codeline lineno="255"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="266" refid="item_8h_1a61b0149a4bc9f6a7e6f4c07c99b22e42" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="item_8h_1a61b0149a4bc9f6a7e6f4c07c99b22e42" kindref="member">compareItens</ref>(T*<sp/>i1,<sp/>T*<sp/>i2)<sp/>{</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="268"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>endregion</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h"/>
+  </compounddef>
+</doxygen>

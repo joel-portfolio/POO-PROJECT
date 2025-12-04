@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_student_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp</primary></indexterm>
+<para>
+
+<para>Implementação da classe <link linkend="_class_student">Student</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./student.h&quot;<?linebreak?>#include &quot;./gen_list.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_student_8cpp_1a8bb41cb548644bfd08c8f0e63fd5c135">cmpStudent</link> (T *v1, T *v2)</para>
+
+<para>Função de comparação para ordenar estudantes por nome e departamento. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Variables    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_student_8cpp_1a6134b40b301799c9f9f31c77ae713793">s_l</link></para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Implementação da classe <link linkend="_class_student">Student</link>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Tiago Xu (pvXXXXX) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_student_8cpp_source">student.cpp</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_student_8cpp_1a8bb41cb548644bfd08c8f0e63fd5c135"/><section>
+    <title>cmpStudent()</title>
+<indexterm><primary>cmpStudent</primary><secondary>student.cpp</secondary></indexterm>
+<indexterm><primary>student.cpp</primary><secondary>cmpStudent</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpStudent (T * v1, T * v2)</computeroutput></para><para>
+
+<para>Função de comparação para ordenar estudantes por nome e departamento. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo genérico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>v1</entry><entry>
+<para>Primeiro objeto a ser comparado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>v2</entry><entry>
+<para>Segundo objeto a ser comparado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Resultado da comparação entre os nomes e departamentos dos estudantes. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_student_8cpp_source_1l00169">169</link> of file <link linkend="_student_8cpp_source">student.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Variable Documentation</title>
+<anchor xml:id="_student_8cpp_1a6134b40b301799c9f9f31c77ae713793"/><section>
+    <title>s_l</title>
+<indexterm><primary>s_l</primary><secondary>student.cpp</secondary></indexterm>
+<indexterm><primary>student.cpp</primary><secondary>s_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_settings">Settings</link>&gt;* s_l<computeroutput>[extern]</computeroutput></computeroutput></para></section>
+</section>
+</section>

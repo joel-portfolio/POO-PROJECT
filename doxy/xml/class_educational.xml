@@ -1,0 +1,642 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_educational" kind="class" language="C++" prot="public">
+    <compoundname>Educational</compoundname>
+    <basecompoundref refid="class_book" prot="public" virt="non-virtual">Book</basecompoundref>
+    <includes refid="educational_8h" local="no">educational.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_educational_1a73f09779625727b622909b14b03c1772" prot="private" static="no" mutable="no">
+        <type>string</type>
+        <definition>string Educational::education_level</definition>
+        <argsstring></argsstring>
+        <name>education_level</name>
+        <qualifiedname>Educational::education_level</qualifiedname>
+        <briefdescription>
+<para>Nível de educação do livro educativo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="29" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_educational_1a56ebf5ce4a451370c2f8d390deb064cd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Educational::Educational</definition>
+        <argsstring>(int _cod, string _title, string _author, string _pub_date, int _isbn, string _education_level)</argsstring>
+        <name>Educational</name>
+        <qualifiedname>Educational::Educational</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_title</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_author</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_pub_date</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>_isbn</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_education_level</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_educational" kindref="compound">Educational</ref> com todos os parâmetros. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Título do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_author</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Autor do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_pub_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de publicação do livro educativo (em formato de string). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_isbn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do livro educativo (ISBN). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_education_level</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nível de educação do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="42" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="42" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1aa1c8500e5f319352f62aea1d4cd9c073" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Educational::Educational</definition>
+        <argsstring>(string _title, string _author, string _pub_date, int _isbn, string _education_level)</argsstring>
+        <name>Educational</name>
+        <qualifiedname>Educational::Educational</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_title</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_author</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_pub_date</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>_isbn</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_education_level</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_educational" kindref="compound">Educational</ref> sem o código. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Título do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_author</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Autor do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_pub_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de publicação do livro educativo (em formato de string). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_isbn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do livro educativo (ISBN). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_education_level</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nível de educação do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="56" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="56" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a2cbd8501c6cdc1503a70f0160a136fff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Educational::Educational</definition>
+        <argsstring>(string _education_level)</argsstring>
+        <name>Educational</name>
+        <qualifiedname>Educational::Educational</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_education_level</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_educational" kindref="compound">Educational</ref> apenas com o nível de educação. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_education_level</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nível de educação do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="66" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="23" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1aac2f45e1bd42f55af34c3ecd6c27877e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Educational::Educational</definition>
+        <argsstring>(int _cod, int _isbn)</argsstring>
+        <name>Educational</name>
+        <qualifiedname>Educational::Educational</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>_isbn</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_educational" kindref="compound">Educational</ref> com código e ISBN. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_isbn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do livro educativo (ISBN). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="74" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="74" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1accf76c04f8131f1704df593176d7a732" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Educational::Educational</definition>
+        <argsstring>()</argsstring>
+        <name>Educational</name>
+        <qualifiedname>Educational::Educational</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_educational" kindref="compound">Educational</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="79" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="31" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1ab0c7232b70451a19bfca96168fe13b37" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Educational::~Educational</definition>
+        <argsstring>()</argsstring>
+        <name>~Educational</name>
+        <qualifiedname>Educational::~Educational</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_educational" kindref="compound">Educational</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="84" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Educational::_education_level</definition>
+        <argsstring>(string val)</argsstring>
+        <name>_education_level</name>
+        <qualifiedname>Educational::_education_level</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o nível de educação do livro educativo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>O novo nível de educação do livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="91" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="91" bodyend="91"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1ad227e9483b93d88a6321ec95aa958984" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>string</type>
+        <definition>string Educational::_education_level</definition>
+        <argsstring>()</argsstring>
+        <name>_education_level</name>
+        <qualifiedname>Educational::_education_level</qualifiedname>
+        <briefdescription>
+<para>Retorna o nível de educação do livro educativo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>O nível de educação do livro educativo. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="98" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="98" bodyend="98"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a7b34e7b669863af2b71595c7307c9b84" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>string</type>
+        <definition>string Educational::file_data</definition>
+        <argsstring>() const override</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Educational::file_data</qualifiedname>
+        <reimplements refid="class_book_1a171fe7e615f3c5aeacde9ae7e534b14e">file_data</reimplements>
+        <briefdescription>
+<para>Retorna os dados do livro educativo em formato de string para armazenamento em ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados do livro educativo separados por tabulações. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="105" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="105" bodyend="107"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a372556a5e7bc1a013024e297182a72ec" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>void</type>
+        <definition>void Educational::show_data</definition>
+        <argsstring>(string data=&quot;&quot;) const override</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Educational::show_data</qualifiedname>
+        <reimplements refid="class_book_1a39177b31d4312af5359a4099885d9e45">show_data</reimplements>
+        <param>
+          <type>string</type>
+          <declname>data</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados do livro educativo no ecrã. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Dados adicionais a serem exibidos (opcional). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="114" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="114" bodyend="116"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a5ae1a854e6ca393eba635e38a713173a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int Educational::_menu</definition>
+        <argsstring>() override</argsstring>
+        <name>_menu</name>
+        <qualifiedname>Educational::_menu</qualifiedname>
+        <reimplements refid="class_book_1a3b73209669013c51cfd5b45c63553842">_menu</reimplements>
+        <briefdescription>
+<para>Método para exibir o menu de gestão de livros educativos. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>O código da opção selecionada no menu. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="123" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="80" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a6cbd7f3cfcd19047ce7a576fc51a30f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Educational::addItem</definition>
+        <argsstring>() override</argsstring>
+        <name>addItem</name>
+        <qualifiedname>Educational::addItem</qualifiedname>
+        <reimplements refid="class_book_1a7bb673aa5a1331d18868730ecd2f4c7c">addItem</reimplements>
+        <briefdescription>
+<para>Adiciona um novo livro educativo à lista de itens. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="128" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="94" bodyend="108"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1af5f76da6165742bec94d9122ef8f01ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Educational::removeItem</definition>
+        <argsstring>() override</argsstring>
+        <name>removeItem</name>
+        <qualifiedname>Educational::removeItem</qualifiedname>
+        <reimplements refid="class_book_1a25b03fe751e8cd70c5efe0d0f7a014b7">removeItem</reimplements>
+        <briefdescription>
+<para>Remove um livro educativo da lista de itens. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="133" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="113" bodyend="181"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1adb82a54afe40c58b971d1f6e6166014e" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Educational::updateItem</definition>
+        <argsstring>() override</argsstring>
+        <name>updateItem</name>
+        <qualifiedname>Educational::updateItem</qualifiedname>
+        <reimplements refid="class_book_1a92dcf1c4b26acc1ed0255b87253ff7b8">updateItem</reimplements>
+        <briefdescription>
+<para>Atualiza os dados de um livro educativo existente. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="138" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="186" bodyend="197"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1aa518ee8d3534254949066c7bf3742d40" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Educational::listItem</definition>
+        <argsstring>() override</argsstring>
+        <name>listItem</name>
+        <qualifiedname>Educational::listItem</qualifiedname>
+        <reimplements refid="class_book_1a3285e1f4cae06b62d781d87ca0ce506a">listItem</reimplements>
+        <briefdescription>
+<para>Lista todos os livros educativos disponíveis. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="143" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="202" bodyend="206"/>
+      </memberdef>
+      <memberdef kind="function" id="class_educational_1a06306fa9b88a351a03be65185891c65c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Educational::searchItem</definition>
+        <argsstring>() override</argsstring>
+        <name>searchItem</name>
+        <qualifiedname>Educational::searchItem</qualifiedname>
+        <reimplements refid="class_book_1ad933ccf7b106a5f3c4abb3a0ccf848bc">searchItem</reimplements>
+        <briefdescription>
+<para>Pesquisa um livro educativo com base em um atributo específico. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="148" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="211" bodyend="280"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um livro educativo numa biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>A classe <ref refid="class_educational" kindref="compound">Educational</ref> contém informações específicas sobre um livro educativo, como o nível de educação, além das informações herdadas da classe <ref refid="class_book" kindref="compound">Book</ref> (ISBN, título, autor, etc.). </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Book</label>
+        <link refid="class_book"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Educational</label>
+        <link refid="class_educational"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>Book</label>
+        <link refid="class_book"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Educational</label>
+        <link refid="class_educational"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="8">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="9">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="5">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="26" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" bodystart="27" bodyend="149"/>
+    <listofallmembers>
+      <member refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" prot="public" virt="non-virtual"><scope>Educational</scope><name>_author</name></member>
+      <member refid="class_item_1a582513cb9b0d791d6a1076754df52279" prot="public" virt="non-virtual"><scope>Educational</scope><name>_author</name></member>
+      <member refid="class_item_1a7c457e0701550211592c60add2d6665e" prot="public" virt="non-virtual"><scope>Educational</scope><name>_available</name></member>
+      <member refid="class_item_1ab569a2cff4d5b31631fd03cc25b44db0" prot="public" virt="non-virtual"><scope>Educational</scope><name>_available</name></member>
+      <member refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" prot="public" virt="non-virtual"><scope>Educational</scope><name>_cod</name></member>
+      <member refid="class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8" prot="public" virt="non-virtual"><scope>Educational</scope><name>_cod</name></member>
+      <member refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" prot="public" virt="non-virtual"><scope>Educational</scope><name>_education_level</name></member>
+      <member refid="class_educational_1ad227e9483b93d88a6321ec95aa958984" prot="public" virt="non-virtual"><scope>Educational</scope><name>_education_level</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Educational</scope><name>_i_l</name></member>
+      <member refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" prot="public" virt="non-virtual"><scope>Educational</scope><name>_isbn</name></member>
+      <member refid="class_book_1a80893c3d5b121daee021ae92ab437a1e" prot="public" virt="non-virtual"><scope>Educational</scope><name>_isbn</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Educational</scope><name>_l_l</name></member>
+      <member refid="class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b" prot="public" virt="non-virtual"><scope>Educational</scope><name>_last_cod</name></member>
+      <member refid="class_item_1a26ab70ab49ad40ae7643f46caf1d066b" prot="public" virt="non-virtual"><scope>Educational</scope><name>_last_cod</name></member>
+      <member refid="class_educational_1a5ae1a854e6ca393eba635e38a713173a" prot="public" virt="virtual"><scope>Educational</scope><name>_menu</name></member>
+      <member refid="class_item_1a3258f782c22e97ceb307619653d7a6da" prot="public" virt="non-virtual"><scope>Educational</scope><name>_pub_date</name></member>
+      <member refid="class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee" prot="public" virt="non-virtual"><scope>Educational</scope><name>_pub_date</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Educational</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Educational</scope><name>_s_l</name></member>
+      <member refid="class_book_1a4cb19d55bef76dac5e5ab0c56e5f3a0d" prot="public" virt="virtual"><scope>Educational</scope><name>_settings</name></member>
+      <member refid="class_book_1ad573d68b6f3faf6249b6068caf3dadbe" prot="public" virt="non-virtual"><scope>Educational</scope><name>_settings</name></member>
+      <member refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" prot="public" virt="non-virtual"><scope>Educational</scope><name>_title</name></member>
+      <member refid="class_item_1a366c886c201df24eec7bf4c8907fbdf1" prot="public" virt="non-virtual"><scope>Educational</scope><name>_title</name></member>
+      <member refid="class_educational_1a6cbd7f3cfcd19047ce7a576fc51a30f9" prot="public" virt="virtual"><scope>Educational</scope><name>addItem</name></member>
+      <member refid="class_book_1a29a30274c93c306068a96a96bc7988d9" prot="public" virt="non-virtual"><scope>Educational</scope><name>Book</name></member>
+      <member refid="class_book_1a7d31f3aa71b1ae664e56b0d2b2c64204" prot="public" virt="non-virtual"><scope>Educational</scope><name>Book</name></member>
+      <member refid="class_book_1ac04d868629f962bef19b1191a95db0ad" prot="public" virt="non-virtual"><scope>Educational</scope><name>Book</name></member>
+      <member refid="class_book_1a2eac9e235a08763158f78533f7a83e1f" prot="public" virt="non-virtual"><scope>Educational</scope><name>Book</name></member>
+      <member refid="class_educational_1a73f09779625727b622909b14b03c1772" prot="private" virt="non-virtual"><scope>Educational</scope><name>education_level</name></member>
+      <member refid="class_educational_1a56ebf5ce4a451370c2f8d390deb064cd" prot="public" virt="non-virtual"><scope>Educational</scope><name>Educational</name></member>
+      <member refid="class_educational_1aa1c8500e5f319352f62aea1d4cd9c073" prot="public" virt="non-virtual"><scope>Educational</scope><name>Educational</name></member>
+      <member refid="class_educational_1a2cbd8501c6cdc1503a70f0160a136fff" prot="public" virt="non-virtual"><scope>Educational</scope><name>Educational</name></member>
+      <member refid="class_educational_1aac2f45e1bd42f55af34c3ecd6c27877e" prot="public" virt="non-virtual"><scope>Educational</scope><name>Educational</name></member>
+      <member refid="class_educational_1accf76c04f8131f1704df593176d7a732" prot="public" virt="non-virtual"><scope>Educational</scope><name>Educational</name></member>
+      <member refid="class_educational_1a7b34e7b669863af2b71595c7307c9b84" prot="public" virt="virtual"><scope>Educational</scope><name>file_data</name></member>
+      <member refid="class_item_1a9e4b11a7dece84064b9d2cbe29656f19" prot="public" virt="non-virtual"><scope>Educational</scope><name>g_editItem</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Educational</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Educational</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Educational</scope><name>int_cin</name></member>
+      <member refid="class_item_1af380456d00434fc74f5973beb8eb03bd" prot="public" virt="non-virtual"><scope>Educational</scope><name>Item</name></member>
+      <member refid="class_item_1a76f42ac083956b9baa51f37e5204ca53" prot="public" virt="non-virtual"><scope>Educational</scope><name>Item</name></member>
+      <member refid="class_item_1a2c7ca533a837ff8b4b0e50ef95bca408" prot="public" virt="non-virtual"><scope>Educational</scope><name>Item</name></member>
+      <member refid="class_item_1a685eefea26d4770e15b590c8cf21832f" prot="public" virt="non-virtual"><scope>Educational</scope><name>Item</name></member>
+      <member refid="class_item_1a297720c02984eab37332ae795d22189d" prot="public" virt="non-virtual"><scope>Educational</scope><name>Item</name></member>
+      <member refid="class_item_1aa12a6d67599c4b1b687d885f389be392" prot="public" virt="non-virtual"><scope>Educational</scope><name>Item</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Educational</scope><name>l_l</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Educational</scope><name>Library</name></member>
+      <member refid="class_educational_1aa518ee8d3534254949066c7bf3742d40" prot="public" virt="virtual"><scope>Educational</scope><name>listItem</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Educational</scope><name>login</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Educational</scope><name>r_l</name></member>
+      <member refid="class_educational_1af5f76da6165742bec94d9122ef8f01ae" prot="public" virt="virtual"><scope>Educational</scope><name>removeItem</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Educational</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Educational</scope><name>s_l</name></member>
+      <member refid="class_educational_1a06306fa9b88a351a03be65185891c65c" prot="public" virt="virtual"><scope>Educational</scope><name>searchItem</name></member>
+      <member refid="class_educational_1a372556a5e7bc1a013024e297182a72ec" prot="public" virt="virtual"><scope>Educational</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Educational</scope><name>str_cin</name></member>
+      <member refid="class_educational_1adb82a54afe40c58b971d1f6e6166014e" prot="public" virt="virtual"><scope>Educational</scope><name>updateItem</name></member>
+      <member refid="class_book_1a0ba8eceb34ea1301bc08942e37824767" prot="public" virt="non-virtual"><scope>Educational</scope><name>~Book</name></member>
+      <member refid="class_educational_1ab0c7232b70451a19bfca96168fe13b37" prot="public" virt="non-virtual"><scope>Educational</scope><name>~Educational</name></member>
+      <member refid="class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b" prot="public" virt="virtual"><scope>Educational</scope><name>~Item</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Educational</scope><name>~Library</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

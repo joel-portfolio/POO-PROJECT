@@ -1,0 +1,387 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="educational_8h" kind="file" language="C++">
+    <compoundname>educational.h</compoundname>
+    <includes refid="book_8h" local="yes">./book.h</includes>
+    <includedby refid="book_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</includedby>
+    <includedby refid="educational_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</includedby>
+    <includedby refid="gen__list_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</includedby>
+    <includedby refid="item_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</includedby>
+    <includedby refid="library_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</includedby>
+    <includedby refid="loan_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp</includedby>
+    <includedby refid="scientific_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</includedby>
+    <includedby refid="scifi_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>./book.h</label>
+        <link refid="book_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h</label>
+        <link refid="educational_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>./gen_list.h</label>
+        <link refid="gen__list_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>./item.h</label>
+        <link refid="item_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>./library.h</label>
+        <link refid="library_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>./settings.h</label>
+        <link refid="settings_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>./usefull.h</label>
+        <link refid="usefull_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>algorithm</label>
+      </node>
+      <node id="14">
+        <label>conio.h</label>
+      </node>
+      <node id="10">
+        <label>fstream</label>
+      </node>
+      <node id="4">
+        <label>functional</label>
+      </node>
+      <node id="13">
+        <label>iostream</label>
+      </node>
+      <node id="20">
+        <label>sstream</label>
+      </node>
+      <node id="17">
+        <label>stdio.h</label>
+      </node>
+      <node id="18">
+        <label>stdlib.h</label>
+      </node>
+      <node id="19">
+        <label>string</label>
+      </node>
+      <node id="21">
+        <label>time.h</label>
+      </node>
+      <node id="7">
+        <label>type_traits</label>
+      </node>
+      <node id="9">
+        <label>typeinfo</label>
+      </node>
+      <node id="11">
+        <label>vector</label>
+      </node>
+      <node id="15">
+        <label>windows.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h</label>
+        <link refid="educational_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</label>
+        <link refid="book_8cpp"/>
+      </node>
+      <node id="3">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</label>
+        <link refid="educational_8cpp"/>
+      </node>
+      <node id="4">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</label>
+        <link refid="gen__list_8cpp"/>
+      </node>
+      <node id="5">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</label>
+        <link refid="item_8cpp"/>
+      </node>
+      <node id="6">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</label>
+        <link refid="library_8cpp"/>
+      </node>
+      <node id="7">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp</label>
+        <link refid="loan_8cpp"/>
+      </node>
+      <node id="8">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</label>
+        <link refid="scientific_8cpp"/>
+      </node>
+      <node id="9">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</label>
+        <link refid="scifi_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="class_educational" prot="public">Educational</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="educational_8h_1a2b222b62adb2fb3594e32666682a55b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpEBEducationLevel</definition>
+        <argsstring>(T *b1, T *b2)</argsstring>
+        <name>cmpEBEducationLevel</name>
+        <param>
+          <type>T *</type>
+          <declname>b1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>b2</declname>
+        </param>
+        <briefdescription>
+<para>Compara o nível de educação de dois livros educativos. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos livros educativos a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>b1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>b2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>O resultado da comparação dos níveis de educação. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="161" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="42" bodyend="47" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" declline="161" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="educational_8h_1a151e3876172031d3bd44442d49fd6a79" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int cmpEBEducationLevelbyISBN</definition>
+        <argsstring>(T *b1, T *b2)</argsstring>
+        <name>cmpEBEducationLevelbyISBN</name>
+        <param>
+          <type>T *</type>
+          <declname>b1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>b2</declname>
+        </param>
+        <briefdescription>
+<para>Compara o nível de educação de dois livros educativos com base no ISBN. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos livros educativos a serem comparados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>b1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o primeiro livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>b2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o segundo livro educativo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>O resultado da comparação dos níveis de educação com base no ISBN. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" line="172" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp" bodystart="58" bodyend="73" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" declline="172" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Ficheiro de cabeçalho para a classe <ref refid="class_educational" kindref="compound">Educational</ref>. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Este ficheiro contém a declaração da classe <ref refid="class_educational" kindref="compound">Educational</ref>, que representa um livro educativo numa biblioteca. A classe <ref refid="class_educational" kindref="compound">Educational</ref> herda da classe <ref refid="class_book" kindref="compound">Book</ref> e inclui funcionalidades específicas para livros educativos, como o nível de educação.</para>
+<para><simplesect kind="author"><para>Hugo Freitas - PV23018 </para>
+</simplesect>
+<simplesect kind="version"><para>1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EDUCATIONAL_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EDUCATIONAL_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="book_8h" kindref="compound">./book.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="class_educational" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_educational_1a56ebf5ce4a451370c2f8d390deb064cd" kindref="member">Educational</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref></highlight></codeline>
+<codeline lineno="27"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>education_level;<sp/></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="42" refid="class_educational_1a56ebf5ce4a451370c2f8d390deb064cd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_educational_1a56ebf5ce4a451370c2f8d390deb064cd" kindref="member">Educational</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" kindref="member">_education_level</ref>)</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref>(<ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>education_level<sp/>=<sp/><ref refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" kindref="member">_education_level</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="class_educational_1aa1c8500e5f319352f62aea1d4cd9c073" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_educational_1aa1c8500e5f319352f62aea1d4cd9c073" kindref="member">Educational</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" kindref="member">_education_level</ref>)</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref>(<ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>education_level<sp/>=<sp/><ref refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" kindref="member">_education_level</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_educational_1accf76c04f8131f1704df593176d7a732" kindref="member">Educational</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_educational_1ad227e9483b93d88a6321ec95aa958984" kindref="member">_education_level</ref>);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="class_educational_1aac2f45e1bd42f55af34c3ecd6c27877e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_educational_1aac2f45e1bd42f55af34c3ecd6c27877e" kindref="member">Educational</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)<sp/>:<sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref>(<ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">,<sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)<sp/>{}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_educational_1accf76c04f8131f1704df593176d7a732" kindref="member">Educational</ref>();</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="class_educational_1ab0c7232b70451a19bfca96168fe13b37" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_educational_1ab0c7232b70451a19bfca96168fe13b37" kindref="member">~Educational</ref>()<sp/>{}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a49ef358443daf2d38cfca8f14ed3e04a" kindref="member">_education_level</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>val)<sp/>{<sp/>education_level<sp/>=<sp/>val;<sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="class_educational_1ad227e9483b93d88a6321ec95aa958984" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_educational_1ad227e9483b93d88a6321ec95aa958984" kindref="member">_education_level</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>education_level;<sp/>}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="class_educational_1a7b34e7b669863af2b71595c7307c9b84" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a7b34e7b669863af2b71595c7307c9b84" kindref="member">file_data</ref>()</highlight><highlight class="keyword"><sp/>const<sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;i_b_e&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="class_book_1a171fe7e615f3c5aeacde9ae7e534b14e" kindref="member">Book::file_data</ref>()<sp/>+<sp/></highlight><highlight class="charliteral">&apos;\t&apos;</highlight><highlight class="normal"><sp/>+<sp/>education_level;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="class_educational_1a372556a5e7bc1a013024e297182a72ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a372556a5e7bc1a013024e297182a72ec" kindref="member">show_data</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>data<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>const<sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_book_1a39177b31d4312af5359a4099885d9e45" kindref="member">Book::show_data</ref>(</highlight><highlight class="stringliteral">&quot;Education<sp/>Level:<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>education_level<sp/>+<sp/></highlight><highlight class="charliteral">&apos;\n&apos;</highlight><highlight class="normal"><sp/>+<sp/>data);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a5ae1a854e6ca393eba635e38a713173a" kindref="member">_menu</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a6cbd7f3cfcd19047ce7a576fc51a30f9" kindref="member">addItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1af5f76da6165742bec94d9122ef8f01ae" kindref="member">removeItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1adb82a54afe40c58b971d1f6e6166014e" kindref="member">updateItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1aa518ee8d3534254949066c7bf3742d40" kindref="member">listItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_educational_1a06306fa9b88a351a03be65185891c65c" kindref="member">searchItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>region<sp/>CMP</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="educational_8h_1a2b222b62adb2fb3594e32666682a55b4" kindref="member">cmpEBEducationLevel</ref>(T*<sp/>b1,<sp/>T*<sp/>b2);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="educational_8h_1a151e3876172031d3bd44442d49fd6a79" kindref="member">cmpEBEducationLevelbyISBN</ref>(T*<sp/>b1,<sp/>T*<sp/>b2);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>endregion</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h"/>
+  </compounddef>
+</doxygen>

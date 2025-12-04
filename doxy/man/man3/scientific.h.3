@@ -1,0 +1,107 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h \- Ficheiro de cabeçalho para a classe \fBScientific\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./book\&.h'\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "class \fBScientific\fP"
+.br
+.RI "Classe que representa um livro científico numa biblioteca\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcmpSBFieldStudy\fP (T *s1, T *s2)"
+.br
+.RI "Compara o campo de estudo de dois livros científicos\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpSBFieldStudybyISBN\fP (T *s1, T *s2)"
+.br
+.RI "Compara o campo de estudo de dois livros científicos com base no ISBN\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Ficheiro de cabeçalho para a classe \fBScientific\fP\&. 
+
+Este ficheiro contém a declaração da classe \fBScientific\fP, que representa um livro científico numa biblioteca\&. A classe \fBScientific\fP herda da classe \fBBook\fP e inclui funcionalidades específicas para livros científicos, como o campo de estudo\&.
+
+.PP
+\fBAuthor\fP
+.RS 4
+Hugo Freitas - PV23018 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBscientific\&.h\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpSBFieldStudy (T * s1, T * s2)"
+
+.PP
+Compara o campo de estudo de dois livros científicos\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos livros científicos a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIs1\fP Ponteiro para o primeiro livro científico\&. 
+.br
+\fIs2\fP Ponteiro para o segundo livro científico\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O resultado da comparação dos campos de estudo\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB29\fP of file \fBscientific\&.cpp\fP\&.
+.SS "template<class T> int cmpSBFieldStudybyISBN (T * s1, T * s2)"
+
+.PP
+Compara o campo de estudo de dois livros científicos com base no ISBN\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos livros científicos a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIs1\fP Ponteiro para o primeiro livro científico\&. 
+.br
+\fIs2\fP Ponteiro para o segundo livro científico\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O resultado da comparação dos campos de estudo com base no ISBN\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB44\fP of file \fBscientific\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

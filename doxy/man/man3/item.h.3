@@ -1,0 +1,348 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h \- Ficheiro de cabeçalho para a classe \fBItem\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <functional>\fP
+.br
+\fR#include '\&./settings\&.h'\fP
+.br
+\fR#include '\&./usefull\&.h'\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "class \fBItem\fP"
+.br
+.RI "Classe que representa um item numa biblioteca\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcmpItemCod\fP (T *i1, T *i2)"
+.br
+.RI "Compara o código de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpItemTitle\fP (T *i1, T *i2)"
+.br
+.RI "Compara o título de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpItemAuthor\fP (T *i1, T *i2)"
+.br
+.RI "Compara o autor de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpItemPubDate\fP (T *i1, T *i2)"
+.br
+.RI "Compara a data de publicação de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcountItembyAuthor\fP (T *i1, T *i2)"
+.br
+.RI "Conta os itens de um autor específico\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpPubDate\fP (T *i1, T *i2)"
+.br
+.RI "Compara a data de publicação de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcountItembyPubDate\fP (T *var1, T *var2)"
+.br
+.RI "Conta os itens com uma data de publicação específica\&. "
+.ti -1c
+.RI "template<class T> int \fBcompareItens\fP (T *i1, T *i2)"
+.br
+.RI "Compara dois itens\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Ficheiro de cabeçalho para a classe \fBItem\fP\&. 
+
+Este ficheiro contém a declaração da classe \fBItem\fP, que representa um item genérico numa biblioteca\&. A classe inclui funcionalidades para gerir itens, como adicionar, remover, listar, pesquisar e atualizar itens\&.
+
+.PP
+\fBAuthor\fP
+.RS 4
+Hugo Freitas - PV23018 
+.RE
+.PP
+
+.PP
+Definition in file \fBitem\&.h\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpItemAuthor (T * i1, T * i2)"
+
+.PP
+Compara o autor de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se os autores forem iguais, 0 caso contrário\&.
+.RE
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna o resultado da comparação dos autores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB171\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int cmpItemCod (T * i1, T * i2)"
+
+.PP
+Compara o código de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se os códigos forem iguais, 0 caso contrário\&.
+.RE
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna a diferença entre os códigos dos itens\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB142\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int cmpItemPubDate (T * i1, T * i2)"
+
+.PP
+Compara a data de publicação de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se as datas forem iguais, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB209\fP of file \fBitem\&.h\fP\&.
+.SS "template<class T> int cmpItemTitle (T * i1, T * i2)"
+
+.PP
+Compara o título de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se os títulos forem iguais, 0 caso contrário\&.
+.RE
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna o resultado da comparação dos títulos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB156\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int cmpPubDate (T * i1, T * i2)"
+
+.PP
+Compara a data de publicação de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se as datas forem iguais, 0 caso contrário\&.
+.RE
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna a diferença entre as datas de publicação\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB186\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int compareItens (T * i1, T * i2)"
+
+.PP
+Compara dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 0 (função a ser desenvolvida)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB266\fP of file \fBitem\&.h\fP\&.
+.SS "template<class T> int countItembyAuthor (T * i1, T * i2)"
+
+.PP
+Conta os itens de um autor específico\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se os autores forem iguais e o item estiver disponível, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB220\fP of file \fBitem\&.h\fP\&.
+.SS "template<class T> int countItembyPubDate (T * var1, T * var2)"
+
+.PP
+Conta os itens com uma data de publicação específica\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIvar2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna 1 se as datas forem iguais e o item estiver disponível, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB249\fP of file \fBitem\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<book xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_index" xml:lang="en-US">
+    <info>
+    <title>poo_project</title>
+    </info>
+<chapter>
+    <title>Class Documentation</title>
+    <xi:include href="class_book.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_common.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_date.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_educational.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_g___list.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_item.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_library.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_loan.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_magazine.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_newspaper.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_n_o_d_e.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_reader.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_reservation.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_scientific.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_sci_fi.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_senior.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_settings.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_student.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="class_teacher.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+</chapter>
+<chapter>
+    <title>File Documentation</title>
+    <xi:include href="book_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="book_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="common_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="common_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="current__reader_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="current__reader_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="educational_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="educational_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="gen__list_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="gen__list_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="item_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="item_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="library_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="library_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="loan_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="loan_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="magazine_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="magazine_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="main_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="main_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="newspaper_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="newspaper_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reader_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reader_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reservation_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reservation_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scientific_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scientific_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scifi_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scifi_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="senior_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="senior_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="settings_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="settings_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="student_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="student_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="teacher_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="teacher_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="usefull_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="usefull_8h_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="book_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="book_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="common_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="common_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="current__reader_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="current__reader_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="educational_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="educational_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="gen__list_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="gen__list_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="item_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="item_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="library_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="library_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="loan_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="loan_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="magazine_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="magazine_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="main_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="main_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="newspaper_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="newspaper_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reader_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reader_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reservation_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="reservation_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scientific_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scientific_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scifi_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="scifi_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="senior_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="senior_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="settings_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="settings_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="student_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="student_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="teacher_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="teacher_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="usefull_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="usefull_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="menu_8cpp.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="menu_8cpp_source.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+</chapter>
+<index/>
+</book>

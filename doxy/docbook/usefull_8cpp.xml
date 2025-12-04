@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_usefull_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/usefull.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/usefull.cpp</primary></indexterm>
+<para>
+
+<para>Implementação das funções e classes definidas em <computeroutput><link linkend="_usefull_8h">usefull.h</link></computeroutput>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./usefull.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_usefull_8cpp_1af08ec37a8c99d747fb60fa15bc28678b">_CRT_SECURE_NO_WARNINGS</link></para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>bool <link linkend="_usefull_8cpp_1a4c6e52e08cf51924f5b35db9b24bf57c">stob</link> (string &amp;str)</para>
+
+<para>Converte uma string para booleano. </para>
+</listitem>
+            <listitem><para>fstream <link linkend="_usefull_8cpp_1a62c44c2fae1ac24046c34e339daee3c9">openRWFile</link> (const string &amp;file_name, ios_base::openmode mode)</para>
+
+<para>Abre um ficheiro para leitura/escrita. </para>
+</listitem>
+            <listitem><para>template&lt;typename T&gt; </para><para>bool <link linkend="_usefull_8cpp_1a02adc2f958f7713a7f3a05b7f4080500">_getline</link> (T &amp;input, string &amp;str, char delim)</para>
+
+<para>Lê uma linha de um input até um delimitador. </para>
+</listitem>
+            <listitem><para>vector&lt; string &gt; <link linkend="_usefull_8cpp_1a581bf3f1c0a66256cdede455b2b6a36e">_scanline</link> (string &amp;line, char delim)</para>
+
+<para>Divide uma linha em substrings com base em um delimitador. </para>
+</listitem>
+            <listitem><para>void <link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link> (int color)</para>
+
+<para>Define a cor do texto no console. </para>
+</listitem>
+            <listitem><para>int <link linkend="_usefull_8cpp_1a34a01e53a778ee5f7c8278685aa46517">menu</link> (vector&lt; function&lt; void()&gt; &gt; func_arr, vector&lt; string &gt; menu_opt, string menu_name)</para>
+
+<para>Exibe um menu interativo. </para>
+</listitem>
+            <listitem><para>int <link linkend="_usefull_8cpp_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link> (vector&lt; string &gt; menu_opt, string title)</para>
+
+<para>Exibe um menu de opções. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Implementação das funções e classes definidas em <computeroutput><link linkend="_usefull_8h">usefull.h</link></computeroutput>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_usefull_8cpp_1af08ec37a8c99d747fb60fa15bc28678b"/><section>
+    <title>_CRT_SECURE_NO_WARNINGS</title>
+<indexterm><primary>_CRT_SECURE_NO_WARNINGS</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>_CRT_SECURE_NO_WARNINGS</secondary></indexterm>
+<para><computeroutput>#define _CRT_SECURE_NO_WARNINGS</computeroutput></para><para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00180">180</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_usefull_8cpp_1a02adc2f958f7713a7f3a05b7f4080500"/><section>
+    <title>_getline()</title>
+<indexterm><primary>_getline</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>_getline</secondary></indexterm>
+<computeroutput>template&lt;typename T&gt; </computeroutput><para><computeroutput>bool _getline (T &amp; input, string &amp; str, char delim)</computeroutput></para><para>
+
+<para>Lê uma linha de um input até um delimitador. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo do input (pode ser <computeroutput>istream</computeroutput> ou <computeroutput>string</computeroutput>). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>input</entry><entry>
+<para>Input de onde a linha será lida. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>str</entry><entry>
+<para>String onde o conteúdo será armazenado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>delim</entry><entry>
+<para>Delimitador (padrão: &apos;<?linebreak?>&apos;). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para><computeroutput>true</computeroutput> se algo foi lido, <computeroutput>false</computeroutput> caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00042">42</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_usefull_8cpp_1a581bf3f1c0a66256cdede455b2b6a36e"/><section>
+    <title>_scanline()</title>
+<indexterm><primary>_scanline</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>_scanline</secondary></indexterm>
+<para><computeroutput>vector&lt; string &gt; _scanline (string &amp; line, char delim)</computeroutput></para><para>
+
+<para>Divide uma linha em substrings com base em um delimitador. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>line</entry><entry>
+<para>Linha a ser dividida. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>delim</entry><entry>
+<para>Delimitador (padrão: &apos;\t&apos;). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Vetor de substrings. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00069">69</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_usefull_8cpp_1a34a01e53a778ee5f7c8278685aa46517"/><section>
+    <title>menu()</title>
+<indexterm><primary>menu</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>menu</secondary></indexterm>
+<para><computeroutput>int menu (vector&lt; function&lt; void()&gt; &gt; func_arr, vector&lt; string &gt; menu_opt, string menu_name)</computeroutput></para><para>
+
+<para>Exibe um menu interativo. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>func_arr</entry><entry>
+<para>Vetor de funções a serem executadas para cada opção do menu. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>menu_opt</entry><entry>
+<para>Vetor de strings com as opções do menu. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>menu_name</entry><entry>
+<para>Nome do menu. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O índice da opção selecionada. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00095">95</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_usefull_8cpp_1a62c44c2fae1ac24046c34e339daee3c9"/><section>
+    <title>openRWFile()</title>
+<indexterm><primary>openRWFile</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>openRWFile</secondary></indexterm>
+<para><computeroutput>fstream openRWFile (const string &amp; file_name, ios_base::openmode mode)</computeroutput></para><para>
+
+<para>Abre um ficheiro para leitura/escrita. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>file_name</entry><entry>
+<para>Nome do ficheiro. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>mode</entry><entry>
+<para>Modo de abertura do ficheiro. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O ficheiro aberto. </para>
+</formalpara>
+
+                <formalpara>
+                    <title>
+Exceptions</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>runtime_error</entry><entry>
+<para>Se o ficheiro não puder ser aberto. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00027">27</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_usefull_8cpp_1a172e51c8d0588d88e02656eaf3784350"/><section>
+    <title>opt_menu()</title>
+<indexterm><primary>opt_menu</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>opt_menu</secondary></indexterm>
+<para><computeroutput>int opt_menu (vector&lt; string &gt; menu_opt, string title)</computeroutput></para><para>
+
+<para>Exibe um menu de opções. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>menu_opt</entry><entry>
+<para>Vetor de strings com as opções do menu. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>title</entry><entry>
+<para>Título do menu. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O índice da opção selecionada. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00146">146</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd"/><section>
+    <title>setTextColor()</title>
+<indexterm><primary>setTextColor</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>setTextColor</secondary></indexterm>
+<para><computeroutput>void setTextColor (int color)</computeroutput></para><para>
+
+<para>Define a cor do texto no console. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>color</entry><entry>
+<para>Código da cor a ser aplicada. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00084">84</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_usefull_8cpp_1a4c6e52e08cf51924f5b35db9b24bf57c"/><section>
+    <title>stob()</title>
+<indexterm><primary>stob</primary><secondary>usefull.cpp</secondary></indexterm>
+<indexterm><primary>usefull.cpp</primary><secondary>stob</secondary></indexterm>
+<para><computeroutput>bool stob (string &amp; str)</computeroutput></para><para>
+
+<para>Converte uma string para booleano. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>str</entry><entry>
+<para>String a ser convertida. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para><computeroutput>true</computeroutput> se a string for &quot;true&quot; ou &quot;TRUE&quot;, <computeroutput>false</computeroutput> caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00015">15</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+</section>
+</section>

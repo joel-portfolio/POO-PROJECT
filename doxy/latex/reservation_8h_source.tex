@@ -1,0 +1,67 @@
+\doxysection{reservation.\+h}
+\hypertarget{reservation_8h_source}{}\label{reservation_8h_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/reservation.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/reservation.h}}
+\mbox{\hyperlink{reservation_8h}{Ir para a documenta√ß√£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00008}00008\ \textcolor{preprocessor}{\#ifndef\ RESERVATION\_H}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00009}00009\ \textcolor{preprocessor}{\#define\ RESERVATION\_H}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00011}00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00012}00012\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00014}00014\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00020}\mbox{\hyperlink{class_reservation}{00020}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_reservation_a75677885266d5be5b5714b0b291e2983}{Reservation}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}}\ \{}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00021}00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00022}00022\ \ \ \ \ \textcolor{keywordtype}{int}\ cod;\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00023}00023\ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ item;\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00024}00024\ \ \ \ \ \mbox{\hyperlink{class_reader}{Reader}}*\ reader;\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00025}00025\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ last\_cod;\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00027}00027\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00034}00034\ \ \ \ \ \mbox{\hyperlink{class_reservation_a75677885266d5be5b5714b0b291e2983}{Reservation}}(\textcolor{keywordtype}{int},\ \mbox{\hyperlink{class_item}{Item}}*,\ \mbox{\hyperlink{class_reader}{Reader}}*);}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00041}00041\ \ \ \ \ \mbox{\hyperlink{class_reservation_a75677885266d5be5b5714b0b291e2983}{Reservation}}(\mbox{\hyperlink{class_item}{Item}}*,\ \mbox{\hyperlink{class_reader}{Reader}}*);}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00047}00047\ \ \ \ \ \mbox{\hyperlink{class_reservation_a75677885266d5be5b5714b0b291e2983}{Reservation}}(\mbox{\hyperlink{class_item}{Item}}*);}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00053}00053\ \ \ \ \ \mbox{\hyperlink{class_reservation_a75677885266d5be5b5714b0b291e2983}{Reservation}}(\mbox{\hyperlink{class_reader}{Reader}}*);}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00058}00058\ \ \ \ \ \mbox{\hyperlink{class_reservation_abf387b06b84f8a12c8e2e95d431d3d60}{\string~Reservation}}();}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00059}00059\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00060}00060\ \ \ \ \ \textcolor{comment}{//\ MÈtodos\ Setters}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00065}\mbox{\hyperlink{class_reservation_a013f2c6236ee3acf8ff162c39f19ae04}{00065}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reservation_a013f2c6236ee3acf8ff162c39f19ae04}{genCod}}()\ \{\ \textcolor{keywordflow}{return}\ last\_cod\ +\ 1;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00071}\mbox{\hyperlink{class_reservation_ab742e6195ea78b3b0cc16001d5f811f7}{00071}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reservation_ab742e6195ea78b3b0cc16001d5f811f7}{\_cod}}(\textcolor{keywordtype}{int}\ val)\ \{\ cod\ =\ val;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00077}\mbox{\hyperlink{class_reservation_aa58556d81e9d0dc4c850b5ab3464d41b}{00077}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reservation_aa58556d81e9d0dc4c850b5ab3464d41b}{\_reader}}(\mbox{\hyperlink{class_reader}{Reader}}*\ val)\ \{\ reader\ =\ val;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00083}\mbox{\hyperlink{class_reservation_a536c0dc231735f05524a0748c3641621}{00083}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reservation_a536c0dc231735f05524a0748c3641621}{\_item}}(\mbox{\hyperlink{class_item}{Item}}*\ val)\ \{\ item\ =\ val;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00084}00084\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00089}\mbox{\hyperlink{class_reservation_ae6a71b0d8bb622babfd359e90ff4ac62}{00089}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reservation_ae6a71b0d8bb622babfd359e90ff4ac62}{\_last\_cod}}(\textcolor{keywordtype}{int}\ val)\ \{\ last\_cod\ =\ val;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00091}00091\ \ \ \ \ \textcolor{comment}{//\ MÈtodos\ Getters}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00096}\mbox{\hyperlink{class_reservation_a320a2afab11473bf160d78855822690e}{00096}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reservation_a320a2afab11473bf160d78855822690e}{\_cod}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cod;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00097}00097\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00102}\mbox{\hyperlink{class_reservation_ad4295fde72e098e44b3bcfd0a26f0f8f}{00102}}\ \ \ \ \ \mbox{\hyperlink{class_reader}{Reader}}*\ \mbox{\hyperlink{class_reservation_ad4295fde72e098e44b3bcfd0a26f0f8f}{\_reader}}()\ \{\ \textcolor{keywordflow}{return}\ reader;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00103}00103\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00108}\mbox{\hyperlink{class_reservation_a3ea23f03d51b6661e571f8a4a0cbac60}{00108}}\ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ \mbox{\hyperlink{class_reservation_a3ea23f03d51b6661e571f8a4a0cbac60}{\_item}}()\ \{\ \textcolor{keywordflow}{return}\ item;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00109}00109\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00114}\mbox{\hyperlink{class_reservation_ae3cfae953dd052fabe810a40fa51783b}{00114}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reservation_ae3cfae953dd052fabe810a40fa51783b}{\_last\_cod}}()\ \{\ \textcolor{keywordflow}{return}\ last\_cod;\ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00115}00115\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00120}\mbox{\hyperlink{class_reservation_af533d78b5337255440709f2584f6fe89}{00120}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reservation_af533d78b5337255440709f2584f6fe89}{file\_data}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00121}00121\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}r"{}}\ +\ to\_string(cod)\ +\ \textcolor{charliteral}{'\(\backslash\)t'}\ +\ to\_string(item-\/>\_cod())\ +\ \textcolor{charliteral}{'\(\backslash\)t'}\ +\ to\_string(reader-\/>\_cod());}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00122}00122\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00123}00123\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00128}\mbox{\hyperlink{class_reservation_a526e934f48a387ad4b9122e3d2dbabe4}{00128}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reservation_a526e934f48a387ad4b9122e3d2dbabe4}{show\_data}}(\textcolor{keywordtype}{bool}\ onlySettings\ =\ \textcolor{keyword}{false})\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00129}00129\ \ \ \ \ \ \ \ \ cout\ <<\ (onlySettings\ ?\ \textcolor{stringliteral}{"{}Cod:\ "{}}\ +\ to\_string(cod)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}}\ :\ \textcolor{stringliteral}{"{}"{}})\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00130}00130\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00131}00131\ \};}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00132}00132\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00140}00140\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00141}00141\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{reservation_8h_a98d15ac02309bae15faff82ca39b1fd1}{countReservReader}}(T*,\ T*);}
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00142}00142\ }
+\DoxyCodeLine{\Hypertarget{reservation_8h_source_l00143}00143\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ RESERVATION\_H}}
+
+\end{DoxyCode}

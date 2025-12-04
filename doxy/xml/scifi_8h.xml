@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="scifi_8h" kind="file" language="C++">
+    <compoundname>scifi.h</compoundname>
+    <includes refid="book_8h" local="yes">./book.h</includes>
+    <includedby refid="book_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</includedby>
+    <includedby refid="educational_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</includedby>
+    <includedby refid="gen__list_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</includedby>
+    <includedby refid="item_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</includedby>
+    <includedby refid="library_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</includedby>
+    <includedby refid="scientific_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</includedby>
+    <includedby refid="scifi_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>./book.h</label>
+        <link refid="book_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>./gen_list.h</label>
+        <link refid="gen__list_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>./item.h</label>
+        <link refid="item_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>./library.h</label>
+        <link refid="library_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h</label>
+        <link refid="scifi_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>./settings.h</label>
+        <link refid="settings_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>./usefull.h</label>
+        <link refid="usefull_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>algorithm</label>
+      </node>
+      <node id="14">
+        <label>conio.h</label>
+      </node>
+      <node id="10">
+        <label>fstream</label>
+      </node>
+      <node id="4">
+        <label>functional</label>
+      </node>
+      <node id="13">
+        <label>iostream</label>
+      </node>
+      <node id="20">
+        <label>sstream</label>
+      </node>
+      <node id="17">
+        <label>stdio.h</label>
+      </node>
+      <node id="18">
+        <label>stdlib.h</label>
+      </node>
+      <node id="19">
+        <label>string</label>
+      </node>
+      <node id="21">
+        <label>time.h</label>
+      </node>
+      <node id="7">
+        <label>type_traits</label>
+      </node>
+      <node id="9">
+        <label>typeinfo</label>
+      </node>
+      <node id="11">
+        <label>vector</label>
+      </node>
+      <node id="15">
+        <label>windows.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h</label>
+        <link refid="scifi_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</label>
+        <link refid="book_8cpp"/>
+      </node>
+      <node id="3">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</label>
+        <link refid="educational_8cpp"/>
+      </node>
+      <node id="4">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</label>
+        <link refid="gen__list_8cpp"/>
+      </node>
+      <node id="5">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</label>
+        <link refid="item_8cpp"/>
+      </node>
+      <node id="6">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</label>
+        <link refid="library_8cpp"/>
+      </node>
+      <node id="7">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</label>
+        <link refid="scientific_8cpp"/>
+      </node>
+      <node id="8">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</label>
+        <link refid="scifi_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="class_sci_fi" prot="public">SciFi</innerclass>
+    <briefdescription>
+<para>Ficheiro de cabeçalho para a classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref>. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Este ficheiro contém a declaração da classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref>, que representa um livro de ficção científica numa biblioteca. A classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref> herda da classe <ref refid="class_book" kindref="compound">Book</ref> e inclui funcionalidades específicas para livros de ficção científica.</para>
+<para><simplesect kind="author"><para>Hugo Freitas - PV23018 </para>
+</simplesect>
+<simplesect kind="version"><para>1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SCIFI_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SCIFI_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="book_8h" kindref="compound">./book.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="class_sci_fi" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_sci_fi_1a39dd325487e23bbf4503c1706a95fe44" kindref="member">SciFi</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref></highlight></codeline>
+<codeline lineno="26"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="37" refid="class_sci_fi_1a39dd325487e23bbf4503c1706a95fe44" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_sci_fi_1a39dd325487e23bbf4503c1706a95fe44" kindref="member">SciFi</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref>(<ref refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" kindref="member">_cod</ref>,<sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="class_sci_fi_1a9337dc6ca1963ef4e5b6cd076aa47021" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_sci_fi_1a9337dc6ca1963ef4e5b6cd076aa47021" kindref="member">SciFi</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/><ref refid="class_book_1a29a30274c93c306068a96a96bc7988d9" kindref="member">Book</ref>(<ref refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" kindref="member">_title</ref>,<sp/><ref refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" kindref="member">_author</ref>,<sp/><ref refid="class_item_1a3258f782c22e97ceb307619653d7a6da" kindref="member">_pub_date</ref>,<sp/><ref refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" kindref="member">_isbn</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_sci_fi_1a27fd59bc41eae67f59b1111a0d349e9c" kindref="member">SciFi</ref>();</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="class_sci_fi_1ae627fa85d9dc969aa865a63d1120a9ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_sci_fi_1ae627fa85d9dc969aa865a63d1120a9ce" kindref="member">~SciFi</ref>()<sp/>{}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="class_sci_fi_1af64ed88a7ea2d5dc2149b7e02a7e4086" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1af64ed88a7ea2d5dc2149b7e02a7e4086" kindref="member">file_data</ref>()</highlight><highlight class="keyword"><sp/>const<sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;i_b_sf&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="class_book_1a171fe7e615f3c5aeacde9ae7e534b14e" kindref="member">Book::file_data</ref>();</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="class_sci_fi_1a59378877333fe3c31fc188c029b7393b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1a59378877333fe3c31fc188c029b7393b" kindref="member">show_data</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>data<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>const<sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_book_1a39177b31d4312af5359a4099885d9e45" kindref="member">Book::show_data</ref>(data);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1a2c4e77b72d9b9a0cd6ffedcc3258157e" kindref="member">_menu</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1a628dbd67b86a0d7091760c401635970c" kindref="member">addItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1a73a42780d174e8ee68ec240b5c7aaac6" kindref="member">removeItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1ae3b0a5d874d779f7d6c11d82f492b563" kindref="member">updateItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1ab08bc276cb0cc1b1a1b852a5522122f4" kindref="member">listItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_sci_fi_1a5742bc81cb60fdd52dbf5754405b6c34" kindref="member">searchItem</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h"/>
+  </compounddef>
+</doxygen>

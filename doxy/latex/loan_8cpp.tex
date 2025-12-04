@@ -1,0 +1,406 @@
+\doxysection{ReferÃªncia ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/source/loan.cpp}
+\hypertarget{loan_8cpp}{}\label{loan_8cpp}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/loan.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/loan.cpp}}
+
+
+Implementação da classe \doxylink{class_loan}{Loan}, que representa um empréstimo na biblioteca.  
+
+
+{\ttfamily \#include "{}./item.\+h"{}}\newline
+{\ttfamily \#include "{}./educational.\+h"{}}\newline
+{\ttfamily \#include "{}./student.\+h"{}}\newline
+{\ttfamily \#include "{}./common.\+h"{}}\newline
+{\ttfamily \#include "{}./senior.\+h"{}}\newline
+{\ttfamily \#include "{}./teacher.\+h"{}}\newline
+{\ttfamily \#include "{}./reservation.\+h"{}}\newline
+{\ttfamily \#include "{}./loan.\+h"{}}\newline
+\doxysubsubsection*{FunÃ§Ãµes}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_ab192b0af83e532d4d95e55ee0358214b}{count\+Reader\+Loan}} (T \texorpdfstring{$\ast$}{*}l1, T \texorpdfstring{$\ast$}{*}l2)
+\begin{DoxyCompactList}\small\item\em Função de contagem de empréstimos por leitor. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_a0214c5eabc2b3c6f193b836ce1afb91e}{count\+Loan\+By\+Reader\+Name}} (T \texorpdfstring{$\ast$}{*}v1, T \texorpdfstring{$\ast$}{*}v2)
+\begin{DoxyCompactList}\small\item\em Função de contagem de empréstimos por nome do leitor. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_a41af209d211f5cdd06847c1e1b50735a}{cmp\+LByC}} (T \texorpdfstring{$\ast$}{*}l1, T \texorpdfstring{$\ast$}{*}l2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por código. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_ade0f213ea6b2ace86aec325f366d9552}{cmp\+LBy\+IT}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por título do item. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_a503e26f6fc29e00505800d7e5154be55}{cmp\+LBy\+IA}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por autor do item. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_ae1c46396618b5fa75c39818311e8ef71}{cmp\+LBy\+IPd}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por data de publicação do item. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_aaf026f0724a19374df48c7d53facdb85}{cmp\+LBy\+RN}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por nome do leitor. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_a05d7bb423d0743fd569efd03513f60bd}{cmp\+LBy\+SD}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por data de início. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_a71ba4c24defcf83316bab745f423ec5f}{cmp\+LBy\+FD}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por data de fim. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_a2a3d8f642d699a84e0d317b1738911ac}{cmp\+LByD}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por estado de entrega. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{loan_8cpp_abfe1c1b374aecc9313429b1dee1261fc}{cmp\+LByF}} (T \texorpdfstring{$\ast$}{*}var1, T \texorpdfstring{$\ast$}{*}var2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar empréstimos por valor da multa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{VariÃ¡veis}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{loan_8cpp_a75ef23d4096a8c11858558b155efcba7}{curr\+\_\+reader}}
+\begin{DoxyCompactList}\small\item\em Leitor atual. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Implementação da classe \doxylink{class_loan}{Loan}, que representa um empréstimo na biblioteca. 
+
+\begin{DoxyAuthor}{Autor}
+Joel Martins (pv28262) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{VersÃ£o}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{loan_8cpp_a41af209d211f5cdd06847c1e1b50735a}\index{loan.cpp@{loan.cpp}!cmpLByC@{cmpLByC}}
+\index{cmpLByC@{cmpLByC}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByC()}{cmpLByC()}}
+{\footnotesize\ttfamily \label{loan_8cpp_a41af209d211f5cdd06847c1e1b50735a} 
+template$<$class T$>$ \\
+int cmp\+LByC (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{l1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{l2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por código. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em l1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em l2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre os códigos dos empréstimos. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00306}{306}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_a2a3d8f642d699a84e0d317b1738911ac}\index{loan.cpp@{loan.cpp}!cmpLByD@{cmpLByD}}
+\index{cmpLByD@{cmpLByD}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByD()}{cmpLByD()}}
+{\footnotesize\ttfamily \label{loan_8cpp_a2a3d8f642d699a84e0d317b1738911ac} 
+template$<$class T$>$ \\
+int cmp\+LByD (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por estado de entrega. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre os estados de entrega dos empréstimos. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00398}{398}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_abfe1c1b374aecc9313429b1dee1261fc}\index{loan.cpp@{loan.cpp}!cmpLByF@{cmpLByF}}
+\index{cmpLByF@{cmpLByF}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByF()}{cmpLByF()}}
+{\footnotesize\ttfamily \label{loan_8cpp_abfe1c1b374aecc9313429b1dee1261fc} 
+template$<$class T$>$ \\
+int cmp\+LByF (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por valor da multa. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre os valores das multas dos empréstimos. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00411}{411}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_a71ba4c24defcf83316bab745f423ec5f}\index{loan.cpp@{loan.cpp}!cmpLByFD@{cmpLByFD}}
+\index{cmpLByFD@{cmpLByFD}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByFD()}{cmpLByFD()}}
+{\footnotesize\ttfamily \label{loan_8cpp_a71ba4c24defcf83316bab745f423ec5f} 
+template$<$class T$>$ \\
+int cmp\+LBy\+FD (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por data de fim. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre as datas de fim dos empréstimos. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00385}{385}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_a503e26f6fc29e00505800d7e5154be55}\index{loan.cpp@{loan.cpp}!cmpLByIA@{cmpLByIA}}
+\index{cmpLByIA@{cmpLByIA}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByIA()}{cmpLByIA()}}
+{\footnotesize\ttfamily \label{loan_8cpp_a503e26f6fc29e00505800d7e5154be55} 
+template$<$class T$>$ \\
+int cmp\+LBy\+IA (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por autor do item. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Resultado da comparação entre os autores dos itens. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00333}{333}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_ae1c46396618b5fa75c39818311e8ef71}\index{loan.cpp@{loan.cpp}!cmpLByIPd@{cmpLByIPd}}
+\index{cmpLByIPd@{cmpLByIPd}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByIPd()}{cmpLByIPd()}}
+{\footnotesize\ttfamily \label{loan_8cpp_ae1c46396618b5fa75c39818311e8ef71} 
+template$<$class T$>$ \\
+int cmp\+LBy\+IPd (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por data de publicação do item. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre as datas de publicação dos itens. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00346}{346}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_ade0f213ea6b2ace86aec325f366d9552}\index{loan.cpp@{loan.cpp}!cmpLByIT@{cmpLByIT}}
+\index{cmpLByIT@{cmpLByIT}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByIT()}{cmpLByIT()}}
+{\footnotesize\ttfamily \label{loan_8cpp_ade0f213ea6b2ace86aec325f366d9552} 
+template$<$class T$>$ \\
+int cmp\+LBy\+IT (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por título do item. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Resultado da comparação entre os títulos dos itens. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00320}{320}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_aaf026f0724a19374df48c7d53facdb85}\index{loan.cpp@{loan.cpp}!cmpLByRN@{cmpLByRN}}
+\index{cmpLByRN@{cmpLByRN}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLByRN()}{cmpLByRN()}}
+{\footnotesize\ttfamily \label{loan_8cpp_aaf026f0724a19374df48c7d53facdb85} 
+template$<$class T$>$ \\
+int cmp\+LBy\+RN (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por nome do leitor. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Resultado da comparação entre os nomes dos leitores. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00359}{359}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_a05d7bb423d0743fd569efd03513f60bd}\index{loan.cpp@{loan.cpp}!cmpLBySD@{cmpLBySD}}
+\index{cmpLBySD@{cmpLBySD}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpLBySD()}{cmpLBySD()}}
+{\footnotesize\ttfamily \label{loan_8cpp_a05d7bb423d0743fd569efd03513f60bd} 
+template$<$class T$>$ \\
+int cmp\+LBy\+SD (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{var2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar empréstimos por data de início. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em var1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em var2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre as datas de início dos empréstimos. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00372}{372}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_a0214c5eabc2b3c6f193b836ce1afb91e}\index{loan.cpp@{loan.cpp}!countLoanByReaderName@{countLoanByReaderName}}
+\index{countLoanByReaderName@{countLoanByReaderName}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{countLoanByReaderName()}{countLoanByReaderName()}}
+{\footnotesize\ttfamily \label{loan_8cpp_a0214c5eabc2b3c6f193b836ce1afb91e} 
+template$<$class T$>$ \\
+int count\+Loan\+By\+Reader\+Name (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{v1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{v2}{}\end{DoxyParamCaption})}
+
+
+
+Função de contagem de empréstimos por nome do leitor. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em v1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em v2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Resultado da comparação entre os nomes dos leitores. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00290}{290}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{loan_8cpp_ab192b0af83e532d4d95e55ee0358214b}\index{loan.cpp@{loan.cpp}!countReaderLoan@{countReaderLoan}}
+\index{countReaderLoan@{countReaderLoan}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{countReaderLoan()}{countReaderLoan()}}
+{\footnotesize\ttfamily \label{loan_8cpp_ab192b0af83e532d4d95e55ee0358214b} 
+template$<$class T$>$ \\
+int count\+Reader\+Loan (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{l1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{l2}{}\end{DoxyParamCaption})}
+
+
+
+Função de contagem de empréstimos por leitor. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em l1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em l2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Resultado da comparação entre os leitores. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00273}{273}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das variÃ¡veis}
+\Hypertarget{loan_8cpp_a75ef23d4096a8c11858558b155efcba7}\index{loan.cpp@{loan.cpp}!curr\_reader@{curr\_reader}}
+\index{curr\_reader@{curr\_reader}!loan.cpp@{loan.cpp}}
+\doxysubsubsection{\texorpdfstring{curr\_reader}{curr\_reader}}
+{\footnotesize\ttfamily \label{loan_8cpp_a75ef23d4096a8c11858558b155efcba7} 
+\mbox{\hyperlink{class_reader}{Reader}}\texorpdfstring{$\ast$}{*} curr\+\_\+reader\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Leitor atual. 
+

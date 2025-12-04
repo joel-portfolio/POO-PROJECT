@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_magazine_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/magazine.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/magazine.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_magazine">Magazine</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./item.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_magazine">Magazine</link></para>
+
+<para>Classe que representa uma revista numa biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_magazine_8h_1a09261913dd7bf2291f04eaa82e72625e">cmpBookIssueNumber</link> (T *var1, T *var2)</para>
+
+<para>Compara o número da edição de duas revistas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_magazine">Magazine</link>. </para>
+
+<para>Este ficheiro contém a declaração da classe <link linkend="_class_magazine">Magazine</link>, que representa uma revista numa biblioteca. A classe <link linkend="_class_magazine">Magazine</link> herda da classe <link linkend="_class_item">Item</link> e inclui funcionalidades específicas para revistas, como o número da edição.</para>
+
+<para><formalpara><title>Author</title>
+
+<para>Hugo Freitas - PV23018 </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_magazine_8h_source">magazine.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_magazine_8h_1a09261913dd7bf2291f04eaa82e72625e"/><section>
+    <title>cmpBookIssueNumber()</title>
+<indexterm><primary>cmpBookIssueNumber</primary><secondary>magazine.h</secondary></indexterm>
+<indexterm><primary>magazine.h</primary><secondary>cmpBookIssueNumber</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpBookIssueNumber (T * var1, T * var2)</computeroutput></para><para>
+
+<para>Compara o número da edição de duas revistas. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo das revistas a serem comparadas. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var1</entry><entry>
+<para>Ponteiro para a primeira revista. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>var2</entry><entry>
+<para>Ponteiro para a segunda revista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O resultado da comparação dos números da edição. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_magazine_8cpp_source_1l00216">216</link> of file <link linkend="_magazine_8cpp_source">magazine.cpp</link>.</para>
+</section>
+</section>
+</section>

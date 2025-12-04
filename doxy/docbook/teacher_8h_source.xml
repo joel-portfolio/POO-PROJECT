@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_teacher_8h_source" xml:lang="en-US">
+<title>teacher.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/teacher.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_teacher_8h_source_1l00001"/>00001 
+<anchor xml:id="_teacher_8h_source_1l00007"/>00007 
+<anchor xml:id="_teacher_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;TEACHER_H</emphasis>
+<anchor xml:id="_teacher_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;TEACHER_H</emphasis>
+<anchor xml:id="_teacher_8h_source_1l00010"/>00010 
+<anchor xml:id="_teacher_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_reader_8h">./reader.h</link>&quot;</emphasis>
+<anchor xml:id="_teacher_8h_source_1l00012"/>00012 
+<anchor xml:id="_teacher_8h_source_1l00017"/><link linkend="_class_teacher">00017</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_teacher_1a0d09b151c46e2abb647a2ae40cc5510c">Teacher</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader</link>&#32;{
+<anchor xml:id="_teacher_8h_source_1l00018"/>00018 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_teacher_8h_source_1l00022"/>00022 &#32;&#32;&#32;&#32;<link linkend="_class_teacher_1a0d09b151c46e2abb647a2ae40cc5510c">Teacher</link>();
+<anchor xml:id="_teacher_8h_source_1l00023"/>00023 
+<anchor xml:id="_teacher_8h_source_1l00028"/>00028 &#32;&#32;&#32;&#32;<link linkend="_class_teacher_1a0d09b151c46e2abb647a2ae40cc5510c">Teacher</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>);
+<anchor xml:id="_teacher_8h_source_1l00029"/>00029 
+<anchor xml:id="_teacher_8h_source_1l00035"/>00035 &#32;&#32;&#32;&#32;<link linkend="_class_teacher_1a0d09b151c46e2abb647a2ae40cc5510c">Teacher</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>);
+<anchor xml:id="_teacher_8h_source_1l00036"/>00036 
+<anchor xml:id="_teacher_8h_source_1l00040"/><link linkend="_class_teacher_1a27e515506e87deffe0cb21e26c4df90c">00040</link> &#32;&#32;&#32;&#32;<link linkend="_class_teacher_1a27e515506e87deffe0cb21e26c4df90c">~Teacher</link>()&#32;{}
+<anchor xml:id="_teacher_8h_source_1l00041"/>00041 
+<anchor xml:id="_teacher_8h_source_1l00046"/><link linkend="_class_teacher_1acb9b286026776d1c0567825093d8eb25">00046</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_teacher_1acb9b286026776d1c0567825093d8eb25">file_data</link>()&#32;<emphasis role="keyword">const&#32;override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00047"/>00047 
+<anchor xml:id="_teacher_8h_source_1l00052"/><link linkend="_class_teacher_1aac64f7157cd1f89c6e939ef495b1a825">00052</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_teacher_1aac64f7157cd1f89c6e939ef495b1a825">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)&#32;<emphasis role="keyword">const&#32;override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00053"/>00053 
+<anchor xml:id="_teacher_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_teacher_1a4a9b26584ba2f63355ab8828806f9b50">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00059"/>00059 
+<anchor xml:id="_teacher_8h_source_1l00063"/>00063 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_teacher_1a3885e9d226ae7efd6849a9c757ce9a35">updateReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00064"/>00064 
+<anchor xml:id="_teacher_8h_source_1l00068"/>00068 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_teacher_1aecd762edd165b44612d1fdc3d7f1f990">addReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00069"/>00069 
+<anchor xml:id="_teacher_8h_source_1l00073"/>00073 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_teacher_1a62b9e3847b6a5581bd24c834c4475b67">removeReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00074"/>00074 
+<anchor xml:id="_teacher_8h_source_1l00078"/>00078 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_teacher_1a4b740eb4e682aa9494acf7b2c95d60ef">listReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00079"/>00079 
+<anchor xml:id="_teacher_8h_source_1l00083"/>00083 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_teacher_1aaa0e9f3ca454159b806a1844b9c6b0f4">searchReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_teacher_8h_source_1l00084"/>00084 };
+<anchor xml:id="_teacher_8h_source_1l00085"/>00085 
+<anchor xml:id="_teacher_8h_source_1l00086"/>00086 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

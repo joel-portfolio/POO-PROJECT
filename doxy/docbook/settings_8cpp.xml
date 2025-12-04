@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_settings_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp</primary></indexterm>
+<para>
+
+<para>Implementação da classe <link linkend="_class_settings">Settings</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./settings.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_settings_8cpp_1a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</link> (T *aux1, T *aux2)</para>
+
+<para>Função de comparação para ordenar configurações por código. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Variables    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_settings_8cpp_1a6134b40b301799c9f9f31c77ae713793">s_l</link></para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Implementação da classe <link linkend="_class_settings">Settings</link>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_settings_8cpp_source">settings.cpp</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_settings_8cpp_1a350702c9eb07a03267d88c1042c2e5ba"/><section>
+    <title>cmpSettingsCod()</title>
+<indexterm><primary>cmpSettingsCod</primary><secondary>settings.cpp</secondary></indexterm>
+<indexterm><primary>settings.cpp</primary><secondary>cmpSettingsCod</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpSettingsCod (T * aux1, T * aux2)</computeroutput></para><para>
+
+<para>Função de comparação para ordenar configurações por código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo genérico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>aux1</entry><entry>
+<para>Primeiro objeto a ser comparado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>aux2</entry><entry>
+<para>Segundo objeto a ser comparado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Diferença entre os códigos das configurações. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_settings_8cpp_source_1l00066">66</link> of file <link linkend="_settings_8cpp_source">settings.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Variable Documentation</title>
+<anchor xml:id="_settings_8cpp_1a6134b40b301799c9f9f31c77ae713793"/><section>
+    <title>s_l</title>
+<indexterm><primary>s_l</primary><secondary>settings.cpp</secondary></indexterm>
+<indexterm><primary>settings.cpp</primary><secondary>s_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_settings">Settings</link>&gt;* s_l<computeroutput>[extern]</computeroutput></computeroutput></para></section>
+</section>
+</section>

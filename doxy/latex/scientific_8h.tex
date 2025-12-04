@@ -1,0 +1,100 @@
+\doxysection{ReferÃªncia ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/header/scientific.h}
+\hypertarget{scientific_8h}{}\label{scientific_8h}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/scientific.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/scientific.h}}
+
+
+Ficheiro de cabeçalho para a classe \doxylink{class_scientific}{Scientific}.  
+
+
+{\ttfamily \#include "{}./book.\+h"{}}\newline
+\doxysubsubsection*{Componentes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_scientific}{Scientific}}
+\begin{DoxyCompactList}\small\item\em Classe que representa um livro científico numa biblioteca. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{FunÃ§Ãµes}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{scientific_8h_acd245f3d7d5f194af865fe513584008f}{cmp\+SBField\+Study}} (T \texorpdfstring{$\ast$}{*}s1, T \texorpdfstring{$\ast$}{*}s2)
+\begin{DoxyCompactList}\small\item\em Compara o campo de estudo de dois livros científicos. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{scientific_8h_aa216bd960108d786a20301593467e70d}{cmp\+SBField\+Studyby\+ISBN}} (T \texorpdfstring{$\ast$}{*}s1, T \texorpdfstring{$\ast$}{*}s2)
+\begin{DoxyCompactList}\small\item\em Compara o campo de estudo de dois livros científicos com base no ISBN. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Ficheiro de cabeçalho para a classe \doxylink{class_scientific}{Scientific}. 
+
+Este ficheiro contém a declaração da classe \doxylink{class_scientific}{Scientific}, que representa um livro científico numa biblioteca. A classe \doxylink{class_scientific}{Scientific} herda da classe \doxylink{class_book}{Book} e inclui funcionalidades específicas para livros científicos, como o campo de estudo.
+
+\begin{DoxyAuthor}{Autor}
+Hugo Freitas -\/ PV23018 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{VersÃ£o}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{scientific_8h_source}{scientific.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{scientific_8h_acd245f3d7d5f194af865fe513584008f}\index{scientific.h@{scientific.h}!cmpSBFieldStudy@{cmpSBFieldStudy}}
+\index{cmpSBFieldStudy@{cmpSBFieldStudy}!scientific.h@{scientific.h}}
+\doxysubsubsection{\texorpdfstring{cmpSBFieldStudy()}{cmpSBFieldStudy()}}
+{\footnotesize\ttfamily \label{scientific_8h_acd245f3d7d5f194af865fe513584008f} 
+template$<$class T$>$ \\
+int cmp\+SBField\+Study (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{s2}{}\end{DoxyParamCaption})}
+
+
+
+Compara o campo de estudo de dois livros científicos. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo dos livros científicos a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em s1} & Ponteiro para o primeiro livro científico. \\
+\hline
+{\em s2} & Ponteiro para o segundo livro científico. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O resultado da comparação dos campos de estudo. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{scientific_8cpp_source_l00029}{29}} do ficheiro \mbox{\hyperlink{scientific_8cpp_source}{scientific.\+cpp}}.
+
+\Hypertarget{scientific_8h_aa216bd960108d786a20301593467e70d}\index{scientific.h@{scientific.h}!cmpSBFieldStudybyISBN@{cmpSBFieldStudybyISBN}}
+\index{cmpSBFieldStudybyISBN@{cmpSBFieldStudybyISBN}!scientific.h@{scientific.h}}
+\doxysubsubsection{\texorpdfstring{cmpSBFieldStudybyISBN()}{cmpSBFieldStudybyISBN()}}
+{\footnotesize\ttfamily \label{scientific_8h_aa216bd960108d786a20301593467e70d} 
+template$<$class T$>$ \\
+int cmp\+SBField\+Studyby\+ISBN (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{s2}{}\end{DoxyParamCaption})}
+
+
+
+Compara o campo de estudo de dois livros científicos com base no ISBN. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo dos livros científicos a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em s1} & Ponteiro para o primeiro livro científico. \\
+\hline
+{\em s2} & Ponteiro para o segundo livro científico. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O resultado da comparação dos campos de estudo com base no ISBN. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{scientific_8cpp_source_l00044}{44}} do ficheiro \mbox{\hyperlink{scientific_8cpp_source}{scientific.\+cpp}}.
+

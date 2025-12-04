@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_newspaper_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./item.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_newspaper">Newspaper</link></para>
+
+<para>Classe que representa um jornal numa biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_newspaper_8h_1aba75727bc3f086703c5b27201049a8b9">cmpBookIssn</link> (T *var1, T *var2)</para>
+
+<para>Compara o ISSN de dois jornais. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+
+<para>Este ficheiro contém a declaração da classe <link linkend="_class_newspaper">Newspaper</link>, que representa um jornal numa biblioteca. A classe <link linkend="_class_newspaper">Newspaper</link> herda da classe <link linkend="_class_item">Item</link> e inclui funcionalidades específicas para jornais, como o ISSN.</para>
+
+<para><formalpara><title>Author</title>
+
+<para>Hugo Freitas - PV23018 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_newspaper_8h_1aba75727bc3f086703c5b27201049a8b9"/><section>
+    <title>cmpBookIssn()</title>
+<indexterm><primary>cmpBookIssn</primary><secondary>newspaper.h</secondary></indexterm>
+<indexterm><primary>newspaper.h</primary><secondary>cmpBookIssn</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpBookIssn (T * var1, T * var2)</computeroutput></para><para>
+
+<para>Compara o ISSN de dois jornais. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos jornais a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var1</entry><entry>
+<para>Ponteiro para o primeiro jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>var2</entry><entry>
+<para>Ponteiro para o segundo jornal. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Retorna o resultado da comparação dos ISSNs.</para>
+</formalpara>
+
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos jornais a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var1</entry><entry>
+<para>Ponteiro para o primeiro jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>var2</entry><entry>
+<para>Ponteiro para o segundo jornal. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O resultado da comparação dos ISSNs. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00031">31</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+</section>
+</section>

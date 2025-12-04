@@ -1,0 +1,456 @@
+.TH "Loan" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Loan \- Classe que representa um empréstimo na biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <loan\&.h>\fP
+.PP
+Inherits \fBLibrary\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBLoan\fP (\fBItem\fP *_i)"
+.br
+.RI "Construtor da classe \fBLoan\fP com item\&. "
+.ti -1c
+.RI "\fBLoan\fP (\fBItem\fP *\fB_item\fP=NULL, \fBReader\fP *_p=NULL)"
+.br
+.RI "Construtor da classe \fBLoan\fP com item e leitor\&. "
+.ti -1c
+.RI "\fBLoan\fP (\fBReader\fP *_p)"
+.br
+.RI "Construtor da classe \fBLoan\fP com leitor\&. "
+.ti -1c
+.RI "\fBLoan\fP (int l_cod, \fBItem\fP *\fB_item\fP, \fBReader\fP *\fB_reader\fP, \fBDate\fP *\fB_s_date\fP, \fBDate\fP *\fB_f_date\fP)"
+.br
+.RI "Construtor da classe \fBLoan\fP com código, item, leitor, datas de início e fim\&. "
+.ti -1c
+.RI "\fBLoan\fP (int l_cod, \fBItem\fP *\fB_item\fP, \fBReader\fP *\fB_reader\fP, \fBDate\fP *\fB_s_date\fP, \fBDate\fP *\fB_f_date\fP, bool \fB_delivered\fP)"
+.br
+.RI "Construtor da classe \fBLoan\fP com código, item, leitor, datas de início e fim, e estado de entrega\&. "
+.ti -1c
+.RI "\fBLoan\fP (bool \fB_delivered\fP)"
+.br
+.RI "Construtor da classe \fBLoan\fP com estado de entrega\&. "
+.ti -1c
+.RI "\fB~Loan\fP ()"
+.br
+.RI "Destrutor da classe \fBLoan\fP\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código do empréstimo\&. "
+.ti -1c
+.RI "float \fBfine\fP ()"
+.br
+.RI "Calcula a multa do empréstimo\&. "
+.ti -1c
+.RI "int \fBgenCod\fP ()"
+.br
+.RI "Gera um novo código de empréstimo\&. "
+.ti -1c
+.RI "\fBItem\fP * \fB_item\fP ()"
+.br
+.RI "Retorna o item emprestado\&. "
+.ti -1c
+.RI "\fBReader\fP * \fB_reader\fP ()"
+.br
+.RI "Retorna o leitor que realizou o empréstimo\&. "
+.ti -1c
+.RI "\fBDate\fP * \fB_s_date\fP ()"
+.br
+.RI "Retorna a data de início do empréstimo\&. "
+.ti -1c
+.RI "\fBDate\fP * \fB_f_date\fP ()"
+.br
+.RI "Retorna a data de fim do empréstimo\&. "
+.ti -1c
+.RI "bool \fB_delivered\fP () const"
+.br
+.RI "Retorna o estado de entrega do item\&. "
+.ti -1c
+.RI "void \fB_f_date\fP (\fBDate\fP *var)"
+.br
+.RI "Define a data de fim do empréstimo\&. "
+.ti -1c
+.RI "void \fB_delivered\fP (bool val)"
+.br
+.RI "Define o estado de entrega do item\&. "
+.ti -1c
+.RI "string \fBfile_data\fP () const"
+.br
+.RI "Retorna os dados do empréstimo num formato adequado para ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP ()"
+.br
+.RI "Exibe os dados do empréstimo\&. "
+.ti -1c
+.RI "int \fB_menu\fP () override"
+.br
+.RI "Exibe o menu de opções para o empréstimo\&. "
+.ti -1c
+.RI "int \fBregisterLoan\fP ()"
+.br
+.RI "Regista um novo empréstimo\&. "
+.ti -1c
+.RI "void \fBprocessItemReturn\fP ()"
+.br
+.RI "Processa a devolução de um item\&. "
+.ti -1c
+.RI "void \fBsearchLoan\fP ()"
+.br
+.RI "Procura um empréstimo específico\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa um empréstimo na biblioteca\&. 
+
+Esta classe armazena informações sobre o empréstimo de um item a um leitor, incluindo datas de início e fim, e o estado de entrega\&. 
+.PP
+Definition at line \fB28\fP of file \fBloan\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Loan::Loan (\fBItem\fP * _i)"
+
+.PP
+Construtor da classe \fBLoan\fP com item\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_i\fP \fBItem\fP a ser emprestado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB28\fP of file \fBloan\&.cpp\fP\&.
+.SS "Loan::Loan (\fBItem\fP * _item = \fRNULL\fP, \fBReader\fP * _reader = \fRNULL\fP)"
+
+.PP
+Construtor da classe \fBLoan\fP com item e leitor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_item\fP \fBItem\fP a ser emprestado\&. 
+.br
+\fI_p\fP Leitor que realizou o empréstimo\&.
+.br
+\fI_item\fP \fBItem\fP a ser emprestado\&. 
+.br
+\fI_reader\fP Leitor que realizou o empréstimo\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB42\fP of file \fBloan\&.cpp\fP\&.
+.SS "Loan::Loan (\fBReader\fP * _p)"
+
+.PP
+Construtor da classe \fBLoan\fP com leitor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_p\fP Leitor que realizou o empréstimo\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB55\fP of file \fBloan\&.cpp\fP\&.
+.SS "Loan::Loan (int l_cod, \fBItem\fP * _item, \fBReader\fP * _reader, \fBDate\fP * _s_date, \fBDate\fP * _f_date)"
+
+.PP
+Construtor da classe \fBLoan\fP com código, item, leitor, datas de início e fim\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIl_cod\fP Código do empréstimo\&. 
+.br
+\fI_item\fP \fBItem\fP a ser emprestado\&. 
+.br
+\fI_reader\fP Leitor que realizou o empréstimo\&. 
+.br
+\fI_s_date\fP Data de início do empréstimo\&. 
+.br
+\fI_f_date\fP Data de fim do empréstimo\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB72\fP of file \fBloan\&.cpp\fP\&.
+.SS "Loan::Loan (int l_cod, \fBItem\fP * _item, \fBReader\fP * _reader, \fBDate\fP * _s_date, \fBDate\fP * _f_date, bool _delivered)"
+
+.PP
+Construtor da classe \fBLoan\fP com código, item, leitor, datas de início e fim, e estado de entrega\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIl_cod\fP Código do empréstimo\&. 
+.br
+\fI_item\fP \fBItem\fP a ser emprestado\&. 
+.br
+\fI_reader\fP Leitor que realizou o empréstimo\&. 
+.br
+\fI_s_date\fP Data de início do empréstimo\&. 
+.br
+\fI_f_date\fP Data de fim do empréstimo\&. 
+.br
+\fI_delivered\fP Estado de entrega do item\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB90\fP of file \fBloan\&.cpp\fP\&.
+.SS "Loan::Loan (bool _delivered)"
+
+.PP
+Construtor da classe \fBLoan\fP com estado de entrega\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_delivered\fP Estado de entrega do item\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB103\fP of file \fBloan\&.cpp\fP\&.
+.SS "Loan::~Loan ()\fR [inline]\fP"
+
+.PP
+Destrutor da classe \fBLoan\fP\&. 
+.PP
+Definition at line \fB88\fP of file \fBloan\&.h\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "int Loan::_cod () const\fR [inline]\fP"
+
+.PP
+Retorna o código do empréstimo\&. 
+.PP
+Definition at line \fB94\fP of file \fBloan\&.h\fP\&.
+.SS "bool Loan::_delivered () const\fR [inline]\fP"
+
+.PP
+Retorna o estado de entrega do item\&. 
+.PP
+Definition at line \fB101\fP of file \fBloan\&.h\fP\&.
+.SS "void Loan::_delivered (bool val)\fR [inline]\fP"
+
+.PP
+Define o estado de entrega do item\&. 
+.PP
+Definition at line \fB106\fP of file \fBloan\&.h\fP\&.
+.SS "\fBDate\fP * Loan::_f_date ()\fR [inline]\fP"
+
+.PP
+Retorna a data de fim do empréstimo\&. 
+.PP
+Definition at line \fB100\fP of file \fBloan\&.h\fP\&.
+.SS "void Loan::_f_date (\fBDate\fP * var)\fR [inline]\fP"
+
+.PP
+Define a data de fim do empréstimo\&. 
+.PP
+Definition at line \fB105\fP of file \fBloan\&.h\fP\&.
+.SS "\fBItem\fP * Loan::_item ()\fR [inline]\fP"
+
+.PP
+Retorna o item emprestado\&. 
+.PP
+Definition at line \fB97\fP of file \fBloan\&.h\fP\&.
+.SS "static int Loan::_last_cod ()\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Retorna o último código utilizado\&. 
+.PP
+Definition at line \fB102\fP of file \fBloan\&.h\fP\&.
+.SS "static void Loan::_last_cod (int val)\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Define o último código utilizado\&. 
+.PP
+Definition at line \fB107\fP of file \fBloan\&.h\fP\&.
+.SS "int Loan::_menu ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe o menu de opções para o empréstimo\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Opção selecionada no menu\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBLibrary\fP\&.
+.PP
+Definition at line \fB152\fP of file \fBloan\&.cpp\fP\&.
+.SS "\fBReader\fP * Loan::_reader ()\fR [inline]\fP"
+
+.PP
+Retorna o leitor que realizou o empréstimo\&. 
+.PP
+Definition at line \fB98\fP of file \fBloan\&.h\fP\&.
+.SS "\fBDate\fP * Loan::_s_date ()\fR [inline]\fP"
+
+.PP
+Retorna a data de início do empréstimo\&. 
+.PP
+Definition at line \fB99\fP of file \fBloan\&.h\fP\&.
+.SS "string Loan::file_data () const"
+
+.PP
+Retorna os dados do empréstimo num formato adequado para ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados formatados\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB127\fP of file \fBloan\&.cpp\fP\&.
+.SS "float Loan::fine ()"
+
+.PP
+Calcula a multa do empréstimo\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Valor da multa em euros\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB118\fP of file \fBloan\&.cpp\fP\&.
+.SS "int Loan::genCod ()\fR [inline]\fP"
+
+.PP
+Gera um novo código de empréstimo\&. 
+.PP
+Definition at line \fB96\fP of file \fBloan\&.h\fP\&.
+.SS "void Loan::processItemReturn ()"
+
+.PP
+Processa a devolução de um item\&. 
+.PP
+Definition at line \fB215\fP of file \fBloan\&.cpp\fP\&.
+.SS "int Loan::registerLoan ()"
+
+.PP
+Regista um novo empréstimo\&. 
+.PP
+\fBReturns\fP
+.RS 4
+1 se o empréstimo foi registado com sucesso, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB172\fP of file \fBloan\&.cpp\fP\&.
+.SS "void Loan::searchLoan ()"
+
+.PP
+Procura um empréstimo específico\&. 
+.PP
+Definition at line \fB254\fP of file \fBloan\&.cpp\fP\&.
+.SS "void Loan::show_data ()"
+
+.PP
+Exibe os dados do empréstimo\&. 
+.PP
+Definition at line \fB138\fP of file \fBloan\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

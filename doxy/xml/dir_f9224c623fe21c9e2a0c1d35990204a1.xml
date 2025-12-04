@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="dir_f9224c623fe21c9e2a0c1d35990204a1" kind="dir">
+    <compoundname>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source</compoundname>
+    <innerfile refid="book_8cpp">book.cpp</innerfile>
+    <innerfile refid="common_8cpp">common.cpp</innerfile>
+    <innerfile refid="current__reader_8cpp">current_reader.cpp</innerfile>
+    <innerfile refid="educational_8cpp">educational.cpp</innerfile>
+    <innerfile refid="gen__list_8cpp">gen_list.cpp</innerfile>
+    <innerfile refid="item_8cpp">item.cpp</innerfile>
+    <innerfile refid="library_8cpp">library.cpp</innerfile>
+    <innerfile refid="loan_8cpp">loan.cpp</innerfile>
+    <innerfile refid="magazine_8cpp">magazine.cpp</innerfile>
+    <innerfile refid="main_8cpp">main.cpp</innerfile>
+    <innerfile refid="newspaper_8cpp">newspaper.cpp</innerfile>
+    <innerfile refid="reader_8cpp">reader.cpp</innerfile>
+    <innerfile refid="reservation_8cpp">reservation.cpp</innerfile>
+    <innerfile refid="scientific_8cpp">scientific.cpp</innerfile>
+    <innerfile refid="scifi_8cpp">scifi.cpp</innerfile>
+    <innerfile refid="senior_8cpp">senior.cpp</innerfile>
+    <innerfile refid="settings_8cpp">settings.cpp</innerfile>
+    <innerfile refid="student_8cpp">student.cpp</innerfile>
+    <innerfile refid="teacher_8cpp">teacher.cpp</innerfile>
+    <innerfile refid="usefull_8cpp">usefull.cpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/"/>
+  </compounddef>
+</doxygen>

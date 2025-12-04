@@ -1,0 +1,440 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_teacher" xml:lang="en-US">
+<title>Teacher Class Reference</title>
+<indexterm><primary>Teacher</primary></indexterm>
+<para>
+
+<para>Classe que representa um leitor professor na biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;teacher.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Teacher:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_teacher.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_teacher_1a0d09b151c46e2abb647a2ae40cc5510c">Teacher</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_teacher">Teacher</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_teacher_1a8938f8dae808585432cad356130f9837">Teacher</link> (string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_teacher">Teacher</link> com nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_teacher_1a80470af2deb3b37b415bf2c8c74944fe">Teacher</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>, string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_teacher">Teacher</link> com código e nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_teacher_1a27e515506e87deffe0cb21e26c4df90c">~Teacher</link> ()</para>
+
+<para>Destrutor da classe <link linkend="_class_teacher">Teacher</link>. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_teacher_1acb9b286026776d1c0567825093d8eb25">file_data</link> () const override</para>
+
+<para>Retorna os dados do professor num formato adequado para ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_teacher_1aac64f7157cd1f89c6e939ef495b1a825">show_data</link> (string data=&quot;&quot;) const override</para>
+
+<para>Exibe os dados do professor. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_teacher_1a4a9b26584ba2f63355ab8828806f9b50">_menu</link> () override</para>
+
+<para>Exibe o menu de opções para o professor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_teacher_1a3885e9d226ae7efd6849a9c757ce9a35">updateReader</link> () override</para>
+
+<para>Atualiza as informações de um professor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_teacher_1aecd762edd165b44612d1fdc3d7f1f990">addReader</link> () override</para>
+
+<para>Adiciona um novo professor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_teacher_1a62b9e3847b6a5581bd24c834c4475b67">removeReader</link> () override</para>
+
+<para>Remove um professor existente. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_teacher_1a4b740eb4e682aa9494acf7b2c95d60ef">listReader</link> () override</para>
+
+<para>Lista todos os professores. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_teacher_1aaa0e9f3ca454159b806a1844b9c6b0f4">searchReader</link> () override</para>
+
+<para>Procura um professor específico. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_reader">Reader</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1a55de6e9c64a6120f5c91c16eef3c8678">Reader</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f">Reader</link> (string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c">Reader</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>, string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código e nome. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_reader_1a357153a7085f8b606de954a80411e27a">~Reader</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link> () const</para>
+
+<para>Retorna o código do leitor. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link> () const</para>
+
+<para>Retorna o nome do leitor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_reader_1a66b646a2d339ee8bb384b698becf9d60">_cod</link> (int val)</para>
+
+<para>Define o código do leitor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_reader_1a688f019247e4f96d44c98ffc1fa38189">_name</link> (string val)</para>
+
+<para>Define o nome do leitor. </para>
+</listitem>
+        </itemizedlist>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Static Public Member Functions inherited from <link linkend="_class_reader">Reader</link>        <itemizedlist>
+            <listitem><para>static int <link linkend="_class_reader_1a6321ffdda311c4ca2a48932ac7a2c9f6">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_reader_1a352f4cba9a296f7f8fa449943b007d70">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa um leitor professor na biblioteca. </para>
+
+
+
+<para>Esta classe herda da classe <link linkend="_class_reader">Reader</link> e implementa funcionalidades específicas para professores. </para>
+<para>
+Definition at line <link linkend="_teacher_8h_source_1l00017">17</link> of file <link linkend="_teacher_8h_source">teacher.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_teacher_1a0d09b151c46e2abb647a2ae40cc5510c"/><section>
+    <title>Teacher()<computeroutput>[1/3]</computeroutput></title>
+<indexterm><primary>Teacher</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>Teacher</secondary></indexterm>
+<para><computeroutput>Teacher::Teacher ( )</computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_teacher">Teacher</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00016">16</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1a8938f8dae808585432cad356130f9837"/><section>
+    <title>Teacher()<computeroutput>[2/3]</computeroutput></title>
+<indexterm><primary>Teacher</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>Teacher</secondary></indexterm>
+<para><computeroutput>Teacher::Teacher (string _name)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_teacher">Teacher</link> com nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_name</entry><entry>
+<para>Nome do professor. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00022">22</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1a80470af2deb3b37b415bf2c8c74944fe"/><section>
+    <title>Teacher()<computeroutput>[3/3]</computeroutput></title>
+<indexterm><primary>Teacher</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>Teacher</secondary></indexterm>
+<para><computeroutput>Teacher::Teacher (int _cod, string _name)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_teacher">Teacher</link> com código e nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do professor. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_name</entry><entry>
+<para>Nome do professor. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00029">29</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1a27e515506e87deffe0cb21e26c4df90c"/><section>
+    <title>~Teacher()</title>
+<indexterm><primary>~Teacher</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>~Teacher</secondary></indexterm>
+<para><computeroutput>Teacher::~Teacher ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Destrutor da classe <link linkend="_class_teacher">Teacher</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_teacher_8h_source_1l00040">40</link> of file <link linkend="_teacher_8h_source">teacher.h</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_teacher_1a4a9b26584ba2f63355ab8828806f9b50"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Teacher::_menu ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe o menu de opções para o professor. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Opção selecionada no menu. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1ac7b0af01dde44001689d5fefdf470e58">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00035">35</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1aecd762edd165b44612d1fdc3d7f1f990"/><section>
+    <title>addReader()</title>
+<indexterm><primary>addReader</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>addReader</secondary></indexterm>
+<para><computeroutput>void Teacher::addReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Adiciona um novo professor. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1add630406d557ec3685029a193f2e5166">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00071">71</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1acb9b286026776d1c0567825093d8eb25"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>string Teacher::file_data ( ) const<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dados do professor num formato adequado para ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados formatados. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">Reader</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1a4b740eb4e682aa9494acf7b2c95d60ef"/><section>
+    <title>listReader()</title>
+<indexterm><primary>listReader</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>listReader</secondary></indexterm>
+<para><computeroutput>void Teacher::listReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Lista todos os professores. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1a0eb9aedf871295faef3048b8d911b89a">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00102">102</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1a62b9e3847b6a5581bd24c834c4475b67"/><section>
+    <title>removeReader()</title>
+<indexterm><primary>removeReader</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>removeReader</secondary></indexterm>
+<para><computeroutput>void Teacher::removeReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Remove um professor existente. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1a93c51ac904604422120c8d3bf53b2864">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00086">86</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1aaa0e9f3ca454159b806a1844b9c6b0f4"/><section>
+    <title>searchReader()</title>
+<indexterm><primary>searchReader</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>searchReader</secondary></indexterm>
+<para><computeroutput>void Teacher::searchReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Procura um professor específico. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1ae45d05bf4f32ad1ac82039e993279ce5">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00110">110</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1aac64f7157cd1f89c6e939ef495b1a825"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>void Teacher::show_data (string data = <computeroutput>&quot;&quot;</computeroutput>
+) const<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe os dados do professor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>data</entry><entry>
+<para>Informação adicional a ser exibida. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Reimplemented from <link linkend="_class_reader_1a032dcae17ecffddfc02f6936295fe90c">Reader</link>.</para>
+</section>
+<anchor xml:id="_class_teacher_1a3885e9d226ae7efd6849a9c757ce9a35"/><section>
+    <title>updateReader()</title>
+<indexterm><primary>updateReader</primary><secondary>Teacher</secondary></indexterm>
+<indexterm><primary>Teacher</primary><secondary>updateReader</secondary></indexterm>
+<para><computeroutput>void Teacher::updateReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Atualiza as informações de um professor. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1ad2cd9edb9d975561f8192c5838ee84a5">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_teacher_8cpp_source_1l00049">49</link> of file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_teacher_8h">teacher.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_teacher_8cpp">teacher.cpp</link></section>
+</section>

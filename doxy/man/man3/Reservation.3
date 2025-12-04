@@ -1,0 +1,385 @@
+.TH "Reservation" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Reservation \- Classe que representa uma reserva na biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <reservation\&.h>\fP
+.PP
+Inherits \fBLibrary\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBReservation\fP (int, \fBItem\fP *, \fBReader\fP *)"
+.br
+.RI "Construtor da classe \fBReservation\fP com código, item e leitor\&. "
+.ti -1c
+.RI "\fBReservation\fP (\fBItem\fP *, \fBReader\fP *)"
+.br
+.RI "Construtor da classe \fBReservation\fP com item e leitor\&. "
+.ti -1c
+.RI "\fBReservation\fP (\fBItem\fP *)"
+.br
+.RI "Construtor da classe \fBReservation\fP com item\&. "
+.ti -1c
+.RI "\fBReservation\fP (\fBReader\fP *)"
+.br
+.RI "Construtor da classe \fBReservation\fP com leitor\&. "
+.ti -1c
+.RI "\fB~Reservation\fP ()"
+.br
+.RI "Destrutor da classe \fBReservation\fP\&. "
+.ti -1c
+.RI "int \fBgenCod\fP ()"
+.br
+.RI "Gera um novo código de reserva\&. "
+.ti -1c
+.RI "void \fB_cod\fP (int val)"
+.br
+.RI "Define o código da reserva\&. "
+.ti -1c
+.RI "void \fB_reader\fP (\fBReader\fP *val)"
+.br
+.RI "Define o leitor da reserva\&. "
+.ti -1c
+.RI "void \fB_item\fP (\fBItem\fP *val)"
+.br
+.RI "Define o item da reserva\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código da reserva\&. "
+.ti -1c
+.RI "\fBReader\fP * \fB_reader\fP ()"
+.br
+.RI "Retorna o leitor da reserva\&. "
+.ti -1c
+.RI "\fBItem\fP * \fB_item\fP ()"
+.br
+.RI "Retorna o item da reserva\&. "
+.ti -1c
+.RI "virtual string \fBfile_data\fP () const"
+.br
+.RI "Retorna os dados da reserva num formato adequado para ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP (bool onlySettings=false) const"
+.br
+.RI "Exibe os dados da reserva\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.ti -1c
+.RI "virtual int \fB_menu\fP ()"
+.br
+.RI "Exibe o menu principal da biblioteca\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa uma reserva na biblioteca\&. 
+
+Esta classe armazena informações sobre a reserva de um item por um leitor\&. 
+.PP
+Definition at line \fB20\fP of file \fBreservation\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Reservation::Reservation (int _cod, \fBItem\fP * _item, \fBReader\fP * _reader)"
+
+.PP
+Construtor da classe \fBReservation\fP com código, item e leitor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código da reserva\&. 
+.br
+\fI_item\fP \fBItem\fP reservado\&. 
+.br
+\fI_reader\fP Leitor que realizou a reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB20\fP of file \fBreservation\&.cpp\fP\&.
+.SS "Reservation::Reservation (\fBItem\fP * _item, \fBReader\fP * _reader)"
+
+.PP
+Construtor da classe \fBReservation\fP com item e leitor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_item\fP \fBItem\fP reservado\&. 
+.br
+\fI_reader\fP Leitor que realizou a reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB31\fP of file \fBreservation\&.cpp\fP\&.
+.SS "Reservation::Reservation (\fBItem\fP * _item)"
+
+.PP
+Construtor da classe \fBReservation\fP com item\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_item\fP \fBItem\fP reservado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB42\fP of file \fBreservation\&.cpp\fP\&.
+.SS "Reservation::Reservation (\fBReader\fP * _reader)"
+
+.PP
+Construtor da classe \fBReservation\fP com leitor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_reader\fP Leitor que realizou a reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB52\fP of file \fBreservation\&.cpp\fP\&.
+.SS "Reservation::~Reservation ()"
+
+.PP
+Destrutor da classe \fBReservation\fP\&. 
+.PP
+Definition at line \fB61\fP of file \fBreservation\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "int Reservation::_cod () const\fR [inline]\fP"
+
+.PP
+Retorna o código da reserva\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Código da reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB96\fP of file \fBreservation\&.h\fP\&.
+.SS "void Reservation::_cod (int val)\fR [inline]\fP"
+
+.PP
+Define o código da reserva\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP Código a ser definido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB71\fP of file \fBreservation\&.h\fP\&.
+.SS "\fBItem\fP * Reservation::_item ()\fR [inline]\fP"
+
+.PP
+Retorna o item da reserva\&. 
+.PP
+\fBReturns\fP
+.RS 4
+\fBItem\fP da reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB108\fP of file \fBreservation\&.h\fP\&.
+.SS "void Reservation::_item (\fBItem\fP * val)\fR [inline]\fP"
+
+.PP
+Define o item da reserva\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP \fBItem\fP a ser definido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB83\fP of file \fBreservation\&.h\fP\&.
+.SS "static int Reservation::_last_cod ()\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Retorna o último código utilizado\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Último código utilizado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB114\fP of file \fBreservation\&.h\fP\&.
+.SS "static void Reservation::_last_cod (int val)\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Define o último código utilizado\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP Último código a ser definido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB89\fP of file \fBreservation\&.h\fP\&.
+.SS "\fBReader\fP * Reservation::_reader ()\fR [inline]\fP"
+
+.PP
+Retorna o leitor da reserva\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Leitor da reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB102\fP of file \fBreservation\&.h\fP\&.
+.SS "void Reservation::_reader (\fBReader\fP * val)\fR [inline]\fP"
+
+.PP
+Define o leitor da reserva\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP Leitor a ser definido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB77\fP of file \fBreservation\&.h\fP\&.
+.SS "virtual string Reservation::file_data () const\fR [inline]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna os dados da reserva num formato adequado para ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados formatados\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB120\fP of file \fBreservation\&.h\fP\&.
+.SS "int Reservation::genCod ()\fR [inline]\fP"
+
+.PP
+Gera um novo código de reserva\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Novo código de reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB65\fP of file \fBreservation\&.h\fP\&.
+.SS "void Reservation::show_data (bool onlySettings = \fRfalse\fP) const\fR [inline]\fP"
+
+.PP
+Exibe os dados da reserva\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIonlySettings\fP Se verdadeiro, exibe apenas o código da reserva\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB128\fP of file \fBreservation\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

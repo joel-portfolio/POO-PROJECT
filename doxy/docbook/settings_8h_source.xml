@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_settings_8h_source" xml:lang="en-US">
+<title>settings.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_settings_8h_source_1l00001"/>00001 
+<anchor xml:id="_settings_8h_source_1l00007"/>00007 
+<anchor xml:id="_settings_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;SETTINGS_H</emphasis>
+<anchor xml:id="_settings_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;SETTINGS_H</emphasis>
+<anchor xml:id="_settings_8h_source_1l00010"/>00010 
+<anchor xml:id="_settings_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_library_8h">./library.h</link>&quot;</emphasis>
+<anchor xml:id="_settings_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&lt;string&gt;</emphasis>
+<anchor xml:id="_settings_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&lt;iostream&gt;</emphasis>
+<anchor xml:id="_settings_8h_source_1l00014"/>00014 
+<anchor xml:id="_settings_8h_source_1l00015"/>00015 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_settings_8h_source_1l00016"/>00016 
+<anchor xml:id="_settings_8h_source_1l00017"/>00017 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_library">Library</link>;
+<anchor xml:id="_settings_8h_source_1l00018"/>00018 
+<anchor xml:id="_settings_8h_source_1l00023"/><link linkend="_class_settings">00023</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_settings_1a7b31fdcf128f1370b1c05b0da92dce1f">Settings</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link>&#32;{&#32;<emphasis role="comment">//&#32;[0]-&gt;student&#32;/&#32;[1]-&gt;teacher&#32;/&#32;[2]-&gt;senior&#32;/&#32;[3]-&gt;common&#32;/&#32;[4]-&gt;book&#32;/&#32;[5]-&gt;magazine&#32;/&#32;[6]-&gt;newspaper</emphasis>
+<anchor xml:id="_settings_8h_source_1l00024"/>00024 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_settings_8h_source_1l00025"/>00025 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;cod;&#32;
+<anchor xml:id="_settings_8h_source_1l00026"/>00026 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">float</emphasis>&#32;loan_days;&#32;
+<anchor xml:id="_settings_8h_source_1l00027"/>00027 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;max_books;&#32;
+<anchor xml:id="_settings_8h_source_1l00028"/>00028 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">float</emphasis>&#32;discount;&#32;
+<anchor xml:id="_settings_8h_source_1l00029"/>00029 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;can_prorrogation_reservation;&#32;
+<anchor xml:id="_settings_8h_source_1l00030"/>00030 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;last_cod;&#32;
+<anchor xml:id="_settings_8h_source_1l00031"/>00031 
+<anchor xml:id="_settings_8h_source_1l00032"/>00032 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_settings_8h_source_1l00041"/>00041 &#32;&#32;&#32;&#32;<link linkend="_class_settings_1ab7169a6eefce79566dd07db3b1e5e967">Settings</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">_cod</link>,&#32;<emphasis role="keywordtype">float</emphasis>&#32;<link linkend="_class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3">_loan_days</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">_max_books</link>,&#32;<emphasis role="keywordtype">float</emphasis>&#32;<link linkend="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d">_discount</link>,&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b">_can_prorrogation_reservation</link>);
+<anchor xml:id="_settings_8h_source_1l00042"/>00042 
+<anchor xml:id="_settings_8h_source_1l00047"/>00047 &#32;&#32;&#32;&#32;<link linkend="_class_settings_1ab7169a6eefce79566dd07db3b1e5e967">Settings</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">_cod</link>);
+<anchor xml:id="_settings_8h_source_1l00048"/>00048 
+<anchor xml:id="_settings_8h_source_1l00053"/><link linkend="_class_settings_1ab7169a6eefce79566dd07db3b1e5e967">00053</link> &#32;&#32;&#32;&#32;<link linkend="_class_settings_1ab7169a6eefce79566dd07db3b1e5e967">Settings</link>()&#32;{
+<anchor xml:id="_settings_8h_source_1l00054"/>00054 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_settings_8h_source_1l00055"/>00055 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;loan_days&#32;=&#32;0.0;
+<anchor xml:id="_settings_8h_source_1l00056"/>00056 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;max_books&#32;=&#32;0;
+<anchor xml:id="_settings_8h_source_1l00057"/>00057 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;discount&#32;=&#32;0.0;
+<anchor xml:id="_settings_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;can_prorrogation_reservation&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_settings_8h_source_1l00059"/>00059 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_settings_8h_source_1l00060"/>00060 
+<anchor xml:id="_settings_8h_source_1l00064"/>00064 &#32;&#32;&#32;&#32;<link linkend="_class_settings_1a4a65be5921dfc9fddc476e5320541d89">~Settings</link>();
+<anchor xml:id="_settings_8h_source_1l00065"/>00065 
+<anchor xml:id="_settings_8h_source_1l00066"/>00066 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;Setters</emphasis>
+<anchor xml:id="_settings_8h_source_1l00067"/><link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">00067</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;cod&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00068"/><link linkend="_class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3">00068</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3">_loan_days</link>(<emphasis role="keywordtype">float</emphasis>&#32;val)&#32;{&#32;loan_days&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00069"/><link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">00069</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">_max_books</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;max_books&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00070"/><link linkend="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d">00070</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d">_discount</link>(<emphasis role="keywordtype">float</emphasis>&#32;val)&#32;{&#32;discount&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00071"/><link linkend="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b">00071</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b">_can_prorrogation_reservation</link>(<emphasis role="keywordtype">bool</emphasis>&#32;val)&#32;{&#32;can_prorrogation_reservation&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00072"/><link linkend="_class_settings_1a5fd3f8b6ab4e108ec4a66803588a4850">00072</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1a5fd3f8b6ab4e108ec4a66803588a4850">_last_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;last_cod&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00073"/>00073 
+<anchor xml:id="_settings_8h_source_1l00074"/>00074 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;Getters</emphasis>
+<anchor xml:id="_settings_8h_source_1l00075"/><link linkend="_class_settings_1aa504e46a081af983efb61e34cfb1b576">00075</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_settings_1aa504e46a081af983efb61e34cfb1b576">_cod</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;cod;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00076"/><link linkend="_class_settings_1a78646badae49dda60172aae635188f6f">00076</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">float</emphasis>&#32;<link linkend="_class_settings_1a78646badae49dda60172aae635188f6f">_loan_days</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;loan_days;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00077"/><link linkend="_class_settings_1a5a5262e0f94384c44a2606998190ccca">00077</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_settings_1a5a5262e0f94384c44a2606998190ccca">_max_books</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;max_books;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00078"/><link linkend="_class_settings_1a9f01cc6cb9c0b2a1f47b6617b7850d65">00078</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">float</emphasis>&#32;<link linkend="_class_settings_1a9f01cc6cb9c0b2a1f47b6617b7850d65">_discount</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;discount;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00079"/><link linkend="_class_settings_1a71455e28b7da469aabba214c7aa42552">00079</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_settings_1a71455e28b7da469aabba214c7aa42552">_can_prorrogation_reservation</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;can_prorrogation_reservation;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00080"/><link linkend="_class_settings_1ab880015b096f938348a5a8b52a234090">00080</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_settings_1ab880015b096f938348a5a8b52a234090">_last_cod</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;last_cod;&#32;}&#32;
+<anchor xml:id="_settings_8h_source_1l00081"/>00081 
+<anchor xml:id="_settings_8h_source_1l00086"/>00086 &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_settings_1aa396303930b4c2ef21c9ddc56754ddac">file_data</link>()&#32;<emphasis role="keyword">const</emphasis>;
+<anchor xml:id="_settings_8h_source_1l00087"/>00087 
+<anchor xml:id="_settings_8h_source_1l00092"/><link linkend="_class_settings_1a8692209eb152d7c8779c6fe0bdc95470">00092</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_settings_1a8692209eb152d7c8779c6fe0bdc95470">show_data</link>(<emphasis role="keywordtype">bool</emphasis>&#32;onlySettings&#32;=&#32;<emphasis role="keyword">false</emphasis>)<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_settings_8h_source_1l00093"/>00093 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;(onlySettings&#32;?&#32;<emphasis role="stringliteral">&quot;Cod:&#32;&quot;</emphasis>&#32;+&#32;to_string(cod)&#32;+&#32;<emphasis role="stringliteral">&quot;\n&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)
+<anchor xml:id="_settings_8h_source_1l00094"/>00094 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Loan&#32;Days:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;loan_days&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_settings_8h_source_1l00095"/>00095 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Maximum&#32;Books:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;max_books&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_settings_8h_source_1l00096"/>00096 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Discount:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;discount&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_settings_8h_source_1l00097"/>00097 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Prorrogation:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;(!can_prorrogation_reservation&#32;?&#32;<emphasis role="stringliteral">&quot;Not&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Possible&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_settings_8h_source_1l00098"/>00098 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_settings_8h_source_1l00099"/>00099 };
+<anchor xml:id="_settings_8h_source_1l00100"/>00100 
+<anchor xml:id="_settings_8h_source_1l00109"/>00109 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_settings_8h_source_1l00110"/>00110 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_settings_8h_1a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</link>(T*&#32;aux1,&#32;T*&#32;aux2);
+<anchor xml:id="_settings_8h_source_1l00111"/>00111 
+<anchor xml:id="_settings_8h_source_1l00112"/>00112 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

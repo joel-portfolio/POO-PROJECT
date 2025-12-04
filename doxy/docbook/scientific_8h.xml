@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_scientific_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_scientific">Scientific</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./book.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_scientific">Scientific</link></para>
+
+<para>Classe que representa um livro científico numa biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_scientific_8h_1acd245f3d7d5f194af865fe513584008f">cmpSBFieldStudy</link> (T *s1, T *s2)</para>
+
+<para>Compara o campo de estudo de dois livros científicos. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_scientific_8h_1aa216bd960108d786a20301593467e70d">cmpSBFieldStudybyISBN</link> (T *s1, T *s2)</para>
+
+<para>Compara o campo de estudo de dois livros científicos com base no ISBN. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_scientific">Scientific</link>. </para>
+
+<para>Este ficheiro contém a declaração da classe <link linkend="_class_scientific">Scientific</link>, que representa um livro científico numa biblioteca. A classe <link linkend="_class_scientific">Scientific</link> herda da classe <link linkend="_class_book">Book</link> e inclui funcionalidades específicas para livros científicos, como o campo de estudo.</para>
+
+<para><formalpara><title>Author</title>
+
+<para>Hugo Freitas - PV23018 </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_scientific_8h_source">scientific.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_scientific_8h_1acd245f3d7d5f194af865fe513584008f"/><section>
+    <title>cmpSBFieldStudy()</title>
+<indexterm><primary>cmpSBFieldStudy</primary><secondary>scientific.h</secondary></indexterm>
+<indexterm><primary>scientific.h</primary><secondary>cmpSBFieldStudy</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpSBFieldStudy (T * s1, T * s2)</computeroutput></para><para>
+
+<para>Compara o campo de estudo de dois livros científicos. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos livros científicos a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>s1</entry><entry>
+<para>Ponteiro para o primeiro livro científico. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>s2</entry><entry>
+<para>Ponteiro para o segundo livro científico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O resultado da comparação dos campos de estudo. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_scientific_8cpp_source_1l00029">29</link> of file <link linkend="_scientific_8cpp_source">scientific.cpp</link>.</para>
+</section>
+<anchor xml:id="_scientific_8h_1aa216bd960108d786a20301593467e70d"/><section>
+    <title>cmpSBFieldStudybyISBN()</title>
+<indexterm><primary>cmpSBFieldStudybyISBN</primary><secondary>scientific.h</secondary></indexterm>
+<indexterm><primary>scientific.h</primary><secondary>cmpSBFieldStudybyISBN</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpSBFieldStudybyISBN (T * s1, T * s2)</computeroutput></para><para>
+
+<para>Compara o campo de estudo de dois livros científicos com base no ISBN. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos livros científicos a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>s1</entry><entry>
+<para>Ponteiro para o primeiro livro científico. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>s2</entry><entry>
+<para>Ponteiro para o segundo livro científico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O resultado da comparação dos campos de estudo com base no ISBN. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_scientific_8cpp_source_1l00044">44</link> of file <link linkend="_scientific_8cpp_source">scientific.cpp</link>.</para>
+</section>
+</section>
+</section>

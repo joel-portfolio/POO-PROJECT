@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_annotated" xml:lang="en-US">
+<title>Class List</title>
+Here are the classes, structs, unions and interfaces with brief descriptions:<link linkend="_class_book">Book</link>
+<para>Classe que representa um livro numa biblioteca </para>
+<link linkend="_class_common">Common</link>
+<para>Classe que representa um leitor comum na biblioteca </para>
+<link linkend="_class_date">Date</link>
+<para>Classe para manipulação de datas </para>
+<link linkend="_class_educational">Educational</link>
+<para>Classe que representa um livro educativo numa biblioteca </para>
+<link linkend="_class_g___list">G_List&lt; T &gt;</link>
+<para>Classe que representa uma lista genÃ©rica </para>
+<link linkend="_class_item">Item</link>
+<para>Classe que representa um item numa biblioteca </para>
+<link linkend="_class_library">Library</link>
+<para>Classe que representa uma biblioteca </para>
+<link linkend="_class_loan">Loan</link>
+<para>Classe que representa um empréstimo na biblioteca </para>
+<link linkend="_class_magazine">Magazine</link>
+<para>Classe que representa uma revista numa biblioteca </para>
+<link linkend="_class_newspaper">Newspaper</link>
+<para>Classe que representa um jornal numa biblioteca </para>
+<link linkend="_class_n_o_d_e">NODE&lt; T &gt;</link>
+<para>Classe que representa um nÃ³ de uma lista genÃ©rica </para>
+<link linkend="_class_reader">Reader</link>
+<para>Classe que representa um leitor na biblioteca </para>
+<link linkend="_class_reservation">Reservation</link>
+<para>Classe que representa uma reserva na biblioteca </para>
+<link linkend="_class_scientific">Scientific</link>
+<para>Classe que representa um livro científico numa biblioteca </para>
+<link linkend="_class_sci_fi">SciFi</link>
+<para>Classe que representa um livro de ficção científica numa biblioteca </para>
+<link linkend="_class_senior">Senior</link>
+<para>Classe que representa um leitor sénior na biblioteca </para>
+<link linkend="_class_settings">Settings</link>
+<para>Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores </para>
+<link linkend="_class_student">Student</link>
+<para>Classe que representa um leitor estudante na biblioteca </para>
+<link linkend="_class_teacher">Teacher</link>
+<para>Classe que representa um leitor professor na biblioteca </para>
+</section>

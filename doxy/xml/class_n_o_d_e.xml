@@ -1,0 +1,455 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_n_o_d_e" kind="class" language="C++" prot="public">
+    <compoundname>NODE</compoundname>
+    <includes refid="gen__list_8h" local="no">gen_list.h</includes>
+    <templateparamlist>
+      <param>
+        <type>class T</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_n_o_d_e_1a8c968a69a10b2adc947f2bd4f3aeae2e" prot="private" static="no" mutable="no">
+        <type>T *</type>
+        <definition>T* NODE&lt; T &gt;::data</definition>
+        <argsstring></argsstring>
+        <name>data</name>
+        <qualifiedname>NODE::data</qualifiedname>
+        <briefdescription>
+<para>Ponteiro para os dados armazenados no nó. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="30" column="7" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_n_o_d_e_1aa1b5189a9d8012043f90b383b8a06538" prot="private" static="no" mutable="no">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt;T&gt;* NODE&lt; T &gt;::next</definition>
+        <argsstring></argsstring>
+        <name>next</name>
+        <qualifiedname>NODE::next</qualifiedname>
+        <briefdescription>
+<para>Ponteiro para o próximo nó. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="31" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_n_o_d_e_1af82559fe749a83fa78c25d849e4e0d10" prot="private" static="no" mutable="no">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt;T&gt;* NODE&lt; T &gt;::previous</definition>
+        <argsstring></argsstring>
+        <name>previous</name>
+        <qualifiedname>NODE::previous</qualifiedname>
+        <briefdescription>
+<para>Ponteiro para o nó anterior. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="32" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>NODE&lt; T &gt;::NODE</definition>
+        <argsstring>()</argsstring>
+        <name>NODE</name>
+        <qualifiedname>NODE::NODE</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Construtor padrão da classe <ref refid="class_n_o_d_e" kindref="compound">NODE</ref>.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="35" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="32" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1a0886ffa5dcf11210e52400e11e5c840f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>NODE&lt; T &gt;::NODE</definition>
+        <argsstring>(NODE&lt; T &gt; *, T *, NODE&lt; T &gt; *)</argsstring>
+        <name>NODE</name>
+        <qualifiedname>NODE::NODE</qualifiedname>
+        <param>
+          <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+          <defname>_previous</defname>
+        </param>
+        <param>
+          <type>T *</type>
+          <defname>X</defname>
+        </param>
+        <param>
+          <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+          <defname>_next</defname>
+        </param>
+        <briefdescription>
+<para>Construtor com parâmetros. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Construtor da classe <ref refid="class_n_o_d_e" kindref="compound">NODE</ref> com parâmetros.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_previous</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o nó anterior. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>X</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para os dados. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_next</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o próximo nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="36" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="46" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1aac843395e5d0294290bfa50a408e10a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>NODE&lt; T &gt;::~NODE</definition>
+        <argsstring>()</argsstring>
+        <name>~NODE</name>
+        <qualifiedname>NODE::~NODE</qualifiedname>
+        <briefdescription>
+<para>Destrutor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Destrutor da classe <ref refid="class_n_o_d_e" kindref="compound">NODE</ref>.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="37" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="57" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt; T &gt; * NODE&lt; T &gt;::_next</definition>
+        <argsstring>()</argsstring>
+        <name>_next</name>
+        <qualifiedname>NODE::_next</qualifiedname>
+        <briefdescription>
+<para>Retorna o próximo nó. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o próximo nó. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="39" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="71" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt; T &gt; * NODE&lt; T &gt;::_previous</definition>
+        <argsstring>()</argsstring>
+        <name>_previous</name>
+        <qualifiedname>NODE::_previous</qualifiedname>
+        <briefdescription>
+<para>Retorna o nó anterior. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o nó anterior. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="40" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="81" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>T *</type>
+        <definition>T * NODE&lt; T &gt;::_data</definition>
+        <argsstring>()</argsstring>
+        <name>_data</name>
+        <qualifiedname>NODE::_data</qualifiedname>
+        <briefdescription>
+<para>Retorna os dados armazenados no nó. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para os dados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="41" column="7" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="91" bodyend="93"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1ad7bac9e51332c0c68adc059950850f1a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void NODE&lt; T &gt;::_next</definition>
+        <argsstring>(NODE&lt; T &gt; *var)</argsstring>
+        <name>_next</name>
+        <qualifiedname>NODE::_next</qualifiedname>
+        <param>
+          <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+          <declname>var</declname>
+        </param>
+        <briefdescription>
+<para>Define o próximo nó. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o próximo nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="43" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="101" bodyend="103"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1af092a6b9970ad36bae2fa0ff230a0e2f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void NODE&lt; T &gt;::_previous</definition>
+        <argsstring>(NODE&lt; T &gt; *var)</argsstring>
+        <name>_previous</name>
+        <qualifiedname>NODE::_previous</qualifiedname>
+        <param>
+          <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+          <declname>var</declname>
+        </param>
+        <briefdescription>
+<para>Define o nó anterior. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o nó anterior. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="44" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="111" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1af3706bc42a2ec99362d1a02ec44d4825" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void NODE&lt; T &gt;::_data</definition>
+        <argsstring>(T *var)</argsstring>
+        <name>_data</name>
+        <qualifiedname>NODE::_data</qualifiedname>
+        <param>
+          <type>T *</type>
+          <declname>var</declname>
+        </param>
+        <briefdescription>
+<para>Define os dados armazenados no nó. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para os dados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="45" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="121" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1a82914b86594c6dd0b778f203d155c4cc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void NODE&lt; T &gt;::show_data</definition>
+        <argsstring>()</argsstring>
+        <name>show_data</name>
+        <qualifiedname>NODE::show_data</qualifiedname>
+        <briefdescription>
+<para>Exibe os dados armazenados no nó. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="47" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="132" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="function" id="class_n_o_d_e_1ad9e0ffc4ef0efa21969fa812e943d8d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>string</type>
+        <definition>string NODE&lt; T &gt;::file_data</definition>
+        <argsstring>()</argsstring>
+        <name>file_data</name>
+        <qualifiedname>NODE::file_data</qualifiedname>
+        <briefdescription>
+<para>Retorna os dados formatados para armazenamento em ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>String com os dados formatados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="48" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="142" bodyend="144"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um nó de uma lista genérica. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado no nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+    </detaileddescription>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="28" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="28" bodyend="49"/>
+    <listofallmembers>
+      <member refid="class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564" prot="public" virt="non-virtual"><scope>NODE</scope><name>_data</name></member>
+      <member refid="class_n_o_d_e_1af3706bc42a2ec99362d1a02ec44d4825" prot="public" virt="non-virtual"><scope>NODE</scope><name>_data</name></member>
+      <member refid="class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817" prot="public" virt="non-virtual"><scope>NODE</scope><name>_next</name></member>
+      <member refid="class_n_o_d_e_1ad7bac9e51332c0c68adc059950850f1a" prot="public" virt="non-virtual"><scope>NODE</scope><name>_next</name></member>
+      <member refid="class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975" prot="public" virt="non-virtual"><scope>NODE</scope><name>_previous</name></member>
+      <member refid="class_n_o_d_e_1af092a6b9970ad36bae2fa0ff230a0e2f" prot="public" virt="non-virtual"><scope>NODE</scope><name>_previous</name></member>
+      <member refid="class_n_o_d_e_1a8c968a69a10b2adc947f2bd4f3aeae2e" prot="private" virt="non-virtual"><scope>NODE</scope><name>data</name></member>
+      <member refid="class_n_o_d_e_1ad9e0ffc4ef0efa21969fa812e943d8d6" prot="public" virt="non-virtual"><scope>NODE</scope><name>file_data</name></member>
+      <member refid="class_n_o_d_e_1aa1b5189a9d8012043f90b383b8a06538" prot="private" virt="non-virtual"><scope>NODE</scope><name>next</name></member>
+      <member refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" prot="public" virt="non-virtual"><scope>NODE</scope><name>NODE</name></member>
+      <member refid="class_n_o_d_e_1a0886ffa5dcf11210e52400e11e5c840f" prot="public" virt="non-virtual"><scope>NODE</scope><name>NODE</name></member>
+      <member refid="class_n_o_d_e_1af82559fe749a83fa78c25d849e4e0d10" prot="private" virt="non-virtual"><scope>NODE</scope><name>previous</name></member>
+      <member refid="class_n_o_d_e_1a82914b86594c6dd0b778f203d155c4cc" prot="public" virt="non-virtual"><scope>NODE</scope><name>show_data</name></member>
+      <member refid="class_n_o_d_e_1aac843395e5d0294290bfa50a408e10a3" prot="public" virt="non-virtual"><scope>NODE</scope><name>~NODE</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

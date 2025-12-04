@@ -1,0 +1,107 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h \- Ficheiro de cabeçalho para a classe \fBEducational\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./book\&.h'\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "class \fBEducational\fP"
+.br
+.RI "Classe que representa um livro educativo numa biblioteca\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcmpEBEducationLevel\fP (T *b1, T *b2)"
+.br
+.RI "Compara o nível de educação de dois livros educativos\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpEBEducationLevelbyISBN\fP (T *b1, T *b2)"
+.br
+.RI "Compara o nível de educação de dois livros educativos com base no ISBN\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Ficheiro de cabeçalho para a classe \fBEducational\fP\&. 
+
+Este ficheiro contém a declaração da classe \fBEducational\fP, que representa um livro educativo numa biblioteca\&. A classe \fBEducational\fP herda da classe \fBBook\fP e inclui funcionalidades específicas para livros educativos, como o nível de educação\&.
+
+.PP
+\fBAuthor\fP
+.RS 4
+Hugo Freitas - PV23018 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBeducational\&.h\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpEBEducationLevel (T * b1, T * b2)"
+
+.PP
+Compara o nível de educação de dois livros educativos\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos livros educativos a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIb1\fP Ponteiro para o primeiro livro educativo\&. 
+.br
+\fIb2\fP Ponteiro para o segundo livro educativo\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O resultado da comparação dos níveis de educação\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB42\fP of file \fBeducational\&.cpp\fP\&.
+.SS "template<class T> int cmpEBEducationLevelbyISBN (T * b1, T * b2)"
+
+.PP
+Compara o nível de educação de dois livros educativos com base no ISBN\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos livros educativos a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIb1\fP Ponteiro para o primeiro livro educativo\&. 
+.br
+\fIb2\fP Ponteiro para o segundo livro educativo\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O resultado da comparação dos níveis de educação com base no ISBN\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB58\fP of file \fBeducational\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

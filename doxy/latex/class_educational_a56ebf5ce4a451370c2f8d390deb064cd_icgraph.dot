@@ -1,0 +1,16 @@
+digraph "Educational::Educational"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Educational::Educational",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor da classe Educational com todos os parâmetros."];
+  Node1 -> Node2 [id="edge5_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Educational::addItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_educational.html#a6cbd7f3cfcd19047ce7a576fc51a30f9",tooltip="Adiciona um novo livro educativo à lista de itens."];
+  Node2 -> Node3 [id="edge6_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Educational::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_educational.html#a5ae1a854e6ca393eba635e38a713173a",tooltip="Método para exibir o menu de gestão de livros educativos."];
+  Node1 -> Node4 [id="edge7_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Educational::updateItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_educational.html#adb82a54afe40c58b971d1f6e6166014e",tooltip="Atualiza os dados de um livro educativo existente."];
+  Node4 -> Node3 [id="edge8_Node000004_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

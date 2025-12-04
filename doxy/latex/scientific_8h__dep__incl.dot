@@ -1,0 +1,22 @@
+digraph "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/header\l/scientific.h",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Ficheiro de cabeçalho para a classe Scientific."];
+  Node1 -> Node2 [id="edge8_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/book.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$book_8cpp.html",tooltip="Ficheiro de implementação para a classe Book."];
+  Node1 -> Node3 [id="edge9_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/educational.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$educational_8cpp.html",tooltip="Ficheiro de implementação para a classe Educational."];
+  Node1 -> Node4 [id="edge10_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/gen_list.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$gen__list_8cpp.html",tooltip="ImplementaÃ§Ã£o das funÃ§Ãµes e classes definidas em gen_list.h."];
+  Node1 -> Node5 [id="edge11_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/item.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$item_8cpp.html",tooltip="Ficheiro de implementação para a classe Item."];
+  Node1 -> Node6 [id="edge12_Node000001_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/library.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$library_8cpp.html",tooltip="Implementação das funções e métodos da classe Library."];
+  Node1 -> Node7 [id="edge13_Node000001_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/scientific.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$scientific_8cpp.html",tooltip="Ficheiro de implementação para a classe Scientific."];
+  Node1 -> Node8 [id="edge14_Node000001_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="C:/Users/joelt/OneDrive\l - ESTGV/E.I/ANO_2/P.O.O\l/poo_project/files/source\l/scifi.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$scifi_8cpp.html",tooltip="Ficheiro de implementação para a classe SciFi."];
+}

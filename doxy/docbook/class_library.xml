@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_library" xml:lang="en-US">
+<title>Library Class Reference</title>
+<indexterm><primary>Library</primary></indexterm>
+<para>
+
+<para>Classe que representa uma biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;library.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Library:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_library.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>virtual int <link linkend="_class_library_1a4aefefa65bc00e8aec744211da967509">_menu</link> ()</para>
+
+<para>Exibe o menu principal da biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Protected Attributes    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa uma biblioteca. </para>
+
+
+
+<para>Esta classe gerencia listas de configurações, empréstimos, itens, leitores e reservas. </para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00028">28</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_library_1a82338219d8bf51962ff5f60a0db21b19"/><section>
+    <title>Library()</title>
+<indexterm><primary>Library</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>Library</secondary></indexterm>
+<para><computeroutput>Library::Library ( )</computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</para>
+
+<para>Construtor da classe <link linkend="_class_library">Library</link>.</para>
+
+<para>Inicializa as listas de configurações, itens, leitores, empréstimos e reservas. Define as configurações para livros, revistas e jornais. </para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00025">25</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a62120f28a9b50cc5b151d868e42ab936"/><section>
+    <title>~Library()</title>
+<indexterm><primary>~Library</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>~Library</secondary></indexterm>
+<para><computeroutput>Library::~Library ( )<computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</para>
+
+<para>Destrutor da classe <link linkend="_class_library">Library</link>.</para>
+
+<para>Libera a memória alocada para as listas e redefine as configurações para NULL. </para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00042">42</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_library_1a8558547b90e0b60f5c0e8df31984008b"/><section>
+    <title>_i_l()</title>
+<indexterm><primary>_i_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>_i_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * Library::_i_l ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a lista de itens. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Ponteiro para a lista de itens. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00063">63</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa"/><section>
+    <title>_l_l()</title>
+<indexterm><primary>_l_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>_l_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * Library::_l_l ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a lista de empréstimos. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Ponteiro para a lista de empréstimos. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00057">57</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a4aefefa65bc00e8aec744211da967509"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Library::_menu ( )<computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe o menu principal da biblioteca. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Opção selecionada pelo utilizador. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a3b73209669013c51cfd5b45c63553842">Book</link>, <link linkend="_class_common_1a47e788e043de611a28de7a644a1f68a3">Common</link>, <link linkend="_class_educational_1a5ae1a854e6ca393eba635e38a713173a">Educational</link>, <link linkend="_class_item_1a207f1afe651804710d5a5689c1922eb5">Item</link>, <link linkend="_class_loan_1a9a458852504a8c577372fc963ff1b2f2">Loan</link>, <link linkend="_class_magazine_1a863873dd81b3a904049b9721a16514b4">Magazine</link>, <link linkend="_class_newspaper_1ad415331f9afdac1a120d8997a23999e4">Newspaper</link>, <link linkend="_class_reader_1ac7b0af01dde44001689d5fefdf470e58">Reader</link>, <link linkend="_class_scientific_1a927878d6ab7e37ed8241456b3d0abf2d">Scientific</link>, <link linkend="_class_sci_fi_1a2c4e77b72d9b9a0cd6ffedcc3258157e">SciFi</link>, <link linkend="_class_senior_1a354319901c4140797ed2a775a4cc3e60">Senior</link>, <link linkend="_class_student_1a899705adcc0eb8431ba7ac44fb7744f9">Student</link>, and <link linkend="_class_teacher_1a4a9b26584ba2f63355ab8828806f9b50">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00158">158</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f"/><section>
+    <title>_r_l()</title>
+<indexterm><primary>_r_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>_r_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * Library::_r_l ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a lista de leitores. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Ponteiro para a lista de leitores. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00069">69</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a1f86daa5c099a22342dd54204023d178"/><section>
+    <title>_s_l()</title>
+<indexterm><primary>_s_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>_s_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * Library::_s_l ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a lista de configurações. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Ponteiro para a lista de configurações. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00051">51</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1ae75158f5b8c69822b9d942d23b7d9478"/><section>
+    <title>_settings()</title>
+<indexterm><primary>_settings</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>_settings</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_settings">Settings</link> * Library::_settings ( )</computeroutput></para><para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de leitor (<link linkend="_class_student">Student</link>, <link linkend="_class_teacher">Teacher</link>, <link linkend="_class_senior">Senior</link>, <link linkend="_class_common">Common</link>). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para as configurações do leitor. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00112">112</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638"/><section>
+    <title>getReaderSettings()</title>
+<indexterm><primary>getReaderSettings</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>getReaderSettings</secondary></indexterm>
+<para><computeroutput><link linkend="_class_settings">Settings</link> * Library::getReaderSettings (<link linkend="_class_reader">Reader</link> * reader)</computeroutput></para><para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>reader</entry><entry>
+<para>Ponteiro para o leitor. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para as configurações do leitor. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00094">94</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f"/><section>
+    <title>int_cin()</title>
+<indexterm><primary>int_cin</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>int_cin</secondary></indexterm>
+<para><computeroutput>int Library::int_cin (string question)</computeroutput></para><para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>question</entry><entry>
+<para>Pergunta a ser exibida ao utilizador. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Inteiro inserido pelo utilizador. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00147">147</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_library_1af79255475d968081209697762a7038ed"/><section>
+    <title>login()</title>
+<indexterm><primary>login</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>login</secondary></indexterm>
+<para><computeroutput>void Library::login ( )</computeroutput></para><para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</para>
+
+<para>Solicita o nome do leitor e verifica se ele está registrado. Se o leitor estiver registrado, exibe o menu principal. Caso contrário, exibe uma mensagem de erro. </para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00059">59</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a1aafa334faa9b6f808856cc37081f7a5"/><section>
+    <title>str_cin()</title>
+<indexterm><primary>str_cin</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>str_cin</secondary></indexterm>
+<para><computeroutput>string Library::str_cin (string question)</computeroutput></para><para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>question</entry><entry>
+<para>Pergunta a ser exibida ao utilizador. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>String inserida pelo utilizador. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_library_8cpp_source_1l00135">135</link> of file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Data Documentation</title>
+<anchor xml:id="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d"/><section>
+    <title>i_l</title>
+<indexterm><primary>i_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>i_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_item">Item</link>&gt;* Library::i_l<computeroutput>[protected]</computeroutput></computeroutput></para><para>
+
+<para>Lista de itens. </para>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00032">32</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a050273e3e151e272f9ecea8169781604"/><section>
+    <title>l_l</title>
+<indexterm><primary>l_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>l_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_loan">Loan</link>&gt;* Library::l_l<computeroutput>[protected]</computeroutput></computeroutput></para><para>
+
+<para>Lista de empréstimos. </para>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00031">31</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1afe742f244659125bb2a72d03ac57c72a"/><section>
+    <title>r_l</title>
+<indexterm><primary>r_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>r_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_reader">Reader</link>&gt;* Library::r_l<computeroutput>[protected]</computeroutput></computeroutput></para><para>
+
+<para>Lista de leitores. </para>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00033">33</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580"/><section>
+    <title>reservation_l</title>
+<indexterm><primary>reservation_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>reservation_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_reservation">Reservation</link>&gt;* Library::reservation_l<computeroutput>[protected]</computeroutput></computeroutput></para><para>
+
+<para>Lista de reservas. </para>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00034">34</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<anchor xml:id="_class_library_1a171241fb02fa019fe29ffcb794a5d99b"/><section>
+    <title>s_l</title>
+<indexterm><primary>s_l</primary><secondary>Library</secondary></indexterm>
+<indexterm><primary>Library</primary><secondary>s_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_settings">Settings</link>&gt;* Library::s_l<computeroutput>[protected]</computeroutput></computeroutput></para><para>
+
+<para>Lista de configurações. </para>
+</para>
+<para>
+Definition at line <link linkend="_library_8h_source_1l00030">30</link> of file <link linkend="_library_8h_source">library.h</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_library_8h">library.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_library_8cpp">library.cpp</link></section>
+</section>

@@ -1,0 +1,25 @@
+digraph "cmpBookIssueNumber"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="cmpBookIssueNumber",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Compara o número da edição de duas revistas."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Item::g_editItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#a9e4b11a7dece84064b9d2cbe29656f19",tooltip="Método template para editar um item."];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Magazine::removeItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_magazine.html#aa060c77847680d149e4ebaaf351fbc51",tooltip="Remove uma revista da lista de itens."];
+  Node3 -> Node4 [id="edge3_Node000003_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Magazine::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_magazine.html#a863873dd81b3a904049b9721a16514b4",tooltip="Método para exibir o menu de gestão de revistas."];
+  Node1 -> Node5 [id="edge4_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="Newspaper::removeItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#aac0abc8f18855a8d63ead50d0e6cdd0e",tooltip="Remove um jornal."];
+  Node5 -> Node6 [id="edge5_Node000005_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="Newspaper::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#ad415331f9afdac1a120d8997a23999e4",tooltip="Método para exibir o menu de gestão de jornais."];
+  Node1 -> Node7 [id="edge6_Node000001_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="Magazine::searchItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_magazine.html#ae13ff89128b3f17b95f9719a9f6e6c6c",tooltip="Pesquisa uma revista com base em um atributo específico."];
+  Node7 -> Node4 [id="edge7_Node000007_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node8 [id="edge8_Node000001_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="Newspaper::searchItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#ab03c3a08eee0c87a050b279a51aa406c",tooltip="Pesquisa um jornal."];
+  Node8 -> Node6 [id="edge9_Node000008_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

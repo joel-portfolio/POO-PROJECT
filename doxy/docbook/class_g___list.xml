@@ -1,0 +1,1355 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_g___list" xml:lang="en-US">
+<title>G_List&lt; T &gt; Class Template Reference</title>
+<indexterm><primary>G_List&lt; T &gt;</primary></indexterm>
+<para>
+
+<para>Classe que representa uma lista genérica. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;gen_list.h&gt;</computeroutput>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90">G_List</link> ()</para>
+
+<para>Construtor padrão. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list_1a4bc766c6b8c858ef95d6b6312b07cc56">~G_List</link> ()</para>
+
+<para>Destrutor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a239805a32a13f51bbc2d0e6a8f2a64b5">_push_front</link> (T *)</para>
+
+<para>Insere um elemento no início da lista. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a103f2f3a9a8b609be3a2378ddbae33bd">_push_back</link> (T *)</para>
+
+<para>Insere um elemento no fim da lista. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1aebd2cd71f01f4776b7d8070db98661fe">push_sorted</link> (T *, int(*_function)(T *, T *))</para>
+
+<para>Insere um elemento de forma ordenada. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a2907fc370399459f70ed4d7c6e6ebed2">pop_front</link> ()</para>
+
+<para>Remove o primeiro elemento da lista. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a7d8ec98abda26ff9bc5bc70bda515eda">pop_back</link> ()</para>
+
+<para>Remove o último elemento da lista. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_g___list_1a6d923a2a23f77f221790c0095b603c15">_size</link> ()</para>
+
+<para>Retorna o tamanho da lista. </para>
+</listitem>
+            <listitem><para>bool <link linkend="_class_g___list_1a658dfa54dd01c80a11cd04d737fd5c76">empty</link> ()</para>
+
+<para>Verifica se a lista está vazia. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list_1adfb4a6a2555e751971fa79b872a6a209">_start</link> ()</para>
+
+<para>Retorna o início da lista. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list_1a5757487d670e575a29edbca99ff9a120">_end</link> ()</para>
+
+<para>Retorna o fim da lista. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a089a337bae1991d654b70c4cfbaf4116">remove</link> (T *, int(*_function)(T *, T *))</para>
+
+<para>Remove um elemento da lista. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a59ffdebbdf4ea735d0737be8e7cebeb9">remove</link> (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; *)</para>
+
+<para>Remove um nó específico da lista. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list_1a798d53de9b2986b985b6b132b46a7423">find</link> (T *, int(*_function)(T *, T *))</para>
+
+<para>Encontra um nó na lista. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list_1a524d08885c206623e345fcce63280b45">get</link> (int)</para>
+
+<para>Retorna o nó na posição especificada. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; T &gt; * <link linkend="_class_g___list_1ab0bb36cd25fc1dac2d246410522e09f5">count</link> (T *, int(*_function)(T *, T *))</para>
+
+<para>Conta elementos que satisfazem uma condição. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a164d784734b11669296fd1fa9c1d13cc">fetchData</link> (string fname=&quot;&quot;)</para>
+
+<para>Carrega dados de um ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a0945e86280e8197fc6c8e01a5cf7f486">storeData</link> (string fname=&quot;&quot;)</para>
+
+<para>Armazena dados em um ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1adea2d5988e0727b162e2f12aeb3a7098">exportData</link> ()</para>
+
+<para>Exporta dados para um ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1a7678c6974973fe65312c69b88d0b1676">importData</link> ()</para>
+
+<para>Importa dados de um ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1abffe13155fb93f6a5debb3db9d7a0b40">show_data</link> ()</para>
+
+<para>Exibe os dados da lista. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5">show_filtered_data</link> (int opt=99)</para>
+
+<para>Exibe dados filtrados. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; T &gt; * <link linkend="_class_g___list_1a83010af9d7341a85d83d0ccf40e72153">filtered_list</link> (int opt=99)</para>
+
+<para>Retorna uma lista filtrada. </para>
+</listitem>
+            <listitem><para>vector&lt; T &gt; <link linkend="_class_g___list_1ab72916b0488ad40bc384b87446292fa3">to_vector</link> ()</para>
+
+<para>Converte a lista para um vetor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; T &gt; * <link linkend="_class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a">searchClassFunc</link> (int)</para>
+
+<para>Procura elementos com base em uma função. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+<simplesect><title>template&lt;class T&gt;<?linebreak?>class G_List&lt; T &gt;</title></simplesect>
+
+<para>Classe que representa uma lista genérica. </para>
+
+
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8h_source_1l00057">57</link> of file <link linkend="_gen__list_8h_source">gen_list.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90"/><section>
+    <title>G_List()</title>
+<indexterm><primary>G_List</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>G_List</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; T &gt;<link linkend="_class_g___list">::G_List</link> ( )</computeroutput></para><para>
+
+<para>Construtor padrão. </para>
+</para>
+
+<para>Construtor padrão da classe <link linkend="_class_g___list">G_List</link>.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00157">157</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a4bc766c6b8c858ef95d6b6312b07cc56"/><section>
+    <title>~G_List()</title>
+<indexterm><primary>~G_List</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>~G_List</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; T &gt;::~<link linkend="_class_g___list">G_List</link> ( )</computeroutput></para><para>
+
+<para>Destrutor. </para>
+</para>
+
+<para>Destrutor da classe <link linkend="_class_g___list">G_List</link>.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00169">169</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_g___list_1a5757487d670e575a29edbca99ff9a120"/><section>
+    <title>_end()</title>
+<indexterm><primary>_end</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>_end</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::_end ( )</computeroutput></para><para>
+
+<para>Retorna o fim da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o fim da lista. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00314">314</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a103f2f3a9a8b609be3a2378ddbae33bd"/><section>
+    <title>_push_back()</title>
+<indexterm><primary>_push_back</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>_push_back</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::_push_back (T * var)</computeroutput></para><para>
+
+<para>Insere um elemento no fim da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o elemento a ser inserido. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00197">197</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a239805a32a13f51bbc2d0e6a8f2a64b5"/><section>
+    <title>_push_front()</title>
+<indexterm><primary>_push_front</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>_push_front</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::_push_front (T * var)</computeroutput></para><para>
+
+<para>Insere um elemento no início da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o elemento a ser inserido. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00184">184</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a6d923a2a23f77f221790c0095b603c15"/><section>
+    <title>_size()</title>
+<indexterm><primary>_size</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>_size</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int <link linkend="_class_g___list">G_List</link>&lt; T &gt;::_size ( )</computeroutput></para><para>
+
+<para>Retorna o tamanho da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Tamanho da lista. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00284">284</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1adfb4a6a2555e751971fa79b872a6a209"/><section>
+    <title>_start()</title>
+<indexterm><primary>_start</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>_start</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::_start ( )</computeroutput></para><para>
+
+<para>Retorna o início da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o início da lista. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00304">304</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1ab0bb36cd25fc1dac2d246410522e09f5"/><section>
+    <title>count()</title>
+<indexterm><primary>count</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>count</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; T &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::count (T * var, int(* _function&#160;)(T *, T *))</computeroutput></para><para>
+
+<para>Conta elementos que satisfazem uma condição. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o elemento de comparação. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_function</entry><entry>
+<para>Função de comparação. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para uma nova lista com os elementos que satisfazem a condição. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00411">411</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a658dfa54dd01c80a11cd04d737fd5c76"/><section>
+    <title>empty()</title>
+<indexterm><primary>empty</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>empty</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>bool <link linkend="_class_g___list">G_List</link>&lt; T &gt;::empty ( )</computeroutput></para><para>
+
+<para>Verifica se a lista está vazia. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para><computeroutput>true</computeroutput> se a lista estiver vazia, <computeroutput>false</computeroutput> caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00294">294</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1adea2d5988e0727b162e2f12aeb3a7098"/><section>
+    <title>exportData()</title>
+<indexterm><primary>exportData</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>exportData</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::exportData ( )</computeroutput></para><para>
+
+<para>Exporta dados para um ficheiro. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00582">582</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a164d784734b11669296fd1fa9c1d13cc"/><section>
+    <title>fetchData()</title>
+<indexterm><primary>fetchData</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>fetchData</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::fetchData (string fname = <computeroutput>&quot;&quot;</computeroutput>
+)</computeroutput></para><para>
+
+<para>Carrega dados de um ficheiro. </para>
+</para>
+
+<para>Carrega dados de um ficheiro para a lista de reservas.</para>
+
+<para>Carrega dados de um ficheiro para a lista de configurações.</para>
+
+<para>Carrega dados de um ficheiro para a lista de leitores.</para>
+
+<para>Carrega dados de um ficheiro para a lista de empréstimos.</para>
+
+<para>Carrega dados de um ficheiro para a lista de itens.</para>
+
+<para>Carrega dados de um ficheiro para a lista genérica.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. Se vazio, usa o nome do tipo T como nome do ficheiro.</para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                Esta função lê dados de um ficheiro e insere-os na lista de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo T. O último código (último ID) é atualizado após a leitura dos dados.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. Se vazio, usa &quot;Item.txt&quot; como nome do ficheiro.</para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                Esta função lê dados de um ficheiro e insere-os na lista de itens de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <link linkend="_class_item">Item</link>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. Se vazio, usa &quot;Loan.txt&quot; como nome do ficheiro.</para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                Esta função lê dados de um ficheiro e insere-os na lista de empréstimos de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <link linkend="_class_loan">Loan</link>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. Se vazio, usa &quot;Reader.txt&quot; como nome do ficheiro.</para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                Esta função lê dados de um ficheiro e insere-os na lista de leitores de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <link linkend="_class_reader">Reader</link>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. Se vazio, usa &quot;Settings.txt&quot; como nome do ficheiro.</para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                Esta função lê dados de um ficheiro e insere-os na lista de configurações de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <link linkend="_class_settings">Settings</link>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. Se vazio, usa &quot;Reservation.txt&quot; como nome do ficheiro.</para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                Esta função lê dados de um ficheiro e insere-os na lista de reservas de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <link linkend="_class_reservation">Reservation</link>. O último código (último ID) é atualizado após a leitura dos dados. </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00434">434</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a83010af9d7341a85d83d0ccf40e72153"/><section>
+    <title>filtered_list()</title>
+<indexterm><primary>filtered_list</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>filtered_list</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::filtered_list (int opt = <computeroutput>99</computeroutput>
+)</computeroutput></para><para>
+
+<para>Retorna uma lista filtrada. </para>
+</para>
+
+<para>Retorna uma lista filtrada de itens.</para>
+
+<para>Retorna uma lista filtrada de leitores.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>opt</entry><entry>
+<para>Opção de filtro. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para a lista filtrada. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00641">641</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a798d53de9b2986b985b6b132b46a7423"/><section>
+    <title>find()</title>
+<indexterm><primary>find</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>find</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::find (T * var, int(* _function&#160;)(T *, T *))</computeroutput></para><para>
+
+<para>Encontra um nó na lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o elemento a ser encontrado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_function</entry><entry>
+<para>Função de comparação para encontrar o nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o nó encontrado. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00391">391</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a524d08885c206623e345fcce63280b45"/><section>
+    <title>get()</title>
+<indexterm><primary>get</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>get</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::get (int index)</computeroutput></para><para>
+
+<para>Retorna o nó na posição especificada. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>index</entry><entry>
+<para>Índice do nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o nó na posição especificada. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00325">325</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a7678c6974973fe65312c69b88d0b1676"/><section>
+    <title>importData()</title>
+<indexterm><primary>importData</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>importData</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::importData ( )</computeroutput></para><para>
+
+<para>Importa dados de um ficheiro. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00595">595</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a7d8ec98abda26ff9bc5bc70bda515eda"/><section>
+    <title>pop_back()</title>
+<indexterm><primary>pop_back</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>pop_back</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::pop_back ( )</computeroutput></para><para>
+
+<para>Remove o último elemento da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00261">261</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a2907fc370399459f70ed4d7c6e6ebed2"/><section>
+    <title>pop_front()</title>
+<indexterm><primary>pop_front</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>pop_front</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::pop_front ( )</computeroutput></para><para>
+
+<para>Remove o primeiro elemento da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00244">244</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1aebd2cd71f01f4776b7d8070db98661fe"/><section>
+    <title>push_sorted()</title>
+<indexterm><primary>push_sorted</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>push_sorted</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::push_sorted (T * var, int(* _function&#160;)(T *, T *))</computeroutput></para><para>
+
+<para>Insere um elemento de forma ordenada. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o elemento a ser inserido. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_function</entry><entry>
+<para>Função de comparação para ordenação. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00211">211</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a59ffdebbdf4ea735d0737be8e7cebeb9"/><section>
+    <title>remove()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>remove</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>remove</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::remove (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * node)</computeroutput></para><para>
+
+<para>Remove um nó específico da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>node</entry><entry>
+<para>Ponteiro para o nó a ser removido. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00361">361</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a089a337bae1991d654b70c4cfbaf4116"/><section>
+    <title>remove()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>remove</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>remove</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::remove (T * var, int(* _function&#160;)(T *, T *))</computeroutput></para><para>
+
+<para>Remove um elemento da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o elemento a ser removido. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_function</entry><entry>
+<para>Função de comparação para encontrar o elemento. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00351">351</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a"/><section>
+    <title>searchClassFunc()</title>
+<indexterm><primary>searchClassFunc</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>searchClassFunc</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_g___list">G_List</link>&lt; T &gt; * <link linkend="_class_g___list">G_List</link>&lt; T &gt;::searchClassFunc (int )</computeroutput></para><para>
+
+<para>Procura elementos com base em uma função. </para>
+</para>
+</section>
+<anchor xml:id="_class_g___list_1abffe13155fb93f6a5debb3db9d7a0b40"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>show_data</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::show_data ( )</computeroutput></para><para>
+
+<para>Exibe os dados da lista. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00629">629</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5"/><section>
+    <title>show_filtered_data()</title>
+<indexterm><primary>show_filtered_data</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>show_filtered_data</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::show_filtered_data (int opt = <computeroutput>99</computeroutput>
+)</computeroutput></para><para>
+
+<para>Exibe dados filtrados. </para>
+</para>
+
+<para>Exibe dados filtrados de itens.</para>
+
+<para>Exibe dados filtrados de empréstimos.</para>
+
+<para>Exibe dados filtrados de leitores.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>opt</entry><entry>
+<para>Opção de filtro. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00688">688</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1a0945e86280e8197fc6c8e01a5cf7f486"/><section>
+    <title>storeData()</title>
+<indexterm><primary>storeData</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>storeData</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_g___list">G_List</link>&lt; T &gt;::storeData (string fname = <computeroutput>&quot;&quot;</computeroutput>
+)</computeroutput></para><para>
+
+<para>Armazena dados em um ficheiro. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>fname</entry><entry>
+<para>Nome do ficheiro. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00564">564</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_g___list_1ab72916b0488ad40bc384b87446292fa3"/><section>
+    <title>to_vector()</title>
+<indexterm><primary>to_vector</primary><secondary>G_List&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>G_List&lt; T &gt;</primary><secondary>to_vector</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>vector&lt; T &gt; <link linkend="_class_g___list">G_List</link>&lt; T &gt;::to_vector ( )</computeroutput></para><para>
+
+<para>Converte a lista para um vetor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado na lista. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Vetor contendo os elementos da lista. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00613">613</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_gen__list_8h">gen_list.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_gen__list_8cpp">gen_list.cpp</link></section>
+</section>

@@ -1,0 +1,996 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_g___list" kind="class" language="C++" prot="public">
+    <compoundname>G_List</compoundname>
+    <includes refid="gen__list_8h" local="no">gen_list.h</includes>
+    <templateparamlist>
+      <param>
+        <type>class T</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_g___list_1a1d13701ff263aabec73b0685d5b492ce" prot="private" static="no" mutable="no">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt;T&gt;* G_List&lt; T &gt;::start</definition>
+        <argsstring></argsstring>
+        <name>start</name>
+        <qualifiedname>G_List::start</qualifiedname>
+        <briefdescription>
+<para>Ponteiro para o início da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="59" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_g___list_1afd601853de059780bcfaad45e00773f6" prot="private" static="no" mutable="no">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt;T&gt;* G_List&lt; T &gt;::end</definition>
+        <argsstring></argsstring>
+        <name>end</name>
+        <qualifiedname>G_List::end</qualifiedname>
+        <briefdescription>
+<para>Ponteiro para o fim da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="60" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_g___list_1ae6c86be3efa15861ee028606a239f2ff" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int G_List&lt; T &gt;::size</definition>
+        <argsstring></argsstring>
+        <name>size</name>
+        <qualifiedname>G_List::size</qualifiedname>
+        <briefdescription>
+<para>Tamanho da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="61" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>G_List&lt; T &gt;::G_List</definition>
+        <argsstring>()</argsstring>
+        <name>G_List</name>
+        <qualifiedname>G_List::G_List</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Construtor padrão da classe <ref refid="class_g___list" kindref="compound">G_List</ref>.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="64" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="157" bodyend="162"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a4bc766c6b8c858ef95d6b6312b07cc56" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>G_List&lt; T &gt;::~G_List</definition>
+        <argsstring>()</argsstring>
+        <name>~G_List</name>
+        <qualifiedname>G_List::~G_List</qualifiedname>
+        <briefdescription>
+<para>Destrutor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Destrutor da classe <ref refid="class_g___list" kindref="compound">G_List</ref>.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="65" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="169" bodyend="172"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a239805a32a13f51bbc2d0e6a8f2a64b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::_push_front</definition>
+        <argsstring>(T *)</argsstring>
+        <name>_push_front</name>
+        <qualifiedname>G_List::_push_front</qualifiedname>
+        <param>
+          <type>T *</type>
+          <defname>var</defname>
+        </param>
+        <briefdescription>
+<para>Insere um elemento no início da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o elemento a ser inserido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="67" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="184" bodyend="189"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a103f2f3a9a8b609be3a2378ddbae33bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::_push_back</definition>
+        <argsstring>(T *)</argsstring>
+        <name>_push_back</name>
+        <qualifiedname>G_List::_push_back</qualifiedname>
+        <param>
+          <type>T *</type>
+          <defname>var</defname>
+        </param>
+        <briefdescription>
+<para>Insere um elemento no fim da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o elemento a ser inserido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="68" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="197" bodyend="202"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1aebd2cd71f01f4776b7d8070db98661fe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::push_sorted</definition>
+        <argsstring>(T *, int(*_function)(T *, T *))</argsstring>
+        <name>push_sorted</name>
+        <qualifiedname>G_List::push_sorted</qualifiedname>
+        <param>
+          <type>T *</type>
+          <defname>var</defname>
+        </param>
+        <param>
+          <type>int(*)(T *, T *)</type>
+          <declname>_function</declname>
+        </param>
+        <briefdescription>
+<para>Insere um elemento de forma ordenada. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o elemento a ser inserido. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_function</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Função de comparação para ordenação. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="69" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="211" bodyend="233"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a2907fc370399459f70ed4d7c6e6ebed2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::pop_front</definition>
+        <argsstring>()</argsstring>
+        <name>pop_front</name>
+        <qualifiedname>G_List::pop_front</qualifiedname>
+        <briefdescription>
+<para>Remove o primeiro elemento da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="70" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="244" bodyend="254"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a7d8ec98abda26ff9bc5bc70bda515eda" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::pop_back</definition>
+        <argsstring>()</argsstring>
+        <name>pop_back</name>
+        <qualifiedname>G_List::pop_back</qualifiedname>
+        <briefdescription>
+<para>Remove o último elemento da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="71" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="261" bodyend="272"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a6d923a2a23f77f221790c0095b603c15" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int G_List&lt; T &gt;::_size</definition>
+        <argsstring>()</argsstring>
+        <name>_size</name>
+        <qualifiedname>G_List::_size</qualifiedname>
+        <briefdescription>
+<para>Retorna o tamanho da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Tamanho da lista. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="72" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="284" bodyend="286"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a658dfa54dd01c80a11cd04d737fd5c76" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool G_List&lt; T &gt;::empty</definition>
+        <argsstring>()</argsstring>
+        <name>empty</name>
+        <qualifiedname>G_List::empty</qualifiedname>
+        <briefdescription>
+<para>Verifica se a lista está vazia. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><computeroutput>true</computeroutput> se a lista estiver vazia, <computeroutput>false</computeroutput> caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="73" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="294" bodyend="296"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1adfb4a6a2555e751971fa79b872a6a209" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt; T &gt; * G_List&lt; T &gt;::_start</definition>
+        <argsstring>()</argsstring>
+        <name>_start</name>
+        <qualifiedname>G_List::_start</qualifiedname>
+        <briefdescription>
+<para>Retorna o início da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o início da lista. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="74" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="304" bodyend="306"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a5757487d670e575a29edbca99ff9a120" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt; T &gt; * G_List&lt; T &gt;::_end</definition>
+        <argsstring>()</argsstring>
+        <name>_end</name>
+        <qualifiedname>G_List::_end</qualifiedname>
+        <briefdescription>
+<para>Retorna o fim da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o fim da lista. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="75" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="314" bodyend="316"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a089a337bae1991d654b70c4cfbaf4116" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::remove</definition>
+        <argsstring>(T *, int(*_function)(T *, T *))</argsstring>
+        <name>remove</name>
+        <qualifiedname>G_List::remove</qualifiedname>
+        <param>
+          <type>T *</type>
+          <defname>var</defname>
+        </param>
+        <param>
+          <type>int(*)(T *, T *)</type>
+          <declname>_function</declname>
+        </param>
+        <briefdescription>
+<para>Remove um elemento da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o elemento a ser removido. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_function</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Função de comparação para encontrar o elemento. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="76" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="351" bodyend="353"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a59ffdebbdf4ea735d0737be8e7cebeb9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::remove</definition>
+        <argsstring>(NODE&lt; T &gt; *)</argsstring>
+        <name>remove</name>
+        <qualifiedname>G_List::remove</qualifiedname>
+        <param>
+          <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+          <defname>node</defname>
+        </param>
+        <briefdescription>
+<para>Remove um nó específico da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>node</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o nó a ser removido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="77" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="361" bodyend="381"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a798d53de9b2986b985b6b132b46a7423" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt; T &gt; * G_List&lt; T &gt;::find</definition>
+        <argsstring>(T *, int(*_function)(T *, T *))</argsstring>
+        <name>find</name>
+        <qualifiedname>G_List::find</qualifiedname>
+        <param>
+          <type>T *</type>
+          <defname>var</defname>
+        </param>
+        <param>
+          <type>int(*)(T *, T *)</type>
+          <declname>_function</declname>
+        </param>
+        <briefdescription>
+<para>Encontra um nó na lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o elemento a ser encontrado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_function</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Função de comparação para encontrar o nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o nó encontrado. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="78" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="391" bodyend="401"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a524d08885c206623e345fcce63280b45" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_n_o_d_e" kindref="compound">NODE</ref>&lt; T &gt; *</type>
+        <definition>NODE&lt; T &gt; * G_List&lt; T &gt;::get</definition>
+        <argsstring>(int)</argsstring>
+        <name>get</name>
+        <qualifiedname>G_List::get</qualifiedname>
+        <param>
+          <type>int</type>
+          <defname>index</defname>
+        </param>
+        <briefdescription>
+<para>Retorna o nó na posição especificada. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>index</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Índice do nó. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o nó na posição especificada. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="79" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="325" bodyend="338"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1ab0bb36cd25fc1dac2d246410522e09f5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; T &gt; *</type>
+        <definition>G_List&lt; T &gt; * G_List&lt; T &gt;::count</definition>
+        <argsstring>(T *, int(*_function)(T *, T *))</argsstring>
+        <name>count</name>
+        <qualifiedname>G_List::count</qualifiedname>
+        <param>
+          <type>T *</type>
+          <defname>var</defname>
+        </param>
+        <param>
+          <type>int(*)(T *, T *)</type>
+          <declname>_function</declname>
+        </param>
+        <briefdescription>
+<para>Conta elementos que satisfazem uma condição. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>var</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o elemento de comparação. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_function</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Função de comparação. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para uma nova lista com os elementos que satisfazem a condição. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="80" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="411" bodyend="418"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a164d784734b11669296fd1fa9c1d13cc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::fetchData</definition>
+        <argsstring>(string fname=&quot;&quot;)</argsstring>
+        <name>fetchData</name>
+        <qualifiedname>G_List::fetchData</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>fname</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Carrega dados de um ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Carrega dados de um ficheiro para a lista de reservas.</para>
+<para>Carrega dados de um ficheiro para a lista de configurações.</para>
+<para>Carrega dados de um ficheiro para a lista de leitores.</para>
+<para>Carrega dados de um ficheiro para a lista de empréstimos.</para>
+<para>Carrega dados de um ficheiro para a lista de itens.</para>
+<para>Carrega dados de um ficheiro para a lista genérica.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. Se vazio, usa o nome do tipo T como nome do ficheiro.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Esta função lê dados de um ficheiro e insere-os na lista de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo T. O último código (último ID) é atualizado após a leitura dos dados.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. Se vazio, usa &quot;Item.txt&quot; como nome do ficheiro.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Esta função lê dados de um ficheiro e insere-os na lista de itens de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <ref refid="class_item" kindref="compound">Item</ref>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. Se vazio, usa &quot;Loan.txt&quot; como nome do ficheiro.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Esta função lê dados de um ficheiro e insere-os na lista de empréstimos de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <ref refid="class_loan" kindref="compound">Loan</ref>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. Se vazio, usa &quot;Reader.txt&quot; como nome do ficheiro.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Esta função lê dados de um ficheiro e insere-os na lista de leitores de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <ref refid="class_reader" kindref="compound">Reader</ref>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. Se vazio, usa &quot;Settings.txt&quot; como nome do ficheiro.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Esta função lê dados de um ficheiro e insere-os na lista de configurações de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <ref refid="class_settings" kindref="compound">Settings</ref>. O último código (último ID) é atualizado após a leitura dos dados.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. Se vazio, usa &quot;Reservation.txt&quot; como nome do ficheiro.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Esta função lê dados de um ficheiro e insere-os na lista de reservas de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função <computeroutput>getLineContent</computeroutput> para converter cada linha do ficheiro em um objeto do tipo <ref refid="class_reservation" kindref="compound">Reservation</ref>. O último código (último ID) é atualizado após a leitura dos dados. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="81" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="434" bodyend="456"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a0945e86280e8197fc6c8e01a5cf7f486" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::storeData</definition>
+        <argsstring>(string fname=&quot;&quot;)</argsstring>
+        <name>storeData</name>
+        <qualifiedname>G_List::storeData</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>fname</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Armazena dados em um ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fname</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do ficheiro. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="82" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="564" bodyend="575"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1adea2d5988e0727b162e2f12aeb3a7098" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::exportData</definition>
+        <argsstring>()</argsstring>
+        <name>exportData</name>
+        <qualifiedname>G_List::exportData</qualifiedname>
+        <briefdescription>
+<para>Exporta dados para um ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="83" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="582" bodyend="588"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a7678c6974973fe65312c69b88d0b1676" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::importData</definition>
+        <argsstring>()</argsstring>
+        <name>importData</name>
+        <qualifiedname>G_List::importData</qualifiedname>
+        <briefdescription>
+<para>Importa dados de um ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="84" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="595" bodyend="601"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1abffe13155fb93f6a5debb3db9d7a0b40" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::show_data</definition>
+        <argsstring>()</argsstring>
+        <name>show_data</name>
+        <qualifiedname>G_List::show_data</qualifiedname>
+        <briefdescription>
+<para>Exibe os dados da lista. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="85" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="629" bodyend="632"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void G_List&lt; T &gt;::show_filtered_data</definition>
+        <argsstring>(int opt=99)</argsstring>
+        <name>show_filtered_data</name>
+        <qualifiedname>G_List::show_filtered_data</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>opt</declname>
+          <defval>99</defval>
+        </param>
+        <briefdescription>
+<para>Exibe dados filtrados. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Exibe dados filtrados de itens.</para>
+<para>Exibe dados filtrados de empréstimos.</para>
+<para>Exibe dados filtrados de leitores.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>opt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Opção de filtro. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="86" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="688" bodyend="703"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a83010af9d7341a85d83d0ccf40e72153" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; T &gt; *</type>
+        <definition>G_List&lt; Item &gt; * G_List&lt; T &gt;::filtered_list</definition>
+        <argsstring>(int opt=99)</argsstring>
+        <name>filtered_list</name>
+        <qualifiedname>G_List::filtered_list</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>opt</declname>
+          <defval>99</defval>
+        </param>
+        <briefdescription>
+<para>Retorna uma lista filtrada. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Retorna uma lista filtrada de itens.</para>
+<para>Retorna uma lista filtrada de leitores.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>opt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Opção de filtro. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para a lista filtrada. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="87" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="641" bodyend="655"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1ab72916b0488ad40bc384b87446292fa3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>vector&lt; T &gt;</type>
+        <definition>vector&lt; T &gt; G_List&lt; T &gt;::to_vector</definition>
+        <argsstring>()</argsstring>
+        <name>to_vector</name>
+        <qualifiedname>G_List::to_vector</qualifiedname>
+        <briefdescription>
+<para>Converte a lista para um vetor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Vetor contendo os elementos da lista. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="88" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="613" bodyend="622"/>
+      </memberdef>
+      <memberdef kind="function" id="class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; T &gt; *</type>
+        <definition>G_List&lt; T &gt; * G_List&lt; T &gt;::searchClassFunc</definition>
+        <argsstring>(int)</argsstring>
+        <name>searchClassFunc</name>
+        <qualifiedname>G_List::searchClassFunc</qualifiedname>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+<para>Procura elementos com base em uma função. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="89" column="12"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa uma lista genérica. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de dados armazenado na lista. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+    </detaileddescription>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="57" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="57" bodyend="90"/>
+    <listofallmembers>
+      <member refid="class_g___list_1a5757487d670e575a29edbca99ff9a120" prot="public" virt="non-virtual"><scope>G_List</scope><name>_end</name></member>
+      <member refid="class_g___list_1a103f2f3a9a8b609be3a2378ddbae33bd" prot="public" virt="non-virtual"><scope>G_List</scope><name>_push_back</name></member>
+      <member refid="class_g___list_1a239805a32a13f51bbc2d0e6a8f2a64b5" prot="public" virt="non-virtual"><scope>G_List</scope><name>_push_front</name></member>
+      <member refid="class_g___list_1a6d923a2a23f77f221790c0095b603c15" prot="public" virt="non-virtual"><scope>G_List</scope><name>_size</name></member>
+      <member refid="class_g___list_1adfb4a6a2555e751971fa79b872a6a209" prot="public" virt="non-virtual"><scope>G_List</scope><name>_start</name></member>
+      <member refid="class_g___list_1ab0bb36cd25fc1dac2d246410522e09f5" prot="public" virt="non-virtual"><scope>G_List</scope><name>count</name></member>
+      <member refid="class_g___list_1a658dfa54dd01c80a11cd04d737fd5c76" prot="public" virt="non-virtual"><scope>G_List</scope><name>empty</name></member>
+      <member refid="class_g___list_1afd601853de059780bcfaad45e00773f6" prot="private" virt="non-virtual"><scope>G_List</scope><name>end</name></member>
+      <member refid="class_g___list_1adea2d5988e0727b162e2f12aeb3a7098" prot="public" virt="non-virtual"><scope>G_List</scope><name>exportData</name></member>
+      <member refid="class_g___list_1a164d784734b11669296fd1fa9c1d13cc" prot="public" virt="non-virtual"><scope>G_List</scope><name>fetchData</name></member>
+      <member refid="class_g___list_1a83010af9d7341a85d83d0ccf40e72153" prot="public" virt="non-virtual"><scope>G_List</scope><name>filtered_list</name></member>
+      <member refid="class_g___list_1a798d53de9b2986b985b6b132b46a7423" prot="public" virt="non-virtual"><scope>G_List</scope><name>find</name></member>
+      <member refid="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" prot="public" virt="non-virtual"><scope>G_List</scope><name>G_List</name></member>
+      <member refid="class_g___list_1a524d08885c206623e345fcce63280b45" prot="public" virt="non-virtual"><scope>G_List</scope><name>get</name></member>
+      <member refid="class_g___list_1a7678c6974973fe65312c69b88d0b1676" prot="public" virt="non-virtual"><scope>G_List</scope><name>importData</name></member>
+      <member refid="class_g___list_1a7d8ec98abda26ff9bc5bc70bda515eda" prot="public" virt="non-virtual"><scope>G_List</scope><name>pop_back</name></member>
+      <member refid="class_g___list_1a2907fc370399459f70ed4d7c6e6ebed2" prot="public" virt="non-virtual"><scope>G_List</scope><name>pop_front</name></member>
+      <member refid="class_g___list_1aebd2cd71f01f4776b7d8070db98661fe" prot="public" virt="non-virtual"><scope>G_List</scope><name>push_sorted</name></member>
+      <member refid="class_g___list_1a089a337bae1991d654b70c4cfbaf4116" prot="public" virt="non-virtual"><scope>G_List</scope><name>remove</name></member>
+      <member refid="class_g___list_1a59ffdebbdf4ea735d0737be8e7cebeb9" prot="public" virt="non-virtual"><scope>G_List</scope><name>remove</name></member>
+      <member refid="class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a" prot="public" virt="non-virtual"><scope>G_List</scope><name>searchClassFunc</name></member>
+      <member refid="class_g___list_1abffe13155fb93f6a5debb3db9d7a0b40" prot="public" virt="non-virtual"><scope>G_List</scope><name>show_data</name></member>
+      <member refid="class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5" prot="public" virt="non-virtual"><scope>G_List</scope><name>show_filtered_data</name></member>
+      <member refid="class_g___list_1ae6c86be3efa15861ee028606a239f2ff" prot="private" virt="non-virtual"><scope>G_List</scope><name>size</name></member>
+      <member refid="class_g___list_1a1d13701ff263aabec73b0685d5b492ce" prot="private" virt="non-virtual"><scope>G_List</scope><name>start</name></member>
+      <member refid="class_g___list_1a0945e86280e8197fc6c8e01a5cf7f486" prot="public" virt="non-virtual"><scope>G_List</scope><name>storeData</name></member>
+      <member refid="class_g___list_1ab72916b0488ad40bc384b87446292fa3" prot="public" virt="non-virtual"><scope>G_List</scope><name>to_vector</name></member>
+      <member refid="class_g___list_1a4bc766c6b8c858ef95d6b6312b07cc56" prot="public" virt="non-virtual"><scope>G_List</scope><name>~G_List</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,478 @@
+.TH "Book" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Book \- Classe que representa um livro numa biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <book\&.h>\fP
+.PP
+Inherits \fBItem\fP\&.
+.PP
+Inherited by \fBEducational\fP, \fBSciFi\fP, and \fBScientific\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBBook\fP (int \fB_cod\fP, string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP, int \fB_isbn\fP)"
+.br
+.RI "Construtor da classe \fBBook\fP com todos os parâmetros\&. "
+.ti -1c
+.RI "\fBBook\fP (string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP, int \fB_isbn\fP)"
+.br
+.RI "Construtor da classe \fBBook\fP sem o código\&. "
+.ti -1c
+.RI "\fBBook\fP (int \fB_isbn\fP)"
+.br
+.RI "Construtor da classe \fBBook\fP apenas com o ISBN\&. "
+.ti -1c
+.RI "\fBBook\fP ()"
+.br
+.RI "Construtor padrão da classe \fBBook\fP\&. "
+.ti -1c
+.RI "\fB~Book\fP ()"
+.br
+.RI "Destrutor da classe \fBBook\fP\&. "
+.ti -1c
+.RI "int \fB_isbn\fP () const"
+.br
+.RI "Retorna o ISBN do livro\&. "
+.ti -1c
+.RI "void \fB_isbn\fP (int val)"
+.br
+.RI "Define o ISBN do livro\&. "
+.ti -1c
+.RI "string \fBfile_data\fP () const override"
+.br
+.RI "Retorna os dados do livro em formato de string para armazenamento em ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP (string data='') const override"
+.br
+.RI "Exibe os dados do livro no ecrã\&. "
+.ti -1c
+.RI "int \fB_menu\fP () override"
+.br
+.RI "Método para exibir o menu de gestão de livros\&. "
+.ti -1c
+.RI "void \fBaddItem\fP () override"
+.br
+.RI "Adiciona um livro\&. "
+.ti -1c
+.RI "void \fBremoveItem\fP () override"
+.br
+.RI "Remove um livro\&. "
+.ti -1c
+.RI "void \fBlistItem\fP () override"
+.br
+.RI "Lista os livros\&. "
+.ti -1c
+.RI "void \fBsearchItem\fP () override"
+.br
+.RI "Pesquisa um livro\&. "
+.ti -1c
+.RI "void \fBupdateItem\fP () override"
+.br
+.RI "Atualiza um livro\&. "
+.in -1c
+
+Public Member Functions inherited from \fBItem\fP
+.in +1c
+.ti -1c
+.RI "\fBItem\fP (int \fB_cod\fP, string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP com todos os parâmetros\&. "
+.ti -1c
+.RI "\fBItem\fP (string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP sem o código\&. "
+.ti -1c
+.RI "\fBItem\fP (\fBDate\fP *\fB_pub_date\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP apenas com a data de publicação\&. "
+.ti -1c
+.RI "\fBItem\fP (int \fB_cod\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP apenas com o código\&. "
+.ti -1c
+.RI "\fBItem\fP ()"
+.br
+.RI "Construtor padrão da classe \fBItem\fP\&. "
+.ti -1c
+.RI "\fBItem\fP (string \fB_title\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP apenas com o título\&. "
+.ti -1c
+.RI "virtual \fB~Item\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBItem\fP\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código do item\&. "
+.ti -1c
+.RI "string \fB_title\fP () const"
+.br
+.RI "Retorna o título do item\&. "
+.ti -1c
+.RI "string \fB_author\fP () const"
+.br
+.RI "Retorna o autor do item\&. "
+.ti -1c
+.RI "\fBDate\fP * \fB_pub_date\fP () const"
+.br
+.RI "Retorna a data de publicação do item\&. "
+.ti -1c
+.RI "bool \fB_available\fP () const"
+.br
+.RI "Retorna o estado de disponibilidade do item\&. "
+.ti -1c
+.RI "void \fB_cod\fP (int val)"
+.br
+.RI "Define o código do item\&. "
+.ti -1c
+.RI "void \fB_title\fP (string val)"
+.br
+.RI "Define o título do item\&. "
+.ti -1c
+.RI "void \fB_author\fP (string val)"
+.br
+.RI "Define o autor do item\&. "
+.ti -1c
+.RI "void \fB_pub_date\fP (\fBDate\fP *val)"
+.br
+.RI "Define a data de publicação do item\&. "
+.ti -1c
+.RI "void \fB_available\fP (bool val)"
+.br
+.RI "Define o estado de disponibilidade do item\&. "
+.ti -1c
+.RI "int \fB_menu\fP () override"
+.br
+.RI "Método virtual para exibir o menu de gestão de itens\&. "
+.ti -1c
+.RI "template<class T> void \fBg_editItem\fP ()"
+.br
+.RI "Método template para editar um item\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para livros\&. "
+.ti -1c
+.RI "static void \fB_settings\fP (\fBSettings\fP *val)"
+.br
+.RI "Define as configurações específicas para livros\&. "
+.in -1c
+
+Static Public Member Functions inherited from \fBItem\fP
+.in +1c
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa um livro numa biblioteca\&. 
+
+A classe \fBBook\fP contém informações específicas sobre um livro, como o ISBN, além das informações herdadas da classe \fBItem\fP (código, título, autor, etc\&.)\&. 
+.PP
+Definition at line \fB26\fP of file \fBbook\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Book::Book (int _cod, string _title, string _author, string _pub_date, int _isbn)"
+
+.PP
+Construtor da classe \fBBook\fP com todos os parâmetros\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código do livro\&. 
+.br
+\fI_title\fP Título do livro\&. 
+.br
+\fI_author\fP Autor do livro\&. 
+.br
+\fI_pub_date\fP Data de publicação do livro (em formato de string)\&. 
+.br
+\fI_isbn\fP Número de identificação único do livro (ISBN)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB33\fP of file \fBbook\&.cpp\fP\&.
+.SS "Book::Book (string _title, string _author, string _pub_date, int _isbn)"
+
+.PP
+Construtor da classe \fBBook\fP sem o código\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_title\fP Título do livro\&. 
+.br
+\fI_author\fP Autor do livro\&. 
+.br
+\fI_pub_date\fP Data de publicação do livro (em formato de string)\&. 
+.br
+\fI_isbn\fP Número de identificação único do livro (ISBN)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB46\fP of file \fBbook\&.cpp\fP\&.
+.SS "Book::Book (int _isbn)"
+
+.PP
+Construtor da classe \fBBook\fP apenas com o ISBN\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_isbn\fP Número de identificação único do livro (ISBN)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB56\fP of file \fBbook\&.cpp\fP\&.
+.SS "Book::Book ()"
+
+.PP
+Construtor padrão da classe \fBBook\fP\&. 
+.PP
+Definition at line \fB64\fP of file \fBbook\&.cpp\fP\&.
+.SS "Book::~Book ()\fR [inline]\fP"
+
+.PP
+Destrutor da classe \fBBook\fP\&. 
+.PP
+Definition at line \fB68\fP of file \fBbook\&.h\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "int Book::_isbn () const\fR [inline]\fP"
+
+.PP
+Retorna o ISBN do livro\&. 
+.PP
+Definition at line \fB71\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::_isbn (int val)\fR [inline]\fP"
+
+.PP
+Define o ISBN do livro\&. 
+.PP
+Definition at line \fB72\fP of file \fBbook\&.h\fP\&.
+.SS "int Book::_menu ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Método para exibir o menu de gestão de livros\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Retorna o código da opção selecionada no menu\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBLibrary\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB86\fP of file \fBbook\&.cpp\fP\&.
+.SS "static \fBSettings\fP * Book::_settings ()\fR [inline]\fP, \fR [static]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna as configurações específicas para livros\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Retorna um ponteiro para as configurações\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB79\fP of file \fBbook\&.h\fP\&.
+.SS "static void Book::_settings (\fBSettings\fP * val)\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Define as configurações específicas para livros\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP Ponteiro para as configurações\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB86\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::addItem ()\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Adiciona um livro\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB114\fP of file \fBbook\&.h\fP\&.
+.SS "string Book::file_data () const\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna os dados do livro em formato de string para armazenamento em ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados do livro separados por tabulações\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB93\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::listItem ()\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Lista os livros\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB116\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::removeItem ()\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Remove um livro\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB115\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::searchItem ()\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Pesquisa um livro\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB117\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::show_data (string data = \fR''\fP) const\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe os dados do livro no ecrã\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIdata\fP Dados adicionais a serem exibidos (opcional)\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB102\fP of file \fBbook\&.h\fP\&.
+.SS "void Book::updateItem ()\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Atualiza um livro\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Reimplemented in \fBEducational\fP, \fBScientific\fP, and \fBSciFi\fP\&.
+.PP
+Definition at line \fB118\fP of file \fBbook\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

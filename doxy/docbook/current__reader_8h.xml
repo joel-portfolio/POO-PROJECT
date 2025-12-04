@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_current__reader_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/current_reader.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/current_reader.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a variável global <computeroutput>curr_reader</computeroutput>, que armazena o leitor atualmente autenticado. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./reader.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Variables    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_reader">Reader</link> * <link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link></para>
+
+<para>Variável global que armazena o leitor atualmente autenticado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a variável global <computeroutput>curr_reader</computeroutput>, que armazena o leitor atualmente autenticado. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_current__reader_8h_source">current_reader.h</link>.</para>
+</section>
+<section>
+<title>Variable Documentation</title>
+<anchor xml:id="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7"/><section>
+    <title>curr_reader</title>
+<indexterm><primary>curr_reader</primary><secondary>current_reader.h</secondary></indexterm>
+<indexterm><primary>current_reader.h</primary><secondary>curr_reader</secondary></indexterm>
+<para><computeroutput><link linkend="_class_reader">Reader</link>* curr_reader<computeroutput>[extern]</computeroutput></computeroutput></para><para>
+
+<para>Variável global que armazena o leitor atualmente autenticado. </para>
+</para>
+
+<para>Esta variável é utilizada para manter o estado do leitor que está atualmente a utilizar o sistema. </para>
+</section>
+</section>
+</section>

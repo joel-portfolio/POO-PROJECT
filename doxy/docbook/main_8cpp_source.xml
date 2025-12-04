@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_main_8cpp_source" xml:lang="en-US">
+<title>main.cpp</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/main.cpp</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_main_8cpp_source_1l00001"/>00001 
+<anchor xml:id="_main_8cpp_source_1l00007"/>00007 
+<anchor xml:id="_main_8cpp_source_1l00008"/>00008 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_library_8h">./library.h</link>&quot;</emphasis>
+<anchor xml:id="_main_8cpp_source_1l00009"/>00009 
+<anchor xml:id="_main_8cpp_source_1l00010"/>00010 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_main_8cpp_source_1l00011"/>00011 
+<anchor xml:id="_main_8cpp_source_1l00016"/><link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">00016</link> <link linkend="_class_library">Library</link>*&#32;<link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link>;
+<anchor xml:id="_main_8cpp_source_1l00017"/>00017 
+<anchor xml:id="_main_8cpp_source_1l00023"/><link linkend="_main_8cpp_1ae66f6b31b5ad750f1fe042a706a4e3d4">00023</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_main_8cpp_1ae66f6b31b5ad750f1fe042a706a4e3d4">main</link>()&#32;{
+<anchor xml:id="_main_8cpp_source_1l00024"/>00024 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Cria&#32;uma&#32;nova&#32;instância&#32;da&#32;biblioteca</emphasis>
+<anchor xml:id="_main_8cpp_source_1l00025"/>00025 &#32;&#32;&#32;&#32;<link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link>&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_library">Library</link>();
+<anchor xml:id="_main_8cpp_source_1l00026"/>00026 
+<anchor xml:id="_main_8cpp_source_1l00027"/>00027 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Inicia&#32;o&#32;processo&#32;de&#32;login</emphasis>
+<anchor xml:id="_main_8cpp_source_1l00028"/>00028 &#32;&#32;&#32;&#32;<link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link>-&gt;login();
+<anchor xml:id="_main_8cpp_source_1l00029"/>00029 
+<anchor xml:id="_main_8cpp_source_1l00030"/>00030 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Libera&#32;a&#32;memória&#32;alocada&#32;para&#32;a&#32;biblioteca</emphasis>
+<anchor xml:id="_main_8cpp_source_1l00031"/>00031 &#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;<link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link>;
+<anchor xml:id="_main_8cpp_source_1l00032"/>00032 
+<anchor xml:id="_main_8cpp_source_1l00033"/>00033 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;0;
+<anchor xml:id="_main_8cpp_source_1l00034"/>00034 }
+</programlisting></section>

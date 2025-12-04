@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_dir_f9224c623fe21c9e2a0c1d35990204a1" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source Directory Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source Directory Reference</primary></indexterm>
+<simplesect>
+    <title>Files    </title>
+        <itemizedlist>
+            <listitem><para>file <link linkend="_book_8cpp">book.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_book">Book</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_common_8cpp">common.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_common">Common</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_current__reader_8cpp">current_reader.cpp</link></para>
+</listitem>
+            <listitem><para>file <link linkend="_educational_8cpp">educational.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_educational">Educational</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_gen__list_8cpp">gen_list.cpp</link></para>
+
+<para>ImplementaÃ§Ã£o das funÃ§Ãµes e classes definidas em <computeroutput><link linkend="_gen__list_8h">gen_list.h</link></computeroutput>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_item_8cpp">item.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_item">Item</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_library_8cpp">library.cpp</link></para>
+
+<para>Implementação das funções e métodos da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_loan_8cpp">loan.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_loan">Loan</link>, que representa um empréstimo na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_magazine_8cpp">magazine.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_magazine">Magazine</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_main_8cpp">main.cpp</link></para>
+
+<para>Ficheiro principal que inicia a execução do programa da biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_newspaper_8cpp">newspaper.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_reader_8cpp">reader.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_reservation_8cpp">reservation.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_reservation">Reservation</link>, que representa uma reserva na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_scientific_8cpp">scientific.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_scientific">Scientific</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_scifi_8cpp">scifi.cpp</link></para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_sci_fi">SciFi</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_senior_8cpp">senior.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_senior">Senior</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_settings_8cpp">settings.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_settings">Settings</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_student_8cpp">student.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_student">Student</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_teacher_8cpp">teacher.cpp</link></para>
+
+<para>Implementação da classe <link linkend="_class_teacher">Teacher</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_usefull_8cpp">usefull.cpp</link></para>
+
+<para>Implementação das funções e classes definidas em <computeroutput><link linkend="_usefull_8h">usefull.h</link></computeroutput>. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+</section>

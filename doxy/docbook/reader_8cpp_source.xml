@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_reader_8cpp_source" xml:lang="en-US">
+<title>reader.cpp</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reader.cpp</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_reader_8cpp_source_1l00001"/>00001 
+<anchor xml:id="_reader_8cpp_source_1l00007"/>00007 
+<anchor xml:id="_reader_8cpp_source_1l00008"/>00008 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_common_8h">./common.h</link>&quot;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00009"/>00009 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_senior_8h">./senior.h</link>&quot;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00010"/>00010 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_student_8h">./student.h</link>&quot;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_teacher_8h">./teacher.h</link>&quot;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_gen__list_8h">./gen_list.h</link>&quot;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_settings_8h">./settings.h</link>&quot;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00014"/>00014 
+<anchor xml:id="_reader_8cpp_source_1l00015"/>00015 <emphasis role="keyword">extern</emphasis>&#32;<link linkend="_class_library">Library</link>*&#32;<link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link>;
+<anchor xml:id="_reader_8cpp_source_1l00016"/>00016 
+<anchor xml:id="_reader_8cpp_source_1l00017"/>00017 <emphasis role="keywordtype">int</emphasis>&#32;Reader::last_cod&#32;=&#32;0;&#32;
+<anchor xml:id="_reader_8cpp_source_1l00018"/>00018 
+<anchor xml:id="_reader_8cpp_source_1l00022"/><link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">00022</link> <link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader::Reader</link>()&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00023"/>00023 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_reader_8cpp_source_1l00024"/>00024 &#32;&#32;&#32;&#32;name&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_reader_8cpp_source_1l00025"/>00025 }
+<anchor xml:id="_reader_8cpp_source_1l00026"/>00026 
+<anchor xml:id="_reader_8cpp_source_1l00031"/><link linkend="_class_reader_1a55de6e9c64a6120f5c91c16eef3c8678">00031</link> <link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader::Reader</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>)&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00032"/>00032 &#32;&#32;&#32;&#32;cod&#32;=&#32;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>;
+<anchor xml:id="_reader_8cpp_source_1l00033"/>00033 &#32;&#32;&#32;&#32;name&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_reader_8cpp_source_1l00034"/>00034 }
+<anchor xml:id="_reader_8cpp_source_1l00035"/>00035 
+<anchor xml:id="_reader_8cpp_source_1l00040"/><link linkend="_class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f">00040</link> <link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader::Reader</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00041"/>00041 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_reader_8cpp_source_1l00042"/>00042 &#32;&#32;&#32;&#32;name&#32;=&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>;
+<anchor xml:id="_reader_8cpp_source_1l00043"/>00043 }
+<anchor xml:id="_reader_8cpp_source_1l00044"/>00044 
+<anchor xml:id="_reader_8cpp_source_1l00050"/><link linkend="_class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c">00050</link> <link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader::Reader</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00051"/>00051 &#32;&#32;&#32;&#32;cod&#32;=&#32;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>;
+<anchor xml:id="_reader_8cpp_source_1l00052"/>00052 &#32;&#32;&#32;&#32;name&#32;=&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>;
+<anchor xml:id="_reader_8cpp_source_1l00053"/>00053 }
+<anchor xml:id="_reader_8cpp_source_1l00054"/>00054 
+<anchor xml:id="_reader_8cpp_source_1l00059"/><link linkend="_class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">00059</link> <emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">Reader::file_data</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_reader_8cpp_source_1l00060"/>00060 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;to_string(cod)&#32;+&#32;<emphasis role="stringliteral">&quot;\t&quot;</emphasis>&#32;+&#32;name;
+<anchor xml:id="_reader_8cpp_source_1l00061"/>00061 }
+<anchor xml:id="_reader_8cpp_source_1l00062"/>00062 
+<anchor xml:id="_reader_8cpp_source_1l00067"/><link linkend="_class_reader_1a032dcae17ecffddfc02f6936295fe90c">00067</link> <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_reader_1a032dcae17ecffddfc02f6936295fe90c">Reader::show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data)<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_reader_8cpp_source_1l00068"/>00068 &#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Cod:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;cod&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00069"/>00069 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Name:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;name&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>;
+<anchor xml:id="_reader_8cpp_source_1l00070"/>00070 &#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;data&#32;&lt;&lt;&#32;endl;&#32;<emphasis role="comment">//&#32;Exibe&#32;informações&#32;adicionais.</emphasis>
+<anchor xml:id="_reader_8cpp_source_1l00071"/>00071 }
+<anchor xml:id="_reader_8cpp_source_1l00072"/>00072 
+<anchor xml:id="_reader_8cpp_source_1l00080"/>00080 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_reader_8cpp_source_1l00081"/><link linkend="_reader_8h_1a317c4c0857e9919a28c4d1ca36bac28d">00081</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_reader_8cpp_1a317c4c0857e9919a28c4d1ca36bac28d">cmpReaderCod</link>(T*&#32;aux1,&#32;T*&#32;aux2)&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00082"/>00082 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;r1&#32;=&#32;(<link linkend="_class_reader">Reader</link>*)aux1;
+<anchor xml:id="_reader_8cpp_source_1l00083"/>00083 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;r2&#32;=&#32;(<link linkend="_class_reader">Reader</link>*)aux2;
+<anchor xml:id="_reader_8cpp_source_1l00084"/>00084 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;r1-&gt;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>()&#32;-&#32;r2-&gt;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>();
+<anchor xml:id="_reader_8cpp_source_1l00085"/>00085 }
+<anchor xml:id="_reader_8cpp_source_1l00086"/>00086 
+<anchor xml:id="_reader_8cpp_source_1l00094"/>00094 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_reader_8cpp_source_1l00095"/><link linkend="_reader_8h_1a2a12d72e3ec4e44781770bebf41e19e1">00095</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_reader_8cpp_1a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</link>(T*&#32;aux1,&#32;T*&#32;aux2)&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00096"/>00096 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;r1&#32;=&#32;(<link linkend="_class_reader">Reader</link>*)aux1;
+<anchor xml:id="_reader_8cpp_source_1l00097"/>00097 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;r2&#32;=&#32;(<link linkend="_class_reader">Reader</link>*)aux2;
+<anchor xml:id="_reader_8cpp_source_1l00098"/>00098 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;r1-&gt;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>().compare(r2-&gt;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>());
+<anchor xml:id="_reader_8cpp_source_1l00099"/>00099 }
+<anchor xml:id="_reader_8cpp_source_1l00100"/>00100 
+<anchor xml:id="_reader_8cpp_source_1l00105"/><link linkend="_class_reader_1ac7b0af01dde44001689d5fefdf470e58">00105</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reader_1ac7b0af01dde44001689d5fefdf470e58">Reader::_menu</link>()&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00106"/>00106 &#32;&#32;&#32;&#32;vector&lt;Reader*&gt;&#32;items_arr&#32;=&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00107"/>00107 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_common">Common</link>(),
+<anchor xml:id="_reader_8cpp_source_1l00108"/>00108 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_student">Student</link>(),
+<anchor xml:id="_reader_8cpp_source_1l00109"/>00109 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_teacher">Teacher</link>(),
+<anchor xml:id="_reader_8cpp_source_1l00110"/>00110 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_senior">Senior</link>()
+<anchor xml:id="_reader_8cpp_source_1l00111"/>00111 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_reader_8cpp_source_1l00112"/>00112 &#32;&#32;&#32;&#32;vector&lt;function&lt;void()&gt;&gt;&#32;func_arr&#32;=&#32;{
+<anchor xml:id="_reader_8cpp_source_1l00113"/>00113 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[0]-&gt;_menu();&#32;},
+<anchor xml:id="_reader_8cpp_source_1l00114"/>00114 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[1]-&gt;_menu();&#32;},
+<anchor xml:id="_reader_8cpp_source_1l00115"/>00115 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[2]-&gt;_menu();&#32;},
+<anchor xml:id="_reader_8cpp_source_1l00116"/>00116 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[3]-&gt;_menu();&#32;},
+<anchor xml:id="_reader_8cpp_source_1l00117"/>00117 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link>-&gt;show_data();&#32;},
+<anchor xml:id="_reader_8cpp_source_1l00118"/>00118 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link>-&gt;exportData();&#32;},
+<anchor xml:id="_reader_8cpp_source_1l00119"/>00119 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link>-&gt;importData();&#32;}
+<anchor xml:id="_reader_8cpp_source_1l00120"/>00120 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_reader_8cpp_source_1l00121"/>00121 
+<anchor xml:id="_reader_8cpp_source_1l00122"/>00122 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a34a01e53a778ee5f7c8278685aa46517">menu</link>(func_arr,&#32;{&#32;<emphasis role="stringliteral">&quot;Common&#32;Reader&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Student&#32;Reader&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Teacher&#32;Reader&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Senior&#32;Reader&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Readers&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Export&#32;Readers&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Import&#32;Readers&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Readers&quot;</emphasis>);
+<anchor xml:id="_reader_8cpp_source_1l00123"/>00123 
+<anchor xml:id="_reader_8cpp_source_1l00124"/>00124 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keyword">auto</emphasis>&#32;item&#32;:&#32;items_arr)
+<anchor xml:id="_reader_8cpp_source_1l00125"/>00125 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;item;
+<anchor xml:id="_reader_8cpp_source_1l00126"/>00126 
+<anchor xml:id="_reader_8cpp_source_1l00127"/>00127 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;opt;
+<anchor xml:id="_reader_8cpp_source_1l00128"/>00128 }
+</programlisting></section>

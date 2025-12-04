@@ -1,0 +1,469 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_student" kind="class" language="C++" prot="public">
+    <compoundname>Student</compoundname>
+    <basecompoundref refid="class_reader" prot="public" virt="non-virtual">Reader</basecompoundref>
+    <includes refid="student_8h" local="no">student.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_student_1a04284a6bcd57d4a4a2d1afd51710386b" prot="private" static="no" mutable="no">
+        <type>string</type>
+        <definition>string Student::department</definition>
+        <argsstring></argsstring>
+        <name>department</name>
+        <qualifiedname>Student::department</qualifiedname>
+        <briefdescription>
+<para>Departamento do estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="19" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_student_1af9168cedbfa5565cf0b20c1a9d3f5c9d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Student::Student</definition>
+        <argsstring>()</argsstring>
+        <name>Student</name>
+        <qualifiedname>Student::Student</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_student" kindref="compound">Student</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="25" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="16" bodyend="18"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a4c0d77dc12d74ec270e275a9ed0943d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Student::Student</definition>
+        <argsstring>(string _name, string _department)</argsstring>
+        <name>Student</name>
+        <qualifiedname>Student::Student</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_name</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_department</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_student" kindref="compound">Student</ref> com nome e departamento. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do estudante. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_department</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Departamento do estudante. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="32" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="25" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1abde9182a0e3d612519ea1e5823abe6a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Student::Student</definition>
+        <argsstring>(int _cod, string _name, string _department)</argsstring>
+        <name>Student</name>
+        <qualifiedname>Student::Student</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_name</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_department</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_student" kindref="compound">Student</ref> com código, nome e departamento. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do estudante. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do estudante. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_department</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Departamento do estudante. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="40" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="35" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a54a8ea060d6cd04222c3a2f89829f105" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Student::~Student</definition>
+        <argsstring>()</argsstring>
+        <name>~Student</name>
+        <qualifiedname>Student::~Student</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_student" kindref="compound">Student</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="45" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" bodystart="45" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a92f7502db5c399df068974643e142744" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>string</type>
+        <definition>string Student::_department</definition>
+        <argsstring>()</argsstring>
+        <name>_department</name>
+        <qualifiedname>Student::_department</qualifiedname>
+        <briefdescription>
+<para>Retorna o departamento do estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Departamento do estudante. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="51" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" bodystart="51" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a64bcfd0d9ed6e42b1118e0464e9cb1a3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Student::_department</definition>
+        <argsstring>(string val)</argsstring>
+        <name>_department</name>
+        <qualifiedname>Student::_department</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o departamento do estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Departamento a ser definido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="57" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" bodystart="57" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1acf00388cb91133f659582784744003da" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>string</type>
+        <definition>string Student::file_data</definition>
+        <argsstring>() const override</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Student::file_data</qualifiedname>
+        <reimplements refid="class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">file_data</reimplements>
+        <briefdescription>
+<para>Retorna os dados do estudante num formato adequado para ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados formatados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="63" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a96163be393fc71a85cfdb2549193a5b6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Student::show_data</definition>
+        <argsstring>(string data=&quot;&quot;) const override</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Student::show_data</qualifiedname>
+        <reimplements refid="class_reader_1a032dcae17ecffddfc02f6936295fe90c">show_data</reimplements>
+        <param>
+          <type>string</type>
+          <declname>data</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados do estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Informação adicional a ser exibida. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="69" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a899705adcc0eb8431ba7ac44fb7744f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int Student::_menu</definition>
+        <argsstring>() override</argsstring>
+        <name>_menu</name>
+        <qualifiedname>Student::_menu</qualifiedname>
+        <reimplements refid="class_reader_1ac7b0af01dde44001689d5fefdf470e58">_menu</reimplements>
+        <briefdescription>
+<para>Exibe o menu de opções para o estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Opção selecionada no menu. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="75" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="43" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1afedfa8cc0ee0b9ebbdc9849d8173749d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Student::updateReader</definition>
+        <argsstring>() override</argsstring>
+        <name>updateReader</name>
+        <qualifiedname>Student::updateReader</qualifiedname>
+        <reimplements refid="class_reader_1ad2cd9edb9d975561f8192c5838ee84a5">updateReader</reimplements>
+        <briefdescription>
+<para>Atualiza as informações de um estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="80" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="57" bodyend="105"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a5cc3e813c6f7d37988a9aa2fe6b1e13a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Student::addReader</definition>
+        <argsstring>() override</argsstring>
+        <name>addReader</name>
+        <qualifiedname>Student::addReader</qualifiedname>
+        <reimplements refid="class_reader_1add630406d557ec3685029a193f2e5166">addReader</reimplements>
+        <briefdescription>
+<para>Adiciona um novo estudante. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="85" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="110" bodyend="120"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1ab3e7055b77a470ca7046e2045909e197" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Student::removeReader</definition>
+        <argsstring>() override</argsstring>
+        <name>removeReader</name>
+        <qualifiedname>Student::removeReader</qualifiedname>
+        <reimplements refid="class_reader_1a93c51ac904604422120c8d3bf53b2864">removeReader</reimplements>
+        <briefdescription>
+<para>Remove um estudante existente. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="90" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="125" bodyend="136"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a48a601ede359a51ebaed6d449e7d3397" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Student::listReader</definition>
+        <argsstring>() override</argsstring>
+        <name>listReader</name>
+        <qualifiedname>Student::listReader</qualifiedname>
+        <reimplements refid="class_reader_1a0eb9aedf871295faef3048b8d911b89a">listReader</reimplements>
+        <briefdescription>
+<para>Lista todos os estudantes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="95" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="141" bodyend="144"/>
+      </memberdef>
+      <memberdef kind="function" id="class_student_1a06fb6a59d02559bc04c64416976c0799" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Student::searchReader</definition>
+        <argsstring>() override</argsstring>
+        <name>searchReader</name>
+        <qualifiedname>Student::searchReader</qualifiedname>
+        <reimplements refid="class_reader_1ae45d05bf4f32ad1ac82039e993279ce5">searchReader</reimplements>
+        <briefdescription>
+<para>Procura um estudante específico. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="100" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp" bodystart="149" bodyend="159"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um leitor estudante na biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Esta classe herda da classe <ref refid="class_reader" kindref="compound">Reader</ref> e adiciona funcionalidades específicas para estudantes, como o departamento. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="3">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="2">
+        <label>Reader</label>
+        <link refid="class_reader"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Student</label>
+        <link refid="class_student"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="6">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="5">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="8">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="4">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Reader</label>
+        <link refid="class_reader"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Student</label>
+        <link refid="class_student"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" line="17" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h" bodystart="17" bodyend="101"/>
+    <listofallmembers>
+      <member refid="class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f" prot="public" virt="non-virtual"><scope>Student</scope><name>_cod</name></member>
+      <member refid="class_reader_1a66b646a2d339ee8bb384b698becf9d60" prot="public" virt="non-virtual"><scope>Student</scope><name>_cod</name></member>
+      <member refid="class_student_1a92f7502db5c399df068974643e142744" prot="public" virt="non-virtual"><scope>Student</scope><name>_department</name></member>
+      <member refid="class_student_1a64bcfd0d9ed6e42b1118e0464e9cb1a3" prot="public" virt="non-virtual"><scope>Student</scope><name>_department</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Student</scope><name>_i_l</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Student</scope><name>_l_l</name></member>
+      <member refid="class_reader_1a6321ffdda311c4ca2a48932ac7a2c9f6" prot="public" virt="non-virtual"><scope>Student</scope><name>_last_cod</name></member>
+      <member refid="class_reader_1a352f4cba9a296f7f8fa449943b007d70" prot="public" virt="non-virtual"><scope>Student</scope><name>_last_cod</name></member>
+      <member refid="class_student_1a899705adcc0eb8431ba7ac44fb7744f9" prot="public" virt="virtual"><scope>Student</scope><name>_menu</name></member>
+      <member refid="class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c" prot="public" virt="non-virtual"><scope>Student</scope><name>_name</name></member>
+      <member refid="class_reader_1a688f019247e4f96d44c98ffc1fa38189" prot="public" virt="non-virtual"><scope>Student</scope><name>_name</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Student</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Student</scope><name>_s_l</name></member>
+      <member refid="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" virt="non-virtual"><scope>Student</scope><name>_settings</name></member>
+      <member refid="class_student_1a5cc3e813c6f7d37988a9aa2fe6b1e13a" prot="public" virt="virtual"><scope>Student</scope><name>addReader</name></member>
+      <member refid="class_student_1a04284a6bcd57d4a4a2d1afd51710386b" prot="private" virt="non-virtual"><scope>Student</scope><name>department</name></member>
+      <member refid="class_student_1acf00388cb91133f659582784744003da" prot="public" virt="virtual"><scope>Student</scope><name>file_data</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Student</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Student</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Student</scope><name>int_cin</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Student</scope><name>l_l</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Student</scope><name>Library</name></member>
+      <member refid="class_student_1a48a601ede359a51ebaed6d449e7d3397" prot="public" virt="virtual"><scope>Student</scope><name>listReader</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Student</scope><name>login</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Student</scope><name>r_l</name></member>
+      <member refid="class_reader_1adcda31b507720ab44044d7a21686fba2" prot="public" virt="non-virtual"><scope>Student</scope><name>Reader</name></member>
+      <member refid="class_reader_1a55de6e9c64a6120f5c91c16eef3c8678" prot="public" virt="non-virtual"><scope>Student</scope><name>Reader</name></member>
+      <member refid="class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f" prot="public" virt="non-virtual"><scope>Student</scope><name>Reader</name></member>
+      <member refid="class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c" prot="public" virt="non-virtual"><scope>Student</scope><name>Reader</name></member>
+      <member refid="class_student_1ab3e7055b77a470ca7046e2045909e197" prot="public" virt="virtual"><scope>Student</scope><name>removeReader</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Student</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Student</scope><name>s_l</name></member>
+      <member refid="class_student_1a06fb6a59d02559bc04c64416976c0799" prot="public" virt="virtual"><scope>Student</scope><name>searchReader</name></member>
+      <member refid="class_student_1a96163be393fc71a85cfdb2549193a5b6" prot="public" virt="virtual"><scope>Student</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Student</scope><name>str_cin</name></member>
+      <member refid="class_student_1af9168cedbfa5565cf0b20c1a9d3f5c9d" prot="public" virt="non-virtual"><scope>Student</scope><name>Student</name></member>
+      <member refid="class_student_1a4c0d77dc12d74ec270e275a9ed0943d3" prot="public" virt="non-virtual"><scope>Student</scope><name>Student</name></member>
+      <member refid="class_student_1abde9182a0e3d612519ea1e5823abe6a9" prot="public" virt="non-virtual"><scope>Student</scope><name>Student</name></member>
+      <member refid="class_student_1afedfa8cc0ee0b9ebbdc9849d8173749d" prot="public" virt="virtual"><scope>Student</scope><name>updateReader</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Student</scope><name>~Library</name></member>
+      <member refid="class_reader_1a357153a7085f8b606de954a80411e27a" prot="public" virt="virtual"><scope>Student</scope><name>~Reader</name></member>
+      <member refid="class_student_1a54a8ea060d6cd04222c3a2f89829f105" prot="public" virt="non-virtual"><scope>Student</scope><name>~Student</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_educational_8h_source" xml:lang="en-US">
+<title>educational.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_educational_8h_source_1l00001"/>00001 
+<anchor xml:id="_educational_8h_source_1l00012"/>00012 
+<anchor xml:id="_educational_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#ifndef&#32;EDUCATIONAL_H</emphasis>
+<anchor xml:id="_educational_8h_source_1l00014"/>00014 <emphasis role="preprocessor">#define&#32;EDUCATIONAL_H</emphasis>
+<anchor xml:id="_educational_8h_source_1l00015"/>00015 
+<anchor xml:id="_educational_8h_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_book_8h">./book.h</link>&quot;</emphasis>
+<anchor xml:id="_educational_8h_source_1l00017"/>00017 
+<anchor xml:id="_educational_8h_source_1l00026"/><link linkend="_class_educational">00026</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_educational_1a56ebf5ce4a451370c2f8d390deb064cd">Educational</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>
+<anchor xml:id="_educational_8h_source_1l00027"/>00027 {
+<anchor xml:id="_educational_8h_source_1l00028"/>00028 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_educational_8h_source_1l00029"/>00029 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;education_level;&#32;
+<anchor xml:id="_educational_8h_source_1l00030"/>00030 
+<anchor xml:id="_educational_8h_source_1l00031"/>00031 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_educational_8h_source_1l00042"/><link linkend="_class_educational_1a56ebf5ce4a451370c2f8d390deb064cd">00042</link> &#32;&#32;&#32;&#32;<link linkend="_class_educational_1a56ebf5ce4a451370c2f8d390deb064cd">Educational</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_educational_1a49ef358443daf2d38cfca8f14ed3e04a">_education_level</link>)
+<anchor xml:id="_educational_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)&#32;{
+<anchor xml:id="_educational_8h_source_1l00044"/>00044 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;education_level&#32;=&#32;<link linkend="_class_educational_1a49ef358443daf2d38cfca8f14ed3e04a">_education_level</link>;
+<anchor xml:id="_educational_8h_source_1l00045"/>00045 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_educational_8h_source_1l00046"/>00046 
+<anchor xml:id="_educational_8h_source_1l00056"/><link linkend="_class_educational_1aa1c8500e5f319352f62aea1d4cd9c073">00056</link> &#32;&#32;&#32;&#32;<link linkend="_class_educational_1aa1c8500e5f319352f62aea1d4cd9c073">Educational</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_educational_1a49ef358443daf2d38cfca8f14ed3e04a">_education_level</link>)
+<anchor xml:id="_educational_8h_source_1l00057"/>00057 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>(<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)&#32;{
+<anchor xml:id="_educational_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;education_level&#32;=&#32;<link linkend="_class_educational_1a49ef358443daf2d38cfca8f14ed3e04a">_education_level</link>;
+<anchor xml:id="_educational_8h_source_1l00059"/>00059 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_educational_8h_source_1l00060"/>00060 
+<anchor xml:id="_educational_8h_source_1l00066"/>00066 &#32;&#32;&#32;&#32;<link linkend="_class_educational_1accf76c04f8131f1704df593176d7a732">Educational</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_educational_1ad227e9483b93d88a6321ec95aa958984">_education_level</link>);
+<anchor xml:id="_educational_8h_source_1l00067"/>00067 
+<anchor xml:id="_educational_8h_source_1l00074"/><link linkend="_class_educational_1aac2f45e1bd42f55af34c3ecd6c27877e">00074</link> &#32;&#32;&#32;&#32;<link linkend="_class_educational_1aac2f45e1bd42f55af34c3ecd6c27877e">Educational</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)&#32;:&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)&#32;{}
+<anchor xml:id="_educational_8h_source_1l00075"/>00075 
+<anchor xml:id="_educational_8h_source_1l00079"/>00079 &#32;&#32;&#32;&#32;<link linkend="_class_educational_1accf76c04f8131f1704df593176d7a732">Educational</link>();
+<anchor xml:id="_educational_8h_source_1l00080"/>00080 
+<anchor xml:id="_educational_8h_source_1l00084"/><link linkend="_class_educational_1ab0c7232b70451a19bfca96168fe13b37">00084</link> &#32;&#32;&#32;&#32;<link linkend="_class_educational_1ab0c7232b70451a19bfca96168fe13b37">~Educational</link>()&#32;{}
+<anchor xml:id="_educational_8h_source_1l00085"/>00085 
+<anchor xml:id="_educational_8h_source_1l00091"/><link linkend="_class_educational_1a49ef358443daf2d38cfca8f14ed3e04a">00091</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1a49ef358443daf2d38cfca8f14ed3e04a">_education_level</link>(<emphasis role="keywordtype">string</emphasis>&#32;val)&#32;{&#32;education_level&#32;=&#32;val;&#32;}
+<anchor xml:id="_educational_8h_source_1l00092"/>00092 
+<anchor xml:id="_educational_8h_source_1l00098"/><link linkend="_class_educational_1ad227e9483b93d88a6321ec95aa958984">00098</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_educational_1ad227e9483b93d88a6321ec95aa958984">_education_level</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;education_level;&#32;}
+<anchor xml:id="_educational_8h_source_1l00099"/>00099 
+<anchor xml:id="_educational_8h_source_1l00105"/><link linkend="_class_educational_1a7b34e7b669863af2b71595c7307c9b84">00105</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_educational_1a7b34e7b669863af2b71595c7307c9b84">file_data</link>()<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_educational_8h_source_1l00106"/>00106 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="stringliteral">&quot;i_b_e&quot;</emphasis>&#32;+&#32;<link linkend="_class_book_1a171fe7e615f3c5aeacde9ae7e534b14e">Book::file_data</link>()&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;education_level;
+<anchor xml:id="_educational_8h_source_1l00107"/>00107 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_educational_8h_source_1l00108"/>00108 
+<anchor xml:id="_educational_8h_source_1l00114"/><link linkend="_class_educational_1a372556a5e7bc1a013024e297182a72ec">00114</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1a372556a5e7bc1a013024e297182a72ec">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_educational_8h_source_1l00115"/>00115 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_book_1a39177b31d4312af5359a4099885d9e45">Book::show_data</link>(<emphasis role="stringliteral">&quot;Education&#32;Level:&#32;&quot;</emphasis>&#32;+&#32;education_level&#32;+&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>&#32;+&#32;data);
+<anchor xml:id="_educational_8h_source_1l00116"/>00116 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_educational_8h_source_1l00117"/>00117 
+<anchor xml:id="_educational_8h_source_1l00123"/>00123 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_educational_1a5ae1a854e6ca393eba635e38a713173a">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_educational_8h_source_1l00124"/>00124 
+<anchor xml:id="_educational_8h_source_1l00128"/>00128 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1a6cbd7f3cfcd19047ce7a576fc51a30f9">addItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_educational_8h_source_1l00129"/>00129 
+<anchor xml:id="_educational_8h_source_1l00133"/>00133 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1af5f76da6165742bec94d9122ef8f01ae">removeItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_educational_8h_source_1l00134"/>00134 
+<anchor xml:id="_educational_8h_source_1l00138"/>00138 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1adb82a54afe40c58b971d1f6e6166014e">updateItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_educational_8h_source_1l00139"/>00139 
+<anchor xml:id="_educational_8h_source_1l00143"/>00143 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1aa518ee8d3534254949066c7bf3742d40">listItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_educational_8h_source_1l00144"/>00144 
+<anchor xml:id="_educational_8h_source_1l00148"/>00148 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_educational_1a06306fa9b88a351a03be65185891c65c">searchItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_educational_8h_source_1l00149"/>00149 };
+<anchor xml:id="_educational_8h_source_1l00150"/>00150 
+<anchor xml:id="_educational_8h_source_1l00151"/>00151 <emphasis role="preprocessor">#pragma&#32;region&#32;CMP</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_educational_8h_source_1l00160"/>00160 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_educational_8h_source_1l00161"/>00161 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_educational_8h_1a2b222b62adb2fb3594e32666682a55b4">cmpEBEducationLevel</link>(T*&#32;b1,&#32;T*&#32;b2);
+<anchor xml:id="_educational_8h_source_1l00162"/>00162 
+<anchor xml:id="_educational_8h_source_1l00171"/>00171 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_educational_8h_source_1l00172"/>00172 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_educational_8h_1a151e3876172031d3bd44442d49fd6a79">cmpEBEducationLevelbyISBN</link>(T*&#32;b1,&#32;T*&#32;b2);
+<anchor xml:id="_educational_8h_source_1l00173"/>00173 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_educational_8h_source_1l00174"/>00174 
+<anchor xml:id="_educational_8h_source_1l00175"/>00175 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

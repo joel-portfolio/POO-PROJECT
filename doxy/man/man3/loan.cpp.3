@@ -1,0 +1,387 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp \- Implementação da classe \fBLoan\fP, que representa um empréstimo na biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./item\&.h'\fP
+.br
+\fR#include '\&./educational\&.h'\fP
+.br
+\fR#include '\&./student\&.h'\fP
+.br
+\fR#include '\&./common\&.h'\fP
+.br
+\fR#include '\&./senior\&.h'\fP
+.br
+\fR#include '\&./teacher\&.h'\fP
+.br
+\fR#include '\&./reservation\&.h'\fP
+.br
+\fR#include '\&./loan\&.h'\fP
+.br
+
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcountReaderLoan\fP (T *l1, T *l2)"
+.br
+.RI "Função de contagem de empréstimos por leitor\&. "
+.ti -1c
+.RI "template<class T> int \fBcountLoanByReaderName\fP (T *v1, T *v2)"
+.br
+.RI "Função de contagem de empréstimos por nome do leitor\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByC\fP (T *l1, T *l2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por código\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByIT\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por título do item\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByIA\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por autor do item\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByIPd\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por data de publicação do item\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByRN\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por nome do leitor\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLBySD\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por data de início\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByFD\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por data de fim\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByD\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por estado de entrega\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpLByF\fP (T *var1, T *var2)"
+.br
+.RI "Função de comparação para ordenar empréstimos por valor da multa\&. "
+.in -1c
+.SS "Variables"
+
+.in +1c
+.ti -1c
+.RI "\fBReader\fP * \fBcurr_reader\fP"
+.br
+.RI "Leitor atual\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Implementação da classe \fBLoan\fP, que representa um empréstimo na biblioteca\&. 
+
+
+.PP
+\fBAuthor\fP
+.RS 4
+Joel Martins (pv28262) 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBloan\&.cpp\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpLByC (T * l1, T * l2)"
+
+.PP
+Função de comparação para ordenar empréstimos por código\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIl1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIl2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre os códigos dos empréstimos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB306\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByD (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por estado de entrega\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre os estados de entrega dos empréstimos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB398\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByF (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por valor da multa\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre os valores das multas dos empréstimos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB411\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByFD (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por data de fim\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre as datas de fim dos empréstimos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB385\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByIA (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por autor do item\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Resultado da comparação entre os autores dos itens\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB333\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByIPd (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por data de publicação do item\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre as datas de publicação dos itens\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB346\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByIT (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por título do item\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Resultado da comparação entre os títulos dos itens\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB320\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLByRN (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por nome do leitor\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Resultado da comparação entre os nomes dos leitores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB359\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int cmpLBySD (T * var1, T * var2)"
+
+.PP
+Função de comparação para ordenar empréstimos por data de início\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIvar2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre as datas de início dos empréstimos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB372\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int countLoanByReaderName (T * v1, T * v2)"
+
+.PP
+Função de contagem de empréstimos por nome do leitor\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIv1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIv2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Resultado da comparação entre os nomes dos leitores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB290\fP of file \fBloan\&.cpp\fP\&.
+.SS "template<class T> int countReaderLoan (T * l1, T * l2)"
+
+.PP
+Função de contagem de empréstimos por leitor\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIl1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIl2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Resultado da comparação entre os leitores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB273\fP of file \fBloan\&.cpp\fP\&.
+.SH "Variable Documentation"
+.PP 
+.SS "\fBReader\fP* curr_reader\fR [extern]\fP"
+
+.PP
+Leitor atual\&. 
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

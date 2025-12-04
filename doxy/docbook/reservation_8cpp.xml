@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_reservation_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp</primary></indexterm>
+<para>
+
+<para>Implementação da classe <link linkend="_class_reservation">Reservation</link>, que representa uma reserva na biblioteca. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./reader.h&quot;<?linebreak?>#include &quot;./item.h&quot;<?linebreak?>#include &quot;./reservation.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_reservation_8cpp_1a2426b83bfbf66675a5300f78c43546d0">countReservReader</link> (T *var1, T *var2)</para>
+
+<para>Função de contagem de reservas por leitor. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Implementação da classe <link linkend="_class_reservation">Reservation</link>, que representa uma reserva na biblioteca. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_reservation_8cpp_source">reservation.cpp</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_reservation_8cpp_1a2426b83bfbf66675a5300f78c43546d0"/><section>
+    <title>countReservReader()</title>
+<indexterm><primary>countReservReader</primary><secondary>reservation.cpp</secondary></indexterm>
+<indexterm><primary>reservation.cpp</primary><secondary>countReservReader</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int countReservReader (T * var1, T * var2)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Função de contagem de reservas por leitor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo genérico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var1</entry><entry>
+<para>Primeiro objeto a ser comparado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>var2</entry><entry>
+<para>Segundo objeto a ser comparado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Resultado da comparação entre os leitores. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_reservation_8cpp_source_1l00075">75</link> of file <link linkend="_reservation_8cpp_source">reservation.cpp</link>.</para>
+</section>
+</section>
+</section>

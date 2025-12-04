@@ -1,0 +1,18 @@
+digraph "countReaderLoan"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="countReaderLoan",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Função de contagem de empréstimos por leitor."];
+  Node1 -> Node2 [id="edge6_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Library::login",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_library.html#af79255475d968081209697762a7038ed",tooltip="Realiza o login de um leitor na biblioteca."];
+  Node1 -> Node3 [id="edge7_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Loan::processItemReturn",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_loan.html#abfb921358376bfa58ec6baae3320c770",tooltip="Processa a devolução de um item."];
+  Node3 -> Node4 [id="edge8_Node000003_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Loan::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_loan.html#a9a458852504a8c577372fc963ff1b2f2",tooltip="Exibe o menu de opções para o empréstimo."];
+  Node1 -> Node5 [id="edge9_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="Loan::registerLoan",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_loan.html#a1928b12d57c28943ac5c4a723a4958d1",tooltip="Regista um novo empréstimo."];
+  Node5 -> Node4 [id="edge10_Node000005_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

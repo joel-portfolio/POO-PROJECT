@@ -1,0 +1,161 @@
+\doxysection{ReferÃªncia ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/source/item.cpp}
+\hypertarget{item_8cpp}{}\label{item_8cpp}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/item.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/item.cpp}}
+
+
+Ficheiro de implementação para a classe \doxylink{class_item}{Item}.  
+
+
+{\ttfamily \#include "{}./educational.\+h"{}}\newline
+{\ttfamily \#include "{}./scifi.\+h"{}}\newline
+{\ttfamily \#include "{}./scientific.\+h"{}}\newline
+{\ttfamily \#include "{}./magazine.\+h"{}}\newline
+{\ttfamily \#include "{}./newspaper.\+h"{}}\newline
+{\ttfamily \#include "{}./library.\+h"{}}\newline
+\doxysubsubsection*{FunÃ§Ãµes}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{item_8cpp_a90bf6ee2b13fdab496905231e8da92bd}{cmp\+Item\+Cod}} (T \texorpdfstring{$\ast$}{*}i1, T \texorpdfstring{$\ast$}{*}i2)
+\begin{DoxyCompactList}\small\item\em Compara o código de dois itens. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{item_8cpp_aa12268281f91428b82dcd16feb0a6960}{cmp\+Item\+Title}} (T \texorpdfstring{$\ast$}{*}i1, T \texorpdfstring{$\ast$}{*}i2)
+\begin{DoxyCompactList}\small\item\em Compara o título de dois itens. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{item_8cpp_a1a1f2952ac86ba26e6f396bf3e8e33aa}{cmp\+Item\+Author}} (T \texorpdfstring{$\ast$}{*}i1, T \texorpdfstring{$\ast$}{*}i2)
+\begin{DoxyCompactList}\small\item\em Compara o autor de dois itens. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{item_8cpp_a20a2339f2bccef277fbe3b30071c4b80}{cmp\+Pub\+Date}} (T \texorpdfstring{$\ast$}{*}i1, T \texorpdfstring{$\ast$}{*}i2)
+\begin{DoxyCompactList}\small\item\em Compara a data de publicação de dois itens. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Ficheiro de implementação para a classe \doxylink{class_item}{Item}. 
+
+Este ficheiro contém a implementação dos métodos da classe \doxylink{class_item}{Item}, que representa um item genérico numa biblioteca. Inclui funcionalidades para criar, gerir e manipular itens.
+
+\begin{DoxyAuthor}{Autor}
+Hugo Freitas -\/ PV23018 
+\end{DoxyAuthor}
+
+
+Definido no ficheiro \mbox{\hyperlink{item_8cpp_source}{item.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{item_8cpp_a1a1f2952ac86ba26e6f396bf3e8e33aa}\index{item.cpp@{item.cpp}!cmpItemAuthor@{cmpItemAuthor}}
+\index{cmpItemAuthor@{cmpItemAuthor}!item.cpp@{item.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpItemAuthor()}{cmpItemAuthor()}}
+{\footnotesize\ttfamily \label{item_8cpp_a1a1f2952ac86ba26e6f396bf3e8e33aa} 
+template$<$class T$>$ \\
+int cmp\+Item\+Author (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{i1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{i2}{}\end{DoxyParamCaption})}
+
+
+
+Compara o autor de dois itens. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo dos itens a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em i1} & Ponteiro para o primeiro item. \\
+\hline
+{\em i2} & Ponteiro para o segundo item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o resultado da comparação dos autores. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{item_8cpp_source_l00171}{171}} do ficheiro \mbox{\hyperlink{item_8cpp_source}{item.\+cpp}}.
+
+\Hypertarget{item_8cpp_a90bf6ee2b13fdab496905231e8da92bd}\index{item.cpp@{item.cpp}!cmpItemCod@{cmpItemCod}}
+\index{cmpItemCod@{cmpItemCod}!item.cpp@{item.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpItemCod()}{cmpItemCod()}}
+{\footnotesize\ttfamily \label{item_8cpp_a90bf6ee2b13fdab496905231e8da92bd} 
+template$<$class T$>$ \\
+int cmp\+Item\+Cod (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{i1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{i2}{}\end{DoxyParamCaption})}
+
+
+
+Compara o código de dois itens. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo dos itens a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em i1} & Ponteiro para o primeiro item. \\
+\hline
+{\em i2} & Ponteiro para o segundo item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna a diferença entre os códigos dos itens. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{item_8cpp_source_l00142}{142}} do ficheiro \mbox{\hyperlink{item_8cpp_source}{item.\+cpp}}.
+
+\Hypertarget{item_8cpp_aa12268281f91428b82dcd16feb0a6960}\index{item.cpp@{item.cpp}!cmpItemTitle@{cmpItemTitle}}
+\index{cmpItemTitle@{cmpItemTitle}!item.cpp@{item.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpItemTitle()}{cmpItemTitle()}}
+{\footnotesize\ttfamily \label{item_8cpp_aa12268281f91428b82dcd16feb0a6960} 
+template$<$class T$>$ \\
+int cmp\+Item\+Title (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{i1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{i2}{}\end{DoxyParamCaption})}
+
+
+
+Compara o título de dois itens. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo dos itens a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em i1} & Ponteiro para o primeiro item. \\
+\hline
+{\em i2} & Ponteiro para o segundo item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o resultado da comparação dos títulos. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{item_8cpp_source_l00156}{156}} do ficheiro \mbox{\hyperlink{item_8cpp_source}{item.\+cpp}}.
+
+\Hypertarget{item_8cpp_a20a2339f2bccef277fbe3b30071c4b80}\index{item.cpp@{item.cpp}!cmpPubDate@{cmpPubDate}}
+\index{cmpPubDate@{cmpPubDate}!item.cpp@{item.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpPubDate()}{cmpPubDate()}}
+{\footnotesize\ttfamily \label{item_8cpp_a20a2339f2bccef277fbe3b30071c4b80} 
+template$<$class T$>$ \\
+int cmp\+Pub\+Date (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{i1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{i2}{}\end{DoxyParamCaption})}
+
+
+
+Compara a data de publicação de dois itens. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo dos itens a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em i1} & Ponteiro para o primeiro item. \\
+\hline
+{\em i2} & Ponteiro para o segundo item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna a diferença entre as datas de publicação. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{item_8cpp_source_l00186}{186}} do ficheiro \mbox{\hyperlink{item_8cpp_source}{item.\+cpp}}.
+

@@ -1,0 +1,192 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>poo_project: Código-Fonte de C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">poo_project
+   </div>
+   <div id="projectbrief">Joel Martins - 28262 / Hugo Henrique Freitas - 23018 / Tiago Xu Liu - 22693</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('reservation_8cpp_source.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">reservation.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="reservation_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="reader_8h.html">./reader.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="item_8h.html">./item.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="reservation_8h.html">./reservation.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keywordtype">int</span> Reservation::last_cod = 0; </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_reservation.html#a75677885266d5be5b5714b0b291e2983">   20</a></span><a class="code hl_function" href="class_reservation.html#a75677885266d5be5b5714b0b291e2983">Reservation::Reservation</a>(<span class="keywordtype">int</span> <a class="code hl_function" href="class_reservation.html#ab742e6195ea78b3b0cc16001d5f811f7">_cod</a>, <a class="code hl_class" href="class_item.html">Item</a>* <a class="code hl_function" href="class_reservation.html#a536c0dc231735f05524a0748c3641621">_item</a>, <a class="code hl_class" href="class_reader.html">Reader</a>* <a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>) {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    cod = <a class="code hl_function" href="class_reservation.html#ab742e6195ea78b3b0cc16001d5f811f7">_cod</a>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    item = <a class="code hl_function" href="class_reservation.html#a536c0dc231735f05524a0748c3641621">_item</a>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    reader = <a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
+</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="foldopen" id="foldopen00031" data-start="{" data-end="}">
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_reservation.html#a238a0d2c7d8ad38265a765521caba995">   31</a></span><a class="code hl_function" href="class_reservation.html#a75677885266d5be5b5714b0b291e2983">Reservation::Reservation</a>(<a class="code hl_class" href="class_item.html">Item</a>* <a class="code hl_function" href="class_reservation.html#a536c0dc231735f05524a0748c3641621">_item</a>, <a class="code hl_class" href="class_reader.html">Reader</a>* <a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>) {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    cod = <a class="code hl_function" href="class_reservation.html#a013f2c6236ee3acf8ff162c39f19ae04">genCod</a>();</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    item = <a class="code hl_function" href="class_reservation.html#a536c0dc231735f05524a0748c3641621">_item</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    reader = <a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    last_cod++;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_reservation.html#a7ac93bfecee8ec287a57656cd3725672">   42</a></span><a class="code hl_function" href="class_reservation.html#a75677885266d5be5b5714b0b291e2983">Reservation::Reservation</a>(<a class="code hl_class" href="class_item.html">Item</a>* <a class="code hl_function" href="class_reservation.html#a536c0dc231735f05524a0748c3641621">_item</a>) {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    cod = 0;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    item = <a class="code hl_function" href="class_reservation.html#a536c0dc231735f05524a0748c3641621">_item</a>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    reader = NULL;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
+</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="foldopen" id="foldopen00052" data-start="{" data-end="}">
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="class_reservation.html#a2d2d7ec25fa3d592c06e11e2304f7dc5">   52</a></span><a class="code hl_function" href="class_reservation.html#a75677885266d5be5b5714b0b291e2983">Reservation::Reservation</a>(<a class="code hl_class" href="class_reader.html">Reader</a>* <a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>) {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    cod = 0;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    item = NULL;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    reader = <a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>}</div>
+</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span></div>
+<div class="foldopen" id="foldopen00061" data-start="{" data-end="}">
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="class_reservation.html#abf387b06b84f8a12c8e2e95d431d3d60">   61</a></span><a class="code hl_function" href="class_reservation.html#abf387b06b84f8a12c8e2e95d431d3d60">Reservation::~Reservation</a>() {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    cod = 0;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    item = NULL;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    reader = NULL;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>}</div>
+</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00075" data-start="{" data-end="}">
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="reservation_8h.html#a98d15ac02309bae15faff82ca39b1fd1">   75</a></span><span class="keyword">inline</span> <span class="keywordtype">int</span> <a class="code hl_function" href="reservation_8cpp.html#a2426b83bfbf66675a5300f78c43546d0">countReservReader</a>(T* var1, T* var2) {</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_class" href="class_reservation.html">Reservation</a>* res1 = (<a class="code hl_class" href="class_reservation.html">Reservation</a>*)var1;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <a class="code hl_class" href="class_reservation.html">Reservation</a>* res2 = (<a class="code hl_class" href="class_reservation.html">Reservation</a>*)var2;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_class" href="class_reader.html">Reader</a>* r1 = (<a class="code hl_class" href="class_reader.html">Reader</a>*)res1-&gt;<a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>();</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <a class="code hl_class" href="class_reader.html">Reader</a>* r2 = (<a class="code hl_class" href="class_reader.html">Reader</a>*)res2-&gt;<a class="code hl_function" href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">_reader</a>();</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordflow">return</span> r1-&gt;<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>().compare(r2-&gt;<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>()) ? 1 : 0;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>}</div>
+</div>
+<div class="ttc" id="aclass_item_html"><div class="ttname"><a href="class_item.html">Item</a></div><div class="ttdoc">Classe que representa um item numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00029">item.h:30</a></div></div>
+<div class="ttc" id="aclass_reader_html"><div class="ttname"><a href="class_reader.html">Reader</a></div><div class="ttdoc">Classe que representa um leitor na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="reader_8h_source.html#l00020">reader.h:20</a></div></div>
+<div class="ttc" id="aclass_reader_html_ae1ac7673a0dfdf402cb2752c9fb35c5c"><div class="ttname"><a href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">Reader::_name</a></div><div class="ttdeci">string _name() const</div><div class="ttdoc">Retorna o nome do leitor.</div><div class="ttdef"><b>Definição</b> <a href="reader_8h_source.html#l00059">reader.h:59</a></div></div>
+<div class="ttc" id="aclass_reservation_html"><div class="ttname"><a href="class_reservation.html">Reservation</a></div><div class="ttdoc">Classe que representa uma reserva na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="reservation_8h_source.html#l00020">reservation.h:20</a></div></div>
+<div class="ttc" id="aclass_reservation_html_a013f2c6236ee3acf8ff162c39f19ae04"><div class="ttname"><a href="class_reservation.html#a013f2c6236ee3acf8ff162c39f19ae04">Reservation::genCod</a></div><div class="ttdeci">int genCod()</div><div class="ttdoc">Gera um novo código de reserva.</div><div class="ttdef"><b>Definição</b> <a href="reservation_8h_source.html#l00065">reservation.h:65</a></div></div>
+<div class="ttc" id="aclass_reservation_html_a536c0dc231735f05524a0748c3641621"><div class="ttname"><a href="class_reservation.html#a536c0dc231735f05524a0748c3641621">Reservation::_item</a></div><div class="ttdeci">void _item(Item *val)</div><div class="ttdoc">Define o item da reserva.</div><div class="ttdef"><b>Definição</b> <a href="reservation_8h_source.html#l00083">reservation.h:83</a></div></div>
+<div class="ttc" id="aclass_reservation_html_a75677885266d5be5b5714b0b291e2983"><div class="ttname"><a href="class_reservation.html#a75677885266d5be5b5714b0b291e2983">Reservation::Reservation</a></div><div class="ttdeci">Reservation(int, Item *, Reader *)</div><div class="ttdoc">Construtor da classe Reservation com código, item e leitor.</div><div class="ttdef"><b>Definição</b> <a href="#l00020">reservation.cpp:20</a></div></div>
+<div class="ttc" id="aclass_reservation_html_aa58556d81e9d0dc4c850b5ab3464d41b"><div class="ttname"><a href="class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b">Reservation::_reader</a></div><div class="ttdeci">void _reader(Reader *val)</div><div class="ttdoc">Define o leitor da reserva.</div><div class="ttdef"><b>Definição</b> <a href="reservation_8h_source.html#l00077">reservation.h:77</a></div></div>
+<div class="ttc" id="aclass_reservation_html_ab742e6195ea78b3b0cc16001d5f811f7"><div class="ttname"><a href="class_reservation.html#ab742e6195ea78b3b0cc16001d5f811f7">Reservation::_cod</a></div><div class="ttdeci">void _cod(int val)</div><div class="ttdoc">Define o código da reserva.</div><div class="ttdef"><b>Definição</b> <a href="reservation_8h_source.html#l00071">reservation.h:71</a></div></div>
+<div class="ttc" id="aclass_reservation_html_abf387b06b84f8a12c8e2e95d431d3d60"><div class="ttname"><a href="class_reservation.html#abf387b06b84f8a12c8e2e95d431d3d60">Reservation::~Reservation</a></div><div class="ttdeci">~Reservation()</div><div class="ttdoc">Destrutor da classe Reservation.</div><div class="ttdef"><b>Definição</b> <a href="#l00061">reservation.cpp:61</a></div></div>
+<div class="ttc" id="aitem_8h_html"><div class="ttname"><a href="item_8h.html">item.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Item.</div></div>
+<div class="ttc" id="areader_8h_html"><div class="ttname"><a href="reader_8h.html">reader.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Reader, que representa um leitor na biblioteca.</div></div>
+<div class="ttc" id="areservation_8cpp_html_a2426b83bfbf66675a5300f78c43546d0"><div class="ttname"><a href="reservation_8cpp.html#a2426b83bfbf66675a5300f78c43546d0">countReservReader</a></div><div class="ttdeci">int countReservReader(T *var1, T *var2)</div><div class="ttdoc">Função de contagem de reservas por leitor.</div><div class="ttdef"><b>Definição</b> <a href="#l00075">reservation.cpp:75</a></div></div>
+<div class="ttc" id="areservation_8h_html"><div class="ttname"><a href="reservation_8h.html">reservation.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Reservation, que representa uma reserva na biblioteca.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d3e28cc1810185d93ff04124b2d556c6.html">OneDrive - ESTGV</a></li><li class="navelem"><a class="el" href="dir_a524d83aec94684447b1cf88cb70b214.html">E.I</a></li><li class="navelem"><a class="el" href="dir_27e60cc2d663ee4a26521778caf6b7ad.html">ANO_2</a></li><li class="navelem"><a class="el" href="dir_7008205f3c2c78649e1822cc28943f4c.html">P.O.O</a></li><li class="navelem"><a class="el" href="dir_c2229b6104a6252cda15d8ccfc5b04b4.html">poo_project</a></li><li class="navelem"><a class="el" href="dir_2573c1f96dcd91d49c8382d2bfbb47dc.html">files</a></li><li class="navelem"><a class="el" href="dir_0cc21616a9aa6c99775004ed7c09aea8.html">source</a></li><li class="navelem"><a class="el" href="reservation_8cpp.html">reservation.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

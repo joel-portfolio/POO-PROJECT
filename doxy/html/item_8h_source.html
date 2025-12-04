@@ -1,0 +1,331 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>poo_project: Código-Fonte de C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">poo_project
+   </div>
+   <div id="projectbrief">Joel Martins - 28262 / Hugo Henrique Freitas - 23018 / Tiago Xu Liu - 22693</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('item_8h_source.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">item.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="item_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#ifndef ITEM_H</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#define ITEM_H</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;functional&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="settings_8h.html">./settings.h</a>&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="usefull_8h.html">./usefull.h</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">using namespace </span>std;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_item.html">   29</a></span><span class="keyword">class </span><a class="code hl_function" href="class_item.html#af380456d00434fc74f5973beb8eb03bd">Item</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_library.html#a82338219d8bf51962ff5f60a0db21b19">Library</a></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">int</span> cod;                </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordtype">string</span> title;           </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordtype">string</span> author;          </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <a class="code hl_class" href="class_date.html">Date</a>* pub_date;         </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">bool</span> available;         </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> last_cod;    </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(<span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(<span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(<a class="code hl_class" href="class_date.html">Date</a>* <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(<span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(<span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="class_item.html#a33cc9c0bc556b5a33a9d0d58d37c602b">   90</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_item.html#a33cc9c0bc556b5a33a9d0d58d37c602b">~Item</a>() {</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        <span class="keyword">delete</span> pub_date;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    }</div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span></div>
+<div class="foldopen" id="foldopen00099" data-start="{" data-end="}">
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="class_item.html#ad7ddc0111bcd9c4dff47428035c9f2c7">   99</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="class_settings.html">Settings</a>* <a class="code hl_function" href="class_item.html#ad7ddc0111bcd9c4dff47428035c9f2c7">_settings</a>() {</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        cerr &lt;&lt; <span class="stringliteral">&quot;No static func available!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    }</div>
+</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="comment">// Getters</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">  105</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> cod; }              </div>
+<div class="foldopen" id="foldopen00106" data-start="{" data-end="}">
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">  106</a></span>    <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> title; }       </div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">  107</a></span>    <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> author; }     </div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">  108</a></span>    <a class="code hl_class" href="class_date.html">Date</a>* <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> pub_date; }  </div>
+<div class="foldopen" id="foldopen00109" data-start="{" data-end="}">
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="class_item.html#a7c457e0701550211592c60add2d6665e">  109</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_item.html#a7c457e0701550211592c60add2d6665e">_available</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> available; } </div>
+<div class="foldopen" id="foldopen00110" data-start="{" data-end="}">
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="class_item.html#a9a4f97bd29e4a5b7de000e5b0c60e01b">  110</a></span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a9a4f97bd29e4a5b7de000e5b0c60e01b">_last_cod</a>() { <span class="keywordflow">return</span> last_cod; }   </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="comment">// Setters</span></div>
+<div class="foldopen" id="foldopen00113" data-start="{" data-end="}">
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="class_item.html#aa83cc67a2f2fc5eb235c8acb4a071df8">  113</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#aa83cc67a2f2fc5eb235c8acb4a071df8">_cod</a>(<span class="keywordtype">int</span> val) { cod = val; }             </div>
+<div class="foldopen" id="foldopen00114" data-start="{" data-end="}">
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="class_item.html#a366c886c201df24eec7bf4c8907fbdf1">  114</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a366c886c201df24eec7bf4c8907fbdf1">_title</a>(<span class="keywordtype">string</span> val) { title = val; }      </div>
+<div class="foldopen" id="foldopen00115" data-start="{" data-end="}">
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno"><a class="line" href="class_item.html#a582513cb9b0d791d6a1076754df52279">  115</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a582513cb9b0d791d6a1076754df52279">_author</a>(<span class="keywordtype">string</span> val) { author = val; }    </div>
+<div class="foldopen" id="foldopen00116" data-start="{" data-end="}">
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="class_item.html#ac6a5ec3b9c4651e4cb5b809882eb72ee">  116</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#ac6a5ec3b9c4651e4cb5b809882eb72ee">_pub_date</a>(<a class="code hl_class" href="class_date.html">Date</a>* val) { pub_date = val; } </div>
+<div class="foldopen" id="foldopen00117" data-start="{" data-end="}">
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="class_item.html#ab569a2cff4d5b31631fd03cc25b44db0">  117</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#ab569a2cff4d5b31631fd03cc25b44db0">_available</a>(<span class="keywordtype">bool</span> val) { available = val; }</div>
+<div class="foldopen" id="foldopen00118" data-start="{" data-end="}">
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="class_item.html#a26ab70ab49ad40ae7643f46caf1d066b">  118</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a26ab70ab49ad40ae7643f46caf1d066b">_last_cod</a>(<span class="keywordtype">int</span> val) { last_cod = val; } </div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span></div>
+<div class="foldopen" id="foldopen00125" data-start="{" data-end="}">
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno"><a class="line" href="class_item.html#a8de933ee60a03e19ec2df5d653f9bc47">  125</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a8de933ee60a03e19ec2df5d653f9bc47">file_data</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>        <span class="keywordflow">return</span> to_string(cod) + <span class="charliteral">&#39;\t&#39;</span> + title + <span class="charliteral">&#39;\t&#39;</span> + author + <span class="charliteral">&#39;\t&#39;</span> + pub_date-&gt;_date() + <span class="charliteral">&#39;\t&#39;</span> + to_string(available);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    }</div>
+</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span></div>
+<div class="foldopen" id="foldopen00134" data-start="{" data-end="}">
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno"><a class="line" href="class_item.html#a334ae2ab0b3382f00de8d8b8cfacfe70">  134</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a334ae2ab0b3382f00de8d8b8cfacfe70">show_data</a>(<span class="keywordtype">string</span> data = <span class="stringliteral">&quot;&quot;</span>)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        cout &lt;&lt; <span class="stringliteral">&quot;Item nº &quot;</span> &lt;&lt; cod &lt;&lt; <span class="charliteral">&#39;\n&#39;</span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>            &lt;&lt; <span class="stringliteral">&quot;Title:&quot;</span> &lt;&lt; title &lt;&lt; <span class="charliteral">&#39;\n&#39;</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>            &lt;&lt; <span class="stringliteral">&quot;Author:&quot;</span> &lt;&lt; author &lt;&lt; <span class="charliteral">&#39;\n&#39;</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>            &lt;&lt; <span class="stringliteral">&quot;Publication Date:&quot;</span> &lt;&lt; pub_date &lt;&lt; <span class="charliteral">&#39;\n&#39;</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>            &lt;&lt; data</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>            &lt;&lt; <span class="stringliteral">&quot;Available:&quot;</span> &lt;&lt; (available ? <span class="stringliteral">&quot;Yes&quot;</span> : <span class="stringliteral">&quot;No&quot;</span>) &lt;&lt; endl;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    }</div>
+</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a207f1afe651804710d5a5689c1922eb5">_menu</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span> </div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    <span class="comment">// Métodos virtuais para gestão de itens</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="class_item.html#ad33c5bc591b8dd865d9e431d5e048063">  151</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#ad33c5bc591b8dd865d9e431d5e048063">addItem</a>() {}    </div>
+<div class="foldopen" id="foldopen00152" data-start="{" data-end="}">
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno"><a class="line" href="class_item.html#a6eb69782b50148c1c32b47afa364dbd5">  152</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a6eb69782b50148c1c32b47afa364dbd5">removeItem</a>() {} </div>
+<div class="foldopen" id="foldopen00153" data-start="{" data-end="}">
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno"><a class="line" href="class_item.html#a39b7c146849600f8ca400fd808882806">  153</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a39b7c146849600f8ca400fd808882806">listItem</a>() {}   </div>
+<div class="foldopen" id="foldopen00154" data-start="{" data-end="}">
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno"><a class="line" href="class_item.html#a8812b971d37a358aea23dd89f3804de0">  154</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a8812b971d37a358aea23dd89f3804de0">searchItem</a>() {} </div>
+<div class="foldopen" id="foldopen00155" data-start="{" data-end="}">
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="class_item.html#ac9b498dd097f6ed506494af9d555889e">  155</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#ac9b498dd097f6ed506494af9d555889e">updateItem</a>() {} </div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    <span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a9e4b11a7dece84064b9d2cbe29656f19">g_editItem</a>();</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>};</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="preprocessor">#pragma region searchFuncs</span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a>(T* i1, T* i2);</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</a>(T* i1, T* i2);</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</a>(T* i1, T* i2);</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno"><a class="line" href="item_8h.html#a6376edeb446b04f35446eef9bc733614">  209</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#a6376edeb446b04f35446eef9bc733614">cmpItemPubDate</a>(T* i1, T* i2) { <span class="keywordflow">return</span> 1; }</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span></div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00220" data-start="{" data-end="}">
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno"><a class="line" href="item_8h.html#af388ca3f141e6c9cedaf9dadea591f03">  220</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#af388ca3f141e6c9cedaf9dadea591f03">countItembyAuthor</a>(T* i1, T* i2) {</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    <span class="keywordtype">string</span> author1 = i1-&gt;_author();</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    <span class="keywordtype">string</span> author2 = i2-&gt;_author();</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    <span class="keywordtype">int</span> notAuthor = <a class="code hl_function" href="item_8h.html#a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</a>(author1, author2);</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    <span class="keywordflow">return</span> notAuthor</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>        ? notAuthor</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>        : !(i2-&gt;_item()-&gt;_available());</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>}</div>
+</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</a>(T* i1, T* i2);</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span></div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00249" data-start="{" data-end="}">
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno"><a class="line" href="item_8h.html#ad0a3d7b870ddd8e99a8d9d7976054c24">  249</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#ad0a3d7b870ddd8e99a8d9d7976054c24">countItembyPubDate</a>(T* var1, T* var2) {</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>    <a class="code hl_class" href="class_item.html">Item</a>* i1 = (<a class="code hl_class" href="class_item.html">Item</a>*)var1, * i2 = (<a class="code hl_class" href="class_item.html">Item</a>*)var2;</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <span class="keywordtype">int</span> notDate = (int)(i1-&gt;<a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>() - i2-&gt;_pub_date());</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="keywordflow">return</span> notDate</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        ? notDate</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>        : !(i2-&gt;_available());</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>}</div>
+</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span></div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00266" data-start="{" data-end="}">
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno"><a class="line" href="item_8h.html#a61b0149a4bc9f6a7e6f4c07c99b22e42">  266</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8h.html#a61b0149a4bc9f6a7e6f4c07c99b22e42">compareItens</a>(T* i1, T* i2) {</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>}</div>
+</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span><span class="preprocessor">#pragma endregion</span></div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span> </div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span><span class="preprocessor">#endif</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="ttc" id="aclass_date_html"><div class="ttname"><a href="class_date.html">Date</a></div><div class="ttdoc">Classe para manipulação de datas.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8h_source.html#l00039">usefull.h:39</a></div></div>
+<div class="ttc" id="aclass_item_html"><div class="ttname"><a href="class_item.html">Item</a></div><div class="ttdoc">Classe que representa um item numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="#l00029">item.h:30</a></div></div>
+<div class="ttc" id="aclass_item_html_a207f1afe651804710d5a5689c1922eb5"><div class="ttname"><a href="class_item.html#a207f1afe651804710d5a5689c1922eb5">Item::_menu</a></div><div class="ttdeci">int _menu() override</div><div class="ttdoc">Método virtual para exibir o menu de gestão de itens.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00113">item.cpp:113</a></div></div>
+<div class="ttc" id="aclass_item_html_a26ab70ab49ad40ae7643f46caf1d066b"><div class="ttname"><a href="class_item.html#a26ab70ab49ad40ae7643f46caf1d066b">Item::_last_cod</a></div><div class="ttdeci">static void _last_cod(int val)</div><div class="ttdoc">Define o último código utilizado.</div><div class="ttdef"><b>Definição</b> <a href="#l00118">item.h:118</a></div></div>
+<div class="ttc" id="aclass_item_html_a297720c02984eab37332ae795d22189d"><div class="ttname"><a href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a></div><div class="ttdeci">Item()</div><div class="ttdoc">Construtor padrão da classe Item.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00085">item.cpp:85</a></div></div>
+<div class="ttc" id="aclass_item_html_a3258f782c22e97ceb307619653d7a6da"><div class="ttname"><a href="class_item.html#a3258f782c22e97ceb307619653d7a6da">Item::_pub_date</a></div><div class="ttdeci">Date * _pub_date() const</div><div class="ttdoc">Retorna a data de publicação do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00108">item.h:108</a></div></div>
+<div class="ttc" id="aclass_item_html_a334ae2ab0b3382f00de8d8b8cfacfe70"><div class="ttname"><a href="class_item.html#a334ae2ab0b3382f00de8d8b8cfacfe70">Item::show_data</a></div><div class="ttdeci">virtual void show_data(string data=&quot;&quot;) const</div><div class="ttdoc">Exibe os dados do item no ecrã.</div><div class="ttdef"><b>Definição</b> <a href="#l00134">item.h:134</a></div></div>
+<div class="ttc" id="aclass_item_html_a33cc9c0bc556b5a33a9d0d58d37c602b"><div class="ttname"><a href="class_item.html#a33cc9c0bc556b5a33a9d0d58d37c602b">Item::~Item</a></div><div class="ttdeci">virtual ~Item()</div><div class="ttdoc">Destrutor virtual da classe Item.</div><div class="ttdef"><b>Definição</b> <a href="#l00090">item.h:90</a></div></div>
+<div class="ttc" id="aclass_item_html_a366c886c201df24eec7bf4c8907fbdf1"><div class="ttname"><a href="class_item.html#a366c886c201df24eec7bf4c8907fbdf1">Item::_title</a></div><div class="ttdeci">void _title(string val)</div><div class="ttdoc">Define o título do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00114">item.h:114</a></div></div>
+<div class="ttc" id="aclass_item_html_a39b7c146849600f8ca400fd808882806"><div class="ttname"><a href="class_item.html#a39b7c146849600f8ca400fd808882806">Item::listItem</a></div><div class="ttdeci">virtual void listItem()</div><div class="ttdoc">Lista os itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00153">item.h:153</a></div></div>
+<div class="ttc" id="aclass_item_html_a3d9244d8854c1d623e5da26aba848b31"><div class="ttname"><a href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">Item::_cod</a></div><div class="ttdeci">int _cod() const</div><div class="ttdoc">Retorna o código do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00105">item.h:105</a></div></div>
+<div class="ttc" id="aclass_item_html_a582513cb9b0d791d6a1076754df52279"><div class="ttname"><a href="class_item.html#a582513cb9b0d791d6a1076754df52279">Item::_author</a></div><div class="ttdeci">void _author(string val)</div><div class="ttdoc">Define o autor do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00115">item.h:115</a></div></div>
+<div class="ttc" id="aclass_item_html_a6eb69782b50148c1c32b47afa364dbd5"><div class="ttname"><a href="class_item.html#a6eb69782b50148c1c32b47afa364dbd5">Item::removeItem</a></div><div class="ttdeci">virtual void removeItem()</div><div class="ttdoc">Remove um item.</div><div class="ttdef"><b>Definição</b> <a href="#l00152">item.h:152</a></div></div>
+<div class="ttc" id="aclass_item_html_a7c457e0701550211592c60add2d6665e"><div class="ttname"><a href="class_item.html#a7c457e0701550211592c60add2d6665e">Item::_available</a></div><div class="ttdeci">bool _available() const</div><div class="ttdoc">Retorna o estado de disponibilidade do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00109">item.h:109</a></div></div>
+<div class="ttc" id="aclass_item_html_a7e21e5a9c742a31f86337c9e14b72b8b"><div class="ttname"><a href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">Item::_author</a></div><div class="ttdeci">string _author() const</div><div class="ttdoc">Retorna o autor do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00107">item.h:107</a></div></div>
+<div class="ttc" id="aclass_item_html_a8812b971d37a358aea23dd89f3804de0"><div class="ttname"><a href="class_item.html#a8812b971d37a358aea23dd89f3804de0">Item::searchItem</a></div><div class="ttdeci">virtual void searchItem()</div><div class="ttdoc">Pesquisa um item.</div><div class="ttdef"><b>Definição</b> <a href="#l00154">item.h:154</a></div></div>
+<div class="ttc" id="aclass_item_html_a8de933ee60a03e19ec2df5d653f9bc47"><div class="ttname"><a href="class_item.html#a8de933ee60a03e19ec2df5d653f9bc47">Item::file_data</a></div><div class="ttdeci">virtual string file_data() const</div><div class="ttdoc">Retorna os dados do item em formato de string para armazenamento em ficheiro.</div><div class="ttdef"><b>Definição</b> <a href="#l00125">item.h:125</a></div></div>
+<div class="ttc" id="aclass_item_html_a9a4f97bd29e4a5b7de000e5b0c60e01b"><div class="ttname"><a href="class_item.html#a9a4f97bd29e4a5b7de000e5b0c60e01b">Item::_last_cod</a></div><div class="ttdeci">static int _last_cod()</div><div class="ttdoc">Retorna o último código utilizado.</div><div class="ttdef"><b>Definição</b> <a href="#l00110">item.h:110</a></div></div>
+<div class="ttc" id="aclass_item_html_a9e4b11a7dece84064b9d2cbe29656f19"><div class="ttname"><a href="class_item.html#a9e4b11a7dece84064b9d2cbe29656f19">Item::g_editItem</a></div><div class="ttdeci">void g_editItem()</div><div class="ttdoc">Método template para editar um item.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00198">item.cpp:198</a></div></div>
+<div class="ttc" id="aclass_item_html_aa83cc67a2f2fc5eb235c8acb4a071df8"><div class="ttname"><a href="class_item.html#aa83cc67a2f2fc5eb235c8acb4a071df8">Item::_cod</a></div><div class="ttdeci">void _cod(int val)</div><div class="ttdoc">Define o código do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00113">item.h:113</a></div></div>
+<div class="ttc" id="aclass_item_html_aadd5a3b854b69fcfefd4b64638c20344"><div class="ttname"><a href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">Item::_title</a></div><div class="ttdeci">string _title() const</div><div class="ttdoc">Retorna o título do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00106">item.h:106</a></div></div>
+<div class="ttc" id="aclass_item_html_ab569a2cff4d5b31631fd03cc25b44db0"><div class="ttname"><a href="class_item.html#ab569a2cff4d5b31631fd03cc25b44db0">Item::_available</a></div><div class="ttdeci">void _available(bool val)</div><div class="ttdoc">Define o estado de disponibilidade do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00117">item.h:117</a></div></div>
+<div class="ttc" id="aclass_item_html_ac6a5ec3b9c4651e4cb5b809882eb72ee"><div class="ttname"><a href="class_item.html#ac6a5ec3b9c4651e4cb5b809882eb72ee">Item::_pub_date</a></div><div class="ttdeci">void _pub_date(Date *val)</div><div class="ttdoc">Define a data de publicação do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00116">item.h:116</a></div></div>
+<div class="ttc" id="aclass_item_html_ac9b498dd097f6ed506494af9d555889e"><div class="ttname"><a href="class_item.html#ac9b498dd097f6ed506494af9d555889e">Item::updateItem</a></div><div class="ttdeci">virtual void updateItem()</div><div class="ttdoc">Atualiza um item.</div><div class="ttdef"><b>Definição</b> <a href="#l00155">item.h:155</a></div></div>
+<div class="ttc" id="aclass_item_html_ad33c5bc591b8dd865d9e431d5e048063"><div class="ttname"><a href="class_item.html#ad33c5bc591b8dd865d9e431d5e048063">Item::addItem</a></div><div class="ttdeci">virtual void addItem()</div><div class="ttdoc">Adiciona um item.</div><div class="ttdef"><b>Definição</b> <a href="#l00151">item.h:151</a></div></div>
+<div class="ttc" id="aclass_item_html_ad7ddc0111bcd9c4dff47428035c9f2c7"><div class="ttname"><a href="class_item.html#ad7ddc0111bcd9c4dff47428035c9f2c7">Item::_settings</a></div><div class="ttdeci">virtual Settings * _settings()</div><div class="ttdoc">Método virtual para obter as configurações do item.</div><div class="ttdef"><b>Definição</b> <a href="#l00099">item.h:99</a></div></div>
+<div class="ttc" id="aclass_item_html_af380456d00434fc74f5973beb8eb03bd"><div class="ttname"><a href="class_item.html#af380456d00434fc74f5973beb8eb03bd">Item::Item</a></div><div class="ttdeci">Item(int _cod, string _title, string _author, string _pub_date)</div><div class="ttdoc">Construtor da classe Item com todos os parâmetros.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00030">item.cpp:30</a></div></div>
+<div class="ttc" id="aclass_library_html_a82338219d8bf51962ff5f60a0db21b19"><div class="ttname"><a href="class_library.html#a82338219d8bf51962ff5f60a0db21b19">Library::Library</a></div><div class="ttdeci">Library()</div><div class="ttdoc">Construtor padrão da classe Library.</div><div class="ttdef"><b>Definição</b> <a href="library_8cpp_source.html#l00025">library.cpp:25</a></div></div>
+<div class="ttc" id="aclass_settings_html"><div class="ttname"><a href="class_settings.html">Settings</a></div><div class="ttdoc">Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores.</div><div class="ttdef"><b>Definição</b> <a href="settings_8h_source.html#l00023">settings.h:23</a></div></div>
+<div class="ttc" id="aitem_8h_html_a1a1f2952ac86ba26e6f396bf3e8e33aa"><div class="ttname"><a href="item_8h.html#a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</a></div><div class="ttdeci">int cmpItemAuthor(T *i1, T *i2)</div><div class="ttdoc">Compara o autor de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00171">item.cpp:171</a></div></div>
+<div class="ttc" id="aitem_8h_html_a20a2339f2bccef277fbe3b30071c4b80"><div class="ttname"><a href="item_8h.html#a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</a></div><div class="ttdeci">int cmpPubDate(T *i1, T *i2)</div><div class="ttdoc">Compara a data de publicação de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00186">item.cpp:186</a></div></div>
+<div class="ttc" id="aitem_8h_html_a61b0149a4bc9f6a7e6f4c07c99b22e42"><div class="ttname"><a href="item_8h.html#a61b0149a4bc9f6a7e6f4c07c99b22e42">compareItens</a></div><div class="ttdeci">int compareItens(T *i1, T *i2)</div><div class="ttdoc">Compara dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00266">item.h:266</a></div></div>
+<div class="ttc" id="aitem_8h_html_a6376edeb446b04f35446eef9bc733614"><div class="ttname"><a href="item_8h.html#a6376edeb446b04f35446eef9bc733614">cmpItemPubDate</a></div><div class="ttdeci">int cmpItemPubDate(T *i1, T *i2)</div><div class="ttdoc">Compara a data de publicação de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00209">item.h:209</a></div></div>
+<div class="ttc" id="aitem_8h_html_a90bf6ee2b13fdab496905231e8da92bd"><div class="ttname"><a href="item_8h.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a></div><div class="ttdeci">int cmpItemCod(T *i1, T *i2)</div><div class="ttdoc">Compara o código de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00142">item.cpp:142</a></div></div>
+<div class="ttc" id="aitem_8h_html_aa12268281f91428b82dcd16feb0a6960"><div class="ttname"><a href="item_8h.html#aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</a></div><div class="ttdeci">int cmpItemTitle(T *i1, T *i2)</div><div class="ttdoc">Compara o título de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="item_8cpp_source.html#l00156">item.cpp:156</a></div></div>
+<div class="ttc" id="aitem_8h_html_ad0a3d7b870ddd8e99a8d9d7976054c24"><div class="ttname"><a href="item_8h.html#ad0a3d7b870ddd8e99a8d9d7976054c24">countItembyPubDate</a></div><div class="ttdeci">int countItembyPubDate(T *var1, T *var2)</div><div class="ttdoc">Conta os itens com uma data de publicação específica.</div><div class="ttdef"><b>Definição</b> <a href="#l00249">item.h:249</a></div></div>
+<div class="ttc" id="aitem_8h_html_af388ca3f141e6c9cedaf9dadea591f03"><div class="ttname"><a href="item_8h.html#af388ca3f141e6c9cedaf9dadea591f03">countItembyAuthor</a></div><div class="ttdeci">int countItembyAuthor(T *i1, T *i2)</div><div class="ttdoc">Conta os itens de um autor específico.</div><div class="ttdef"><b>Definição</b> <a href="#l00220">item.h:220</a></div></div>
+<div class="ttc" id="asettings_8h_html"><div class="ttname"><a href="settings_8h.html">settings.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Settings, que define configurações de empréstimos e descontos.</div></div>
+<div class="ttc" id="ausefull_8h_html"><div class="ttname"><a href="usefull_8h.html">usefull.h</a></div><div class="ttdoc">Ficheiro de cabeçalho que contém funções e classes utilitárias para o projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d3e28cc1810185d93ff04124b2d556c6.html">OneDrive - ESTGV</a></li><li class="navelem"><a class="el" href="dir_a524d83aec94684447b1cf88cb70b214.html">E.I</a></li><li class="navelem"><a class="el" href="dir_27e60cc2d663ee4a26521778caf6b7ad.html">ANO_2</a></li><li class="navelem"><a class="el" href="dir_7008205f3c2c78649e1822cc28943f4c.html">P.O.O</a></li><li class="navelem"><a class="el" href="dir_c2229b6104a6252cda15d8ccfc5b04b4.html">poo_project</a></li><li class="navelem"><a class="el" href="dir_2573c1f96dcd91d49c8382d2bfbb47dc.html">files</a></li><li class="navelem"><a class="el" href="dir_141d1c01e32ac11a220c9d72cf5111c0.html">header</a></li><li class="navelem"><a class="el" href="item_8h.html">item.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_gen__list_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a implementação de uma lista genérica. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &lt;typeinfo&gt;<?linebreak?>#include &lt;fstream&gt;<?linebreak?>#include &lt;vector&gt;<?linebreak?>#include &quot;./usefull.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_n_o_d_e">NODE&lt; T &gt;</link></para>
+
+<para>Classe que representa um nó de uma lista genérica. </para>
+</listitem>
+            <listitem><para>class <link linkend="_class_g___list">G_List&lt; T &gt;</link></para>
+
+<para>Classe que representa uma lista genérica. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50">checkType</link> (T *v1, T *v2)</para>
+
+<para>Verifica se dois objetos são do mesmo tipo. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_gen__list_8h_1a3b8765b3120da222720d8897d3795eb6">checkItemLoanType</link> (T *, T *)</para>
+
+<para>Verifica se dois itens de empréstimo são do mesmo tipo. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>T * <link linkend="_gen__list_8h_1a273a7d3373124ea132d9147b30a0319f">getLineContent</link> (vector&lt; string &gt;)</para>
+
+<para>Converte uma linha de texto em um objeto do tipo T. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a implementação de uma lista genérica. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_gen__list_8h_source">gen_list.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_gen__list_8h_1a3b8765b3120da222720d8897d3795eb6"/><section>
+    <title>checkItemLoanType()</title>
+<indexterm><primary>checkItemLoanType</primary><secondary>gen_list.h</secondary></indexterm>
+<indexterm><primary>gen_list.h</primary><secondary>checkItemLoanType</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int checkItemLoanType (T * v1, T * v2)</computeroutput></para><para>
+
+<para>Verifica se dois itens de empréstimo são do mesmo tipo. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos itens. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>v1</entry><entry>
+<para>Primeiro item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>v2</entry><entry>
+<para>Segundo item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>1 se os itens forem do mesmo tipo, 0 caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00800">800</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50"/><section>
+    <title>checkType()</title>
+<indexterm><primary>checkType</primary><secondary>gen_list.h</secondary></indexterm>
+<indexterm><primary>gen_list.h</primary><secondary>checkType</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int checkType (T * v1, T * v2)</computeroutput></para><para>
+
+<para>Verifica se dois objetos são do mesmo tipo. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos objetos. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>v1</entry><entry>
+<para>Primeiro objeto. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>v2</entry><entry>
+<para>Segundo objeto. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>1 se os objetos forem do mesmo tipo, 0 caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8h_source_1l00107">107</link> of file <link linkend="_gen__list_8h_source">gen_list.h</link>.</para>
+</section>
+<anchor xml:id="_gen__list_8h_1a273a7d3373124ea132d9147b30a0319f"/><section>
+    <title>getLineContent()</title>
+<indexterm><primary>getLineContent</primary><secondary>gen_list.h</secondary></indexterm>
+<indexterm><primary>gen_list.h</primary><secondary>getLineContent</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>T * getLineContent (vector&lt; string &gt; vars)</computeroutput></para><para>
+
+<para>Converte uma linha de texto em um objeto do tipo T. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo do objeto. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>vars</entry><entry>
+<para>Vetor de strings contendo os dados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o objeto criado. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00813">813</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+</section>
+</section>

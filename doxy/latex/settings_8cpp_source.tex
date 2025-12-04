@@ -1,0 +1,45 @@
+\doxysection{settings.\+cpp}
+\hypertarget{settings_8cpp_source}{}\label{settings_8cpp_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/settings.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/settings.cpp}}
+\mbox{\hyperlink{settings_8cpp}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{settings_8h}{./settings.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00009}00009\ \textcolor{keyword}{extern}\ G\_List\ <Settings>*\ \mbox{\hyperlink{settings_8cpp_a6134b40b301799c9f9f31c77ae713793}{s\_l}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00011}00011\ \textcolor{keywordtype}{int}\ Settings::last\_cod\ =\ 0;\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00021}\mbox{\hyperlink{class_settings_a7b31fdcf128f1370b1c05b0da92dce1f}{00021}}\ \mbox{\hyperlink{class_settings_ab7169a6eefce79566dd07db3b1e5e967}{Settings::Settings}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}},\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_settings_aeb5fa75803ebfe1248dad67dd0a604b3}{\_loan\_days}},\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{\_max\_books}},\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_settings_ab3dff1ddda89e3f24ae161f7278ab35d}{\_discount}},\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_settings_a9a50106e67564c6bc04d5780296c5d0b}{\_can\_prorrogation\_reservation}})\ \{}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00022}00022\ \ \ \ \ cod\ =\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00023}00023\ \ \ \ \ loan\_days\ =\ \mbox{\hyperlink{class_settings_aeb5fa75803ebfe1248dad67dd0a604b3}{\_loan\_days}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00024}00024\ \ \ \ \ max\_books\ =\ \mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{\_max\_books}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00025}00025\ \ \ \ \ discount\ =\ \mbox{\hyperlink{class_settings_ab3dff1ddda89e3f24ae161f7278ab35d}{\_discount}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00026}00026\ \ \ \ \ can\_prorrogation\_reservation\ =\ \mbox{\hyperlink{class_settings_a9a50106e67564c6bc04d5780296c5d0b}{\_can\_prorrogation\_reservation}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00027}00027\ \}}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00028}00028\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00033}\mbox{\hyperlink{class_settings_a8fd036a8b3afacdbbcd109366c885b6d}{00033}}\ \mbox{\hyperlink{class_settings_ab7169a6eefce79566dd07db3b1e5e967}{Settings::Settings}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}})\ \{}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00034}00034\ \ \ \ \ cod\ =\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00035}00035\ \ \ \ \ loan\_days\ =\ discount\ =\ 0.0;}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00036}00036\ \ \ \ \ max\_books\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00037}00037\ \ \ \ \ can\_prorrogation\_reservation\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00038}00038\ \}}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00043}\mbox{\hyperlink{class_settings_a4a65be5921dfc9fddc476e5320541d89}{00043}}\ \mbox{\hyperlink{class_settings_a4a65be5921dfc9fddc476e5320541d89}{Settings::\string~Settings}}()\ \{}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00044}00044\ \}}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00050}\mbox{\hyperlink{class_settings_aa396303930b4c2ef21c9ddc56754ddac}{00050}}\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_settings_aa396303930b4c2ef21c9ddc56754ddac}{Settings::file\_data}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00051}00051\ \ \ \ \ \textcolor{keywordflow}{return}\ to\_string(cod)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}\ +}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00052}00052\ \ \ \ \ \ \ \ \ to\_string(loan\_days)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}\ +}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00053}00053\ \ \ \ \ \ \ \ \ to\_string(max\_books)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}\ +}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00054}00054\ \ \ \ \ \ \ \ \ to\_string(discount)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}\ +}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00055}00055\ \ \ \ \ \ \ \ \ to\_string(can\_prorrogation\_reservation);}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00056}00056\ \}}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00057}00057\ }
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00065}00065\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00066}\mbox{\hyperlink{settings_8h_a350702c9eb07a03267d88c1042c2e5ba}{00066}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{settings_8cpp_a350702c9eb07a03267d88c1042c2e5ba}{cmpSettingsCod}}(T*\ aux1,\ T*\ aux2)\ \{}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00067}00067\ \ \ \ \ \mbox{\hyperlink{class_settings}{Settings}}*\ s1\ =\ (\mbox{\hyperlink{class_settings}{Settings}}*)aux1;}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00068}00068\ \ \ \ \ \mbox{\hyperlink{class_settings}{Settings}}*\ s2\ =\ (\mbox{\hyperlink{class_settings}{Settings}}*)aux2;}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00069}00069\ \ \ \ \ \textcolor{keywordflow}{return}\ s1-\/>\mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}}()\ -\/\ s2-\/>\mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}}();}
+\DoxyCodeLine{\Hypertarget{settings_8cpp_source_l00070}00070\ \}}
+
+\end{DoxyCode}

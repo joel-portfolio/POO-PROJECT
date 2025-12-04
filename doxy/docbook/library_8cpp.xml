@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_library_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</primary></indexterm>
+<para>
+
+<para>Implementação das funções e métodos da classe <link linkend="_class_library">Library</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./common.h&quot;<?linebreak?>#include &quot;./senior.h&quot;<?linebreak?>#include &quot;./student.h&quot;<?linebreak?>#include &quot;./teacher.h&quot;<?linebreak?>#include &quot;./magazine.h&quot;<?linebreak?>#include &quot;./educational.h&quot;<?linebreak?>#include &quot;./scientific.h&quot;<?linebreak?>#include &quot;./scifi.h&quot;<?linebreak?>#include &quot;./newspaper.h&quot;<?linebreak?>#include &quot;./reservation.h&quot;<?linebreak?>#include &quot;./loan.h&quot;<?linebreak?></programlisting><section>
+<title>Detailed Description</title>
+
+<para>Implementação das funções e métodos da classe <link linkend="_class_library">Library</link>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_library_8cpp_source">library.cpp</link>.</para>
+</section>
+</section>

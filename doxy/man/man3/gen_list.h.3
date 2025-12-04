@@ -1,0 +1,143 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h \- Ficheiro de cabeçalho para a implementação de uma lista genérica\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <typeinfo>\fP
+.br
+\fR#include <fstream>\fP
+.br
+\fR#include <vector>\fP
+.br
+\fR#include '\&./usefull\&.h'\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "class \fBNODE< T >\fP"
+.br
+.RI "Classe que representa um nó de uma lista genérica\&. "
+.ti -1c
+.RI "class \fBG_List< T >\fP"
+.br
+.RI "Classe que representa uma lista genérica\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcheckType\fP (T *v1, T *v2)"
+.br
+.RI "Verifica se dois objetos são do mesmo tipo\&. "
+.ti -1c
+.RI "template<class T> int \fBcheckItemLoanType\fP (T *, T *)"
+.br
+.RI "Verifica se dois itens de empréstimo são do mesmo tipo\&. "
+.ti -1c
+.RI "template<class T> T * \fBgetLineContent\fP (vector< string >)"
+.br
+.RI "Converte uma linha de texto em um objeto do tipo T\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Ficheiro de cabeçalho para a implementação de uma lista genérica\&. 
+
+
+.PP
+\fBAuthor\fP
+.RS 4
+Joel Martins (pv28262) 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBgen_list\&.h\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int checkItemLoanType (T * v1, T * v2)"
+
+.PP
+Verifica se dois itens de empréstimo são do mesmo tipo\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIv1\fP Primeiro item\&. 
+.br
+\fIv2\fP Segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+1 se os itens forem do mesmo tipo, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB800\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> int checkType (T * v1, T * v2)"
+
+.PP
+Verifica se dois objetos são do mesmo tipo\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos objetos\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIv1\fP Primeiro objeto\&. 
+.br
+\fIv2\fP Segundo objeto\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+1 se os objetos forem do mesmo tipo, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB107\fP of file \fBgen_list\&.h\fP\&.
+.SS "template<class T> T * getLineContent (vector< string > vars)"
+
+.PP
+Converte uma linha de texto em um objeto do tipo T\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo do objeto\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvars\fP Vetor de strings contendo os dados\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o objeto criado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB813\fP of file \fBgen_list\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

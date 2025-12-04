@@ -1,0 +1,696 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="gen__list_8h" kind="file" language="C++">
+    <compoundname>gen_list.h</compoundname>
+    <includes local="no">typeinfo</includes>
+    <includes local="no">fstream</includes>
+    <includes local="no">vector</includes>
+    <includes refid="usefull_8h" local="yes">./usefull.h</includes>
+    <includedby refid="library_8h" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h</includedby>
+    <includedby refid="book_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</includedby>
+    <includedby refid="educational_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</includedby>
+    <includedby refid="magazine_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/magazine.cpp</includedby>
+    <includedby refid="newspaper_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp</includedby>
+    <includedby refid="reader_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reader.cpp</includedby>
+    <includedby refid="scientific_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</includedby>
+    <includedby refid="scifi_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</includedby>
+    <includedby refid="student_8cpp" local="yes">C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h</label>
+        <link refid="gen__list_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>./usefull.h</label>
+        <link refid="usefull_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>algorithm</label>
+      </node>
+      <node id="7">
+        <label>conio.h</label>
+      </node>
+      <node id="3">
+        <label>fstream</label>
+      </node>
+      <node id="10">
+        <label>functional</label>
+      </node>
+      <node id="6">
+        <label>iostream</label>
+      </node>
+      <node id="14">
+        <label>sstream</label>
+      </node>
+      <node id="11">
+        <label>stdio.h</label>
+      </node>
+      <node id="12">
+        <label>stdlib.h</label>
+      </node>
+      <node id="13">
+        <label>string</label>
+      </node>
+      <node id="15">
+        <label>time.h</label>
+      </node>
+      <node id="2">
+        <label>typeinfo</label>
+      </node>
+      <node id="4">
+        <label>vector</label>
+      </node>
+      <node id="8">
+        <label>windows.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="22">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h</label>
+        <link refid="book_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h</label>
+        <link refid="common_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/current_reader.h</label>
+        <link refid="current__reader_8h"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/educational.h</label>
+        <link refid="educational_8h"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h</label>
+        <link refid="gen__list_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h</label>
+        <link refid="item_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h</label>
+        <link refid="library_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h</label>
+        <link refid="loan_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/magazine.h</label>
+        <link refid="magazine_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h</label>
+        <link refid="newspaper_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reader.h</label>
+        <link refid="reader_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h</label>
+        <link refid="scientific_8h"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h</label>
+        <link refid="scifi_8h"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/senior.h</label>
+        <link refid="senior_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h</label>
+        <link refid="settings_8h"/>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h</label>
+        <link refid="student_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/teacher.h</label>
+        <link refid="teacher_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</label>
+        <link refid="book_8cpp"/>
+      </node>
+      <node id="5">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp</label>
+        <link refid="common_8cpp"/>
+      </node>
+      <node id="12">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/current_reader.cpp</label>
+        <link refid="current__reader_8cpp"/>
+      </node>
+      <node id="25">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/educational.cpp</label>
+        <link refid="educational_8cpp"/>
+      </node>
+      <node id="6">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</label>
+        <link refid="gen__list_8cpp"/>
+      </node>
+      <node id="26">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</label>
+        <link refid="item_8cpp"/>
+      </node>
+      <node id="7">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</label>
+        <link refid="library_8cpp"/>
+      </node>
+      <node id="8">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp</label>
+        <link refid="loan_8cpp"/>
+      </node>
+      <node id="32">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/magazine.cpp</label>
+        <link refid="magazine_8cpp"/>
+      </node>
+      <node id="36">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/main.cpp</label>
+        <link refid="main_8cpp"/>
+      </node>
+      <node id="33">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp</label>
+        <link refid="newspaper_8cpp"/>
+      </node>
+      <node id="9">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reader.cpp</label>
+        <link refid="reader_8cpp"/>
+      </node>
+      <node id="19">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp</label>
+        <link refid="reservation_8cpp"/>
+      </node>
+      <node id="27">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scientific.cpp</label>
+        <link refid="scientific_8cpp"/>
+      </node>
+      <node id="28">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp</label>
+        <link refid="scifi_8cpp"/>
+      </node>
+      <node id="14">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/senior.cpp</label>
+        <link refid="senior_8cpp"/>
+      </node>
+      <node id="35">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp</label>
+        <link refid="settings_8cpp"/>
+      </node>
+      <node id="16">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/student.cpp</label>
+        <link refid="student_8cpp"/>
+      </node>
+      <node id="18">
+        <label>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/teacher.cpp</label>
+        <link refid="teacher_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="class_n_o_d_e" prot="public">NODE</innerclass>
+    <innerclass refid="class_g___list" prot="public">G_List</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int checkType</definition>
+        <argsstring>(T *v1, T *v2)</argsstring>
+        <name>checkType</name>
+        <param>
+          <type>T *</type>
+          <declname>v1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>v2</declname>
+        </param>
+        <briefdescription>
+<para>Verifica se dois objetos são do mesmo tipo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos objetos. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>v1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Primeiro objeto. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>v2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Segundo objeto. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>1 se os objetos forem do mesmo tipo, 0 caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="107" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" bodystart="107" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="gen__list_8h_1a3b8765b3120da222720d8897d3795eb6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>int checkItemLoanType</definition>
+        <argsstring>(T *, T *)</argsstring>
+        <name>checkItemLoanType</name>
+        <param>
+          <type>T *</type>
+          <declname>v1</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>v2</declname>
+        </param>
+        <briefdescription>
+<para>Verifica se dois itens de empréstimo são do mesmo tipo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo dos itens. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>v1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Primeiro item. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>v2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Segundo item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>1 se os itens forem do mesmo tipo, 0 caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="119" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="800" bodyend="804" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" declline="119" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="gen__list_8h_1a273a7d3373124ea132d9147b30a0319f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type>T *</type>
+        <definition>T * getLineContent</definition>
+        <argsstring>(vector&lt; string &gt;)</argsstring>
+        <name>getLineContent</name>
+        <param>
+          <type>vector&lt; string &gt;</type>
+          <declname>vars</declname>
+        </param>
+        <briefdescription>
+<para>Converte uma linha de texto em um objeto do tipo T. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo do objeto. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vars</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vetor de strings contendo os dados. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para o objeto criado. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" line="128" column="3" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" bodystart="813" bodyend="871" declfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h" declline="128" declcolumn="3"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Ficheiro de cabeçalho para a implementação de uma lista genérica. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Joel Martins (pv28262) </para>
+</simplesect>
+<simplesect kind="version"><para>1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>GEN_LIST_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GEN_LIST_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;typeinfo&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;fstream&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="usefull_8h" kindref="compound">./usefull.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_item" kindref="compound">Item</ref>;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_reader" kindref="compound">Reader</ref>;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_loan" kindref="compound">Loan</ref>;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal">std;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="28" refid="class_n_o_d_e" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE</ref><sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>T*<sp/>data;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*<sp/>next;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*<sp/>previous;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE</ref>();<sp/></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE</ref>(<ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*,<sp/>T*,<sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*);<sp/></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1aac843395e5d0294290bfa50a408e10a3" kindref="member">~NODE</ref>();<sp/></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*<sp/><ref refid="class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817" kindref="member">_next</ref>();<sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*<sp/><ref refid="class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975" kindref="member">_previous</ref>();<sp/></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>T*<sp/><ref refid="class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564" kindref="member">_data</ref>();<sp/></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817" kindref="member">_next</ref>(<ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*<sp/>var);<sp/></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975" kindref="member">_previous</ref>(<ref refid="class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0" kindref="member">NODE&lt;T&gt;</ref>*<sp/>var);<sp/></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564" kindref="member">_data</ref>(T*<sp/>var);<sp/></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_n_o_d_e_1a82914b86594c6dd0b778f203d155c4cc" kindref="member">show_data</ref>();<sp/></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/><ref refid="class_n_o_d_e_1ad9e0ffc4ef0efa21969fa812e943d8d6" kindref="member">file_data</ref>();<sp/></highlight></codeline>
+<codeline lineno="49"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="57" refid="class_g___list" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" kindref="member">G_List</ref><sp/>{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*<sp/>start;<sp/></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*<sp/>end;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" kindref="member">G_List</ref>();<sp/></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_g___list_1a4bc766c6b8c858ef95d6b6312b07cc56" kindref="member">~G_List</ref>();<sp/></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a239805a32a13f51bbc2d0e6a8f2a64b5" kindref="member">_push_front</ref>(T*);<sp/></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a103f2f3a9a8b609be3a2378ddbae33bd" kindref="member">_push_back</ref>(T*);<sp/></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1aebd2cd71f01f4776b7d8070db98661fe" kindref="member">push_sorted</ref>(T*,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>(*_function)(T*,<sp/>T*));<sp/></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a2907fc370399459f70ed4d7c6e6ebed2" kindref="member">pop_front</ref>();<sp/></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a7d8ec98abda26ff9bc5bc70bda515eda" kindref="member">pop_back</ref>();<sp/></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a6d923a2a23f77f221790c0095b603c15" kindref="member">_size</ref>();<sp/></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a658dfa54dd01c80a11cd04d737fd5c76" kindref="member">empty</ref>();<sp/></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1adfb4a6a2555e751971fa79b872a6a209" kindref="member">_start</ref>();<sp/></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1a5757487d670e575a29edbca99ff9a120" kindref="member">_end</ref>();<sp/></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a089a337bae1991d654b70c4cfbaf4116" kindref="member">remove</ref>(T*,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>(*_function)(T*,<sp/>T*));<sp/></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a089a337bae1991d654b70c4cfbaf4116" kindref="member">remove</ref>(<ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*);<sp/></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1a798d53de9b2986b985b6b132b46a7423" kindref="member">find</ref>(T*,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>(*_function)(T*,<sp/>T*));<sp/></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_n_o_d_e" kindref="compound">NODE&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1a524d08885c206623e345fcce63280b45" kindref="member">get</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal">);<sp/></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" kindref="member">G_List&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1ab0bb36cd25fc1dac2d246410522e09f5" kindref="member">count</ref>(T*,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>(*_function)(T*,<sp/>T*));<sp/></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a164d784734b11669296fd1fa9c1d13cc" kindref="member">fetchData</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>fname<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);<sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a0945e86280e8197fc6c8e01a5cf7f486" kindref="member">storeData</ref>(</highlight><highlight class="keywordtype">string</highlight><highlight class="normal"><sp/>fname<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);<sp/></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1adea2d5988e0727b162e2f12aeb3a7098" kindref="member">exportData</ref>();<sp/></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1a7678c6974973fe65312c69b88d0b1676" kindref="member">importData</ref>();<sp/></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1abffe13155fb93f6a5debb3db9d7a0b40" kindref="member">show_data</ref>();<sp/></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5" kindref="member">show_filtered_data</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt<sp/>=<sp/>99);<sp/></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" kindref="member">G_List&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1a83010af9d7341a85d83d0ccf40e72153" kindref="member">filtered_list</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt<sp/>=<sp/>99);<sp/></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>vector&lt;T&gt;<sp/><ref refid="class_g___list_1ab72916b0488ad40bc384b87446292fa3" kindref="member">to_vector</ref>();<sp/></highlight></codeline>
+<codeline lineno="89" refid="class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90" kindref="member">G_List&lt;T&gt;</ref>*<sp/><ref refid="class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a" kindref="member">searchClassFunc</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal">);<sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Declarações<sp/>explícitas<sp/>para<sp/>tipos<sp/>específicos</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><ref refid="class_g___list" kindref="compound">G_List&lt;Item&gt;</ref>*<sp/><ref refid="class_g___list_1a83010af9d7341a85d83d0ccf40e72153" kindref="member">G_List&lt;Item&gt;::filtered_list</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><ref refid="class_g___list" kindref="compound">G_List&lt;Reader&gt;</ref>*<sp/><ref refid="class_g___list_1a83010af9d7341a85d83d0ccf40e72153" kindref="member">G_List&lt;Reader&gt;::filtered_list</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5" kindref="member">G_List&lt;Reader&gt;::show_filtered_data</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5" kindref="member">G_List&lt;Loan&gt;::show_filtered_data</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5" kindref="member">G_List&lt;Item&gt;::show_filtered_data</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>opt);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="107" refid="gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50" kindref="member">checkType</ref>(T*<sp/>v1,<sp/>T*<sp/>v2)<sp/>{</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">typeid</highlight><highlight class="normal">(v1)<sp/>==<sp/></highlight><highlight class="keyword">typeid</highlight><highlight class="normal">(v2);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="gen__list_8h_1a3b8765b3120da222720d8897d3795eb6" kindref="member">checkItemLoanType</ref>(T*,<sp/>T*);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/>T&gt;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal">T*<sp/><ref refid="gen__list_8h_1a273a7d3373124ea132d9147b30a0319f" kindref="member">getLineContent</ref>(vector&lt;string&gt;);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>GEN_LIST_H</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h"/>
+  </compounddef>
+</doxygen>

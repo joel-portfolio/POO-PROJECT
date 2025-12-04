@@ -1,0 +1,15 @@
+digraph "Reservation::Reservation"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="Reservation::Reservation",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor da classe Reservation com código, item e leitor."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Reservation::_cod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_reservation.html#ab742e6195ea78b3b0cc16001d5f811f7",tooltip="Define o código da reserva."];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Reservation::_item",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_reservation.html#a536c0dc231735f05524a0748c3641621",tooltip="Define o item da reserva."];
+  Node1 -> Node4 [id="edge3_Node000001_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Reservation::_reader",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_reservation.html#aa58556d81e9d0dc4c850b5ab3464d41b",tooltip="Define o leitor da reserva."];
+}

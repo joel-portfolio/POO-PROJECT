@@ -1,0 +1,420 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>poo_project: Código-Fonte de C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">poo_project
+   </div>
+   <div id="projectbrief">Joel Martins - 28262 / Hugo Henrique Freitas - 23018 / Tiago Xu Liu - 22693</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('item_8cpp_source.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">item.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="item_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="educational_8h.html">./educational.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="scifi_8h.html">./scifi.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="scientific_8h.html">./scientific.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="magazine_8h.html">./magazine.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="newspaper_8h.html">./newspaper.h</a>&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="library_8h.html">./library.h</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keywordtype">int</span> Item::last_cod = 0; </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#pragma region CONST/DEST</span><span class="preprocessor"></span></div>
+<div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_item.html#af380456d00434fc74f5973beb8eb03bd">   30</a></span><a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a>(<span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>)</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    cod = <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    title = <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    author = <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    pub_date = <span class="keyword">new</span> <a class="code hl_class" href="class_date.html">Date</a>(<a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    available = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}</div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="foldopen" id="foldopen00046" data-start="{" data-end="}">
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_item.html#a76f42ac083956b9baa51f37e5204ca53">   46</a></span><a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a>(<span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>)</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>{</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    cod = last_cod++;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    title = <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    author = <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    pub_date = <span class="keyword">new</span> <a class="code hl_class" href="class_date.html">Date</a>(<a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    available = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="class_item.html#a2c7ca533a837ff8b4b0e50ef95bca408">   60</a></span><a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a>(<a class="code hl_class" href="class_date.html">Date</a>* <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>)</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>{</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    cod = 0;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    title = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    author = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    pub_date = <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    available = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>}</div>
+</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span></div>
+<div class="foldopen" id="foldopen00074" data-start="{" data-end="}">
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="class_item.html#a685eefea26d4770e15b590c8cf21832f">   74</a></span><a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a>(<span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>) {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    cod = <a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    title = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    author = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    pub_date = NULL;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    available = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>}</div>
+</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span></div>
+<div class="foldopen" id="foldopen00085" data-start="{" data-end="}">
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="class_item.html#a297720c02984eab37332ae795d22189d">   85</a></span><a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a>()</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>{</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    cod = 0;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    title = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    author = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    pub_date = NULL;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    available = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>}</div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span></div>
+<div class="foldopen" id="foldopen00099" data-start="{" data-end="}">
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="class_item.html#aa12a6d67599c4b1b687d885f389be392">   99</a></span><a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a>(<span class="keywordtype">string</span> <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>) {</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    cod = 0;</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    title = <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>;</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    author = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    pub_date = NULL;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    available = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>}</div>
+</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="preprocessor">#pragma endregion</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
+<div class="foldopen" id="foldopen00113" data-start="{" data-end="}">
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="class_item.html#a207f1afe651804710d5a5689c1922eb5">  113</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_item.html#a207f1afe651804710d5a5689c1922eb5">Item::_menu</a>() {</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    vector&lt;Item*&gt; items_arr = {</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_book.html">Book</a>(),</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_magazine.html">Magazine</a>(),</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_newspaper.html">Newspaper</a>()</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    };</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    vector&lt;function&lt;void()&gt;&gt; func_arr = {</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        [items_arr]() { items_arr[0]-&gt;_menu(); },</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        [items_arr]() { items_arr[1]-&gt;_menu(); },</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        [items_arr]() { items_arr[2]-&gt;_menu(); },</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>        [<span class="keyword">this</span>]() {<a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;show_data(); },</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>        [<span class="keyword">this</span>]() {<a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;exportData(); },</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>        [<span class="keyword">this</span>]() {<a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;importData(); }</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    };</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keywordtype">int</span> opt = <a class="code hl_function" href="usefull_8h.html#a34a01e53a778ee5f7c8278685aa46517">menu</a>(func_arr, { <span class="stringliteral">&quot;Book Menu&quot;</span>, <span class="stringliteral">&quot;Magazine Menu&quot;</span>, <span class="stringliteral">&quot;Newspaper Menu&quot;</span>, <span class="stringliteral">&quot;List Item&#39;s&quot;</span>,<span class="stringliteral">&quot;Export Item&#39;s&quot;</span>, <span class="stringliteral">&quot;Import Item&#39;s&quot;</span> }, <span class="stringliteral">&quot;Item&#39;s&quot;</span>);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> item : items_arr)</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        <span class="keyword">delete</span> item;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <span class="keywordflow">return</span> opt;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>}</div>
+</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00142" data-start="{" data-end="}">
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno"><a class="line" href="item_8h.html#a90bf6ee2b13fdab496905231e8da92bd">  142</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8cpp.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a>(T* i1, T* i2) {</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_class" href="class_item.html">Item</a>* v1 = (<a class="code hl_class" href="class_item.html">Item</a>*)i1, * v2 = (<a class="code hl_class" href="class_item.html">Item</a>*)i2;</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    <span class="keywordflow">return</span> v1-&gt;<a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>() - v2-&gt;_cod();</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>}</div>
+</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00156" data-start="{" data-end="}">
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno"><a class="line" href="item_8h.html#aa12268281f91428b82dcd16feb0a6960">  156</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8cpp.html#aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</a>(T* i1, T* i2)</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>{</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <a class="code hl_class" href="class_item.html">Item</a>* v1 = (<a class="code hl_class" href="class_item.html">Item</a>*)i1, * v2 = (<a class="code hl_class" href="class_item.html">Item</a>*)i2;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keywordflow">return</span> v1-&gt;<a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>().compare(v2-&gt;_title());</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>}</div>
+</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00171" data-start="{" data-end="}">
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno"><a class="line" href="item_8h.html#a1a1f2952ac86ba26e6f396bf3e8e33aa">  171</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8cpp.html#a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</a>(T* i1, T* i2)</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>{</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    <a class="code hl_class" href="class_item.html">Item</a>* v1 = (<a class="code hl_class" href="class_item.html">Item</a>*)i1, * v2 = (<a class="code hl_class" href="class_item.html">Item</a>*)i2;</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    <span class="keywordflow">return</span> v1-&gt;<a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>().compare(v2-&gt;_author());</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>}</div>
+</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00186" data-start="{" data-end="}">
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno"><a class="line" href="item_8h.html#a20a2339f2bccef277fbe3b30071c4b80">  186</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="item_8cpp.html#a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</a>(T* i1, T* i2)</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>{</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    <a class="code hl_class" href="class_item.html">Item</a>* v1 = (<a class="code hl_class" href="class_item.html">Item</a>*)i1, * v2 = (<a class="code hl_class" href="class_item.html">Item</a>*)i2;</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>    <span class="keywordflow">return</span> v1-&gt;<a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>() - v2-&gt;_pub_date();</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>}</div>
+</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00198" data-start="{" data-end="}">
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno"><a class="line" href="class_item.html#a9e4b11a7dece84064b9d2cbe29656f19">  198</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_item.html#a9e4b11a7dece84064b9d2cbe29656f19">Item::g_editItem</a>()</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>{</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    <span class="keywordtype">bool</span> isEducational, isScientific, isSciFi, isNewspaper, isMagazine, isBook;</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    isEducational = isScientific = isSciFi = isNewspaper = isMagazine = isBook = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    vector &lt;string&gt; str_v = { <span class="stringliteral">&quot;Category&quot;</span>, <span class="stringliteral">&quot;Title&quot;</span>, <span class="stringliteral">&quot;Author&quot;</span>, <span class="stringliteral">&quot;Publication Date&quot;</span> };</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    isEducational = is_same&lt;T, Educational&gt;::value;</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    isScientific = is_same&lt;T, Scientific&gt;::value;</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    isSciFi = is_same&lt;T, SciFi&gt;::value;</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    isNewspaper = is_same&lt;T, Newspaper&gt;::value;</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    isMagazine = is_same&lt;T, Magazine&gt;::value;</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    isBook = isEducational || isScientific || isSciFi;</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    <span class="keyword">this</span> = (T*)<span class="keyword">this</span>;</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    <span class="keywordflow">if</span> (is_same&lt;T, Book&gt;::value) {</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>        str_v.push_back(<span class="stringliteral">&quot;ISBN&quot;</span>);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>        <span class="keywordflow">if</span> (isEducational)</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>            str_v.push_back(<span class="stringliteral">&quot;Educational Level&quot;</span>);</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>        <span class="keywordflow">if</span> (isScientific)</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>            str_v.push_back(<span class="stringliteral">&quot;Field of Study&quot;</span>);</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    }</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (isMagazine)</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>        str_v.push_back(<span class="stringliteral">&quot;Issue Number&quot;</span>);</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (isNewspaper)</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>        str_v.push_back(<span class="stringliteral">&quot;ISSN&quot;</span>);</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    <span class="keywordtype">int</span> opt = <a class="code hl_function" href="usefull_8h.html#a172e51c8d0588d88e02656eaf3784350">opt_menu</a>(str_v, <span class="stringliteral">&quot;Item&quot;</span>);</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    <span class="keywordtype">int</span> ivar1;</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    <span class="keywordtype">string</span> svar1;</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span> </div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    <span class="keywordflow">if</span> (opt == 0) {</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>        <a class="code hl_function" href="class_item.html#af380456d00434fc74f5973beb8eb03bd">Item</a>* temp_i = NULL;</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>        str_v = { <span class="stringliteral">&quot;Educational&quot;</span>, <span class="stringliteral">&quot;Scientific&quot;</span>, <span class="stringliteral">&quot;SciFi&quot;</span>, <span class="stringliteral">&quot;Newspaper&quot;</span>, <span class="stringliteral">&quot;Magazine&quot;</span> };</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>        <span class="keywordflow">if</span> (isBook || isMagazine)</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>            str_v.pop_back();</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>        <span class="keywordflow">if</span> (isBook || isNewspaper)</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>            str_v.erase(str_v.begin() + 3);</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>        <span class="keywordflow">if</span> (isSciFi || !isBook)</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>            str_v.erase(str_v.begin() + 2);</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>        <span class="keywordflow">if</span> (isScientific || !isBook)</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>            str_v.erase(str_v.begin() + 1);</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>        <span class="keywordflow">if</span> (isEducational || !isBook)</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>            str_v.erase(str_v.begin());</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>        opt = <a class="code hl_function" href="usefull_8h.html#a172e51c8d0588d88e02656eaf3784350">opt_menu</a>(str_v, <span class="stringliteral">&quot;Select New Category&quot;</span>);</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Educational&quot;</span>)</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>            temp_i = <span class="keyword">new</span> <a class="code hl_class" href="class_educational.html">Educational</a>(<a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>(), <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>(), <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>(), <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>()-&gt;_date(), <a class="code hl_function" href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a>(), <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;New Education Level:&quot;</span>));</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Scientific&quot;</span>)</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>            temp_i = <span class="keyword">new</span> <a class="code hl_class" href="class_scientific.html">Scientific</a>(<a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>(), <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>(), <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>(), <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>()-&gt;_date(), <a class="code hl_function" href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a>(), <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;New Field of Study:&quot;</span>));</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;SciFi&quot;</span>)</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>            temp_i = <span class="keyword">new</span> <a class="code hl_class" href="class_sci_fi.html">SciFi</a>(<a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>(), <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>(), <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>(), <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>()-&gt;_date(), <a class="code hl_function" href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a>());</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Newspaper&quot;</span>)</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>            temp_i = <span class="keyword">new</span> <a class="code hl_class" href="class_newspaper.html">Newspaper</a>(<a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>(), <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>(), <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>(), <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>()-&gt;_date(), <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;New ISSN:&quot;</span>));</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Magazine&quot;</span>)</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>            temp_i = <span class="keyword">new</span> <a class="code hl_class" href="class_magazine.html">Magazine</a>(<a class="code hl_function" href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">_cod</a>(), <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>(), <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>(), <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>()-&gt;_date(), <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;New Issue Number:&quot;</span>));</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;remove(<span class="keyword">this</span>, <a class="code hl_function" href="item_8h.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a>);</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>        <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;push_sorted(temp_i, <a class="code hl_function" href="item_8h.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a>);</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    }</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (opt == 1) <a class="code hl_function" href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">_title</a>(<a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Enter new title: &quot;</span>));</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (opt == 2) <a class="code hl_function" href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">_author</a>(<a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Enter new author: &quot;</span>));</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (opt == 3)</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>    {</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>        <a class="code hl_class" href="class_date.html">Date</a>* temp_d = <span class="keyword">new</span> <a class="code hl_class" href="class_date.html">Date</a>(<a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Enter new publication date (DD-MM-YYYY): &quot;</span>));</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>        <span class="keywordflow">if</span> (temp_d-&gt;<a class="code hl_function" href="class_date.html#aac550f4cabb06d83c27e3149f5c4f28c">valid</a>())</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>            <a class="code hl_function" href="class_item.html#a3258f782c22e97ceb307619653d7a6da">_pub_date</a>(temp_d);</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>            <span class="keyword">delete</span> temp_d;</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>            cout &lt;&lt; <span class="stringliteral">&quot;Invalid date format. Try again!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>        }</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>    }</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (opt == 4) {</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>        <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;ISBN&quot;</span>) {</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>            <span class="keywordtype">int</span> int_t = <a class="code hl_function" href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</a>(<span class="stringliteral">&quot;New ISBN:&quot;</span>);</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>            NODE &lt;Item&gt;* temp_i = <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;filtered_list(5)-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(int_t), <a class="code hl_function" href="book_8h.html#aa5adc205c95d6ae3276fc65ef32caa8a">cmpBookIsbn</a>);</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>            <span class="keywordflow">if</span> (!temp_i) {</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>                <a class="code hl_function" href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a>(int_t);</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>                cout &lt;&lt; <span class="stringliteral">&quot;ISBN changed successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>            }</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>                cout &lt;&lt; <span class="stringliteral">&quot;Already exist a book with that ISBN! Try another one!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        }</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Issue Number&quot;</span>) {</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>            <span class="keywordtype">int</span> int_m = <a class="code hl_function" href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</a>(<span class="stringliteral">&quot;New Issue Number:&quot;</span>);</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>            NODE &lt;Item&gt;* temp_i = <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;filtered_list(4)-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(int_m), <a class="code hl_function" href="magazine_8h.html#a09261913dd7bf2291f04eaa82e72625e">cmpBookIssueNumber</a>);</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>            <span class="keywordflow">if</span> (!temp_i) {</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>                <a class="code hl_function" href="class_magazine.html#a1ee7d51621f462e0dc3a6b3a5c19c251">Magazine::_issue_number</a>(int_m);</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>                cout &lt;&lt; <span class="stringliteral">&quot;Issue Number changed successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>            }</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>                cout &lt;&lt; <span class="stringliteral">&quot;Already exist a book with that Issue Number! Try another one!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>        }</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;ISSN&quot;</span>) {</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>            <span class="keywordtype">int</span> int_m = <a class="code hl_function" href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</a>(<span class="stringliteral">&quot;New ISSN:&quot;</span>);</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>            NODE &lt;Item&gt;* temp_i = <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;filtered_list(3)-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_item.html#a297720c02984eab37332ae795d22189d">Item</a>(int_m), <a class="code hl_function" href="newspaper_8h.html#aba75727bc3f086703c5b27201049a8b9">cmpBookIssn</a>);</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>            <span class="keywordflow">if</span> (!temp_i) {</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>                <a class="code hl_function" href="class_newspaper.html#ac857e827769b626e5935f5e93c5dcf65">Newspaper::_issn</a>(int_m);</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>                cout &lt;&lt; <span class="stringliteral">&quot;ISSN changed successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>            }</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>                cout &lt;&lt; <span class="stringliteral">&quot;Already exist a book with that ISSN! Try another one!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>        }</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span> </div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    }</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (opt == 5)</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>        <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Educational Level&quot;</span>) {</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>            <span class="keywordtype">string</span> str_t = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;New Educational Level:&quot;</span>);</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>            NODE &lt;Item&gt;* temp_i = <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;filtered_list(0)-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_educational.html">Educational</a>(0, <span class="stringliteral">&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, <a class="code hl_function" href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a>(), str_t), <a class="code hl_function" href="educational_8h.html#a151e3876172031d3bd44442d49fd6a79">cmpEBEducationLevelbyISBN</a>);</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>            <span class="keywordflow">if</span> (!temp_i) {</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>                <a class="code hl_function" href="class_educational.html#ad227e9483b93d88a6321ec95aa958984">Educational::_education_level</a>(str_t);</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>                cout &lt;&lt; <span class="stringliteral">&quot;Education Level changed successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>            }</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>                cout &lt;&lt; <span class="stringliteral">&quot;&quot;</span><span class="stringliteral">&quot;Already exist at least two books with that ISBN and Education Level! Try another one!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>        }</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (str_v[opt] == <span class="stringliteral">&quot;Field of Study&quot;</span>) {</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>            <span class="keywordtype">string</span> str_t = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;New Field of Study:&quot;</span>);</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>            NODE &lt;Item&gt;* temp_i = <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>-&gt;filtered_list(1)-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_scientific.html">Scientific</a>(0, <span class="stringliteral">&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, <a class="code hl_function" href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a>(), str_t), <a class="code hl_function" href="scientific_8h.html#aa216bd960108d786a20301593467e70d">cmpSBFieldStudybyISBN</a>);</div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>            <span class="keywordflow">if</span> (!temp_i) {</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>                <a class="code hl_function" href="class_scientific.html#a13a790dc864e2c84c11d1ba26aeeaa5f">Scientific::_field_of_study</a>(str_t);</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>                cout &lt;&lt; <span class="stringliteral">&quot;Field of Study changed successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>            }</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>                cout &lt;&lt; <span class="stringliteral">&quot;&quot;</span><span class="stringliteral">&quot;Already exist at least two books with that ISBN and Field of Study! Try another one!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>        }</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>}</div>
+</div>
+<div class="ttc" id="abook_8h_html_aa5adc205c95d6ae3276fc65ef32caa8a"><div class="ttname"><a href="book_8h.html#aa5adc205c95d6ae3276fc65ef32caa8a">cmpBookIsbn</a></div><div class="ttdeci">int cmpBookIsbn(T *b1, T *b2)</div><div class="ttdoc">Compara o ISBN de dois livros.</div><div class="ttdef"><b>Definição</b> <a href="book_8cpp_source.html#l00075">book.cpp:75</a></div></div>
+<div class="ttc" id="aclass_book_html"><div class="ttname"><a href="class_book.html">Book</a></div><div class="ttdoc">Classe que representa um livro numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="book_8h_source.html#l00026">book.h:26</a></div></div>
+<div class="ttc" id="aclass_book_html_add45a84f90b4aac9f126cfffaa758b70"><div class="ttname"><a href="class_book.html#add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</a></div><div class="ttdeci">int _isbn() const</div><div class="ttdoc">Retorna o ISBN do livro.</div><div class="ttdef"><b>Definição</b> <a href="book_8h_source.html#l00071">book.h:71</a></div></div>
+<div class="ttc" id="aclass_date_html"><div class="ttname"><a href="class_date.html">Date</a></div><div class="ttdoc">Classe para manipulação de datas.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8h_source.html#l00039">usefull.h:39</a></div></div>
+<div class="ttc" id="aclass_date_html_aac550f4cabb06d83c27e3149f5c4f28c"><div class="ttname"><a href="class_date.html#aac550f4cabb06d83c27e3149f5c4f28c">Date::valid</a></div><div class="ttdeci">bool valid()</div><div class="ttdoc">Verifica se a data � válida.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8cpp_source.html#l00295">usefull.cpp:295</a></div></div>
+<div class="ttc" id="aclass_educational_html"><div class="ttname"><a href="class_educational.html">Educational</a></div><div class="ttdoc">Classe que representa um livro educativo numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="educational_8h_source.html#l00026">educational.h:27</a></div></div>
+<div class="ttc" id="aclass_educational_html_ad227e9483b93d88a6321ec95aa958984"><div class="ttname"><a href="class_educational.html#ad227e9483b93d88a6321ec95aa958984">Educational::_education_level</a></div><div class="ttdeci">string _education_level()</div><div class="ttdoc">Retorna o nível de educação do livro educativo.</div><div class="ttdef"><b>Definição</b> <a href="educational_8h_source.html#l00098">educational.h:98</a></div></div>
+<div class="ttc" id="aclass_item_html"><div class="ttname"><a href="class_item.html">Item</a></div><div class="ttdoc">Classe que representa um item numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00029">item.h:30</a></div></div>
+<div class="ttc" id="aclass_item_html_a207f1afe651804710d5a5689c1922eb5"><div class="ttname"><a href="class_item.html#a207f1afe651804710d5a5689c1922eb5">Item::_menu</a></div><div class="ttdeci">int _menu() override</div><div class="ttdoc">Método virtual para exibir o menu de gestão de itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00113">item.cpp:113</a></div></div>
+<div class="ttc" id="aclass_item_html_a297720c02984eab37332ae795d22189d"><div class="ttname"><a href="class_item.html#a297720c02984eab37332ae795d22189d">Item::Item</a></div><div class="ttdeci">Item()</div><div class="ttdoc">Construtor padrão da classe Item.</div><div class="ttdef"><b>Definição</b> <a href="#l00085">item.cpp:85</a></div></div>
+<div class="ttc" id="aclass_item_html_a3258f782c22e97ceb307619653d7a6da"><div class="ttname"><a href="class_item.html#a3258f782c22e97ceb307619653d7a6da">Item::_pub_date</a></div><div class="ttdeci">Date * _pub_date() const</div><div class="ttdoc">Retorna a data de publicação do item.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00108">item.h:108</a></div></div>
+<div class="ttc" id="aclass_item_html_a3d9244d8854c1d623e5da26aba848b31"><div class="ttname"><a href="class_item.html#a3d9244d8854c1d623e5da26aba848b31">Item::_cod</a></div><div class="ttdeci">int _cod() const</div><div class="ttdoc">Retorna o código do item.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00105">item.h:105</a></div></div>
+<div class="ttc" id="aclass_item_html_a7e21e5a9c742a31f86337c9e14b72b8b"><div class="ttname"><a href="class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b">Item::_author</a></div><div class="ttdeci">string _author() const</div><div class="ttdoc">Retorna o autor do item.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00107">item.h:107</a></div></div>
+<div class="ttc" id="aclass_item_html_a9e4b11a7dece84064b9d2cbe29656f19"><div class="ttname"><a href="class_item.html#a9e4b11a7dece84064b9d2cbe29656f19">Item::g_editItem</a></div><div class="ttdeci">void g_editItem()</div><div class="ttdoc">Método template para editar um item.</div><div class="ttdef"><b>Definição</b> <a href="#l00198">item.cpp:198</a></div></div>
+<div class="ttc" id="aclass_item_html_aadd5a3b854b69fcfefd4b64638c20344"><div class="ttname"><a href="class_item.html#aadd5a3b854b69fcfefd4b64638c20344">Item::_title</a></div><div class="ttdeci">string _title() const</div><div class="ttdoc">Retorna o título do item.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00106">item.h:106</a></div></div>
+<div class="ttc" id="aclass_item_html_af380456d00434fc74f5973beb8eb03bd"><div class="ttname"><a href="class_item.html#af380456d00434fc74f5973beb8eb03bd">Item::Item</a></div><div class="ttdeci">Item(int _cod, string _title, string _author, string _pub_date)</div><div class="ttdoc">Construtor da classe Item com todos os parâmetros.</div><div class="ttdef"><b>Definição</b> <a href="#l00030">item.cpp:30</a></div></div>
+<div class="ttc" id="aclass_library_html_a1aafa334faa9b6f808856cc37081f7a5"><div class="ttname"><a href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">Library::str_cin</a></div><div class="ttdeci">string str_cin(string question)</div><div class="ttdoc">Lê uma string da entrada do utilizador.</div><div class="ttdef"><b>Definição</b> <a href="library_8cpp_source.html#l00135">library.cpp:135</a></div></div>
+<div class="ttc" id="aclass_library_html_a1c0dc7da92fa91f8a6428777fadcac0d"><div class="ttname"><a href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">Library::i_l</a></div><div class="ttdeci">G_List&lt; Item &gt; * i_l</div><div class="ttdoc">Lista de itens.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00032">library.h:32</a></div></div>
+<div class="ttc" id="aclass_library_html_a3c3531e6f42a11ce7c8a8b59bb05bd4f"><div class="ttname"><a href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">Library::int_cin</a></div><div class="ttdeci">int int_cin(string question)</div><div class="ttdoc">Lê um inteiro da entrada do utilizador.</div><div class="ttdef"><b>Definição</b> <a href="library_8cpp_source.html#l00147">library.cpp:147</a></div></div>
+<div class="ttc" id="aclass_magazine_html"><div class="ttname"><a href="class_magazine.html">Magazine</a></div><div class="ttdoc">Classe que representa uma revista numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="magazine_8h_source.html#l00025">magazine.h:26</a></div></div>
+<div class="ttc" id="aclass_magazine_html_a1ee7d51621f462e0dc3a6b3a5c19c251"><div class="ttname"><a href="class_magazine.html#a1ee7d51621f462e0dc3a6b3a5c19c251">Magazine::_issue_number</a></div><div class="ttdeci">string _issue_number() const</div><div class="ttdoc">Retorna o número da edição da revista.</div><div class="ttdef"><b>Definição</b> <a href="magazine_8h_source.html#l00081">magazine.h:81</a></div></div>
+<div class="ttc" id="aclass_newspaper_html"><div class="ttname"><a href="class_newspaper.html">Newspaper</a></div><div class="ttdoc">Classe que representa um jornal numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="newspaper_8h_source.html#l00024">newspaper.h:25</a></div></div>
+<div class="ttc" id="aclass_newspaper_html_ac857e827769b626e5935f5e93c5dcf65"><div class="ttname"><a href="class_newspaper.html#ac857e827769b626e5935f5e93c5dcf65">Newspaper::_issn</a></div><div class="ttdeci">string _issn() const</div><div class="ttdoc">Retorna o ISSN do jornal.</div><div class="ttdef"><b>Definição</b> <a href="newspaper_8h_source.html#l00076">newspaper.h:76</a></div></div>
+<div class="ttc" id="aclass_sci_fi_html"><div class="ttname"><a href="class_sci_fi.html">SciFi</a></div><div class="ttdoc">Classe que representa um livro de ficção científica numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="scifi_8h_source.html#l00025">scifi.h:26</a></div></div>
+<div class="ttc" id="aclass_scientific_html"><div class="ttname"><a href="class_scientific.html">Scientific</a></div><div class="ttdoc">Classe que representa um livro científico numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="scientific_8h_source.html#l00026">scientific.h:27</a></div></div>
+<div class="ttc" id="aclass_scientific_html_a13a790dc864e2c84c11d1ba26aeeaa5f"><div class="ttname"><a href="class_scientific.html#a13a790dc864e2c84c11d1ba26aeeaa5f">Scientific::_field_of_study</a></div><div class="ttdeci">string _field_of_study() const</div><div class="ttdoc">Retorna o campo de estudo do livro científico.</div><div class="ttdef"><b>Definição</b> <a href="scientific_8h_source.html#l00083">scientific.h:83</a></div></div>
+<div class="ttc" id="aeducational_8h_html"><div class="ttname"><a href="educational_8h.html">educational.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Educational.</div></div>
+<div class="ttc" id="aeducational_8h_html_a151e3876172031d3bd44442d49fd6a79"><div class="ttname"><a href="educational_8h.html#a151e3876172031d3bd44442d49fd6a79">cmpEBEducationLevelbyISBN</a></div><div class="ttdeci">int cmpEBEducationLevelbyISBN(T *b1, T *b2)</div><div class="ttdoc">Compara o nível de educação de dois livros educativos com base no ISBN.</div><div class="ttdef"><b>Definição</b> <a href="educational_8cpp_source.html#l00058">educational.cpp:58</a></div></div>
+<div class="ttc" id="aitem_8cpp_html_a1a1f2952ac86ba26e6f396bf3e8e33aa"><div class="ttname"><a href="item_8cpp.html#a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</a></div><div class="ttdeci">int cmpItemAuthor(T *i1, T *i2)</div><div class="ttdoc">Compara o autor de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00171">item.cpp:171</a></div></div>
+<div class="ttc" id="aitem_8cpp_html_a20a2339f2bccef277fbe3b30071c4b80"><div class="ttname"><a href="item_8cpp.html#a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</a></div><div class="ttdeci">int cmpPubDate(T *i1, T *i2)</div><div class="ttdoc">Compara a data de publicação de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00186">item.cpp:186</a></div></div>
+<div class="ttc" id="aitem_8cpp_html_a90bf6ee2b13fdab496905231e8da92bd"><div class="ttname"><a href="item_8cpp.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a></div><div class="ttdeci">int cmpItemCod(T *i1, T *i2)</div><div class="ttdoc">Compara o código de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00142">item.cpp:142</a></div></div>
+<div class="ttc" id="aitem_8cpp_html_aa12268281f91428b82dcd16feb0a6960"><div class="ttname"><a href="item_8cpp.html#aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</a></div><div class="ttdeci">int cmpItemTitle(T *i1, T *i2)</div><div class="ttdoc">Compara o título de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00156">item.cpp:156</a></div></div>
+<div class="ttc" id="aitem_8h_html_a90bf6ee2b13fdab496905231e8da92bd"><div class="ttname"><a href="item_8h.html#a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</a></div><div class="ttdeci">int cmpItemCod(T *i1, T *i2)</div><div class="ttdoc">Compara o código de dois itens.</div><div class="ttdef"><b>Definição</b> <a href="#l00142">item.cpp:142</a></div></div>
+<div class="ttc" id="alibrary_8h_html"><div class="ttname"><a href="library_8h.html">library.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Library.</div></div>
+<div class="ttc" id="amagazine_8h_html"><div class="ttname"><a href="magazine_8h.html">magazine.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Magazine.</div></div>
+<div class="ttc" id="amagazine_8h_html_a09261913dd7bf2291f04eaa82e72625e"><div class="ttname"><a href="magazine_8h.html#a09261913dd7bf2291f04eaa82e72625e">cmpBookIssueNumber</a></div><div class="ttdeci">int cmpBookIssueNumber(T *var1, T *var2)</div><div class="ttdoc">Compara o número da edição de duas revistas.</div><div class="ttdef"><b>Definição</b> <a href="magazine_8cpp_source.html#l00216">magazine.cpp:216</a></div></div>
+<div class="ttc" id="anewspaper_8h_html"><div class="ttname"><a href="newspaper_8h.html">newspaper.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Newspaper.</div></div>
+<div class="ttc" id="anewspaper_8h_html_aba75727bc3f086703c5b27201049a8b9"><div class="ttname"><a href="newspaper_8h.html#aba75727bc3f086703c5b27201049a8b9">cmpBookIssn</a></div><div class="ttdeci">int cmpBookIssn(T *var1, T *var2)</div><div class="ttdoc">Compara o ISSN de dois jornais.</div><div class="ttdef"><b>Definição</b> <a href="newspaper_8cpp_source.html#l00031">newspaper.cpp:31</a></div></div>
+<div class="ttc" id="ascientific_8h_html"><div class="ttname"><a href="scientific_8h.html">scientific.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Scientific.</div></div>
+<div class="ttc" id="ascientific_8h_html_aa216bd960108d786a20301593467e70d"><div class="ttname"><a href="scientific_8h.html#aa216bd960108d786a20301593467e70d">cmpSBFieldStudybyISBN</a></div><div class="ttdeci">int cmpSBFieldStudybyISBN(T *s1, T *s2)</div><div class="ttdoc">Compara o campo de estudo de dois livros científicos com base no ISBN.</div><div class="ttdef"><b>Definição</b> <a href="scientific_8cpp_source.html#l00044">scientific.cpp:44</a></div></div>
+<div class="ttc" id="ascifi_8h_html"><div class="ttname"><a href="scifi_8h.html">scifi.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe SciFi.</div></div>
+<div class="ttc" id="ausefull_8h_html_a172e51c8d0588d88e02656eaf3784350"><div class="ttname"><a href="usefull_8h.html#a172e51c8d0588d88e02656eaf3784350">opt_menu</a></div><div class="ttdeci">int opt_menu(vector&lt; string &gt; menu_opt, string title)</div><div class="ttdoc">Exibe um menu de opções.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8cpp_source.html#l00146">usefull.cpp:146</a></div></div>
+<div class="ttc" id="ausefull_8h_html_a34a01e53a778ee5f7c8278685aa46517"><div class="ttname"><a href="usefull_8h.html#a34a01e53a778ee5f7c8278685aa46517">menu</a></div><div class="ttdeci">int menu(vector&lt; function&lt; void()&gt; &gt; func_arr, vector&lt; string &gt; menu_opt, string menu_name)</div><div class="ttdoc">Exibe um menu interativo.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8cpp_source.html#l00095">usefull.cpp:95</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d3e28cc1810185d93ff04124b2d556c6.html">OneDrive - ESTGV</a></li><li class="navelem"><a class="el" href="dir_a524d83aec94684447b1cf88cb70b214.html">E.I</a></li><li class="navelem"><a class="el" href="dir_27e60cc2d663ee4a26521778caf6b7ad.html">ANO_2</a></li><li class="navelem"><a class="el" href="dir_7008205f3c2c78649e1822cc28943f4c.html">P.O.O</a></li><li class="navelem"><a class="el" href="dir_c2229b6104a6252cda15d8ccfc5b04b4.html">poo_project</a></li><li class="navelem"><a class="el" href="dir_2573c1f96dcd91d49c8382d2bfbb47dc.html">files</a></li><li class="navelem"><a class="el" href="dir_0cc21616a9aa6c99775004ed7c09aea8.html">source</a></li><li class="navelem"><a class="el" href="item_8cpp.html">item.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

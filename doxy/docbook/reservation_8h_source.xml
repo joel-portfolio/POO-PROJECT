@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_reservation_8h_source" xml:lang="en-US">
+<title>reservation.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_reservation_8h_source_1l00001"/>00001 
+<anchor xml:id="_reservation_8h_source_1l00007"/>00007 
+<anchor xml:id="_reservation_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;RESERVATION_H</emphasis>
+<anchor xml:id="_reservation_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;RESERVATION_H</emphasis>
+<anchor xml:id="_reservation_8h_source_1l00010"/>00010 
+<anchor xml:id="_reservation_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&lt;string&gt;</emphasis>
+<anchor xml:id="_reservation_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&lt;iostream&gt;</emphasis>
+<anchor xml:id="_reservation_8h_source_1l00013"/>00013 
+<anchor xml:id="_reservation_8h_source_1l00014"/>00014 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_reservation_8h_source_1l00015"/>00015 
+<anchor xml:id="_reservation_8h_source_1l00020"/><link linkend="_class_reservation">00020</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_reservation_1a75677885266d5be5b5714b0b291e2983">Reservation</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link>&#32;{
+<anchor xml:id="_reservation_8h_source_1l00021"/>00021 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_reservation_8h_source_1l00022"/>00022 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;cod;&#32;
+<anchor xml:id="_reservation_8h_source_1l00023"/>00023 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;item;&#32;
+<anchor xml:id="_reservation_8h_source_1l00024"/>00024 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;reader;&#32;
+<anchor xml:id="_reservation_8h_source_1l00025"/>00025 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;last_cod;&#32;
+<anchor xml:id="_reservation_8h_source_1l00026"/>00026 
+<anchor xml:id="_reservation_8h_source_1l00027"/>00027 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_reservation_8h_source_1l00034"/>00034 &#32;&#32;&#32;&#32;<link linkend="_class_reservation_1a75677885266d5be5b5714b0b291e2983">Reservation</link>(<emphasis role="keywordtype">int</emphasis>,&#32;<link linkend="_class_item">Item</link>*,&#32;<link linkend="_class_reader">Reader</link>*);
+<anchor xml:id="_reservation_8h_source_1l00035"/>00035 
+<anchor xml:id="_reservation_8h_source_1l00041"/>00041 &#32;&#32;&#32;&#32;<link linkend="_class_reservation_1a75677885266d5be5b5714b0b291e2983">Reservation</link>(<link linkend="_class_item">Item</link>*,&#32;<link linkend="_class_reader">Reader</link>*);
+<anchor xml:id="_reservation_8h_source_1l00042"/>00042 
+<anchor xml:id="_reservation_8h_source_1l00047"/>00047 &#32;&#32;&#32;&#32;<link linkend="_class_reservation_1a75677885266d5be5b5714b0b291e2983">Reservation</link>(<link linkend="_class_item">Item</link>*);
+<anchor xml:id="_reservation_8h_source_1l00048"/>00048 
+<anchor xml:id="_reservation_8h_source_1l00053"/>00053 &#32;&#32;&#32;&#32;<link linkend="_class_reservation_1a75677885266d5be5b5714b0b291e2983">Reservation</link>(<link linkend="_class_reader">Reader</link>*);
+<anchor xml:id="_reservation_8h_source_1l00054"/>00054 
+<anchor xml:id="_reservation_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;<link linkend="_class_reservation_1abf387b06b84f8a12c8e2e95d431d3d60">~Reservation</link>();
+<anchor xml:id="_reservation_8h_source_1l00059"/>00059 
+<anchor xml:id="_reservation_8h_source_1l00060"/>00060 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;Setters</emphasis>
+<anchor xml:id="_reservation_8h_source_1l00065"/><link linkend="_class_reservation_1a013f2c6236ee3acf8ff162c39f19ae04">00065</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reservation_1a013f2c6236ee3acf8ff162c39f19ae04">genCod</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;last_cod&#32;+&#32;1;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00066"/>00066 
+<anchor xml:id="_reservation_8h_source_1l00071"/><link linkend="_class_reservation_1ab742e6195ea78b3b0cc16001d5f811f7">00071</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_reservation_1ab742e6195ea78b3b0cc16001d5f811f7">_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;cod&#32;=&#32;val;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00072"/>00072 
+<anchor xml:id="_reservation_8h_source_1l00077"/><link linkend="_class_reservation_1aa58556d81e9d0dc4c850b5ab3464d41b">00077</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_reservation_1aa58556d81e9d0dc4c850b5ab3464d41b">_reader</link>(<link linkend="_class_reader">Reader</link>*&#32;val)&#32;{&#32;reader&#32;=&#32;val;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00078"/>00078 
+<anchor xml:id="_reservation_8h_source_1l00083"/><link linkend="_class_reservation_1a536c0dc231735f05524a0748c3641621">00083</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_reservation_1a536c0dc231735f05524a0748c3641621">_item</link>(<link linkend="_class_item">Item</link>*&#32;val)&#32;{&#32;item&#32;=&#32;val;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00084"/>00084 
+<anchor xml:id="_reservation_8h_source_1l00089"/><link linkend="_class_reservation_1ae6a71b0d8bb622babfd359e90ff4ac62">00089</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_reservation_1ae6a71b0d8bb622babfd359e90ff4ac62">_last_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;last_cod&#32;=&#32;val;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00090"/>00090 
+<anchor xml:id="_reservation_8h_source_1l00091"/>00091 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;Getters</emphasis>
+<anchor xml:id="_reservation_8h_source_1l00096"/><link linkend="_class_reservation_1a320a2afab11473bf160d78855822690e">00096</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reservation_1a320a2afab11473bf160d78855822690e">_cod</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;cod;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00097"/>00097 
+<anchor xml:id="_reservation_8h_source_1l00102"/><link linkend="_class_reservation_1ad4295fde72e098e44b3bcfd0a26f0f8f">00102</link> &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_reservation_1ad4295fde72e098e44b3bcfd0a26f0f8f">_reader</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;reader;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00103"/>00103 
+<anchor xml:id="_reservation_8h_source_1l00108"/><link linkend="_class_reservation_1a3ea23f03d51b6661e571f8a4a0cbac60">00108</link> &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_reservation_1a3ea23f03d51b6661e571f8a4a0cbac60">_item</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;item;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00109"/>00109 
+<anchor xml:id="_reservation_8h_source_1l00114"/><link linkend="_class_reservation_1ae3cfae953dd052fabe810a40fa51783b">00114</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reservation_1ae3cfae953dd052fabe810a40fa51783b">_last_cod</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;last_cod;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00115"/>00115 
+<anchor xml:id="_reservation_8h_source_1l00120"/><link linkend="_class_reservation_1af533d78b5337255440709f2584f6fe89">00120</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reservation_1af533d78b5337255440709f2584f6fe89">file_data</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_reservation_8h_source_1l00121"/>00121 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="stringliteral">&quot;r&quot;</emphasis>&#32;+&#32;to_string(cod)&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;to_string(item-&gt;_cod())&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;to_string(reader-&gt;_cod());
+<anchor xml:id="_reservation_8h_source_1l00122"/>00122 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00123"/>00123 
+<anchor xml:id="_reservation_8h_source_1l00128"/><link linkend="_class_reservation_1a526e934f48a387ad4b9122e3d2dbabe4">00128</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_reservation_1a526e934f48a387ad4b9122e3d2dbabe4">show_data</link>(<emphasis role="keywordtype">bool</emphasis>&#32;onlySettings&#32;=&#32;<emphasis role="keyword">false</emphasis>)<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_reservation_8h_source_1l00129"/>00129 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;(onlySettings&#32;?&#32;<emphasis role="stringliteral">&quot;Cod:&#32;&quot;</emphasis>&#32;+&#32;to_string(cod)&#32;+&#32;<emphasis role="stringliteral">&quot;\n&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_reservation_8h_source_1l00130"/>00130 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_reservation_8h_source_1l00131"/>00131 };
+<anchor xml:id="_reservation_8h_source_1l00132"/>00132 
+<anchor xml:id="_reservation_8h_source_1l00140"/>00140 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_reservation_8h_source_1l00141"/>00141 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_reservation_8h_1a98d15ac02309bae15faff82ca39b1fd1">countReservReader</link>(T*,&#32;T*);
+<anchor xml:id="_reservation_8h_source_1l00142"/>00142 
+<anchor xml:id="_reservation_8h_source_1l00143"/>00143 <emphasis role="preprocessor">#endif&#32;</emphasis><emphasis role="comment">//&#32;RESERVATION_H</emphasis>
+</programlisting></section>

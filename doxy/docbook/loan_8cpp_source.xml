@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_loan_8cpp_source" xml:lang="en-US">
+<title>loan.cpp</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_loan_8cpp_source_1l00001"/>00001 
+<anchor xml:id="_loan_8cpp_source_1l00007"/>00007 
+<anchor xml:id="_loan_8cpp_source_1l00008"/>00008 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_item_8h">./item.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00009"/>00009 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_educational_8h">./educational.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00010"/>00010 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_student_8h">./student.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_common_8h">./common.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_senior_8h">./senior.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_teacher_8h">./teacher.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00014"/>00014 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_reservation_8h">./reservation.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_loan_8h">./loan.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00016"/>00016 
+<anchor xml:id="_loan_8cpp_source_1l00017"/>00017 <emphasis role="keyword">extern</emphasis>&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>;&#32;
+<anchor xml:id="_loan_8cpp_source_1l00018"/>00018 
+<anchor xml:id="_loan_8cpp_source_1l00019"/>00019 <emphasis role="keywordtype">int</emphasis>&#32;Loan::last_cod&#32;=&#32;0;&#32;
+<anchor xml:id="_loan_8cpp_source_1l00020"/>00020 
+<anchor xml:id="_loan_8cpp_source_1l00021"/>00021 <emphasis role="preprocessor">#pragma&#32;region&#32;CLASS</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00022"/>00022 <emphasis role="preprocessor">#pragma&#32;region&#32;CONSTRUCTORS</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00023"/>00023 
+<anchor xml:id="_loan_8cpp_source_1l00028"/><link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">00028</link> <link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan::Loan</link>(<link linkend="_class_item">Item</link>*&#32;_i)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00029"/>00029 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_loan_8cpp_source_1l00030"/>00030 &#32;&#32;&#32;&#32;item&#32;=&#32;_i;
+<anchor xml:id="_loan_8cpp_source_1l00031"/>00031 &#32;&#32;&#32;&#32;reader&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00032"/>00032 &#32;&#32;&#32;&#32;s_date&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00033"/>00033 &#32;&#32;&#32;&#32;f_date&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00034"/>00034 &#32;&#32;&#32;&#32;delivered&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00035"/>00035 }
+<anchor xml:id="_loan_8cpp_source_1l00036"/>00036 
+<anchor xml:id="_loan_8cpp_source_1l00042"/><link linkend="_class_loan_1a4a0dd38423a33dfb660d5861a6de01c4">00042</link> <link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan::Loan</link>(<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>,&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00043"/>00043 &#32;&#32;&#32;&#32;cod&#32;=&#32;<link linkend="_class_loan_1abb3108f133614115efc07d22f2fa9591">genCod</link>();
+<anchor xml:id="_loan_8cpp_source_1l00044"/>00044 &#32;&#32;&#32;&#32;item&#32;=&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>;
+<anchor xml:id="_loan_8cpp_source_1l00045"/>00045 &#32;&#32;&#32;&#32;reader&#32;=&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>;
+<anchor xml:id="_loan_8cpp_source_1l00046"/>00046 &#32;&#32;&#32;&#32;s_date&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_date">Date</link>();
+<anchor xml:id="_loan_8cpp_source_1l00047"/>00047 &#32;&#32;&#32;&#32;f_date&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_date">Date</link>(<link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">Library::_settings&lt;Loan&gt;</link>()-&gt;_loan_days()&#32;*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>-&gt;_settings()-&gt;_loan_days());
+<anchor xml:id="_loan_8cpp_source_1l00048"/>00048 &#32;&#32;&#32;&#32;delivered&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00049"/>00049 }
+<anchor xml:id="_loan_8cpp_source_1l00050"/>00050 
+<anchor xml:id="_loan_8cpp_source_1l00055"/><link linkend="_class_loan_1aa8b623a09a26a5e8bdcb78fb47a7d021">00055</link> <link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan::Loan</link>(<link linkend="_class_reader">Reader</link>*&#32;_p)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00056"/>00056 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_loan_8cpp_source_1l00057"/>00057 &#32;&#32;&#32;&#32;item&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00058"/>00058 &#32;&#32;&#32;&#32;reader&#32;=&#32;_p;
+<anchor xml:id="_loan_8cpp_source_1l00059"/>00059 &#32;&#32;&#32;&#32;s_date&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00060"/>00060 &#32;&#32;&#32;&#32;f_date&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00061"/>00061 &#32;&#32;&#32;&#32;delivered&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00062"/>00062 }
+<anchor xml:id="_loan_8cpp_source_1l00063"/>00063 
+<anchor xml:id="_loan_8cpp_source_1l00072"/><link linkend="_class_loan_1ac3d98152dfdeb5d7f771a11dc711403f">00072</link> <link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan::Loan</link>(<emphasis role="keywordtype">int</emphasis>&#32;l_cod,&#32;<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>,&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00073"/>00073 &#32;&#32;&#32;&#32;cod&#32;=&#32;l_cod;
+<anchor xml:id="_loan_8cpp_source_1l00074"/>00074 &#32;&#32;&#32;&#32;item&#32;=&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>;
+<anchor xml:id="_loan_8cpp_source_1l00075"/>00075 &#32;&#32;&#32;&#32;reader&#32;=&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>;
+<anchor xml:id="_loan_8cpp_source_1l00076"/>00076 &#32;&#32;&#32;&#32;s_date&#32;=&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>;
+<anchor xml:id="_loan_8cpp_source_1l00077"/>00077 &#32;&#32;&#32;&#32;f_date&#32;=&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>;
+<anchor xml:id="_loan_8cpp_source_1l00078"/>00078 &#32;&#32;&#32;&#32;delivered&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00079"/>00079 }
+<anchor xml:id="_loan_8cpp_source_1l00080"/>00080 
+<anchor xml:id="_loan_8cpp_source_1l00090"/><link linkend="_class_loan_1a851a439029cd28892b98cfeeb8c9e085">00090</link> <link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan::Loan</link>(<emphasis role="keywordtype">int</emphasis>&#32;l_cod,&#32;<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>,&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>,&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00091"/>00091 &#32;&#32;&#32;&#32;cod&#32;=&#32;l_cod;
+<anchor xml:id="_loan_8cpp_source_1l00092"/>00092 &#32;&#32;&#32;&#32;item&#32;=&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>;
+<anchor xml:id="_loan_8cpp_source_1l00093"/>00093 &#32;&#32;&#32;&#32;reader&#32;=&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>;
+<anchor xml:id="_loan_8cpp_source_1l00094"/>00094 &#32;&#32;&#32;&#32;s_date&#32;=&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>;
+<anchor xml:id="_loan_8cpp_source_1l00095"/>00095 &#32;&#32;&#32;&#32;f_date&#32;=&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>;
+<anchor xml:id="_loan_8cpp_source_1l00096"/>00096 &#32;&#32;&#32;&#32;delivered&#32;=&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>;
+<anchor xml:id="_loan_8cpp_source_1l00097"/>00097 }
+<anchor xml:id="_loan_8cpp_source_1l00098"/>00098 
+<anchor xml:id="_loan_8cpp_source_1l00103"/><link linkend="_class_loan_1af9335b7d91302827cb031fd69fa6ef17">00103</link> <link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan::Loan</link>(<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00104"/>00104 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_loan_8cpp_source_1l00105"/>00105 &#32;&#32;&#32;&#32;item&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00106"/>00106 &#32;&#32;&#32;&#32;reader&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00107"/>00107 &#32;&#32;&#32;&#32;s_date&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00108"/>00108 &#32;&#32;&#32;&#32;f_date&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00109"/>00109 &#32;&#32;&#32;&#32;delivered&#32;=&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>;
+<anchor xml:id="_loan_8cpp_source_1l00110"/>00110 }
+<anchor xml:id="_loan_8cpp_source_1l00111"/>00111 
+<anchor xml:id="_loan_8cpp_source_1l00112"/>00112 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00113"/>00113 
+<anchor xml:id="_loan_8cpp_source_1l00118"/><link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">00118</link> <emphasis role="keywordtype">float</emphasis>&#32;<link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">Loan::fine</link>()&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00119"/>00119 &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>&#32;actual_date;
+<anchor xml:id="_loan_8cpp_source_1l00120"/>00120 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">Library::getReaderSettings</link>(reader)-&gt;<link linkend="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d">_discount</link>()&#32;*&#32;((actual_date&#32;-&#32;*f_date)&#32;*&#32;<link linkend="_loan_8h_1a9bd1635f6de34c0005f1beffe3b4cc22">GEN_FINE_VAL_P_DAY</link>);
+<anchor xml:id="_loan_8cpp_source_1l00121"/>00121 }
+<anchor xml:id="_loan_8cpp_source_1l00122"/>00122 
+<anchor xml:id="_loan_8cpp_source_1l00127"/><link linkend="_class_loan_1ae41516bce00314e0501cfff16a95201b">00127</link> <emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_loan_1ae41516bce00314e0501cfff16a95201b">Loan::file_data</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_loan_8cpp_source_1l00128"/>00128 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="stringliteral">&quot;l&quot;</emphasis>&#32;+&#32;to_string(cod)&#32;+&#32;<emphasis role="stringliteral">&quot;\t&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00129"/>00129 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;+&#32;to_string(item-&gt;_cod())&#32;+&#32;<emphasis role="stringliteral">&quot;\t&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00130"/>00130 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;+&#32;to_string(reader-&gt;_cod())&#32;+&#32;<emphasis role="stringliteral">&quot;\t&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00131"/>00131 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;+&#32;s_date-&gt;_date()&#32;+&#32;<emphasis role="stringliteral">&quot;\t&quot;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00132"/>00132 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;+&#32;f_date-&gt;_date()&#32;+&#32;<emphasis role="stringliteral">&quot;\n&quot;</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00133"/>00133 }
+<anchor xml:id="_loan_8cpp_source_1l00134"/>00134 
+<anchor xml:id="_loan_8cpp_source_1l00138"/><link linkend="_class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417">00138</link> <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417">Loan::show_data</link>()&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00139"/>00139 &#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Cod:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;cod&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00140"/>00140 &#32;&#32;&#32;&#32;item-&gt;show_data();
+<anchor xml:id="_loan_8cpp_source_1l00141"/>00141 &#32;&#32;&#32;&#32;reader-&gt;show_data();
+<anchor xml:id="_loan_8cpp_source_1l00142"/>00142 &#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;First&#32;day:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;s_date-&gt;_date()&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00143"/>00143 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Dead-line:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;f_date-&gt;_date()&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00144"/>00144 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Fine:&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;<link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">fine</link>()&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00145"/>00145 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Status:&#32;[&quot;</emphasis>&#32;&lt;&lt;&#32;(delivered&#32;?&#32;<emphasis role="stringliteral">&quot;Delivered&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;Not&#32;Delivered&quot;</emphasis>)&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;]&apos;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00146"/>00146 }
+<anchor xml:id="_loan_8cpp_source_1l00147"/>00147 
+<anchor xml:id="_loan_8cpp_source_1l00152"/><link linkend="_class_loan_1a9a458852504a8c577372fc963ff1b2f2">00152</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1a9a458852504a8c577372fc963ff1b2f2">Loan::_menu</link>()&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00153"/>00153 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>*&#32;temp_l&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>();
+<anchor xml:id="_loan_8cpp_source_1l00154"/>00154 &#32;&#32;&#32;&#32;vector&lt;function&lt;void()&gt;&gt;&#32;func_arr&#32;=&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00155"/>00155 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[temp_l]()&#32;{&#32;temp_l-&gt;<link linkend="_class_loan_1a1928b12d57c28943ac5c4a723a4958d1">registerLoan</link>();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00156"/>00156 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[temp_l]()&#32;{&#32;temp_l-&gt;<link linkend="_class_loan_1abfb921358376bfa58ec6baae3320c770">processItemReturn</link>();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00157"/>00157 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;show_data();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00158"/>00158 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;count(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(),&#32;<link linkend="_loan_8h_1abfe1c1b374aecc9313429b1dee1261fc">cmpLByF</link>)-&gt;show_data();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00159"/>00159 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;count(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>),&#32;<link linkend="_loan_8h_1a0214c5eabc2b3c6f193b836ce1afb91e">countLoanByReaderName</link>)-&gt;show_data();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00160"/>00160 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;show_filtered_data();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00161"/>00161 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[temp_l]()&#32;{&#32;temp_l-&gt;<link linkend="_class_loan_1af7abb6f12158445f235a37ca3637f1a4">searchLoan</link>();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00162"/>00162 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;exportData();&#32;},
+<anchor xml:id="_loan_8cpp_source_1l00163"/>00163 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;importData();&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00164"/>00164 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_loan_8cpp_source_1l00165"/>00165 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_usefull_8h_1a34a01e53a778ee5f7c8278685aa46517">menu</link>(func_arr,&#32;{&#32;<emphasis role="stringliteral">&quot;Add&#32;Loan&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Return&#32;Loan&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Loan&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Loan&#32;By&#32;Pending&#32;Fines&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Loan&#32;By&#32;Reader&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Loan&#32;By&#32;Book&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Search&#32;Loan&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Export&#32;Loans&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Import&#32;Data&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Loan&quot;</emphasis>);
+<anchor xml:id="_loan_8cpp_source_1l00166"/>00166 }
+<anchor xml:id="_loan_8cpp_source_1l00167"/>00167 
+<anchor xml:id="_loan_8cpp_source_1l00172"/><link linkend="_class_loan_1a1928b12d57c28943ac5c4a723a4958d1">00172</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1a1928b12d57c28943ac5c4a723a4958d1">Loan::registerLoan</link>()&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00173"/>00173 &#32;&#32;&#32;&#32;<link linkend="_class_settings">Settings</link>*&#32;curr_set&#32;=&#32;<link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">Library::getReaderSettings</link>(<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>);
+<anchor xml:id="_loan_8cpp_source_1l00174"/>00174 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;var1;
+<anchor xml:id="_loan_8cpp_source_1l00175"/>00175 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;val&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00176"/>00176 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;count(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>),&#32;<link linkend="_loan_8h_1ab192b0af83e532d4d95e55ee0358214b">countReaderLoan</link>)-&gt;_size()&#32;&lt;&#32;curr_set-&gt;<link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">_max_books</link>())&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00177"/>00177 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;ADD&#32;LOAN\n\tItem&apos;s&#32;Title:\n\t\t&#32;|&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00178"/>00178 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8h_1ae7931f607a0b0355ffcd361c34fa8e40">_getline</link>(cin,&#32;var1);
+<anchor xml:id="_loan_8cpp_source_1l00179"/>00179 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Item&gt;</link>*&#32;temp_i_list&#32;=&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;count(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_educational">Educational</link>(var1,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;0,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>),&#32;<link linkend="_item_8h_1aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</link>);
+<anchor xml:id="_loan_8cpp_source_1l00180"/>00180 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;temp_i&#32;=&#32;NULL;
+<anchor xml:id="_loan_8cpp_source_1l00181"/>00181 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<link linkend="_class_n_o_d_e">NODE&lt;Item&gt;</link>*&#32;node&#32;=&#32;temp_i_list-&gt;<link linkend="_class_g___list_1adfb4a6a2555e751971fa79b872a6a209">_start</link>();&#32;node&#32;!=&#32;temp_i_list-&gt;<link linkend="_class_g___list_1a5757487d670e575a29edbca99ff9a120">_end</link>();&#32;node&#32;=&#32;node-&gt;_next())&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00182"/>00182 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(((<link linkend="_class_item">Item</link>*)node-&gt;_data())-&gt;_available())&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00183"/>00183 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;temp_i&#32;=&#32;(<link linkend="_class_item">Item</link>*)node-&gt;_data();
+<anchor xml:id="_loan_8cpp_source_1l00184"/>00184 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">break</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00185"/>00185 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00186"/>00186 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00187"/>00187 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(temp_i)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00188"/>00188 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>*&#32;aux_loan&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(temp_i,&#32;<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>);
+<anchor xml:id="_loan_8cpp_source_1l00189"/>00189 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;_push_front(aux_loan);
+<anchor xml:id="_loan_8cpp_source_1l00190"/>00190 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;\nDelivery&#32;date:&quot;</emphasis>&#32;&lt;&lt;&#32;aux_loan-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>()-&gt;<link linkend="_class_date_1a6836ebf599fcfde2c21068074995326c">_date</link>()&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00191"/>00191 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00192"/>00192 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(curr_set-&gt;<link linkend="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b">_can_prorrogation_reservation</link>())&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00193"/>00193 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Reservation&gt;</link>*&#32;temp_r_l&#32;=&#32;<link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link>-&gt;count(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_reservation">Reservation</link>(<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>),&#32;<link linkend="_reservation_8h_1a98d15ac02309bae15faff82ca39b1fd1">countReservReader</link>);
+<anchor xml:id="_loan_8cpp_source_1l00194"/>00194 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(temp_r_l-&gt;<link linkend="_class_g___list_1a6d923a2a23f77f221790c0095b603c15">_size</link>()&#32;&lt;&#32;(curr_set-&gt;<link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">_max_books</link>()&#32;-&#32;2))&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00195"/>00195 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link>-&gt;_push_back(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_reservation">Reservation</link>(temp_i_list-&gt;<link linkend="_class_g___list_1a524d08885c206623e345fcce63280b45">get</link>(0)-&gt;_data(),&#32;<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>));
+<anchor xml:id="_loan_8cpp_source_1l00196"/>00196 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;val&#32;=&#32;<emphasis role="keyword">true</emphasis>;
+<anchor xml:id="_loan_8cpp_source_1l00197"/>00197 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00198"/>00198 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00199"/>00199 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Wait&#32;until&#32;at&#32;least&#32;one&#32;item&#32;is&#32;available&#32;to&#32;make&#32;a&#32;new&#32;reservation!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00200"/>00200 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00201"/>00201 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00202"/>00202 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00203"/>00203 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;The&#32;selected&#32;item&#32;is&#32;unavailable&#32;or&#32;does&#32;not&#32;exist.&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00204"/>00204 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00205"/>00205 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00206"/>00206 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00207"/>00207 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Return&#32;at&#32;least&#32;one&#32;borrowed&#32;item&#32;before&#32;creating&#32;a&#32;new&#32;loan!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00208"/>00208 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00209"/>00209 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;val;
+<anchor xml:id="_loan_8cpp_source_1l00210"/>00210 }
+<anchor xml:id="_loan_8cpp_source_1l00211"/>00211 
+<anchor xml:id="_loan_8cpp_source_1l00215"/><link linkend="_class_loan_1abfb921358376bfa58ec6baae3320c770">00215</link> <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1abfb921358376bfa58ec6baae3320c770">Loan::processItemReturn</link>()&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00216"/>00216 &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Loan&gt;</link>*&#32;tmp_list&#32;=&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;count(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>),&#32;<link linkend="_loan_8h_1ab192b0af83e532d4d95e55ee0358214b">countReaderLoan</link>);
+<anchor xml:id="_loan_8cpp_source_1l00217"/>00217 &#32;&#32;&#32;&#32;vector&lt;string&gt;&#32;str_vct;
+<anchor xml:id="_loan_8cpp_source_1l00218"/>00218 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;Loan&gt;</link>*&#32;aux&#32;=&#32;tmp_list-&gt;<link linkend="_class_g___list_1adfb4a6a2555e751971fa79b872a6a209">_start</link>();
+<anchor xml:id="_loan_8cpp_source_1l00219"/>00219 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(aux)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00220"/>00220 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>*&#32;data&#32;=&#32;aux-&gt;<link linkend="_class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564">_data</link>();
+<anchor xml:id="_loan_8cpp_source_1l00221"/>00221 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!data-&gt;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>())&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00222"/>00222 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_vct.push_back(data-&gt;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()-&gt;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>()&#32;+&#32;<emphasis role="stringliteral">&quot;(&quot;</emphasis>&#32;+&#32;data-&gt;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>()-&gt;<link linkend="_class_date_1a6836ebf599fcfde2c21068074995326c">_date</link>()&#32;+&#32;<emphasis role="stringliteral">&quot;&#32;-&gt;&#32;&quot;</emphasis>&#32;+&#32;data-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>()-&gt;<link linkend="_class_date_1a6836ebf599fcfde2c21068074995326c">_date</link>()&#32;+&#32;<emphasis role="stringliteral">&quot;)&quot;</emphasis>);
+<anchor xml:id="_loan_8cpp_source_1l00223"/>00223 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00224"/>00224 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;aux&#32;=&#32;aux-&gt;<link linkend="_class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817">_next</link>();
+<anchor xml:id="_loan_8cpp_source_1l00225"/>00225 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00226"/>00226 
+<anchor xml:id="_loan_8cpp_source_1l00227"/>00227 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>*&#32;l_n&#32;=&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;get(<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>(str_vct,&#32;<emphasis role="stringliteral">&quot;Which&#32;item&#32;to&#32;return:&quot;</emphasis>)&#32;-&#32;1)-&gt;_data();
+<anchor xml:id="_loan_8cpp_source_1l00228"/>00228 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;prorr_days&#32;=&#32;0;
+<anchor xml:id="_loan_8cpp_source_1l00229"/>00229 &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;curr_date&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_date">Date</link>();
+<anchor xml:id="_loan_8cpp_source_1l00230"/>00230 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(l_n)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00231"/>00231 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;days_past_dead_line&#32;=&#32;curr_date&#32;-&#32;l_n-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>();
+<anchor xml:id="_loan_8cpp_source_1l00232"/>00232 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(<link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">Library::getReaderSettings</link>(<link linkend="_current__reader_8h_1a75ef23d4096a8c11858558b155efcba7">curr_reader</link>)-&gt;_can_prorrogation_reservation())&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00233"/>00233 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;How&#32;many&#32;days&#32;you&#32;would&#32;like&#32;to&#32;prorrogue&#32;ur&#32;delivery?&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00234"/>00234 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cin&#32;&gt;&gt;&#32;prorr_days;
+<anchor xml:id="_loan_8cpp_source_1l00235"/>00235 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;The&#32;delivery&#32;will&#32;be&#32;prorroged&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;days_past_dead_line&#32;+&#32;prorr_days&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;days(&quot;</emphasis>&#32;&lt;&lt;&#32;days_past_dead_line&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;&#32;+&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;prorr_days&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;)!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00236"/>00236 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;curr_date;
+<anchor xml:id="_loan_8cpp_source_1l00237"/>00237 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;curr_date&#32;=&#32;l_n-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>()&#32;+&#32;(days_past_dead_line&#32;+&#32;prorr_days);
+<anchor xml:id="_loan_8cpp_source_1l00238"/>00238 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;l_n-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>(curr_date);
+<anchor xml:id="_loan_8cpp_source_1l00239"/>00239 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00240"/>00240 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00241"/>00241 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;99;
+<anchor xml:id="_loan_8cpp_source_1l00242"/>00242 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(opt)&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>({&#32;<emphasis role="stringliteral">&quot;CONFIRM&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;CANCEL&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Pay&#32;&quot;</emphasis>&#32;+&#32;to_string(l_n-&gt;<link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">fine</link>())&#32;+&#32;<emphasis role="stringliteral">&quot;&#32;euros&#32;for&#32;&quot;</emphasis>&#32;+&#32;to_string(days_past_dead_line)&#32;+&#32;<emphasis role="stringliteral">&quot;&#32;days&#32;of&#32;late&#32;delivery!&quot;</emphasis>);
+<anchor xml:id="_loan_8cpp_source_1l00243"/>00243 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;l_n-&gt;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>(<emphasis role="keyword">true</emphasis>);
+<anchor xml:id="_loan_8cpp_source_1l00244"/>00244 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00245"/>00245 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00246"/>00246 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00247"/>00247 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Invalid&#32;selection!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_loan_8cpp_source_1l00248"/>00248 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00249"/>00249 }
+<anchor xml:id="_loan_8cpp_source_1l00250"/>00250 
+<anchor xml:id="_loan_8cpp_source_1l00254"/><link linkend="_class_loan_1af7abb6f12158445f235a37ca3637f1a4">00254</link> <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1af7abb6f12158445f235a37ca3637f1a4">Loan::searchLoan</link>()&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00255"/>00255 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>({&#32;<emphasis role="stringliteral">&quot;Item&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Reader&#32;Name&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Start&#32;Date&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Dead-Line&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Delivered&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Search&#32;Loan&#32;by:&quot;</emphasis>)&#32;*&#32;10;
+<anchor xml:id="_loan_8cpp_source_1l00256"/>00256 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;0)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00257"/>00257 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;opt&#32;+=&#32;<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>({&#32;<emphasis role="stringliteral">&quot;Title&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Author&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Publication&#32;Date&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Select&#32;one&#32;option:&quot;</emphasis>);
+<anchor xml:id="_loan_8cpp_source_1l00258"/>00258 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8cpp_source_1l00259"/>00259 &#32;&#32;&#32;&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>-&gt;searchClassFunc(opt)-&gt;show_data();
+<anchor xml:id="_loan_8cpp_source_1l00260"/>00260 }
+<anchor xml:id="_loan_8cpp_source_1l00261"/>00261 
+<anchor xml:id="_loan_8cpp_source_1l00262"/>00262 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00263"/>00263 <emphasis role="preprocessor">#pragma&#32;region&#32;HELPERS</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00264"/>00264 
+<anchor xml:id="_loan_8cpp_source_1l00272"/>00272 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00273"/><link linkend="_loan_8h_1ab192b0af83e532d4d95e55ee0358214b">00273</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1ab192b0af83e532d4d95e55ee0358214b">countReaderLoan</link>(T*&#32;l1,&#32;T*&#32;l2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00274"/>00274 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;v1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)l1;
+<anchor xml:id="_loan_8cpp_source_1l00275"/>00275 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;v2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)l2;
+<anchor xml:id="_loan_8cpp_source_1l00276"/>00276 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;r1&#32;=&#32;v1-&gt;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>();
+<anchor xml:id="_loan_8cpp_source_1l00277"/>00277 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;r2&#32;=&#32;v2-&gt;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>();
+<anchor xml:id="_loan_8cpp_source_1l00278"/>00278 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;notReader&#32;=&#32;<link linkend="_reader_8h_1a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</link>(r1,&#32;r2);
+<anchor xml:id="_loan_8cpp_source_1l00279"/>00279 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;notReader&#32;?&#32;notReader&#32;:&#32;!(v2-&gt;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()-&gt;_available());
+<anchor xml:id="_loan_8cpp_source_1l00280"/>00280 }
+<anchor xml:id="_loan_8cpp_source_1l00281"/>00281 
+<anchor xml:id="_loan_8cpp_source_1l00289"/>00289 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00290"/><link linkend="_loan_8h_1a0214c5eabc2b3c6f193b836ce1afb91e">00290</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1a0214c5eabc2b3c6f193b836ce1afb91e">countLoanByReaderName</link>(T*&#32;v1,&#32;T*&#32;v2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00291"/>00291 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)v1;
+<anchor xml:id="_loan_8cpp_source_1l00292"/>00292 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)v2;
+<anchor xml:id="_loan_8cpp_source_1l00293"/>00293 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_reader_8h_1a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</link>(l1-&gt;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>(),&#32;l2-&gt;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>());
+<anchor xml:id="_loan_8cpp_source_1l00294"/>00294 }
+<anchor xml:id="_loan_8cpp_source_1l00295"/>00295 
+<anchor xml:id="_loan_8cpp_source_1l00296"/>00296 <emphasis role="preprocessor">#pragma&#32;region&#32;searchFuncs</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00297"/>00297 
+<anchor xml:id="_loan_8cpp_source_1l00305"/>00305 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00306"/><link linkend="_loan_8h_1a41af209d211f5cdd06847c1e1b50735a">00306</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1a41af209d211f5cdd06847c1e1b50735a">cmpLByC</link>(T*&#32;l1,&#32;T*&#32;l2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00307"/>00307 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;v1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)l1;
+<anchor xml:id="_loan_8cpp_source_1l00308"/>00308 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;v2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)l2;
+<anchor xml:id="_loan_8cpp_source_1l00309"/>00309 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;v1-&gt;<link linkend="_class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26">_cod</link>()&#32;-&#32;v2-&gt;<link linkend="_class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26">_cod</link>();
+<anchor xml:id="_loan_8cpp_source_1l00310"/>00310 }
+<anchor xml:id="_loan_8cpp_source_1l00311"/>00311 
+<anchor xml:id="_loan_8cpp_source_1l00319"/>00319 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00320"/><link linkend="_loan_8h_1ade0f213ea6b2ace86aec325f366d9552">00320</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1ade0f213ea6b2ace86aec325f366d9552">cmpLByIT</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00321"/>00321 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00322"/>00322 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l1-&gt;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()-&gt;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>().compare(l2-&gt;_item()-&gt;_title());
+<anchor xml:id="_loan_8cpp_source_1l00323"/>00323 }
+<anchor xml:id="_loan_8cpp_source_1l00324"/>00324 
+<anchor xml:id="_loan_8cpp_source_1l00332"/>00332 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00333"/><link linkend="_loan_8h_1a503e26f6fc29e00505800d7e5154be55">00333</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1a503e26f6fc29e00505800d7e5154be55">cmpLByIA</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00334"/>00334 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00335"/>00335 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l2-&gt;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()-&gt;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>().compare(l1-&gt;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()-&gt;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>());
+<anchor xml:id="_loan_8cpp_source_1l00336"/>00336 }
+<anchor xml:id="_loan_8cpp_source_1l00337"/>00337 
+<anchor xml:id="_loan_8cpp_source_1l00345"/>00345 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00346"/><link linkend="_loan_8h_1ae1c46396618b5fa75c39818311e8ef71">00346</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1ae1c46396618b5fa75c39818311e8ef71">cmpLByIPd</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00347"/>00347 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00348"/>00348 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l1-&gt;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()-&gt;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()&#32;-&#32;l2-&gt;_item()-&gt;_pub_date();
+<anchor xml:id="_loan_8cpp_source_1l00349"/>00349 }
+<anchor xml:id="_loan_8cpp_source_1l00350"/>00350 
+<anchor xml:id="_loan_8cpp_source_1l00358"/>00358 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00359"/><link linkend="_loan_8h_1aaf026f0724a19374df48c7d53facdb85">00359</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1aaf026f0724a19374df48c7d53facdb85">cmpLByRN</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00360"/>00360 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00361"/>00361 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l1-&gt;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>()-&gt;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>().compare(l2-&gt;_reader()-&gt;_name());
+<anchor xml:id="_loan_8cpp_source_1l00362"/>00362 }
+<anchor xml:id="_loan_8cpp_source_1l00363"/>00363 
+<anchor xml:id="_loan_8cpp_source_1l00371"/>00371 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00372"/><link linkend="_loan_8h_1a05d7bb423d0743fd569efd03513f60bd">00372</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1a05d7bb423d0743fd569efd03513f60bd">cmpLBySD</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00373"/>00373 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00374"/>00374 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l2-&gt;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>()&#32;-&#32;l1-&gt;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>();
+<anchor xml:id="_loan_8cpp_source_1l00375"/>00375 }
+<anchor xml:id="_loan_8cpp_source_1l00376"/>00376 
+<anchor xml:id="_loan_8cpp_source_1l00384"/>00384 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00385"/><link linkend="_loan_8h_1a71ba4c24defcf83316bab745f423ec5f">00385</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1a71ba4c24defcf83316bab745f423ec5f">cmpLByFD</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00386"/>00386 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00387"/>00387 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l2-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>()&#32;-&#32;l1-&gt;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>();
+<anchor xml:id="_loan_8cpp_source_1l00388"/>00388 }
+<anchor xml:id="_loan_8cpp_source_1l00389"/>00389 
+<anchor xml:id="_loan_8cpp_source_1l00397"/>00397 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00398"/><link linkend="_loan_8h_1a2a3d8f642d699a84e0d317b1738911ac">00398</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1a2a3d8f642d699a84e0d317b1738911ac">cmpLByD</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00399"/>00399 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var1,&#32;*&#32;l2&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00400"/>00400 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l1-&gt;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>()&#32;!=&#32;l2-&gt;_delivered();
+<anchor xml:id="_loan_8cpp_source_1l00401"/>00401 }
+<anchor xml:id="_loan_8cpp_source_1l00402"/>00402 
+<anchor xml:id="_loan_8cpp_source_1l00410"/>00410 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8cpp_source_1l00411"/><link linkend="_loan_8h_1abfe1c1b374aecc9313429b1dee1261fc">00411</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8cpp_1abfe1c1b374aecc9313429b1dee1261fc">cmpLByF</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_loan_8cpp_source_1l00412"/>00412 &#32;&#32;&#32;&#32;<link linkend="_class_loan">Loan</link>*&#32;l_1&#32;=&#32;(<link linkend="_class_loan">Loan</link>*)var2;
+<anchor xml:id="_loan_8cpp_source_1l00413"/>00413 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;l_1-&gt;<link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">fine</link>()&#32;&amp;&amp;&#32;!l_1-&gt;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>();
+<anchor xml:id="_loan_8cpp_source_1l00414"/>00414 }
+<anchor xml:id="_loan_8cpp_source_1l00415"/>00415 
+<anchor xml:id="_loan_8cpp_source_1l00416"/>00416 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_loan_8cpp_source_1l00417"/>00417 
+<anchor xml:id="_loan_8cpp_source_1l00418"/>00418 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+</programlisting></section>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_student_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/student.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_student">Student</link>, que representa um leitor estudante na biblioteca. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./reader.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_student">Student</link></para>
+
+<para>Classe que representa um leitor estudante na biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_student_8h_1a8bb41cb548644bfd08c8f0e63fd5c135">cmpStudent</link> (T *v1, T *v2)</para>
+
+<para>Função de comparação para ordenar estudantes por nome e departamento. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_student">Student</link>, que representa um leitor estudante na biblioteca. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Tiago Xu (pvXXXXX) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_student_8h_source">student.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_student_8h_1a8bb41cb548644bfd08c8f0e63fd5c135"/><section>
+    <title>cmpStudent()</title>
+<indexterm><primary>cmpStudent</primary><secondary>student.h</secondary></indexterm>
+<indexterm><primary>student.h</primary><secondary>cmpStudent</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpStudent (T * v1, T * v2)</computeroutput></para><para>
+
+<para>Função de comparação para ordenar estudantes por nome e departamento. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo genérico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>v1</entry><entry>
+<para>Primeiro objeto a ser comparado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>v2</entry><entry>
+<para>Segundo objeto a ser comparado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Resultado da comparação entre os nomes e departamentos dos estudantes. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_student_8cpp_source_1l00169">169</link> of file <link linkend="_student_8cpp_source">student.cpp</link>.</para>
+</section>
+</section>
+</section>

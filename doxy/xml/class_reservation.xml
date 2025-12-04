@@ -1,0 +1,604 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_reservation" kind="class" language="C++" prot="public">
+    <compoundname>Reservation</compoundname>
+    <basecompoundref refid="class_library" prot="public" virt="non-virtual">Library</basecompoundref>
+    <includes refid="reservation_8h" local="no">reservation.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_reservation_1adfbb650cd8a3e3dda87e140e89235112" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int Reservation::cod</definition>
+        <argsstring></argsstring>
+        <name>cod</name>
+        <qualifiedname>Reservation::cod</qualifiedname>
+        <briefdescription>
+<para>Código único da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="22" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_reservation_1ab8faa0cd9f0ba65c7bb063d5e7e9fa15" prot="private" static="no" mutable="no">
+        <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+        <definition>Item* Reservation::item</definition>
+        <argsstring></argsstring>
+        <name>item</name>
+        <qualifiedname>Reservation::item</qualifiedname>
+        <briefdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> reservado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="23" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_reservation_1ad55c97664ceb93682a26004c487e58c0" prot="private" static="no" mutable="no">
+        <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+        <definition>Reader* Reservation::reader</definition>
+        <argsstring></argsstring>
+        <name>reader</name>
+        <qualifiedname>Reservation::reader</qualifiedname>
+        <briefdescription>
+<para>Leitor que realizou a reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="24" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="class_reservation_1afba417198c3ef79f4c5c24064b2fa689" prot="private" static="yes" mutable="no">
+        <type>int</type>
+        <definition>int Reservation::last_cod</definition>
+        <argsstring></argsstring>
+        <name>last_cod</name>
+        <qualifiedname>Reservation::last_cod</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Último código utilizado para gerar novos códigos de reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Inicialização do último código de reserva. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="25" column="16" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_reservation_1a75677885266d5be5b5714b0b291e2983" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Reservation::Reservation</definition>
+        <argsstring>(int, Item *, Reader *)</argsstring>
+        <name>Reservation</name>
+        <qualifiedname>Reservation::Reservation</qualifiedname>
+        <param>
+          <type>int</type>
+          <defname>_cod</defname>
+        </param>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <defname>_item</defname>
+        </param>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <defname>_reader</defname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_reservation" kindref="compound">Reservation</ref> com código, item e leitor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código da reserva. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> reservado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou a reserva. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="34" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp" bodystart="20" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a238a0d2c7d8ad38265a765521caba995" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Reservation::Reservation</definition>
+        <argsstring>(Item *, Reader *)</argsstring>
+        <name>Reservation</name>
+        <qualifiedname>Reservation::Reservation</qualifiedname>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <defname>_item</defname>
+        </param>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <defname>_reader</defname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_reservation" kindref="compound">Reservation</ref> com item e leitor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> reservado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou a reserva. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="41" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp" bodystart="31" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a7ac93bfecee8ec287a57656cd3725672" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Reservation::Reservation</definition>
+        <argsstring>(Item *)</argsstring>
+        <name>Reservation</name>
+        <qualifiedname>Reservation::Reservation</qualifiedname>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <defname>_item</defname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_reservation" kindref="compound">Reservation</ref> com item. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> reservado. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="47" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp" bodystart="42" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a2d2d7ec25fa3d592c06e11e2304f7dc5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Reservation::Reservation</definition>
+        <argsstring>(Reader *)</argsstring>
+        <name>Reservation</name>
+        <qualifiedname>Reservation::Reservation</qualifiedname>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <defname>_reader</defname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_reservation" kindref="compound">Reservation</ref> com leitor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou a reserva. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="53" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp" bodystart="52" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1abf387b06b84f8a12c8e2e95d431d3d60" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Reservation::~Reservation</definition>
+        <argsstring>()</argsstring>
+        <name>~Reservation</name>
+        <qualifiedname>Reservation::~Reservation</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_reservation" kindref="compound">Reservation</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="58" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reservation.cpp" bodystart="61" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a013f2c6236ee3acf8ff162c39f19ae04" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int Reservation::genCod</definition>
+        <argsstring>()</argsstring>
+        <name>genCod</name>
+        <qualifiedname>Reservation::genCod</qualifiedname>
+        <briefdescription>
+<para>Gera um novo código de reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Novo código de reserva. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="65" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="65" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1ab742e6195ea78b3b0cc16001d5f811f7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Reservation::_cod</definition>
+        <argsstring>(int val)</argsstring>
+        <name>_cod</name>
+        <qualifiedname>Reservation::_cod</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o código da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código a ser definido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="71" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="71" bodyend="71"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1aa58556d81e9d0dc4c850b5ab3464d41b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Reservation::_reader</definition>
+        <argsstring>(Reader *val)</argsstring>
+        <name>_reader</name>
+        <qualifiedname>Reservation::_reader</qualifiedname>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o leitor da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor a ser definido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="77" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="77" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a536c0dc231735f05524a0748c3641621" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Reservation::_item</definition>
+        <argsstring>(Item *val)</argsstring>
+        <name>_item</name>
+        <qualifiedname>Reservation::_item</qualifiedname>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o item da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> a ser definido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="83" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="83" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a320a2afab11473bf160d78855822690e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int Reservation::_cod</definition>
+        <argsstring>() const</argsstring>
+        <name>_cod</name>
+        <qualifiedname>Reservation::_cod</qualifiedname>
+        <briefdescription>
+<para>Retorna o código da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Código da reserva. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="96" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="96" bodyend="96"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1ad4295fde72e098e44b3bcfd0a26f0f8f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+        <definition>Reader * Reservation::_reader</definition>
+        <argsstring>()</argsstring>
+        <name>_reader</name>
+        <qualifiedname>Reservation::_reader</qualifiedname>
+        <briefdescription>
+<para>Retorna o leitor da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Leitor da reserva. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="102" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="102" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a3ea23f03d51b6661e571f8a4a0cbac60" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+        <definition>Item * Reservation::_item</definition>
+        <argsstring>()</argsstring>
+        <name>_item</name>
+        <qualifiedname>Reservation::_item</qualifiedname>
+        <briefdescription>
+<para>Retorna o item da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><ref refid="class_item" kindref="compound">Item</ref> da reserva. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="108" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="108" bodyend="108"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1af533d78b5337255440709f2584f6fe89" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>string</type>
+        <definition>virtual string Reservation::file_data</definition>
+        <argsstring>() const</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Reservation::file_data</qualifiedname>
+        <briefdescription>
+<para>Retorna os dados da reserva num formato adequado para ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados formatados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="120" column="20" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="120" bodyend="122"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1a526e934f48a387ad4b9122e3d2dbabe4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Reservation::show_data</definition>
+        <argsstring>(bool onlySettings=false) const</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Reservation::show_data</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>onlySettings</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados da reserva. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>onlySettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Se verdadeiro, exibe apenas o código da reserva. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="128" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="128" bodyend="130"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_reservation_1ae6a71b0d8bb622babfd359e90ff4ac62" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void Reservation::_last_cod</definition>
+        <argsstring>(int val)</argsstring>
+        <name>_last_cod</name>
+        <qualifiedname>Reservation::_last_cod</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o último código utilizado. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Último código a ser definido. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="89" column="17" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="89" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="function" id="class_reservation_1ae3cfae953dd052fabe810a40fa51783b" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int Reservation::_last_cod</definition>
+        <argsstring>()</argsstring>
+        <name>_last_cod</name>
+        <qualifiedname>Reservation::_last_cod</qualifiedname>
+        <briefdescription>
+<para>Retorna o último código utilizado. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Último código utilizado. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="114" column="16" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="114" bodyend="114"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa uma reserva na biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Esta classe armazena informações sobre a reserva de um item por um leitor. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="1">
+        <label>Reservation</label>
+        <link refid="class_reservation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="4">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="2">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Reservation</label>
+        <link refid="class_reservation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" line="20" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reservation.h" bodystart="20" bodyend="131"/>
+    <listofallmembers>
+      <member refid="class_reservation_1ab742e6195ea78b3b0cc16001d5f811f7" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_cod</name></member>
+      <member refid="class_reservation_1a320a2afab11473bf160d78855822690e" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_cod</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_i_l</name></member>
+      <member refid="class_reservation_1a536c0dc231735f05524a0748c3641621" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_item</name></member>
+      <member refid="class_reservation_1a3ea23f03d51b6661e571f8a4a0cbac60" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_item</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_l_l</name></member>
+      <member refid="class_reservation_1ae6a71b0d8bb622babfd359e90ff4ac62" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_last_cod</name></member>
+      <member refid="class_reservation_1ae3cfae953dd052fabe810a40fa51783b" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_last_cod</name></member>
+      <member refid="class_library_1a4aefefa65bc00e8aec744211da967509" prot="public" virt="virtual"><scope>Reservation</scope><name>_menu</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_r_l</name></member>
+      <member refid="class_reservation_1aa58556d81e9d0dc4c850b5ab3464d41b" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_reader</name></member>
+      <member refid="class_reservation_1ad4295fde72e098e44b3bcfd0a26f0f8f" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_reader</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_s_l</name></member>
+      <member refid="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" virt="non-virtual"><scope>Reservation</scope><name>_settings</name></member>
+      <member refid="class_reservation_1adfbb650cd8a3e3dda87e140e89235112" prot="private" virt="non-virtual"><scope>Reservation</scope><name>cod</name></member>
+      <member refid="class_reservation_1af533d78b5337255440709f2584f6fe89" prot="public" virt="virtual"><scope>Reservation</scope><name>file_data</name></member>
+      <member refid="class_reservation_1a013f2c6236ee3acf8ff162c39f19ae04" prot="public" virt="non-virtual"><scope>Reservation</scope><name>genCod</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Reservation</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Reservation</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Reservation</scope><name>int_cin</name></member>
+      <member refid="class_reservation_1ab8faa0cd9f0ba65c7bb063d5e7e9fa15" prot="private" virt="non-virtual"><scope>Reservation</scope><name>item</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Reservation</scope><name>l_l</name></member>
+      <member refid="class_reservation_1afba417198c3ef79f4c5c24064b2fa689" prot="private" virt="non-virtual"><scope>Reservation</scope><name>last_cod</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Reservation</scope><name>Library</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Reservation</scope><name>login</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Reservation</scope><name>r_l</name></member>
+      <member refid="class_reservation_1ad55c97664ceb93682a26004c487e58c0" prot="private" virt="non-virtual"><scope>Reservation</scope><name>reader</name></member>
+      <member refid="class_reservation_1a75677885266d5be5b5714b0b291e2983" prot="public" virt="non-virtual"><scope>Reservation</scope><name>Reservation</name></member>
+      <member refid="class_reservation_1a238a0d2c7d8ad38265a765521caba995" prot="public" virt="non-virtual"><scope>Reservation</scope><name>Reservation</name></member>
+      <member refid="class_reservation_1a7ac93bfecee8ec287a57656cd3725672" prot="public" virt="non-virtual"><scope>Reservation</scope><name>Reservation</name></member>
+      <member refid="class_reservation_1a2d2d7ec25fa3d592c06e11e2304f7dc5" prot="public" virt="non-virtual"><scope>Reservation</scope><name>Reservation</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Reservation</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Reservation</scope><name>s_l</name></member>
+      <member refid="class_reservation_1a526e934f48a387ad4b9122e3d2dbabe4" prot="public" virt="non-virtual"><scope>Reservation</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Reservation</scope><name>str_cin</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Reservation</scope><name>~Library</name></member>
+      <member refid="class_reservation_1abf387b06b84f8a12c8e2e95d431d3d60" prot="public" virt="non-virtual"><scope>Reservation</scope><name>~Reservation</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

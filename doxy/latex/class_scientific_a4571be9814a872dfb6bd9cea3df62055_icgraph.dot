@@ -1,0 +1,16 @@
+digraph "Scientific::Scientific"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Scientific::Scientific",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor da classe Scientific com todos os parâmetros."];
+  Node1 -> Node2 [id="edge5_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Scientific::addItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_scientific.html#aa8c2732b622318130b38e4b517d836d0",tooltip="Adiciona um novo livro científico à lista de itens."];
+  Node2 -> Node3 [id="edge6_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Scientific::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_scientific.html#a927878d6ab7e37ed8241456b3d0abf2d",tooltip="Método para exibir o menu de gestão de livros científicos."];
+  Node1 -> Node4 [id="edge7_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Scientific::updateItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_scientific.html#a7f5883d8f37a5ae2860a0be140ac2d26",tooltip="Atualiza os dados de um livro científico existente."];
+  Node4 -> Node3 [id="edge8_Node000004_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

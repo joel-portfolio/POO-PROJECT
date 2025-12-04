@@ -1,0 +1,19 @@
+digraph "getLineContent"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="getLineContent",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Converte uma linha de texto em um objeto do tipo T."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="cmpBookIsbn",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$book_8cpp.html#aa5adc205c95d6ae3276fc65ef32caa8a",tooltip="Compara o ISBN de dois livros."];
+  Node2 -> Node3 [id="edge2_Node000002_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Book::_isbn",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_book.html#add45a84f90b4aac9f126cfffaa758b70",tooltip="Retorna o ISBN do livro."];
+  Node1 -> Node4 [id="edge3_Node000001_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="cmpReaderCod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$reader_8cpp.html#a317c4c0857e9919a28c4d1ca36bac28d",tooltip="Função de comparação para ordenar leitores por código."];
+  Node4 -> Node5 [id="edge4_Node000004_Node000005",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="Reader::_cod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_reader.html#ae70311d7f71e92415ed28e9bb8afbd5f",tooltip="Retorna o código do leitor."];
+  Node1 -> Node6 [id="edge5_Node000001_Node000006",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="stob",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$usefull_8cpp.html#a4c6e52e08cf51924f5b35db9b24bf57c",tooltip="Converte uma string para booleano."];
+}

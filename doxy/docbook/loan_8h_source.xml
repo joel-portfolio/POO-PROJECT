@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_loan_8h_source" xml:lang="en-US">
+<title>loan.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_loan_8h_source_1l00001"/>00001 
+<anchor xml:id="_loan_8h_source_1l00007"/>00007 
+<anchor xml:id="_loan_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;LOAN_H</emphasis>
+<anchor xml:id="_loan_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;LOAN_H</emphasis>
+<anchor xml:id="_loan_8h_source_1l00010"/>00010 
+<anchor xml:id="_loan_8h_source_1l00011"/>00011 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_item">Item</link>;
+<anchor xml:id="_loan_8h_source_1l00012"/>00012 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_reader">Reader</link>;
+<anchor xml:id="_loan_8h_source_1l00013"/>00013 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_date">Date</link>;
+<anchor xml:id="_loan_8h_source_1l00014"/>00014 
+<anchor xml:id="_loan_8h_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&lt;stdio.h&gt;</emphasis>
+<anchor xml:id="_loan_8h_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&lt;stdlib.h&gt;</emphasis>
+<anchor xml:id="_loan_8h_source_1l00017"/>00017 <emphasis role="preprocessor">#include&#32;&lt;ctime&gt;</emphasis>
+<anchor xml:id="_loan_8h_source_1l00018"/>00018 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_current__reader_8h">./current_reader.h</link>&quot;</emphasis>
+<anchor xml:id="_loan_8h_source_1l00019"/>00019 
+<anchor xml:id="_loan_8h_source_1l00020"/><link linkend="_loan_8h_1a9bd1635f6de34c0005f1beffe3b4cc22">00020</link> <emphasis role="preprocessor">#define&#32;GEN_FINE_VAL_P_DAY&#32;0.5f&#32;</emphasis>
+<anchor xml:id="_loan_8h_source_1l00021"/>00021 
+<anchor xml:id="_loan_8h_source_1l00022"/>00022 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_loan_8h_source_1l00023"/>00023 
+<anchor xml:id="_loan_8h_source_1l00028"/><link linkend="_class_loan">00028</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link>&#32;{
+<anchor xml:id="_loan_8h_source_1l00029"/>00029 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_loan_8h_source_1l00030"/>00030 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;cod;&#32;
+<anchor xml:id="_loan_8h_source_1l00031"/>00031 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;item;&#32;
+<anchor xml:id="_loan_8h_source_1l00032"/>00032 &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;reader;&#32;
+<anchor xml:id="_loan_8h_source_1l00033"/>00033 &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;s_date;&#32;
+<anchor xml:id="_loan_8h_source_1l00034"/>00034 &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;f_date;&#32;
+<anchor xml:id="_loan_8h_source_1l00035"/>00035 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;delivered;&#32;
+<anchor xml:id="_loan_8h_source_1l00036"/>00036 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;last_cod;&#32;
+<anchor xml:id="_loan_8h_source_1l00037"/>00037 
+<anchor xml:id="_loan_8h_source_1l00038"/>00038 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_loan_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<link linkend="_class_item">Item</link>*&#32;_i);
+<anchor xml:id="_loan_8h_source_1l00044"/>00044 
+<anchor xml:id="_loan_8h_source_1l00050"/>00050 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>&#32;=&#32;NULL,&#32;<link linkend="_class_reader">Reader</link>*&#32;_p&#32;=&#32;NULL);
+<anchor xml:id="_loan_8h_source_1l00051"/>00051 
+<anchor xml:id="_loan_8h_source_1l00056"/>00056 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<link linkend="_class_reader">Reader</link>*&#32;_p);
+<anchor xml:id="_loan_8h_source_1l00057"/>00057 
+<anchor xml:id="_loan_8h_source_1l00066"/>00066 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<emphasis role="keywordtype">int</emphasis>&#32;l_cod,&#32;<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>,&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>);
+<anchor xml:id="_loan_8h_source_1l00067"/>00067 
+<anchor xml:id="_loan_8h_source_1l00077"/>00077 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<emphasis role="keywordtype">int</emphasis>&#32;l_cod,&#32;<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>,&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>,&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>,&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>);
+<anchor xml:id="_loan_8h_source_1l00078"/>00078 
+<anchor xml:id="_loan_8h_source_1l00083"/>00083 &#32;&#32;&#32;&#32;<link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link>(<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>);
+<anchor xml:id="_loan_8h_source_1l00084"/>00084 
+<anchor xml:id="_loan_8h_source_1l00088"/><link linkend="_class_loan_1afc8c41c1392127aafa0ca8ca7fd9f479">00088</link> &#32;&#32;&#32;&#32;<link linkend="_class_loan_1afc8c41c1392127aafa0ca8ca7fd9f479">~Loan</link>()&#32;{
+<anchor xml:id="_loan_8h_source_1l00089"/>00089 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;s_date;
+<anchor xml:id="_loan_8h_source_1l00090"/>00090 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;f_date;
+<anchor xml:id="_loan_8h_source_1l00091"/>00091 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_loan_8h_source_1l00092"/>00092 
+<anchor xml:id="_loan_8h_source_1l00093"/>00093 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;Getters</emphasis>
+<anchor xml:id="_loan_8h_source_1l00094"/><link linkend="_class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26">00094</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26">_cod</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;cod;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00095"/>00095 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">float</emphasis>&#32;<link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">fine</link>();&#32;
+<anchor xml:id="_loan_8h_source_1l00096"/><link linkend="_class_loan_1abb3108f133614115efc07d22f2fa9591">00096</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1abb3108f133614115efc07d22f2fa9591">genCod</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;last_cod&#32;+&#32;1;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00097"/><link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">00097</link> &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;item;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00098"/><link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">00098</link> &#32;&#32;&#32;&#32;<link linkend="_class_reader">Reader</link>*&#32;<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;reader;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00099"/><link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">00099</link> &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;s_date;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00100"/><link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">00100</link> &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;f_date;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00101"/><link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">00101</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;delivered;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00102"/><link linkend="_class_loan_1a1ecc33bfa6982506bc59f553b1122173">00102</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1a1ecc33bfa6982506bc59f553b1122173">_last_cod</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;last_cod;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00103"/>00103 
+<anchor xml:id="_loan_8h_source_1l00104"/>00104 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;Setters</emphasis>
+<anchor xml:id="_loan_8h_source_1l00105"/><link linkend="_class_loan_1adee9f690c89291a0cf974fa670b59dcf">00105</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1adee9f690c89291a0cf974fa670b59dcf">_f_date</link>(<link linkend="_class_date">Date</link>*&#32;var)&#32;{&#32;f_date&#32;=&#32;var;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00106"/><link linkend="_class_loan_1a19883a01bdc293733a76107ad22b0c18">00106</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1a19883a01bdc293733a76107ad22b0c18">_delivered</link>(<emphasis role="keywordtype">bool</emphasis>&#32;val)&#32;{&#32;delivered&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00107"/><link linkend="_class_loan_1af3e73fc6fee3700198b09a2f9f5f91cf">00107</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1af3e73fc6fee3700198b09a2f9f5f91cf">_last_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;last_cod&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_loan_8h_source_1l00108"/>00108 
+<anchor xml:id="_loan_8h_source_1l00113"/>00113 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_loan_1ae41516bce00314e0501cfff16a95201b">file_data</link>()&#32;<emphasis role="keyword">const</emphasis>;
+<anchor xml:id="_loan_8h_source_1l00114"/>00114 
+<anchor xml:id="_loan_8h_source_1l00118"/>00118 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417">show_data</link>();
+<anchor xml:id="_loan_8h_source_1l00119"/>00119 
+<anchor xml:id="_loan_8h_source_1l00124"/>00124 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1a9a458852504a8c577372fc963ff1b2f2">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_loan_8h_source_1l00125"/>00125 
+<anchor xml:id="_loan_8h_source_1l00130"/>00130 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_loan_1a1928b12d57c28943ac5c4a723a4958d1">registerLoan</link>();
+<anchor xml:id="_loan_8h_source_1l00131"/>00131 
+<anchor xml:id="_loan_8h_source_1l00135"/>00135 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1abfb921358376bfa58ec6baae3320c770">processItemReturn</link>();
+<anchor xml:id="_loan_8h_source_1l00136"/>00136 
+<anchor xml:id="_loan_8h_source_1l00140"/>00140 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_loan_1af7abb6f12158445f235a37ca3637f1a4">searchLoan</link>();
+<anchor xml:id="_loan_8h_source_1l00141"/>00141 };
+<anchor xml:id="_loan_8h_source_1l00142"/>00142 
+<anchor xml:id="_loan_8h_source_1l00143"/>00143 <emphasis role="preprocessor">#pragma&#32;region&#32;searchFuncs</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_loan_8h_source_1l00151"/>00151 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00152"/>00152 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1a41af209d211f5cdd06847c1e1b50735a">cmpLByC</link>(T*&#32;l1,&#32;T*&#32;l2);
+<anchor xml:id="_loan_8h_source_1l00153"/>00153 
+<anchor xml:id="_loan_8h_source_1l00161"/>00161 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00162"/>00162 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1ade0f213ea6b2ace86aec325f366d9552">cmpLByIT</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00163"/>00163 
+<anchor xml:id="_loan_8h_source_1l00171"/>00171 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00172"/>00172 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1a503e26f6fc29e00505800d7e5154be55">cmpLByIA</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00173"/>00173 
+<anchor xml:id="_loan_8h_source_1l00181"/>00181 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00182"/>00182 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1ae1c46396618b5fa75c39818311e8ef71">cmpLByIPd</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00183"/>00183 
+<anchor xml:id="_loan_8h_source_1l00191"/>00191 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00192"/>00192 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1aaf026f0724a19374df48c7d53facdb85">cmpLByRN</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00193"/>00193 
+<anchor xml:id="_loan_8h_source_1l00201"/>00201 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00202"/>00202 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1a05d7bb423d0743fd569efd03513f60bd">cmpLBySD</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00203"/>00203 
+<anchor xml:id="_loan_8h_source_1l00211"/>00211 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00212"/>00212 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1a71ba4c24defcf83316bab745f423ec5f">cmpLByFD</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00213"/>00213 
+<anchor xml:id="_loan_8h_source_1l00221"/>00221 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00222"/>00222 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1a2a3d8f642d699a84e0d317b1738911ac">cmpLByD</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00223"/>00223 
+<anchor xml:id="_loan_8h_source_1l00231"/>00231 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00232"/>00232 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1abfe1c1b374aecc9313429b1dee1261fc">cmpLByF</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_loan_8h_source_1l00233"/>00233 
+<anchor xml:id="_loan_8h_source_1l00241"/>00241 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00242"/>00242 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1a0214c5eabc2b3c6f193b836ce1afb91e">countLoanByReaderName</link>(T*&#32;v1,&#32;T*&#32;v2);
+<anchor xml:id="_loan_8h_source_1l00243"/>00243 
+<anchor xml:id="_loan_8h_source_1l00251"/>00251 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_loan_8h_source_1l00252"/>00252 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_loan_8h_1ab192b0af83e532d4d95e55ee0358214b">countReaderLoan</link>(T*&#32;l1,&#32;T*&#32;l2);
+<anchor xml:id="_loan_8h_source_1l00253"/>00253 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_loan_8h_source_1l00254"/>00254 
+<anchor xml:id="_loan_8h_source_1l00255"/>00255 <emphasis role="preprocessor">#endif&#32;</emphasis><emphasis role="comment">//&#32;LOAN_H</emphasis>
+</programlisting></section>

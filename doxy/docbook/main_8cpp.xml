@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_main_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/main.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/main.cpp</primary></indexterm>
+<para>
+
+<para>Ficheiro principal que inicia a execução do programa da biblioteca. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./library.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>int <link linkend="_main_8cpp_1ae66f6b31b5ad750f1fe042a706a4e3d4">main</link> ()</para>
+
+<para>Função principal do programa. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Variables    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_library">Library</link> * <link linkend="_main_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link></para>
+
+<para>Variável global que representa a instância da biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro principal que inicia a execução do programa da biblioteca. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_main_8cpp_source">main.cpp</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_main_8cpp_1ae66f6b31b5ad750f1fe042a706a4e3d4"/><section>
+    <title>main()</title>
+<indexterm><primary>main</primary><secondary>main.cpp</secondary></indexterm>
+<indexterm><primary>main.cpp</primary><secondary>main</secondary></indexterm>
+<para><computeroutput>int main ( )</computeroutput></para><para>
+
+<para>Função principal do programa. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>0 se o programa terminar com sucesso.</para>
+</formalpara>
+Esta função cria uma instância da biblioteca, inicia o processo de login e, após o término, libera a memória alocada. </para>
+<para>
+Definition at line <link linkend="_main_8cpp_source_1l00023">23</link> of file <link linkend="_main_8cpp_source">main.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Variable Documentation</title>
+<anchor xml:id="_main_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6"/><section>
+    <title>library</title>
+<indexterm><primary>library</primary><secondary>main.cpp</secondary></indexterm>
+<indexterm><primary>main.cpp</primary><secondary>library</secondary></indexterm>
+<para><computeroutput><link linkend="_class_library">Library</link>* library</computeroutput></para><para>
+
+<para>Variável global que representa a instância da biblioteca. </para>
+</para>
+
+<para>Esta variável é utilizada para acessar e gerenciar todas as funcionalidades da biblioteca. </para>
+<para>
+Definition at line <link linkend="_main_8cpp_source_1l00016">16</link> of file <link linkend="_main_8cpp_source">main.cpp</link>.</para>
+</section>
+</section>
+</section>

@@ -1,0 +1,335 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_date" xml:lang="en-US">
+<title>Date Class Reference</title>
+<indexterm><primary>Date</primary></indexterm>
+<para>
+
+<para>Classe para manipulação de datas. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;usefull.h&gt;</computeroutput>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link> ()</para>
+
+<para>Construtor padrão que inicializa a data atual. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date_1ac56ef1a34434d2d8393e166af89e445d">Date</link> (string)</para>
+
+<para>Construtor que inicializa a data a partir de uma string no formato &quot;dd-mm-aaaa&quot;. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date_1ad1681dbf884ecb551623b7237fae2296">Date</link> (<link linkend="_class_date">Date</link> &amp;)</para>
+
+<para>Construtor de cópia. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date_1ae2790e336c95f0b15e7a13418beeca6c">Date</link> (float)</para>
+
+<para>Construtor que inicializa a data com base em um número de dias. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date_1ade4b469433b7966cc034cbcc6799233b">~Date</link> ()</para>
+
+<para>Destrutor. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_date_1a6836ebf599fcfde2c21068074995326c">_date</link> (char opt)</para>
+
+<para>Retorna o dia, mês ou ano da data. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6">_date</link> ()</para>
+
+<para>Retorna a data no formato &quot;dd-mm-aaaa&quot;. </para>
+</listitem>
+            <listitem><para>bool <link linkend="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c">valid</link> ()</para>
+
+<para>Verifica se a data é válida. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe">days_since_start</link> ()</para>
+
+<para>Calcula o número de dias desde o início do calendário (01-01-0000). </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_date_1acfd4b18c84124a64ca93b7c5a1ac553f">operator-</link> (<link linkend="_class_date">Date</link> &amp;other)</para>
+
+<para>Sobrecarga do operador de subtração para calcular a diferença entre duas datas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe para manipulação de datas. </para>
+
+
+
+<para>Esta classe permite criar, manipular e validar datas. </para>
+<para>
+Definition at line <link linkend="_usefull_8h_source_1l00039">39</link> of file <link linkend="_usefull_8h_source">usefull.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd"/><section>
+    <title>Date()<computeroutput>[1/4]</computeroutput></title>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<para><computeroutput>Date::Date ( )</computeroutput></para><para>
+
+<para>Construtor padrão que inicializa a data atual. </para>
+</para>
+
+<para>Construtor padrão da classe <link linkend="_class_date">Date</link>.</para>
+
+<para>Inicializa a data com o dia, mês e ano atuais. </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00185">185</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1ac56ef1a34434d2d8393e166af89e445d"/><section>
+    <title>Date()<computeroutput>[2/4]</computeroutput></title>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<para><computeroutput>Date::Date (string str_date)</computeroutput></para><para>
+
+<para>Construtor que inicializa a data a partir de uma string no formato &quot;dd-mm-aaaa&quot;. </para>
+</para>
+
+<para>Construtor da classe <link linkend="_class_date">Date</link> a partir de uma string.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>str_date</entry><entry>
+<para>String no formato &quot;dd-mm-aaaa&quot;. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00202">202</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1ad1681dbf884ecb551623b7237fae2296"/><section>
+    <title>Date()<computeroutput>[3/4]</computeroutput></title>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<para><computeroutput>Date::Date (<link linkend="_class_date">Date</link> &amp; s_date)</computeroutput></para><para>
+
+<para>Construtor de cópia. </para>
+</para>
+
+<para>Construtor de cópia da classe <link linkend="_class_date">Date</link>.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>s_date</entry><entry>
+<para>Objeto <link linkend="_class_date">Date</link> a ser copiado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00223">223</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1ae2790e336c95f0b15e7a13418beeca6c"/><section>
+    <title>Date()<computeroutput>[4/4]</computeroutput></title>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>Date</secondary></indexterm>
+<para><computeroutput>Date::Date (float dead_line)</computeroutput></para><para>
+
+<para>Construtor que inicializa a data com base em um número de dias. </para>
+</para>
+
+<para>Construtor da classe <link linkend="_class_date">Date</link> a partir de um número de dias.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>dead_line</entry><entry>
+<para>Número de dias a partir da data atual. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00241">241</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1ade4b469433b7966cc034cbcc6799233b"/><section>
+    <title>~Date()</title>
+<indexterm><primary>~Date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>~Date</secondary></indexterm>
+<para><computeroutput>Date::~Date ( )</computeroutput></para><para>
+
+<para>Destrutor. </para>
+</para>
+
+<para>Destrutor da classe <link linkend="_class_date">Date</link>. </para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00263">263</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6"/><section>
+    <title>_date()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>_date</secondary></indexterm>
+<para><computeroutput>string Date::_date ( )</computeroutput></para><para>
+
+<para>Retorna a data no formato &quot;dd-mm-aaaa&quot;. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>A data formatada como string. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00287">287</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1a6836ebf599fcfde2c21068074995326c"/><section>
+    <title>_date()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_date</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>_date</secondary></indexterm>
+<para><computeroutput>int Date::_date (char opt)</computeroutput></para><para>
+
+<para>Retorna o dia, mês ou ano da data. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>opt</entry><entry>
+<para>Caractere que indica o que retornar: &apos;d&apos; para dia, &apos;m&apos; para mês, &apos;y&apos; para ano. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>O valor correspondente ao caractere fornecido. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00274">274</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe"/><section>
+    <title>days_since_start()</title>
+<indexterm><primary>days_since_start</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>days_since_start</secondary></indexterm>
+<para><computeroutput>int Date::days_since_start ( )</computeroutput></para><para>
+
+<para>Calcula o número de dias desde o início do calendário (01-01-0000). </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>O número de dias desde o início do calendário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00312">312</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1acfd4b18c84124a64ca93b7c5a1ac553f"/><section>
+    <title>operator-()</title>
+<indexterm><primary>operator-</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>operator-</secondary></indexterm>
+<para><computeroutput>int Date::operator- (<link linkend="_class_date">Date</link> &amp; other)</computeroutput></para><para>
+
+<para>Sobrecarga do operador de subtração para calcular a diferença entre duas datas. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>other</entry><entry>
+<para>Outra data para comparar. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>A diferença em dias entre as duas datas. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00330">330</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c"/><section>
+    <title>valid()</title>
+<indexterm><primary>valid</primary><secondary>Date</secondary></indexterm>
+<indexterm><primary>Date</primary><secondary>valid</secondary></indexterm>
+<para><computeroutput>bool Date::valid ( )</computeroutput></para><para>
+
+<para>Verifica se a data é válida. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para><computeroutput>true</computeroutput> se a data for válida, <computeroutput>false</computeroutput> caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_usefull_8cpp_source_1l00295">295</link> of file <link linkend="_usefull_8cpp_source">usefull.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_usefull_8h">usefull.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_usefull_8cpp">usefull.cpp</link></section>
+</section>

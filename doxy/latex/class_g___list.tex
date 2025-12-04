@@ -1,0 +1,729 @@
+\doxysection{Referência à classe Template G\+\_\+\+List\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>}}
+\hypertarget{class_g___list}{}\label{class_g___list}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+
+
+Classe que representa uma lista genérica.  
+
+
+
+
+{\ttfamily \#include $<$gen\+\_\+list.\+h$>$}
+
+\doxysubsubsection*{Membros públicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_g___list_a4a107ab5b3815c00ac82fd2c9a0e5b90}{G\+\_\+\+List}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list_a4bc766c6b8c858ef95d6b6312b07cc56}{\texorpdfstring{$\sim$}{\string~}\+G\+\_\+\+List}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a239805a32a13f51bbc2d0e6a8f2a64b5}{\+\_\+push\+\_\+front}} (T \texorpdfstring{$\ast$}{*})
+\begin{DoxyCompactList}\small\item\em Insere um elemento no início da lista. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a103f2f3a9a8b609be3a2378ddbae33bd}{\+\_\+push\+\_\+back}} (T \texorpdfstring{$\ast$}{*})
+\begin{DoxyCompactList}\small\item\em Insere um elemento no fim da lista. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_aebd2cd71f01f4776b7d8070db98661fe}{push\+\_\+sorted}} (T \texorpdfstring{$\ast$}{*}, int(\texorpdfstring{$\ast$}{*}\+\_\+function)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*}))
+\begin{DoxyCompactList}\small\item\em Insere um elemento de forma ordenada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a2907fc370399459f70ed4d7c6e6ebed2}{pop\+\_\+front}} ()
+\begin{DoxyCompactList}\small\item\em Remove o primeiro elemento da lista. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a7d8ec98abda26ff9bc5bc70bda515eda}{pop\+\_\+back}} ()
+\begin{DoxyCompactList}\small\item\em Remove o último elemento da lista. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_g___list_a6d923a2a23f77f221790c0095b603c15}{\+\_\+size}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o tamanho da lista. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_g___list_a658dfa54dd01c80a11cd04d737fd5c76}{empty}} ()
+\begin{DoxyCompactList}\small\item\em Verifica se a lista está vazia. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_adfb4a6a2555e751971fa79b872a6a209}{\+\_\+start}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o início da lista. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_a5757487d670e575a29edbca99ff9a120}{\+\_\+end}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o fim da lista. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a089a337bae1991d654b70c4cfbaf4116}{remove}} (T \texorpdfstring{$\ast$}{*}, int(\texorpdfstring{$\ast$}{*}\+\_\+function)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*}))
+\begin{DoxyCompactList}\small\item\em Remove um elemento da lista. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a59ffdebbdf4ea735d0737be8e7cebeb9}{remove}} (\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*})
+\begin{DoxyCompactList}\small\item\em Remove um nó específico da lista. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}} (T \texorpdfstring{$\ast$}{*}, int(\texorpdfstring{$\ast$}{*}\+\_\+function)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*}))
+\begin{DoxyCompactList}\small\item\em Encontra um nó na lista. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_a524d08885c206623e345fcce63280b45}{get}} (int)
+\begin{DoxyCompactList}\small\item\em Retorna o nó na posição especificada. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}} (T \texorpdfstring{$\ast$}{*}, int(\texorpdfstring{$\ast$}{*}\+\_\+function)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*}))
+\begin{DoxyCompactList}\small\item\em Conta elementos que satisfazem uma condição. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a164d784734b11669296fd1fa9c1d13cc}{fetch\+Data}} (string fname="{}"{})
+\begin{DoxyCompactList}\small\item\em Carrega dados de um ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a0945e86280e8197fc6c8e01a5cf7f486}{store\+Data}} (string fname="{}"{})
+\begin{DoxyCompactList}\small\item\em Armazena dados em um ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_adea2d5988e0727b162e2f12aeb3a7098}{export\+Data}} ()
+\begin{DoxyCompactList}\small\item\em Exporta dados para um ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_a7678c6974973fe65312c69b88d0b1676}{import\+Data}} ()
+\begin{DoxyCompactList}\small\item\em Importa dados de um ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_abffe13155fb93f6a5debb3db9d7a0b40}{show\+\_\+data}} ()
+\begin{DoxyCompactList}\small\item\em Exibe os dados da lista. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_g___list_addb8e54f076dc87f65bd777e5f1ebfa5}{show\+\_\+filtered\+\_\+data}} (int opt=99)
+\begin{DoxyCompactList}\small\item\em Exibe dados filtrados. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_a83010af9d7341a85d83d0ccf40e72153}{filtered\+\_\+list}} (int opt=99)
+\begin{DoxyCompactList}\small\item\em Retorna uma lista filtrada. \end{DoxyCompactList}\item 
+vector$<$ T $>$ \mbox{\hyperlink{class_g___list_ab72916b0488ad40bc384b87446292fa3}{to\+\_\+vector}} ()
+\begin{DoxyCompactList}\small\item\em Converte a lista para um vetor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list_a7cf4675f8431faa07336e2a2e5b3db4a}{search\+Class\+Func}} (int)
+\begin{DoxyCompactList}\small\item\em Procura elementos com base em uma função. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+\subsubsection*{template$<$class T$>$\newline
+class G\+\_\+\+List$<$ T $>$}
+Classe que representa uma lista genérica. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8h_source_l00057}{57}} do ficheiro \mbox{\hyperlink{gen__list_8h_source}{gen\+\_\+list.\+h}}.
+
+
+
+\doxysubsection{Documentação dos Construtores \& Destrutor}
+\Hypertarget{class_g___list_a4a107ab5b3815c00ac82fd2c9a0e5b90}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!G\_List@{G\_List}}
+\index{G\_List@{G\_List}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{G\_List()}{G\_List()}}
+{\footnotesize\ttfamily \label{class_g___list_a4a107ab5b3815c00ac82fd2c9a0e5b90} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\mbox{\hyperlink{class_g___list}{\+::\+G\+\_\+\+List}} (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Construtor padrão. 
+
+Construtor padrão da classe \doxylink{class_g___list}{G\+\_\+\+List}.
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00157}{157}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a4bc766c6b8c858ef95d6b6312b07cc56}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!````~G\_List@{\texorpdfstring{$\sim$}{\string~}G\_List}}
+\index{````~G\_List@{\texorpdfstring{$\sim$}{\string~}G\_List}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}G\_List()}{\string~G\_List()}}
+{\footnotesize\ttfamily \label{class_g___list_a4bc766c6b8c858ef95d6b6312b07cc56} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::\texorpdfstring{$\sim$}{\string~}\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}} (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destrutor. 
+
+Destrutor da classe \doxylink{class_g___list}{G\+\_\+\+List}.
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00169}{169}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{class_g___list_a5757487d670e575a29edbca99ff9a120}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!\_end@{\_end}}
+\index{\_end@{\_end}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\_end()}{\_end()}}
+{\footnotesize\ttfamily \label{class_g___list_a5757487d670e575a29edbca99ff9a120} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::\+\_\+end (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna o fim da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o fim da lista. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00314}{314}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a103f2f3a9a8b609be3a2378ddbae33bd}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!\_push\_back@{\_push\_back}}
+\index{\_push\_back@{\_push\_back}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\_push\_back()}{\_push\_back()}}
+{\footnotesize\ttfamily \label{class_g___list_a103f2f3a9a8b609be3a2378ddbae33bd} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::\+\_\+push\+\_\+back (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var}{}\end{DoxyParamCaption})}
+
+
+
+Insere um elemento no fim da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em var} & Ponteiro para o elemento a ser inserido. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00197}{197}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a239805a32a13f51bbc2d0e6a8f2a64b5}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!\_push\_front@{\_push\_front}}
+\index{\_push\_front@{\_push\_front}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\_push\_front()}{\_push\_front()}}
+{\footnotesize\ttfamily \label{class_g___list_a239805a32a13f51bbc2d0e6a8f2a64b5} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::\+\_\+push\+\_\+front (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var}{}\end{DoxyParamCaption})}
+
+
+
+Insere um elemento no início da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em var} & Ponteiro para o elemento a ser inserido. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00184}{184}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a6d923a2a23f77f221790c0095b603c15}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!\_size@{\_size}}
+\index{\_size@{\_size}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\_size()}{\_size()}}
+{\footnotesize\ttfamily \label{class_g___list_a6d923a2a23f77f221790c0095b603c15} 
+template$<$class T$>$ \\
+int \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::\+\_\+size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna o tamanho da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+\begin{DoxyReturn}{Retorna}
+Tamanho da lista. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00284}{284}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_adfb4a6a2555e751971fa79b872a6a209}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!\_start@{\_start}}
+\index{\_start@{\_start}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\_start()}{\_start()}}
+{\footnotesize\ttfamily \label{class_g___list_adfb4a6a2555e751971fa79b872a6a209} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::\+\_\+start (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retorna o início da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o início da lista. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00304}{304}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!count@{count}}
+\index{count@{count}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{count()}{count()}}
+{\footnotesize\ttfamily \label{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::count (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var}{, }\item[{int(\texorpdfstring{$\ast$}{*}}]{\+\_\+function~}{)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
+
+
+
+Conta elementos que satisfazem uma condição. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em var} & Ponteiro para o elemento de comparação. \\
+\hline
+{\em \+\_\+function} & Função de comparação. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para uma nova lista com os elementos que satisfazem a condição. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00411}{411}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a658dfa54dd01c80a11cd04d737fd5c76}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!empty@{empty}}
+\index{empty@{empty}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{empty()}{empty()}}
+{\footnotesize\ttfamily \label{class_g___list_a658dfa54dd01c80a11cd04d737fd5c76} 
+template$<$class T$>$ \\
+bool \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::empty (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se a lista está vazia. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+\begin{DoxyReturn}{Retorna}
+{\ttfamily true} se a lista estiver vazia, {\ttfamily false} caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00294}{294}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_adea2d5988e0727b162e2f12aeb3a7098}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!exportData@{exportData}}
+\index{exportData@{exportData}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{exportData()}{exportData()}}
+{\footnotesize\ttfamily \label{class_g___list_adea2d5988e0727b162e2f12aeb3a7098} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::export\+Data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Exporta dados para um ficheiro. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00582}{582}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a164d784734b11669296fd1fa9c1d13cc}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!fetchData@{fetchData}}
+\index{fetchData@{fetchData}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{fetchData()}{fetchData()}}
+{\footnotesize\ttfamily \label{class_g___list_a164d784734b11669296fd1fa9c1d13cc} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::fetch\+Data (\begin{DoxyParamCaption}\item[{string}]{fname}{ = {\ttfamily "{}"{}}}\end{DoxyParamCaption})}
+
+
+
+Carrega dados de um ficheiro. 
+
+Carrega dados de um ficheiro para a lista de reservas.
+
+Carrega dados de um ficheiro para a lista de configurações.
+
+Carrega dados de um ficheiro para a lista de leitores.
+
+Carrega dados de um ficheiro para a lista de empréstimos.
+
+Carrega dados de um ficheiro para a lista de itens.
+
+Carrega dados de um ficheiro para a lista genérica.
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. Se vazio, usa o nome do tipo T como nome do ficheiro.\\
+\hline
+\end{DoxyParams}
+Esta função lê dados de um ficheiro e insere-\/os na lista de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função {\ttfamily get\+Line\+Content} para converter cada linha do ficheiro em um objeto do tipo T. O último código (último ID) é atualizado após a leitura dos dados.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. Se vazio, usa "{}\+Item.\+txt"{} como nome do ficheiro.\\
+\hline
+\end{DoxyParams}
+Esta função lê dados de um ficheiro e insere-\/os na lista de itens de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função {\ttfamily get\+Line\+Content} para converter cada linha do ficheiro em um objeto do tipo \doxylink{class_item}{Item}. O último código (último ID) é atualizado após a leitura dos dados.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. Se vazio, usa "{}\+Loan.\+txt"{} como nome do ficheiro.\\
+\hline
+\end{DoxyParams}
+Esta função lê dados de um ficheiro e insere-\/os na lista de empréstimos de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função {\ttfamily get\+Line\+Content} para converter cada linha do ficheiro em um objeto do tipo \doxylink{class_loan}{Loan}. O último código (último ID) é atualizado após a leitura dos dados.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. Se vazio, usa "{}\+Reader.\+txt"{} como nome do ficheiro.\\
+\hline
+\end{DoxyParams}
+Esta função lê dados de um ficheiro e insere-\/os na lista de leitores de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função {\ttfamily get\+Line\+Content} para converter cada linha do ficheiro em um objeto do tipo \doxylink{class_reader}{Reader}. O último código (último ID) é atualizado após a leitura dos dados.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. Se vazio, usa "{}\+Settings.\+txt"{} como nome do ficheiro.\\
+\hline
+\end{DoxyParams}
+Esta função lê dados de um ficheiro e insere-\/os na lista de configurações de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função {\ttfamily get\+Line\+Content} para converter cada linha do ficheiro em um objeto do tipo \doxylink{class_settings}{Settings}. O último código (último ID) é atualizado após a leitura dos dados.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. Se vazio, usa "{}\+Reservation.\+txt"{} como nome do ficheiro.\\
+\hline
+\end{DoxyParams}
+Esta função lê dados de um ficheiro e insere-\/os na lista de reservas de forma ordenada. O ficheiro é aberto no modo de leitura e escrita. Se o ficheiro não existir, é criado. A função utiliza a função {\ttfamily get\+Line\+Content} para converter cada linha do ficheiro em um objeto do tipo \doxylink{class_reservation}{Reservation}. O último código (último ID) é atualizado após a leitura dos dados. 
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00434}{434}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a83010af9d7341a85d83d0ccf40e72153}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!filtered\_list@{filtered\_list}}
+\index{filtered\_list@{filtered\_list}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{filtered\_list()}{filtered\_list()}}
+{\footnotesize\ttfamily \label{class_g___list_a83010af9d7341a85d83d0ccf40e72153} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::filtered\+\_\+list (\begin{DoxyParamCaption}\item[{int}]{opt}{ = {\ttfamily 99}}\end{DoxyParamCaption})}
+
+
+
+Retorna uma lista filtrada. 
+
+Retorna uma lista filtrada de itens.
+
+Retorna uma lista filtrada de leitores.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em opt} & Opção de filtro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para a lista filtrada. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00641}{641}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a798d53de9b2986b985b6b132b46a7423}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!find@{find}}
+\index{find@{find}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{find()}{find()}}
+{\footnotesize\ttfamily \label{class_g___list_a798d53de9b2986b985b6b132b46a7423} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::find (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var}{, }\item[{int(\texorpdfstring{$\ast$}{*}}]{\+\_\+function~}{)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
+
+
+
+Encontra um nó na lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em var} & Ponteiro para o elemento a ser encontrado. \\
+\hline
+{\em \+\_\+function} & Função de comparação para encontrar o nó. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o nó encontrado. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00391}{391}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a524d08885c206623e345fcce63280b45}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!get@{get}}
+\index{get@{get}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily \label{class_g___list_a524d08885c206623e345fcce63280b45} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::get (\begin{DoxyParamCaption}\item[{int}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Retorna o nó na posição especificada. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em index} & Índice do nó. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o nó na posição especificada. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00325}{325}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a7678c6974973fe65312c69b88d0b1676}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!importData@{importData}}
+\index{importData@{importData}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{importData()}{importData()}}
+{\footnotesize\ttfamily \label{class_g___list_a7678c6974973fe65312c69b88d0b1676} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::import\+Data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Importa dados de um ficheiro. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00595}{595}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a7d8ec98abda26ff9bc5bc70bda515eda}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!pop\_back@{pop\_back}}
+\index{pop\_back@{pop\_back}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{pop\_back()}{pop\_back()}}
+{\footnotesize\ttfamily \label{class_g___list_a7d8ec98abda26ff9bc5bc70bda515eda} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::pop\+\_\+back (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Remove o último elemento da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00261}{261}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a2907fc370399459f70ed4d7c6e6ebed2}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!pop\_front@{pop\_front}}
+\index{pop\_front@{pop\_front}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{pop\_front()}{pop\_front()}}
+{\footnotesize\ttfamily \label{class_g___list_a2907fc370399459f70ed4d7c6e6ebed2} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::pop\+\_\+front (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Remove o primeiro elemento da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00244}{244}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_aebd2cd71f01f4776b7d8070db98661fe}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!push\_sorted@{push\_sorted}}
+\index{push\_sorted@{push\_sorted}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{push\_sorted()}{push\_sorted()}}
+{\footnotesize\ttfamily \label{class_g___list_aebd2cd71f01f4776b7d8070db98661fe} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::push\+\_\+sorted (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var}{, }\item[{int(\texorpdfstring{$\ast$}{*}}]{\+\_\+function~}{)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
+
+
+
+Insere um elemento de forma ordenada. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em var} & Ponteiro para o elemento a ser inserido. \\
+\hline
+{\em \+\_\+function} & Função de comparação para ordenação. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00211}{211}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a59ffdebbdf4ea735d0737be8e7cebeb9}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!remove@{remove}}
+\index{remove@{remove}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_g___list_a59ffdebbdf4ea735d0737be8e7cebeb9} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::remove (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_n_o_d_e}{NODE}}$<$ T $>$ \texorpdfstring{$\ast$}{*}}]{node}{}\end{DoxyParamCaption})}
+
+
+
+Remove um nó específico da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em node} & Ponteiro para o nó a ser removido. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00361}{361}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a089a337bae1991d654b70c4cfbaf4116}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!remove@{remove}}
+\index{remove@{remove}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_g___list_a089a337bae1991d654b70c4cfbaf4116} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::remove (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{var}{, }\item[{int(\texorpdfstring{$\ast$}{*}}]{\+\_\+function~}{)(T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
+
+
+
+Remove um elemento da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em var} & Ponteiro para o elemento a ser removido. \\
+\hline
+{\em \+\_\+function} & Função de comparação para encontrar o elemento. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00351}{351}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a7cf4675f8431faa07336e2a2e5b3db4a}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!searchClassFunc@{searchClassFunc}}
+\index{searchClassFunc@{searchClassFunc}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{searchClassFunc()}{searchClassFunc()}}
+{\footnotesize\ttfamily \label{class_g___list_a7cf4675f8431faa07336e2a2e5b3db4a} 
+template$<$class T$>$ \\
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::search\+Class\+Func (\begin{DoxyParamCaption}\item[{int}]{}{}\end{DoxyParamCaption})}
+
+
+
+Procura elementos com base em uma função. 
+
+\Hypertarget{class_g___list_abffe13155fb93f6a5debb3db9d7a0b40}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!show\_data@{show\_data}}
+\index{show\_data@{show\_data}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{show\_data()}{show\_data()}}
+{\footnotesize\ttfamily \label{class_g___list_abffe13155fb93f6a5debb3db9d7a0b40} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::show\+\_\+data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Exibe os dados da lista. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00629}{629}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_addb8e54f076dc87f65bd777e5f1ebfa5}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!show\_filtered\_data@{show\_filtered\_data}}
+\index{show\_filtered\_data@{show\_filtered\_data}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{show\_filtered\_data()}{show\_filtered\_data()}}
+{\footnotesize\ttfamily \label{class_g___list_addb8e54f076dc87f65bd777e5f1ebfa5} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::show\+\_\+filtered\+\_\+data (\begin{DoxyParamCaption}\item[{int}]{opt}{ = {\ttfamily 99}}\end{DoxyParamCaption})}
+
+
+
+Exibe dados filtrados. 
+
+Exibe dados filtrados de itens.
+
+Exibe dados filtrados de empréstimos.
+
+Exibe dados filtrados de leitores.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em opt} & Opção de filtro. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00688}{688}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_a0945e86280e8197fc6c8e01a5cf7f486}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!storeData@{storeData}}
+\index{storeData@{storeData}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{storeData()}{storeData()}}
+{\footnotesize\ttfamily \label{class_g___list_a0945e86280e8197fc6c8e01a5cf7f486} 
+template$<$class T$>$ \\
+void \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::store\+Data (\begin{DoxyParamCaption}\item[{string}]{fname}{ = {\ttfamily "{}"{}}}\end{DoxyParamCaption})}
+
+
+
+Armazena dados em um ficheiro. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em fname} & Nome do ficheiro. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00564}{564}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{class_g___list_ab72916b0488ad40bc384b87446292fa3}\index{G\_List$<$ T $>$@{G\_List$<$ T $>$}!to\_vector@{to\_vector}}
+\index{to\_vector@{to\_vector}!G\_List$<$ T $>$@{G\_List$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{to\_vector()}{to\_vector()}}
+{\footnotesize\ttfamily \label{class_g___list_ab72916b0488ad40bc384b87446292fa3} 
+template$<$class T$>$ \\
+vector$<$ T $>$ \mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ T $>$\+::to\+\_\+vector (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Converte a lista para um vetor. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo de dados armazenado na lista. \\
+\hline
+\end{DoxyTemplParams}
+\begin{DoxyReturn}{Retorna}
+Vetor contendo os elementos da lista. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00613}{613}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+
+
+A documentação para esta classe foi gerada a partir dos seguintes ficheiros\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/header/\mbox{\hyperlink{gen__list_8h}{gen\+\_\+list.\+h}}\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/source/\mbox{\hyperlink{gen__list_8cpp}{gen\+\_\+list.\+cpp}}\end{DoxyCompactItemize}

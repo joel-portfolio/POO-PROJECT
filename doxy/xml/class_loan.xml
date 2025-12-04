@@ -1,0 +1,862 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_loan" kind="class" language="C++" prot="public">
+    <compoundname>Loan</compoundname>
+    <basecompoundref refid="class_library" prot="public" virt="non-virtual">Library</basecompoundref>
+    <includes refid="loan_8h" local="no">loan.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_loan_1a2bd11033e430594a09f06e01a72bdc0f" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int Loan::cod</definition>
+        <argsstring></argsstring>
+        <name>cod</name>
+        <qualifiedname>Loan::cod</qualifiedname>
+        <briefdescription>
+<para>Código único do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="30" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_loan_1a63ad11d07748e4b1a96ebbed15ab8d6e" prot="private" static="no" mutable="no">
+        <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+        <definition>Item* Loan::item</definition>
+        <argsstring></argsstring>
+        <name>item</name>
+        <qualifiedname>Loan::item</qualifiedname>
+        <briefdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> emprestado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="31" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_loan_1a9c48199f7df5f56539874ce0a784d6cf" prot="private" static="no" mutable="no">
+        <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+        <definition>Reader* Loan::reader</definition>
+        <argsstring></argsstring>
+        <name>reader</name>
+        <qualifiedname>Loan::reader</qualifiedname>
+        <briefdescription>
+<para>Leitor que realizou o empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="32" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_loan_1a3490412d3f3393ba21c3a407636ee454" prot="private" static="no" mutable="no">
+        <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+        <definition>Date* Loan::s_date</definition>
+        <argsstring></argsstring>
+        <name>s_date</name>
+        <qualifiedname>Loan::s_date</qualifiedname>
+        <briefdescription>
+<para>Data de início do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="33" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_loan_1a4c5a98312f4465496b27605ca1bd9cd4" prot="private" static="no" mutable="no">
+        <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+        <definition>Date* Loan::f_date</definition>
+        <argsstring></argsstring>
+        <name>f_date</name>
+        <qualifiedname>Loan::f_date</qualifiedname>
+        <briefdescription>
+<para>Data de fim do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="34" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_loan_1ab862b9d940148f673d5c5fa485bd8367" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool Loan::delivered</definition>
+        <argsstring></argsstring>
+        <name>delivered</name>
+        <qualifiedname>Loan::delivered</qualifiedname>
+        <briefdescription>
+<para>Estado de entrega do item (true se entregue, false caso contrário). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="35" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="class_loan_1a7e259211b40055ac675a865e11eff889" prot="private" static="yes" mutable="no">
+        <type>int</type>
+        <definition>int Loan::last_cod</definition>
+        <argsstring></argsstring>
+        <name>last_cod</name>
+        <qualifiedname>Loan::last_cod</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Último código utilizado para gerar novos códigos de empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Inicialização do último código de empréstimo. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="36" column="16" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Loan::Loan</definition>
+        <argsstring>(Item *_i)</argsstring>
+        <name>Loan</name>
+        <qualifiedname>Loan::Loan</qualifiedname>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <declname>_i</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_loan" kindref="compound">Loan</ref> com item. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_i</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> a ser emprestado. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="43" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="28" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a4a0dd38423a33dfb660d5861a6de01c4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Loan::Loan</definition>
+        <argsstring>(Item *_item=NULL, Reader *_p=NULL)</argsstring>
+        <name>Loan</name>
+        <qualifiedname>Loan::Loan</qualifiedname>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <declname>_item</declname>
+          <defval>NULL</defval>
+        </param>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <declname>_p</declname>
+          <defname>_reader</defname>
+          <defval>NULL</defval>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_loan" kindref="compound">Loan</ref> com item e leitor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> a ser emprestado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_p</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou o empréstimo.</para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> a ser emprestado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou o empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="50" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="42" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1aa8b623a09a26a5e8bdcb78fb47a7d021" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Loan::Loan</definition>
+        <argsstring>(Reader *_p)</argsstring>
+        <name>Loan</name>
+        <qualifiedname>Loan::Loan</qualifiedname>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <declname>_p</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_loan" kindref="compound">Loan</ref> com leitor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_p</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou o empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="56" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="55" bodyend="62"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1ac3d98152dfdeb5d7f771a11dc711403f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Loan::Loan</definition>
+        <argsstring>(int l_cod, Item *_item, Reader *_reader, Date *_s_date, Date *_f_date)</argsstring>
+        <name>Loan</name>
+        <qualifiedname>Loan::Loan</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>l_cod</declname>
+        </param>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <declname>_item</declname>
+        </param>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <declname>_reader</declname>
+        </param>
+        <param>
+          <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+          <declname>_s_date</declname>
+        </param>
+        <param>
+          <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+          <declname>_f_date</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_loan" kindref="compound">Loan</ref> com código, item, leitor, datas de início e fim. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>l_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> a ser emprestado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou o empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_s_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de início do empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_f_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de fim do empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="66" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="72" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a851a439029cd28892b98cfeeb8c9e085" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Loan::Loan</definition>
+        <argsstring>(int l_cod, Item *_item, Reader *_reader, Date *_s_date, Date *_f_date, bool _delivered)</argsstring>
+        <name>Loan</name>
+        <qualifiedname>Loan::Loan</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>l_cod</declname>
+        </param>
+        <param>
+          <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+          <declname>_item</declname>
+        </param>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <declname>_reader</declname>
+        </param>
+        <param>
+          <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+          <declname>_s_date</declname>
+        </param>
+        <param>
+          <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+          <declname>_f_date</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>_delivered</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_loan" kindref="compound">Loan</ref> com código, item, leitor, datas de início e fim, e estado de entrega. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>l_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_item</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_item" kindref="compound">Item</ref> a ser emprestado. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Leitor que realizou o empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_s_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de início do empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_f_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de fim do empréstimo. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_delivered</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Estado de entrega do item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="77" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="90" bodyend="97"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1af9335b7d91302827cb031fd69fa6ef17" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Loan::Loan</definition>
+        <argsstring>(bool _delivered)</argsstring>
+        <name>Loan</name>
+        <qualifiedname>Loan::Loan</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>_delivered</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_loan" kindref="compound">Loan</ref> com estado de entrega. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_delivered</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Estado de entrega do item. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="83" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="103" bodyend="110"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1afc8c41c1392127aafa0ca8ca7fd9f479" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Loan::~Loan</definition>
+        <argsstring>()</argsstring>
+        <name>~Loan</name>
+        <qualifiedname>Loan::~Loan</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_loan" kindref="compound">Loan</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="88" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="88" bodyend="91"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int Loan::_cod</definition>
+        <argsstring>() const</argsstring>
+        <name>_cod</name>
+        <qualifiedname>Loan::_cod</qualifiedname>
+        <briefdescription>
+<para>Retorna o código do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="94" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1afbc91b159c6bfd23442333cae09b8855" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float Loan::fine</definition>
+        <argsstring>()</argsstring>
+        <name>fine</name>
+        <qualifiedname>Loan::fine</qualifiedname>
+        <briefdescription>
+<para>Calcula a multa do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Valor da multa em euros. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="95" column="11" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="118" bodyend="121"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1abb3108f133614115efc07d22f2fa9591" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int Loan::genCod</definition>
+        <argsstring>()</argsstring>
+        <name>genCod</name>
+        <qualifiedname>Loan::genCod</qualifiedname>
+        <briefdescription>
+<para>Gera um novo código de empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="96" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1aab82c9674ab0bf71ff62e0b03742b213" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_item" kindref="compound">Item</ref> *</type>
+        <definition>Item * Loan::_item</definition>
+        <argsstring>()</argsstring>
+        <name>_item</name>
+        <qualifiedname>Loan::_item</qualifiedname>
+        <briefdescription>
+<para>Retorna o item emprestado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="97" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="97" bodyend="96"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1af521004a6d979d3f6c9d93e2be397e2c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+        <definition>Reader * Loan::_reader</definition>
+        <argsstring>()</argsstring>
+        <name>_reader</name>
+        <qualifiedname>Loan::_reader</qualifiedname>
+        <briefdescription>
+<para>Retorna o leitor que realizou o empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="98" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="98" bodyend="97"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1aa6740ca20dbbad17c5f00b632a098716" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+        <definition>Date * Loan::_s_date</definition>
+        <argsstring>()</argsstring>
+        <name>_s_date</name>
+        <qualifiedname>Loan::_s_date</qualifiedname>
+        <briefdescription>
+<para>Retorna a data de início do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="99" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="99" bodyend="98"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1aa4b98d825acabadf577bcc7bffa043f6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+        <definition>Date * Loan::_f_date</definition>
+        <argsstring>()</argsstring>
+        <name>_f_date</name>
+        <qualifiedname>Loan::_f_date</qualifiedname>
+        <briefdescription>
+<para>Retorna a data de fim do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="100" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="100" bodyend="99"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool Loan::_delivered</definition>
+        <argsstring>() const</argsstring>
+        <name>_delivered</name>
+        <qualifiedname>Loan::_delivered</qualifiedname>
+        <briefdescription>
+<para>Retorna o estado de entrega do item. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="101" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="101" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1adee9f690c89291a0cf974fa670b59dcf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Loan::_f_date</definition>
+        <argsstring>(Date *var)</argsstring>
+        <name>_f_date</name>
+        <qualifiedname>Loan::_f_date</qualifiedname>
+        <param>
+          <type><ref refid="class_date" kindref="compound">Date</ref> *</type>
+          <declname>var</declname>
+        </param>
+        <briefdescription>
+<para>Define a data de fim do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="105" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="105" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a19883a01bdc293733a76107ad22b0c18" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Loan::_delivered</definition>
+        <argsstring>(bool val)</argsstring>
+        <name>_delivered</name>
+        <qualifiedname>Loan::_delivered</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o estado de entrega do item. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="106" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="106" bodyend="105"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1ae41516bce00314e0501cfff16a95201b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>string</type>
+        <definition>string Loan::file_data</definition>
+        <argsstring>() const</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Loan::file_data</qualifiedname>
+        <briefdescription>
+<para>Retorna os dados do empréstimo num formato adequado para ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados formatados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="113" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="127" bodyend="133"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Loan::show_data</definition>
+        <argsstring>()</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Loan::show_data</qualifiedname>
+        <briefdescription>
+<para>Exibe os dados do empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="118" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="138" bodyend="146"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a9a458852504a8c577372fc963ff1b2f2" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int Loan::_menu</definition>
+        <argsstring>() override</argsstring>
+        <name>_menu</name>
+        <qualifiedname>Loan::_menu</qualifiedname>
+        <reimplements refid="class_library_1a4aefefa65bc00e8aec744211da967509">_menu</reimplements>
+        <briefdescription>
+<para>Exibe o menu de opções para o empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Opção selecionada no menu. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="124" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="152" bodyend="166"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1a1928b12d57c28943ac5c4a723a4958d1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int Loan::registerLoan</definition>
+        <argsstring>()</argsstring>
+        <name>registerLoan</name>
+        <qualifiedname>Loan::registerLoan</qualifiedname>
+        <briefdescription>
+<para>Regista um novo empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>1 se o empréstimo foi registado com sucesso, 0 caso contrário. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="130" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="172" bodyend="210"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1abfb921358376bfa58ec6baae3320c770" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Loan::processItemReturn</definition>
+        <argsstring>()</argsstring>
+        <name>processItemReturn</name>
+        <qualifiedname>Loan::processItemReturn</qualifiedname>
+        <briefdescription>
+<para>Processa a devolução de um item. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="135" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="215" bodyend="249"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1af7abb6f12158445f235a37ca3637f1a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Loan::searchLoan</definition>
+        <argsstring>()</argsstring>
+        <name>searchLoan</name>
+        <qualifiedname>Loan::searchLoan</qualifiedname>
+        <briefdescription>
+<para>Procura um empréstimo específico. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="140" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/loan.cpp" bodystart="254" bodyend="260"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_loan_1a1ecc33bfa6982506bc59f553b1122173" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int Loan::_last_cod</definition>
+        <argsstring>()</argsstring>
+        <name>_last_cod</name>
+        <qualifiedname>Loan::_last_cod</qualifiedname>
+        <briefdescription>
+<para>Retorna o último código utilizado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="102" column="16" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="102" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="class_loan_1af3e73fc6fee3700198b09a2f9f5f91cf" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void Loan::_last_cod</definition>
+        <argsstring>(int val)</argsstring>
+        <name>_last_cod</name>
+        <qualifiedname>Loan::_last_cod</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o último código utilizado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="107" column="17" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="107" bodyend="106"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um empréstimo na biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Esta classe armazena informações sobre o empréstimo de um item a um leitor, incluindo datas de início e fim, e o estado de entrega. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="1">
+        <label>Loan</label>
+        <link refid="class_loan"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="4">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="2">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Loan</label>
+        <link refid="class_loan"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" line="28" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/loan.h" bodystart="28" bodyend="141"/>
+    <listofallmembers>
+      <member refid="class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26" prot="public" virt="non-virtual"><scope>Loan</scope><name>_cod</name></member>
+      <member refid="class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5" prot="public" virt="non-virtual"><scope>Loan</scope><name>_delivered</name></member>
+      <member refid="class_loan_1a19883a01bdc293733a76107ad22b0c18" prot="public" virt="non-virtual"><scope>Loan</scope><name>_delivered</name></member>
+      <member refid="class_loan_1aa4b98d825acabadf577bcc7bffa043f6" prot="public" virt="non-virtual"><scope>Loan</scope><name>_f_date</name></member>
+      <member refid="class_loan_1adee9f690c89291a0cf974fa670b59dcf" prot="public" virt="non-virtual"><scope>Loan</scope><name>_f_date</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Loan</scope><name>_i_l</name></member>
+      <member refid="class_loan_1aab82c9674ab0bf71ff62e0b03742b213" prot="public" virt="non-virtual"><scope>Loan</scope><name>_item</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Loan</scope><name>_l_l</name></member>
+      <member refid="class_loan_1a1ecc33bfa6982506bc59f553b1122173" prot="public" virt="non-virtual"><scope>Loan</scope><name>_last_cod</name></member>
+      <member refid="class_loan_1af3e73fc6fee3700198b09a2f9f5f91cf" prot="public" virt="non-virtual"><scope>Loan</scope><name>_last_cod</name></member>
+      <member refid="class_loan_1a9a458852504a8c577372fc963ff1b2f2" prot="public" virt="virtual"><scope>Loan</scope><name>_menu</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Loan</scope><name>_r_l</name></member>
+      <member refid="class_loan_1af521004a6d979d3f6c9d93e2be397e2c" prot="public" virt="non-virtual"><scope>Loan</scope><name>_reader</name></member>
+      <member refid="class_loan_1aa6740ca20dbbad17c5f00b632a098716" prot="public" virt="non-virtual"><scope>Loan</scope><name>_s_date</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Loan</scope><name>_s_l</name></member>
+      <member refid="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" virt="non-virtual"><scope>Loan</scope><name>_settings</name></member>
+      <member refid="class_loan_1a2bd11033e430594a09f06e01a72bdc0f" prot="private" virt="non-virtual"><scope>Loan</scope><name>cod</name></member>
+      <member refid="class_loan_1ab862b9d940148f673d5c5fa485bd8367" prot="private" virt="non-virtual"><scope>Loan</scope><name>delivered</name></member>
+      <member refid="class_loan_1a4c5a98312f4465496b27605ca1bd9cd4" prot="private" virt="non-virtual"><scope>Loan</scope><name>f_date</name></member>
+      <member refid="class_loan_1ae41516bce00314e0501cfff16a95201b" prot="public" virt="non-virtual"><scope>Loan</scope><name>file_data</name></member>
+      <member refid="class_loan_1afbc91b159c6bfd23442333cae09b8855" prot="public" virt="non-virtual"><scope>Loan</scope><name>fine</name></member>
+      <member refid="class_loan_1abb3108f133614115efc07d22f2fa9591" prot="public" virt="non-virtual"><scope>Loan</scope><name>genCod</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Loan</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Loan</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Loan</scope><name>int_cin</name></member>
+      <member refid="class_loan_1a63ad11d07748e4b1a96ebbed15ab8d6e" prot="private" virt="non-virtual"><scope>Loan</scope><name>item</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Loan</scope><name>l_l</name></member>
+      <member refid="class_loan_1a7e259211b40055ac675a865e11eff889" prot="private" virt="non-virtual"><scope>Loan</scope><name>last_cod</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Loan</scope><name>Library</name></member>
+      <member refid="class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d" prot="public" virt="non-virtual"><scope>Loan</scope><name>Loan</name></member>
+      <member refid="class_loan_1a4a0dd38423a33dfb660d5861a6de01c4" prot="public" virt="non-virtual"><scope>Loan</scope><name>Loan</name></member>
+      <member refid="class_loan_1aa8b623a09a26a5e8bdcb78fb47a7d021" prot="public" virt="non-virtual"><scope>Loan</scope><name>Loan</name></member>
+      <member refid="class_loan_1ac3d98152dfdeb5d7f771a11dc711403f" prot="public" virt="non-virtual"><scope>Loan</scope><name>Loan</name></member>
+      <member refid="class_loan_1a851a439029cd28892b98cfeeb8c9e085" prot="public" virt="non-virtual"><scope>Loan</scope><name>Loan</name></member>
+      <member refid="class_loan_1af9335b7d91302827cb031fd69fa6ef17" prot="public" virt="non-virtual"><scope>Loan</scope><name>Loan</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Loan</scope><name>login</name></member>
+      <member refid="class_loan_1abfb921358376bfa58ec6baae3320c770" prot="public" virt="non-virtual"><scope>Loan</scope><name>processItemReturn</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Loan</scope><name>r_l</name></member>
+      <member refid="class_loan_1a9c48199f7df5f56539874ce0a784d6cf" prot="private" virt="non-virtual"><scope>Loan</scope><name>reader</name></member>
+      <member refid="class_loan_1a1928b12d57c28943ac5c4a723a4958d1" prot="public" virt="non-virtual"><scope>Loan</scope><name>registerLoan</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Loan</scope><name>reservation_l</name></member>
+      <member refid="class_loan_1a3490412d3f3393ba21c3a407636ee454" prot="private" virt="non-virtual"><scope>Loan</scope><name>s_date</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Loan</scope><name>s_l</name></member>
+      <member refid="class_loan_1af7abb6f12158445f235a37ca3637f1a4" prot="public" virt="non-virtual"><scope>Loan</scope><name>searchLoan</name></member>
+      <member refid="class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417" prot="public" virt="non-virtual"><scope>Loan</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Loan</scope><name>str_cin</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Loan</scope><name>~Library</name></member>
+      <member refid="class_loan_1afc8c41c1392127aafa0ca8ca7fd9f479" prot="public" virt="non-virtual"><scope>Loan</scope><name>~Loan</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

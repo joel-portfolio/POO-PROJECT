@@ -1,0 +1,74 @@
+\doxysection{settings.\+h}
+\hypertarget{settings_8h_source}{}\label{settings_8h_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/settings.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/settings.h}}
+\mbox{\hyperlink{settings_8h}{Ir para a documenta√ß√£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00008}00008\ \textcolor{preprocessor}{\#ifndef\ SETTINGS\_H}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00009}00009\ \textcolor{preprocessor}{\#define\ SETTINGS\_H}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00011}00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{library_8h}{./library.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00012}00012\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00013}00013\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00014}00014\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00015}00015\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00017}00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_library}{Library}};}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00023}\mbox{\hyperlink{class_settings}{00023}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_settings_a7b31fdcf128f1370b1c05b0da92dce1f}{Settings}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}}\ \{\ \textcolor{comment}{//\ [0]-\/>student\ /\ [1]-\/>teacher\ /\ [2]-\/>senior\ /\ [3]-\/>common\ /\ [4]-\/>book\ /\ [5]-\/>magazine\ /\ [6]-\/>newspaper}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00024}00024\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00025}00025\ \ \ \ \ \textcolor{keywordtype}{int}\ cod;\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00026}00026\ \ \ \ \ \textcolor{keywordtype}{float}\ loan\_days;\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00027}00027\ \ \ \ \ \textcolor{keywordtype}{int}\ max\_books;\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00028}00028\ \ \ \ \ \textcolor{keywordtype}{float}\ discount;\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00029}00029\ \ \ \ \ \textcolor{keywordtype}{bool}\ can\_prorrogation\_reservation;\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00030}00030\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ last\_cod;\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00031}00031\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00032}00032\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00041}00041\ \ \ \ \ \mbox{\hyperlink{class_settings_ab7169a6eefce79566dd07db3b1e5e967}{Settings}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}},\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_settings_aeb5fa75803ebfe1248dad67dd0a604b3}{\_loan\_days}},\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{\_max\_books}},\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_settings_ab3dff1ddda89e3f24ae161f7278ab35d}{\_discount}},\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_settings_a9a50106e67564c6bc04d5780296c5d0b}{\_can\_prorrogation\_reservation}});}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00047}00047\ \ \ \ \ \mbox{\hyperlink{class_settings_ab7169a6eefce79566dd07db3b1e5e967}{Settings}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}});}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00053}\mbox{\hyperlink{class_settings_ab7169a6eefce79566dd07db3b1e5e967}{00053}}\ \ \ \ \ \mbox{\hyperlink{class_settings_ab7169a6eefce79566dd07db3b1e5e967}{Settings}}()\ \{}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00054}00054\ \ \ \ \ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00055}00055\ \ \ \ \ \ \ \ \ loan\_days\ =\ 0.0;}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00056}00056\ \ \ \ \ \ \ \ \ max\_books\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00057}00057\ \ \ \ \ \ \ \ \ discount\ =\ 0.0;}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00058}00058\ \ \ \ \ \ \ \ \ can\_prorrogation\_reservation\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00059}00059\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00064}00064\ \ \ \ \ \mbox{\hyperlink{class_settings_a4a65be5921dfc9fddc476e5320541d89}{\string~Settings}}();}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00065}00065\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00066}00066\ \ \ \ \ \textcolor{comment}{//\ MÈtodos\ Setters}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00067}\mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{00067}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_a8a411fde5b2bcf0b7f47e302b79d2589}{\_cod}}(\textcolor{keywordtype}{int}\ val)\ \{\ cod\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00068}\mbox{\hyperlink{class_settings_aeb5fa75803ebfe1248dad67dd0a604b3}{00068}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_aeb5fa75803ebfe1248dad67dd0a604b3}{\_loan\_days}}(\textcolor{keywordtype}{float}\ val)\ \{\ loan\_days\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00069}\mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{00069}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{\_max\_books}}(\textcolor{keywordtype}{int}\ val)\ \{\ max\_books\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00070}\mbox{\hyperlink{class_settings_ab3dff1ddda89e3f24ae161f7278ab35d}{00070}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_ab3dff1ddda89e3f24ae161f7278ab35d}{\_discount}}(\textcolor{keywordtype}{float}\ val)\ \{\ discount\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00071}\mbox{\hyperlink{class_settings_a9a50106e67564c6bc04d5780296c5d0b}{00071}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_a9a50106e67564c6bc04d5780296c5d0b}{\_can\_prorrogation\_reservation}}(\textcolor{keywordtype}{bool}\ val)\ \{\ can\_prorrogation\_reservation\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00072}\mbox{\hyperlink{class_settings_a5fd3f8b6ab4e108ec4a66803588a4850}{00072}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_a5fd3f8b6ab4e108ec4a66803588a4850}{\_last\_cod}}(\textcolor{keywordtype}{int}\ val)\ \{\ last\_cod\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00073}00073\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00074}00074\ \ \ \ \ \textcolor{comment}{//\ MÈtodos\ Getters}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00075}\mbox{\hyperlink{class_settings_aa504e46a081af983efb61e34cfb1b576}{00075}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_aa504e46a081af983efb61e34cfb1b576}{\_cod}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cod;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00076}\mbox{\hyperlink{class_settings_a78646badae49dda60172aae635188f6f}{00076}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_settings_a78646badae49dda60172aae635188f6f}{\_loan\_days}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ loan\_days;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00077}\mbox{\hyperlink{class_settings_a5a5262e0f94384c44a2606998190ccca}{00077}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_a5a5262e0f94384c44a2606998190ccca}{\_max\_books}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ max\_books;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00078}\mbox{\hyperlink{class_settings_a9f01cc6cb9c0b2a1f47b6617b7850d65}{00078}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_settings_a9f01cc6cb9c0b2a1f47b6617b7850d65}{\_discount}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ discount;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00079}\mbox{\hyperlink{class_settings_a71455e28b7da469aabba214c7aa42552}{00079}}\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_settings_a71455e28b7da469aabba214c7aa42552}{\_can\_prorrogation\_reservation}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ can\_prorrogation\_reservation;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00080}\mbox{\hyperlink{class_settings_ab880015b096f938348a5a8b52a234090}{00080}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_settings_ab880015b096f938348a5a8b52a234090}{\_last\_cod}}()\ \{\ \textcolor{keywordflow}{return}\ last\_cod;\ \}\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00086}00086\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_settings_aa396303930b4c2ef21c9ddc56754ddac}{file\_data}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00087}00087\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00092}\mbox{\hyperlink{class_settings_a8692209eb152d7c8779c6fe0bdc95470}{00092}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_settings_a8692209eb152d7c8779c6fe0bdc95470}{show\_data}}(\textcolor{keywordtype}{bool}\ onlySettings\ =\ \textcolor{keyword}{false})\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00093}00093\ \ \ \ \ \ \ \ \ cout\ <<\ (onlySettings\ ?\ \textcolor{stringliteral}{"{}Cod:\ "{}}\ +\ to\_string(cod)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}}\ :\ \textcolor{stringliteral}{"{}"{}})}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00094}00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Loan\ Days:\ "{}}\ <<\ loan\_days\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00095}00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Maximum\ Books:\ "{}}\ <<\ max\_books\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00096}00096\ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Discount:\ "{}}\ <<\ discount\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00097}00097\ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Prorrogation:\ "{}}\ <<\ (!can\_prorrogation\_reservation\ ?\ \textcolor{stringliteral}{"{}Not"{}}\ :\ \textcolor{stringliteral}{"{}"{}})\ <<\ \textcolor{stringliteral}{"{}Possible"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00098}00098\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00099}00099\ \};}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00100}00100\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00109}00109\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00110}00110\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{settings_8h_a350702c9eb07a03267d88c1042c2e5ba}{cmpSettingsCod}}(T*\ aux1,\ T*\ aux2);}
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00111}00111\ }
+\DoxyCodeLine{\Hypertarget{settings_8h_source_l00112}00112\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

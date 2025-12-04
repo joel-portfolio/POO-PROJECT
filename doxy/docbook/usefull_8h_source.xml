@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_usefull_8h_source" xml:lang="en-US">
+<title>usefull.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/usefull.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_usefull_8h_source_1l00001"/>00001 
+<anchor xml:id="_usefull_8h_source_1l00007"/>00007 
+<anchor xml:id="_usefull_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;USEFULL_H</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;USEFULL_H</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00010"/>00010 
+<anchor xml:id="_usefull_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&lt;iostream&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&lt;conio.h&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&lt;windows.h&gt;</emphasis>&#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Para&#32;setTextColor</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00014"/>00014 <emphasis role="preprocessor">#include&#32;&lt;vector&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&lt;algorithm&gt;</emphasis>&#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Para&#32;count_if</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&lt;functional&gt;</emphasis>&#32;&#32;&#32;<emphasis role="comment">//&#32;Para&#32;function</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00017"/>00017 <emphasis role="preprocessor">#include&#32;&lt;stdio.h&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00018"/>00018 <emphasis role="preprocessor">#include&#32;&lt;stdlib.h&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00019"/>00019 <emphasis role="preprocessor">#include&#32;&lt;string&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00020"/>00020 <emphasis role="preprocessor">#include&#32;&lt;fstream&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00021"/>00021 <emphasis role="preprocessor">#include&#32;&lt;sstream&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00022"/>00022 <emphasis role="preprocessor">#include&#32;&lt;time.h&gt;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00023"/>00023 
+<anchor xml:id="_usefull_8h_source_1l00024"/>00024 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_usefull_8h_source_1l00025"/>00025 
+<anchor xml:id="_usefull_8h_source_1l00026"/><link linkend="_usefull_8h_1a5924a4a2ac1a09a8c6679579dc22249e">00026</link> <emphasis role="preprocessor">#define&#32;error(msg)&#32;cout&#32;&lt;&lt;&#32;&quot;ERROR:&#32;&quot;&#32;&lt;&lt;&#32;msg&#32;&lt;&lt;&#32;endl;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00027"/><link linkend="_usefull_8h_1af4bced5cf8ed55746d4b5d34f9a0fe39">00027</link> <emphasis role="preprocessor">#define&#32;ENTER&#32;13&#32;&#32;&#32;&#32;&#32;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00028"/><link linkend="_usefull_8h_1a2f0b803bfb4fcc39d3ad0d3601f3e7c7">00028</link> <emphasis role="preprocessor">#define&#32;LEFT_ARR&#32;75&#32;&#32;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00029"/><link linkend="_usefull_8h_1a1c745c93d295a3cb445c4b387867e376">00029</link> <emphasis role="preprocessor">#define&#32;RIGHT_ARR&#32;77&#32;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00030"/><link linkend="_usefull_8h_1a1a2d53733dd172942d9e255989fa29a0">00030</link> <emphasis role="preprocessor">#define&#32;UP_ARR&#32;72&#32;&#32;&#32;&#32;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00031"/><link linkend="_usefull_8h_1a5d5b260fb14eda949ff331fb18857caa">00031</link> <emphasis role="preprocessor">#define&#32;DOWN_ARR&#32;80&#32;&#32;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00032"/><link linkend="_usefull_8h_1a4938c0ed65b4eaf781b6f6308aee623c">00032</link> <emphasis role="preprocessor">#define&#32;EX_KEY&#32;-32&#32;&#32;&#32;&#32;</emphasis>
+<anchor xml:id="_usefull_8h_source_1l00033"/>00033 
+<anchor xml:id="_usefull_8h_source_1l00039"/><link linkend="_class_date">00039</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>&#32;{
+<anchor xml:id="_usefull_8h_source_1l00040"/>00040 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_usefull_8h_source_1l00041"/>00041 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">char</emphasis>*&#32;day;&#32;&#32;&#32;
+<anchor xml:id="_usefull_8h_source_1l00042"/>00042 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">char</emphasis>*&#32;month;&#32;
+<anchor xml:id="_usefull_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">char</emphasis>*&#32;year;&#32;&#32;
+<anchor xml:id="_usefull_8h_source_1l00044"/>00044 
+<anchor xml:id="_usefull_8h_source_1l00049"/>00049 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;is_leap_year()&#32;{
+<anchor xml:id="_usefull_8h_source_1l00050"/>00050 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;aux&#32;=&#32;atoi(year);
+<anchor xml:id="_usefull_8h_source_1l00051"/>00051 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;(aux&#32;%&#32;4&#32;==&#32;0&#32;&amp;&amp;&#32;(aux&#32;%&#32;100&#32;!=&#32;0&#32;||&#32;aux&#32;%&#32;400&#32;==&#32;0));
+<anchor xml:id="_usefull_8h_source_1l00052"/>00052 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8h_source_1l00053"/>00053 
+<anchor xml:id="_usefull_8h_source_1l00054"/>00054 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_usefull_8h_source_1l00055"/>00055 &#32;&#32;&#32;&#32;<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>();&#32;
+<anchor xml:id="_usefull_8h_source_1l00056"/>00056 &#32;&#32;&#32;&#32;<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>(<emphasis role="keywordtype">string</emphasis>);&#32;
+<anchor xml:id="_usefull_8h_source_1l00057"/>00057 &#32;&#32;&#32;&#32;<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>(<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>&amp;);&#32;
+<anchor xml:id="_usefull_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>(<emphasis role="keywordtype">float</emphasis>);&#32;
+<anchor xml:id="_usefull_8h_source_1l00059"/>00059 &#32;&#32;&#32;&#32;<link linkend="_class_date_1ade4b469433b7966cc034cbcc6799233b">~Date</link>();&#32;
+<anchor xml:id="_usefull_8h_source_1l00060"/>00060 
+<anchor xml:id="_usefull_8h_source_1l00066"/>00066 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6">_date</link>(<emphasis role="keywordtype">char</emphasis>&#32;opt);
+<anchor xml:id="_usefull_8h_source_1l00067"/>00067 
+<anchor xml:id="_usefull_8h_source_1l00072"/>00072 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6">_date</link>();
+<anchor xml:id="_usefull_8h_source_1l00073"/>00073 
+<anchor xml:id="_usefull_8h_source_1l00078"/>00078 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c">valid</link>();
+<anchor xml:id="_usefull_8h_source_1l00079"/>00079 
+<anchor xml:id="_usefull_8h_source_1l00084"/>00084 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe">days_since_start</link>();
+<anchor xml:id="_usefull_8h_source_1l00085"/>00085 
+<anchor xml:id="_usefull_8h_source_1l00091"/>00091 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_date_1acfd4b18c84124a64ca93b7c5a1ac553f">operator-</link>(<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>&amp;&#32;other);
+<anchor xml:id="_usefull_8h_source_1l00092"/>00092 };
+<anchor xml:id="_usefull_8h_source_1l00093"/>00093 
+<anchor xml:id="_usefull_8h_source_1l00098"/>00098 <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_usefull_8h_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(<emphasis role="keywordtype">int</emphasis>&#32;color);
+<anchor xml:id="_usefull_8h_source_1l00099"/>00099 
+<anchor xml:id="_usefull_8h_source_1l00107"/>00107 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_usefull_8h_1a34a01e53a778ee5f7c8278685aa46517">menu</link>(vector&lt;function&lt;<emphasis role="keywordtype">void</emphasis>()&gt;&gt;&#32;func_arr,&#32;vector&lt;string&gt;&#32;menu_opt,&#32;<emphasis role="keywordtype">string</emphasis>&#32;menu_name);
+<anchor xml:id="_usefull_8h_source_1l00108"/>00108 
+<anchor xml:id="_usefull_8h_source_1l00115"/>00115 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>(vector&lt;string&gt;&#32;menu_opt,&#32;<emphasis role="keywordtype">string</emphasis>&#32;title);
+<anchor xml:id="_usefull_8h_source_1l00116"/>00116 
+<anchor xml:id="_usefull_8h_source_1l00123"/>00123 fstream&#32;<link linkend="_usefull_8h_1a62c44c2fae1ac24046c34e339daee3c9">openRWFile</link>(<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">string</emphasis>&amp;&#32;file_name,&#32;ios_base::openmode&#32;mode);
+<anchor xml:id="_usefull_8h_source_1l00124"/>00124 
+<anchor xml:id="_usefull_8h_source_1l00133"/>00133 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">typename</emphasis>&#32;T&gt;
+<anchor xml:id="_usefull_8h_source_1l00134"/>00134 <emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_usefull_8h_1ae7931f607a0b0355ffcd361c34fa8e40">_getline</link>(T&amp;&#32;input,&#32;<emphasis role="keywordtype">string</emphasis>&amp;&#32;str,&#32;<emphasis role="keywordtype">char</emphasis>&#32;delim&#32;=&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>);
+<anchor xml:id="_usefull_8h_source_1l00135"/>00135 
+<anchor xml:id="_usefull_8h_source_1l00142"/>00142 vector&lt;string&gt;&#32;<link linkend="_usefull_8h_1afdce14c77b9cb933b91043b990cadf0a">_scanline</link>(<emphasis role="keywordtype">string</emphasis>&amp;&#32;line,&#32;<emphasis role="keywordtype">char</emphasis>&#32;delim&#32;=&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>);
+<anchor xml:id="_usefull_8h_source_1l00143"/>00143 
+<anchor xml:id="_usefull_8h_source_1l00149"/>00149 <emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_usefull_8h_1a4c6e52e08cf51924f5b35db9b24bf57c">stob</link>(<emphasis role="keywordtype">string</emphasis>&amp;&#32;str);
+<anchor xml:id="_usefull_8h_source_1l00150"/>00150 
+<anchor xml:id="_usefull_8h_source_1l00151"/>00151 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

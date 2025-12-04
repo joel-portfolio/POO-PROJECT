@@ -1,0 +1,27 @@
+digraph "Scientific::Scientific"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="Scientific::Scientific",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor padrão da classe Scientific."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Book::Book",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_book.html#a29a30274c93c306068a96a96bc7988d9",tooltip="Construtor da classe Book com todos os parâmetros."];
+  Node2 -> Node3 [id="edge2_Node000002_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Item::_author",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#a7e21e5a9c742a31f86337c9e14b72b8b",tooltip="Retorna o autor do item."];
+  Node2 -> Node4 [id="edge3_Node000002_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Item::_cod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#a3d9244d8854c1d623e5da26aba848b31",tooltip="Retorna o código do item."];
+  Node2 -> Node5 [id="edge4_Node000002_Node000005",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="Book::_isbn",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_book.html#add45a84f90b4aac9f126cfffaa758b70",tooltip="Retorna o ISBN do livro."];
+  Node2 -> Node6 [id="edge5_Node000002_Node000006",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="Item::_pub_date",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#a3258f782c22e97ceb307619653d7a6da",tooltip="Retorna a data de publicação do item."];
+  Node2 -> Node7 [id="edge6_Node000002_Node000007",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="Item::_title",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#aadd5a3b854b69fcfefd4b64638c20344",tooltip="Retorna o título do item."];
+  Node2 -> Node8 [id="edge7_Node000002_Node000008",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="Item::Item",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#af380456d00434fc74f5973beb8eb03bd",tooltip="Construtor da classe Item com todos os parâmetros."];
+  Node8 -> Node3 [id="edge8_Node000008_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node8 -> Node4 [id="edge9_Node000008_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node8 -> Node6 [id="edge10_Node000008_Node000006",color="steelblue1",style="solid",tooltip=" "];
+  Node8 -> Node7 [id="edge11_Node000008_Node000007",color="steelblue1",style="solid",tooltip=" "];
+}

@@ -1,0 +1,240 @@
+\doxysection{item.\+cpp}
+\hypertarget{item_8cpp_source}{}\label{item_8cpp_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/item.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/item.cpp}}
+\mbox{\hyperlink{item_8cpp}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00012}00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{educational_8h}{./educational.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00013}00013\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{scifi_8h}{./scifi.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00014}00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{scientific_8h}{./scientific.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00015}00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{magazine_8h}{./magazine.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00016}00016\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{newspaper_8h}{./newspaper.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00017}00017\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{library_8h}{./library.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00019}00019\ \textcolor{keywordtype}{int}\ Item::last\_cod\ =\ 0;\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00021}00021\ \textcolor{preprocessor}{\#pragma\ region\ CONST/DEST}\textcolor{preprocessor}{}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00030}\mbox{\hyperlink{class_item_af380456d00434fc74f5973beb8eb03bd}{00030}}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item::Item}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00031}00031\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00032}00032\ \ \ \ \ cod\ =\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00033}00033\ \ \ \ \ title\ =\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00034}00034\ \ \ \ \ author\ =\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00035}00035\ \ \ \ \ pub\_date\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_date}{Date}}(\mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00036}00036\ \ \ \ \ available\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00037}00037\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00046}\mbox{\hyperlink{class_item_a76f42ac083956b9baa51f37e5204ca53}{00046}}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item::Item}}(\textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00047}00047\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00048}00048\ \ \ \ \ cod\ =\ last\_cod++;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00049}00049\ \ \ \ \ title\ =\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00050}00050\ \ \ \ \ author\ =\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00051}00051\ \ \ \ \ pub\_date\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_date}{Date}}(\mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00052}00052\ \ \ \ \ available\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00053}00053\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00060}\mbox{\hyperlink{class_item_a2c7ca533a837ff8b4b0e50ef95bca408}{00060}}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item::Item}}(\mbox{\hyperlink{class_date}{Date}}*\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00061}00061\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00062}00062\ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00063}00063\ \ \ \ \ title\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00064}00064\ \ \ \ \ author\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00065}00065\ \ \ \ \ pub\_date\ =\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00066}00066\ \ \ \ \ available\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00067}00067\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00068}00068\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00074}\mbox{\hyperlink{class_item_a685eefea26d4770e15b590c8cf21832f}{00074}}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item::Item}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00075}00075\ \ \ \ \ cod\ =\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00076}00076\ \ \ \ \ title\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00077}00077\ \ \ \ \ author\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00078}00078\ \ \ \ \ pub\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00079}00079\ \ \ \ \ available\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00080}00080\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00085}\mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{00085}}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item::Item}}()}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00086}00086\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00087}00087\ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00088}00088\ \ \ \ \ title\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00089}00089\ \ \ \ \ author\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00090}00090\ \ \ \ \ pub\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00091}00091\ \ \ \ \ available\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00092}00092\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00093}00093\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00099}\mbox{\hyperlink{class_item_aa12a6d67599c4b1b687d885f389be392}{00099}}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item::Item}}(\textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00100}00100\ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00101}00101\ \ \ \ \ title\ =\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00102}00102\ \ \ \ \ author\ =\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00103}00103\ \ \ \ \ pub\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00104}00104\ \ \ \ \ available\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00105}00105\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00106}00106\ \textcolor{preprocessor}{\#pragma\ endregion}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00107}00107\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00113}\mbox{\hyperlink{class_item_a207f1afe651804710d5a5689c1922eb5}{00113}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_item_a207f1afe651804710d5a5689c1922eb5}{Item::\_menu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00114}00114\ \ \ \ \ vector<Item*>\ items\_arr\ =\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00115}00115\ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_book}{Book}}(),}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00116}00116\ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_magazine}{Magazine}}(),}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00117}00117\ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_newspaper}{Newspaper}}()}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00118}00118\ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00119}00119\ \ \ \ \ vector<function<void()>>\ func\_arr\ =\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00120}00120\ \ \ \ \ \ \ \ \ [items\_arr]()\ \{\ items\_arr[0]-\/>\_menu();\ \},}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00121}00121\ \ \ \ \ \ \ \ \ [items\_arr]()\ \{\ items\_arr[1]-\/>\_menu();\ \},}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00122}00122\ \ \ \ \ \ \ \ \ [items\_arr]()\ \{\ items\_arr[2]-\/>\_menu();\ \},}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00123}00123\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>show\_data();\ \},}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00124}00124\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>exportData();\ \},}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00125}00125\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>importData();\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00126}00126\ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00127}00127\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}{menu}}(func\_arr,\ \{\ \textcolor{stringliteral}{"{}Book\ Menu"{}},\ \textcolor{stringliteral}{"{}Magazine\ Menu"{}},\ \textcolor{stringliteral}{"{}Newspaper\ Menu"{}},\ \textcolor{stringliteral}{"{}List\ Item's"{}},\textcolor{stringliteral}{"{}Export\ Item's"{}},\ \textcolor{stringliteral}{"{}Import\ Item's"{}}\ \},\ \textcolor{stringliteral}{"{}Item's"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00128}00128\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ item\ :\ items\_arr)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00129}00129\ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ item;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00130}00130\ \ \ \ \ \textcolor{keywordflow}{return}\ opt;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00131}00131\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00132}00132\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00141}00141\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00142}\mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{00142}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{item_8cpp_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}}(T*\ i1,\ T*\ i2)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00143}00143\ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ v1\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i1,\ *\ v2\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i2;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00144}00144\ \ \ \ \ \textcolor{keywordflow}{return}\ v1-\/>\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}()\ -\/\ v2-\/>\_cod();}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00145}00145\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00146}00146\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00155}00155\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00156}\mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{00156}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{item_8cpp_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}}(T*\ i1,\ T*\ i2)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00157}00157\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00158}00158\ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ v1\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i1,\ *\ v2\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i2;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00159}00159\ \ \ \ \ \textcolor{keywordflow}{return}\ v1-\/>\mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}().compare(v2-\/>\_title());}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00160}00160\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00161}00161\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00170}00170\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00171}\mbox{\hyperlink{item_8h_a1a1f2952ac86ba26e6f396bf3e8e33aa}{00171}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{item_8cpp_a1a1f2952ac86ba26e6f396bf3e8e33aa}{cmpItemAuthor}}(T*\ i1,\ T*\ i2)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00172}00172\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00173}00173\ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ v1\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i1,\ *\ v2\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i2;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00174}00174\ \ \ \ \ \textcolor{keywordflow}{return}\ v1-\/>\mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}().compare(v2-\/>\_author());}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00175}00175\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00176}00176\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00185}00185\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00186}\mbox{\hyperlink{item_8h_a20a2339f2bccef277fbe3b30071c4b80}{00186}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{item_8cpp_a20a2339f2bccef277fbe3b30071c4b80}{cmpPubDate}}(T*\ i1,\ T*\ i2)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00187}00187\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00188}00188\ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ v1\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i1,\ *\ v2\ =\ (\mbox{\hyperlink{class_item}{Item}}*)i2;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00189}00189\ \ \ \ \ \textcolor{keywordflow}{return}\ v1-\/>\mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()\ -\/\ v2-\/>\_pub\_date();}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00190}00190\ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00191}00191\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00197}00197\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00198}\mbox{\hyperlink{class_item_a9e4b11a7dece84064b9d2cbe29656f19}{00198}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_item_a9e4b11a7dece84064b9d2cbe29656f19}{Item::g\_editItem}}()}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00199}00199\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00200}00200\ \ \ \ \ \textcolor{keywordtype}{bool}\ isEducational,\ isScientific,\ isSciFi,\ isNewspaper,\ isMagazine,\ isBook;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00201}00201\ \ \ \ \ isEducational\ =\ isScientific\ =\ isSciFi\ =\ isNewspaper\ =\ isMagazine\ =\ isBook\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00202}00202\ \ \ \ \ vector\ <string>\ str\_v\ =\ \{\ \textcolor{stringliteral}{"{}Category"{}},\ \textcolor{stringliteral}{"{}Title"{}},\ \textcolor{stringliteral}{"{}Author"{}},\ \textcolor{stringliteral}{"{}Publication\ Date"{}}\ \};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00203}00203\ \ \ \ \ isEducational\ =\ is\_same<T,\ Educational>::value;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00204}00204\ \ \ \ \ isScientific\ =\ is\_same<T,\ Scientific>::value;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00205}00205\ \ \ \ \ isSciFi\ =\ is\_same<T,\ SciFi>::value;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00206}00206\ \ \ \ \ isNewspaper\ =\ is\_same<T,\ Newspaper>::value;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00207}00207\ \ \ \ \ isMagazine\ =\ is\_same<T,\ Magazine>::value;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00208}00208\ \ \ \ \ isBook\ =\ isEducational\ ||\ isScientific\ ||\ isSciFi;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00209}00209\ \ \ \ \ \textcolor{keyword}{this}\ =\ (T*)\textcolor{keyword}{this};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00210}00210\ \ \ \ \ \textcolor{keywordflow}{if}\ (is\_same<T,\ Book>::value)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00211}00211\ \ \ \ \ \ \ \ \ str\_v.push\_back(\textcolor{stringliteral}{"{}ISBN"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00212}00212\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isEducational)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00213}00213\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.push\_back(\textcolor{stringliteral}{"{}Educational\ Level"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00214}00214\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isScientific)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00215}00215\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.push\_back(\textcolor{stringliteral}{"{}Field\ of\ Study"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00216}00216\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00217}00217\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (isMagazine)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00218}00218\ \ \ \ \ \ \ \ \ str\_v.push\_back(\textcolor{stringliteral}{"{}Issue\ Number"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00219}00219\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (isNewspaper)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00220}00220\ \ \ \ \ \ \ \ \ str\_v.push\_back(\textcolor{stringliteral}{"{}ISSN"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00221}00221\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(str\_v,\ \textcolor{stringliteral}{"{}Item"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00222}00222\ \ \ \ \ \textcolor{keywordtype}{int}\ ivar1;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00223}00223\ \ \ \ \ \textcolor{keywordtype}{string}\ svar1;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00224}00224\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00225}00225\ \ \ \ \ \textcolor{keywordflow}{if}\ (opt\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00226}00226\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_item_af380456d00434fc74f5973beb8eb03bd}{Item}}*\ temp\_i\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00227}00227\ \ \ \ \ \ \ \ \ str\_v\ =\ \{\ \textcolor{stringliteral}{"{}Educational"{}},\ \textcolor{stringliteral}{"{}Scientific"{}},\ \textcolor{stringliteral}{"{}SciFi"{}},\ \textcolor{stringliteral}{"{}Newspaper"{}},\ \textcolor{stringliteral}{"{}Magazine"{}}\ \};}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00228}00228\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isBook\ ||\ isMagazine)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00229}00229\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.pop\_back();}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00230}00230\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isBook\ ||\ isNewspaper)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00231}00231\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.erase(str\_v.begin()\ +\ 3);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00232}00232\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isSciFi\ ||\ !isBook)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00233}00233\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.erase(str\_v.begin()\ +\ 2);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00234}00234\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isScientific\ ||\ !isBook)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00235}00235\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.erase(str\_v.begin()\ +\ 1);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00236}00236\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isEducational\ ||\ !isBook)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00237}00237\ \ \ \ \ \ \ \ \ \ \ \ \ str\_v.erase(str\_v.begin());}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00238}00238\ \ \ \ \ \ \ \ \ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(str\_v,\ \textcolor{stringliteral}{"{}Select\ New\ Category"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00239}00239\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Educational"{}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00240}00240\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_i\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_educational}{Educational}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}(),\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}(),\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}(),\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()-\/>\_date(),\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{Book::\_isbn}}(),\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}New\ Education\ Level:"{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00241}00241\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Scientific"{}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00242}00242\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_i\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific}{Scientific}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}(),\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}(),\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}(),\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()-\/>\_date(),\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{Book::\_isbn}}(),\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}New\ Field\ of\ Study:"{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00243}00243\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}SciFi"{}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00244}00244\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_i\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi}{SciFi}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}(),\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}(),\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}(),\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()-\/>\_date(),\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{Book::\_isbn}}());}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00245}00245\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Newspaper"{}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00246}00246\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_i\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_newspaper}{Newspaper}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}(),\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}(),\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}(),\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()-\/>\_date(),\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}New\ ISSN:"{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00247}00247\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Magazine"{}})}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00248}00248\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_i\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_magazine}{Magazine}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}(),\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}(),\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}(),\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()-\/>\_date(),\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}New\ Issue\ Number:"{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00249}00249\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(\textcolor{keyword}{this},\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00250}00250\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>push\_sorted(temp\_i,\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00251}00251\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00252}00252\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 1)\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}(\mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ new\ title:\ "{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00253}00253\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 2)\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}(\mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ new\ author:\ "{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00254}00254\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 3)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00255}00255\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00256}00256\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_date}{Date}}*\ temp\_d\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_date}{Date}}(\mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ new\ publication\ date\ (DD-\/MM-\/YYYY):\ "{}}));}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00257}00257\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_d-\/>\mbox{\hyperlink{class_date_aac550f4cabb06d83c27e3149f5c4f28c}{valid}}())}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00258}00258\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}(temp\_d);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00259}00259\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00260}00260\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ temp\_d;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00261}00261\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Invalid\ date\ format.\ Try\ again!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00262}00262\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00263}00263\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00264}00264\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 4)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00265}00265\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}ISBN"{}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00266}00266\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ int\_t\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}New\ ISBN:"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00267}00267\ \ \ \ \ \ \ \ \ \ \ \ \ NODE\ <Item>*\ temp\_i\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(5)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item}}(int\_t),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00268}00268\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!temp\_i)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00269}00269\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{Book::\_isbn}}(int\_t);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00270}00270\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}ISBN\ changed\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00271}00271\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00272}00272\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00273}00273\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Already\ exist\ a\ book\ with\ that\ ISBN!\ Try\ another\ one!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00274}00274\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00275}00275\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Issue\ Number"{}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00276}00276\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ int\_m\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}New\ Issue\ Number:"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00277}00277\ \ \ \ \ \ \ \ \ \ \ \ \ NODE\ <Item>*\ temp\_i\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(4)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item}}(int\_m),\ \mbox{\hyperlink{magazine_8h_a09261913dd7bf2291f04eaa82e72625e}{cmpBookIssueNumber}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00278}00278\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!temp\_i)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00279}00279\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_magazine_a1ee7d51621f462e0dc3a6b3a5c19c251}{Magazine::\_issue\_number}}(int\_m);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00280}00280\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Issue\ Number\ changed\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00281}00281\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00282}00282\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00283}00283\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Already\ exist\ a\ book\ with\ that\ Issue\ Number!\ Try\ another\ one!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00284}00284\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00285}00285\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}ISSN"{}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00286}00286\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ int\_m\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}New\ ISSN:"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00287}00287\ \ \ \ \ \ \ \ \ \ \ \ \ NODE\ <Item>*\ temp\_i\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(3)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item}}(int\_m),\ \mbox{\hyperlink{newspaper_8h_aba75727bc3f086703c5b27201049a8b9}{cmpBookIssn}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00288}00288\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!temp\_i)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00289}00289\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_newspaper_ac857e827769b626e5935f5e93c5dcf65}{Newspaper::\_issn}}(int\_m);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00290}00290\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}ISSN\ changed\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00291}00291\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00292}00292\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00293}00293\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Already\ exist\ a\ book\ with\ that\ ISSN!\ Try\ another\ one!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00294}00294\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00295}00295\ }
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00296}00296\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00297}00297\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 5)}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00298}00298\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Educational\ Level"{}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00299}00299\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{string}\ str\_t\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}New\ Educational\ Level:"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00300}00300\ \ \ \ \ \ \ \ \ \ \ \ \ NODE\ <Item>*\ temp\_i\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(0)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_educational}{Educational}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{Book::\_isbn}}(),\ str\_t),\ \mbox{\hyperlink{educational_8h_a151e3876172031d3bd44442d49fd6a79}{cmpEBEducationLevelbyISBN}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00301}00301\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!temp\_i)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00302}00302\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_educational_ad227e9483b93d88a6321ec95aa958984}{Educational::\_education\_level}}(str\_t);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00303}00303\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Education\ Level\ changed\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00304}00304\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00305}00305\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00306}00306\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}"{}}\textcolor{stringliteral}{"{}Already\ exist\ at\ least\ two\ books\ with\ that\ ISBN\ and\ Education\ Level!\ Try\ another\ one!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00307}00307\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00308}00308\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (str\_v[opt]\ ==\ \textcolor{stringliteral}{"{}Field\ of\ Study"{}})\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00309}00309\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{string}\ str\_t\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}New\ Field\ of\ Study:"{}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00310}00310\ \ \ \ \ \ \ \ \ \ \ \ \ NODE\ <Item>*\ temp\_i\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(1)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific}{Scientific}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{Book::\_isbn}}(),\ str\_t),\ \mbox{\hyperlink{scientific_8h_aa216bd960108d786a20301593467e70d}{cmpSBFieldStudybyISBN}});}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00311}00311\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!temp\_i)\ \{}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00312}00312\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{Scientific::\_field\_of\_study}}(str\_t);}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00313}00313\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Field\ of\ Study\ changed\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00314}00314\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00315}00315\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00316}00316\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}"{}}\textcolor{stringliteral}{"{}Already\ exist\ at\ least\ two\ books\ with\ that\ ISBN\ and\ Field\ of\ Study!\ Try\ another\ one!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00317}00317\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{item_8cpp_source_l00318}00318\ \}}
+
+\end{DoxyCode}

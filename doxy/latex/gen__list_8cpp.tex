@@ -1,0 +1,124 @@
+\doxysection{Referência ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/source/gen\+\_\+list.cpp}
+\hypertarget{gen__list_8cpp}{}\label{gen__list_8cpp}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/gen\_list.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/gen\_list.cpp}}
+
+
+Implementação das funções e classes definidas em {\ttfamily \doxylink{gen__list_8h}{gen\+\_\+list.\+h}}.  
+
+
+{\ttfamily \#include "{}./common.\+h"{}}\newline
+{\ttfamily \#include "{}./senior.\+h"{}}\newline
+{\ttfamily \#include "{}./student.\+h"{}}\newline
+{\ttfamily \#include "{}./teacher.\+h"{}}\newline
+{\ttfamily \#include "{}./educational.\+h"{}}\newline
+{\ttfamily \#include "{}./scientific.\+h"{}}\newline
+{\ttfamily \#include "{}./scifi.\+h"{}}\newline
+{\ttfamily \#include "{}./newspaper.\+h"{}}\newline
+{\ttfamily \#include "{}./magazine.\+h"{}}\newline
+{\ttfamily \#include "{}./reservation.\+h"{}}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include "{}./loan.\+h"{}}\newline
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{gen__list_8cpp_aca6ec04fc2af1cc0ef298cb5bb1675d6}{check\+Item\+Loan\+Type}} (T \texorpdfstring{$\ast$}{*}v1, T \texorpdfstring{$\ast$}{*}v2)
+\begin{DoxyCompactList}\small\item\em Verifica se dois itens de empréstimo são do mesmo tipo. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\T \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{gen__list_8cpp_a819c11cfd915b89af61e3d9492d5dd23}{get\+Line\+Content}} (vector$<$ string $>$ vars)
+\begin{DoxyCompactList}\small\item\em Converte uma linha de texto em um objeto do tipo T. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variáveis}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_library}{Library}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{gen__list_8cpp_af4a9c826dbd030fcd71ae6b1974b7ee6}{library}}
+\begin{DoxyCompactList}\small\item\em Vari�vel global que representa a inst�ncia da biblioteca. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Implementação das funções e classes definidas em {\ttfamily \doxylink{gen__list_8h}{gen\+\_\+list.\+h}}. 
+
+\begin{DoxyAuthor}{Autor}
+Joel Martins (pv28262) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Versão}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{gen__list_8cpp_aca6ec04fc2af1cc0ef298cb5bb1675d6}\index{gen\_list.cpp@{gen\_list.cpp}!checkItemLoanType@{checkItemLoanType}}
+\index{checkItemLoanType@{checkItemLoanType}!gen\_list.cpp@{gen\_list.cpp}}
+\doxysubsubsection{\texorpdfstring{checkItemLoanType()}{checkItemLoanType()}}
+{\footnotesize\ttfamily \label{gen__list_8cpp_aca6ec04fc2af1cc0ef298cb5bb1675d6} 
+template$<$class T$>$ \\
+int check\+Item\+Loan\+Type (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{v1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{v2}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se dois itens de empréstimo são do mesmo tipo. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo dos itens. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em v1} & Primeiro item. \\
+\hline
+{\em v2} & Segundo item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+1 se os itens forem do mesmo tipo, 0 caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00800}{800}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{gen__list_8cpp_a819c11cfd915b89af61e3d9492d5dd23}\index{gen\_list.cpp@{gen\_list.cpp}!getLineContent@{getLineContent}}
+\index{getLineContent@{getLineContent}!gen\_list.cpp@{gen\_list.cpp}}
+\doxysubsubsection{\texorpdfstring{getLineContent()}{getLineContent()}}
+{\footnotesize\ttfamily \label{gen__list_8cpp_a819c11cfd915b89af61e3d9492d5dd23} 
+template$<$class T$>$ \\
+T \texorpdfstring{$\ast$}{*} get\+Line\+Content (\begin{DoxyParamCaption}\item[{vector$<$ string $>$}]{vars}{}\end{DoxyParamCaption})}
+
+
+
+Converte uma linha de texto em um objeto do tipo T. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo do objeto. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em vars} & Vetor de strings contendo os dados. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o objeto criado. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00813}{813}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+
+
+\doxysubsection{Documentação das variáveis}
+\Hypertarget{gen__list_8cpp_af4a9c826dbd030fcd71ae6b1974b7ee6}\index{gen\_list.cpp@{gen\_list.cpp}!library@{library}}
+\index{library@{library}!gen\_list.cpp@{gen\_list.cpp}}
+\doxysubsubsection{\texorpdfstring{library}{library}}
+{\footnotesize\ttfamily \label{gen__list_8cpp_af4a9c826dbd030fcd71ae6b1974b7ee6} 
+\mbox{\hyperlink{class_library}{Library}}\texorpdfstring{$\ast$}{*} library\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Vari�vel global que representa a inst�ncia da biblioteca. 
+
+Esta vari�vel � utilizada para acessar e gerenciar todas as funcionalidades da biblioteca. 
+
+Definido na linha \mbox{\hyperlink{main_8cpp_source_l00016}{16}} do ficheiro \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+

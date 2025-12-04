@@ -1,0 +1,716 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_loan" xml:lang="en-US">
+<title>Loan Class Reference</title>
+<indexterm><primary>Loan</primary></indexterm>
+<para>
+
+<para>Classe que representa um empréstimo na biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;loan.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Loan:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_loan.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d">Loan</link> (<link linkend="_class_item">Item</link> *_i)</para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com item. </para>
+</listitem>
+            <listitem><para><link linkend="_class_loan_1a4a0dd38423a33dfb660d5861a6de01c4">Loan</link> (<link linkend="_class_item">Item</link> *<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>=NULL, <link linkend="_class_reader">Reader</link> *_p=NULL)</para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com item e leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_loan_1aa8b623a09a26a5e8bdcb78fb47a7d021">Loan</link> (<link linkend="_class_reader">Reader</link> *_p)</para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_loan_1ac3d98152dfdeb5d7f771a11dc711403f">Loan</link> (int l_cod, <link linkend="_class_item">Item</link> *<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>, <link linkend="_class_reader">Reader</link> *<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>, <link linkend="_class_date">Date</link> *<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>, <link linkend="_class_date">Date</link> *<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com código, item, leitor, datas de início e fim. </para>
+</listitem>
+            <listitem><para><link linkend="_class_loan_1a851a439029cd28892b98cfeeb8c9e085">Loan</link> (int l_cod, <link linkend="_class_item">Item</link> *<link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link>, <link linkend="_class_reader">Reader</link> *<link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link>, <link linkend="_class_date">Date</link> *<link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link>, <link linkend="_class_date">Date</link> *<link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link>, bool <link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com código, item, leitor, datas de início e fim, e estado de entrega. </para>
+</listitem>
+            <listitem><para><link linkend="_class_loan_1af9335b7d91302827cb031fd69fa6ef17">Loan</link> (bool <link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com estado de entrega. </para>
+</listitem>
+            <listitem><para><link linkend="_class_loan_1afc8c41c1392127aafa0ca8ca7fd9f479">~Loan</link> ()</para>
+
+<para>Destrutor da classe <link linkend="_class_loan">Loan</link>. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26">_cod</link> () const</para>
+
+<para>Retorna o código do empréstimo. </para>
+</listitem>
+            <listitem><para>float <link linkend="_class_loan_1afbc91b159c6bfd23442333cae09b8855">fine</link> ()</para>
+
+<para>Calcula a multa do empréstimo. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_loan_1abb3108f133614115efc07d22f2fa9591">genCod</link> ()</para>
+
+<para>Gera um novo código de empréstimo. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item">Item</link> * <link linkend="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213">_item</link> ()</para>
+
+<para>Retorna o item emprestado. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader">Reader</link> * <link linkend="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c">_reader</link> ()</para>
+
+<para>Retorna o leitor que realizou o empréstimo. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date">Date</link> * <link linkend="_class_loan_1aa6740ca20dbbad17c5f00b632a098716">_s_date</link> ()</para>
+
+<para>Retorna a data de início do empréstimo. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date">Date</link> * <link linkend="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6">_f_date</link> ()</para>
+
+<para>Retorna a data de fim do empréstimo. </para>
+</listitem>
+            <listitem><para>bool <link linkend="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5">_delivered</link> () const</para>
+
+<para>Retorna o estado de entrega do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_loan_1adee9f690c89291a0cf974fa670b59dcf">_f_date</link> (<link linkend="_class_date">Date</link> *var)</para>
+
+<para>Define a data de fim do empréstimo. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_loan_1a19883a01bdc293733a76107ad22b0c18">_delivered</link> (bool val)</para>
+
+<para>Define o estado de entrega do item. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_loan_1ae41516bce00314e0501cfff16a95201b">file_data</link> () const</para>
+
+<para>Retorna os dados do empréstimo num formato adequado para ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417">show_data</link> ()</para>
+
+<para>Exibe os dados do empréstimo. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_loan_1a9a458852504a8c577372fc963ff1b2f2">_menu</link> () override</para>
+
+<para>Exibe o menu de opções para o empréstimo. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_loan_1a1928b12d57c28943ac5c4a723a4958d1">registerLoan</link> ()</para>
+
+<para>Regista um novo empréstimo. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_loan_1abfb921358376bfa58ec6baae3320c770">processItemReturn</link> ()</para>
+
+<para>Processa a devolução de um item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_loan_1af7abb6f12158445f235a37ca3637f1a4">searchLoan</link> ()</para>
+
+<para>Procura um empréstimo específico. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Static Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para>static int <link linkend="_class_loan_1a1ecc33bfa6982506bc59f553b1122173">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_loan_1af3e73fc6fee3700198b09a2f9f5f91cf">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa um empréstimo na biblioteca. </para>
+
+
+
+<para>Esta classe armazena informações sobre o empréstimo de um item a um leitor, incluindo datas de início e fim, e o estado de entrega. </para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00028">28</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_loan_1a6b8e32cc54487bc3e6d6e8a005723c9d"/><section>
+    <title>Loan()<computeroutput>[1/6]</computeroutput></title>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<para><computeroutput>Loan::Loan (<link linkend="_class_item">Item</link> * _i)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com item. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_i</entry><entry>
+<para><link linkend="_class_item">Item</link> a ser emprestado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00028">28</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a4a0dd38423a33dfb660d5861a6de01c4"/><section>
+    <title>Loan()<computeroutput>[2/6]</computeroutput></title>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<para><computeroutput>Loan::Loan (<link linkend="_class_item">Item</link> * _item = <computeroutput>NULL</computeroutput>
+, <link linkend="_class_reader">Reader</link> * _reader = <computeroutput>NULL</computeroutput>
+)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com item e leitor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_item</entry><entry>
+<para><link linkend="_class_item">Item</link> a ser emprestado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_p</entry><entry>
+<para>Leitor que realizou o empréstimo.</para>
+</entry>
+                            </row>
+                            <row>
+<entry>_item</entry><entry>
+<para><link linkend="_class_item">Item</link> a ser emprestado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_reader</entry><entry>
+<para>Leitor que realizou o empréstimo. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00042">42</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1aa8b623a09a26a5e8bdcb78fb47a7d021"/><section>
+    <title>Loan()<computeroutput>[3/6]</computeroutput></title>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<para><computeroutput>Loan::Loan (<link linkend="_class_reader">Reader</link> * _p)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com leitor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_p</entry><entry>
+<para>Leitor que realizou o empréstimo. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00055">55</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1ac3d98152dfdeb5d7f771a11dc711403f"/><section>
+    <title>Loan()<computeroutput>[4/6]</computeroutput></title>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<para><computeroutput>Loan::Loan (int l_cod, <link linkend="_class_item">Item</link> * _item, <link linkend="_class_reader">Reader</link> * _reader, <link linkend="_class_date">Date</link> * _s_date, <link linkend="_class_date">Date</link> * _f_date)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com código, item, leitor, datas de início e fim. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>l_cod</entry><entry>
+<para>Código do empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_item</entry><entry>
+<para><link linkend="_class_item">Item</link> a ser emprestado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_reader</entry><entry>
+<para>Leitor que realizou o empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_s_date</entry><entry>
+<para>Data de início do empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_f_date</entry><entry>
+<para>Data de fim do empréstimo. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00072">72</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a851a439029cd28892b98cfeeb8c9e085"/><section>
+    <title>Loan()<computeroutput>[5/6]</computeroutput></title>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<para><computeroutput>Loan::Loan (int l_cod, <link linkend="_class_item">Item</link> * _item, <link linkend="_class_reader">Reader</link> * _reader, <link linkend="_class_date">Date</link> * _s_date, <link linkend="_class_date">Date</link> * _f_date, bool _delivered)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com código, item, leitor, datas de início e fim, e estado de entrega. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>l_cod</entry><entry>
+<para>Código do empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_item</entry><entry>
+<para><link linkend="_class_item">Item</link> a ser emprestado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_reader</entry><entry>
+<para>Leitor que realizou o empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_s_date</entry><entry>
+<para>Data de início do empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_f_date</entry><entry>
+<para>Data de fim do empréstimo. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_delivered</entry><entry>
+<para>Estado de entrega do item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00090">90</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1af9335b7d91302827cb031fd69fa6ef17"/><section>
+    <title>Loan()<computeroutput>[6/6]</computeroutput></title>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>Loan</secondary></indexterm>
+<para><computeroutput>Loan::Loan (bool _delivered)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_loan">Loan</link> com estado de entrega. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_delivered</entry><entry>
+<para>Estado de entrega do item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00103">103</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1afc8c41c1392127aafa0ca8ca7fd9f479"/><section>
+    <title>~Loan()</title>
+<indexterm><primary>~Loan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>~Loan</secondary></indexterm>
+<para><computeroutput>Loan::~Loan ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Destrutor da classe <link linkend="_class_loan">Loan</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00088">88</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_loan_1a3bc4511d2e18c1a8d1b9ffb00c70ef26"/><section>
+    <title>_cod()</title>
+<indexterm><primary>_cod</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>int Loan::_cod ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o código do empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00094">94</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a6220d9c17f9f1f4b8d729b4522742dd5"/><section>
+    <title>_delivered()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_delivered</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_delivered</secondary></indexterm>
+<para><computeroutput>bool Loan::_delivered ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o estado de entrega do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00101">101</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a19883a01bdc293733a76107ad22b0c18"/><section>
+    <title>_delivered()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_delivered</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_delivered</secondary></indexterm>
+<para><computeroutput>void Loan::_delivered (bool val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o estado de entrega do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00106">106</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1aa4b98d825acabadf577bcc7bffa043f6"/><section>
+    <title>_f_date()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_f_date</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_f_date</secondary></indexterm>
+<para><computeroutput><link linkend="_class_date">Date</link> * Loan::_f_date ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a data de fim do empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00100">100</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1adee9f690c89291a0cf974fa670b59dcf"/><section>
+    <title>_f_date()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_f_date</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_f_date</secondary></indexterm>
+<para><computeroutput>void Loan::_f_date (<link linkend="_class_date">Date</link> * var)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define a data de fim do empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00105">105</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1aab82c9674ab0bf71ff62e0b03742b213"/><section>
+    <title>_item()</title>
+<indexterm><primary>_item</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_item</secondary></indexterm>
+<para><computeroutput><link linkend="_class_item">Item</link> * Loan::_item ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o item emprestado. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00097">97</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a1ecc33bfa6982506bc59f553b1122173"/><section>
+    <title>_last_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static int Loan::_last_cod ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00102">102</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1af3e73fc6fee3700198b09a2f9f5f91cf"/><section>
+    <title>_last_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static void Loan::_last_cod (int val)<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Define o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00107">107</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a9a458852504a8c577372fc963ff1b2f2"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Loan::_menu ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe o menu de opções para o empréstimo. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Opção selecionada no menu. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_library_1a4aefefa65bc00e8aec744211da967509">Library</link>.</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00152">152</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1af521004a6d979d3f6c9d93e2be397e2c"/><section>
+    <title>_reader()</title>
+<indexterm><primary>_reader</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_reader</secondary></indexterm>
+<para><computeroutput><link linkend="_class_reader">Reader</link> * Loan::_reader ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o leitor que realizou o empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00098">98</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1aa6740ca20dbbad17c5f00b632a098716"/><section>
+    <title>_s_date()</title>
+<indexterm><primary>_s_date</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>_s_date</secondary></indexterm>
+<para><computeroutput><link linkend="_class_date">Date</link> * Loan::_s_date ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a data de início do empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00099">99</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1ae41516bce00314e0501cfff16a95201b"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>string Loan::file_data ( ) const</computeroutput></para><para>
+
+<para>Retorna os dados do empréstimo num formato adequado para ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados formatados. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00127">127</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1afbc91b159c6bfd23442333cae09b8855"/><section>
+    <title>fine()</title>
+<indexterm><primary>fine</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>fine</secondary></indexterm>
+<para><computeroutput>float Loan::fine ( )</computeroutput></para><para>
+
+<para>Calcula a multa do empréstimo. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Valor da multa em euros. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00118">118</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1abb3108f133614115efc07d22f2fa9591"/><section>
+    <title>genCod()</title>
+<indexterm><primary>genCod</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>genCod</secondary></indexterm>
+<para><computeroutput>int Loan::genCod ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Gera um novo código de empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8h_source_1l00096">96</link> of file <link linkend="_loan_8h_source">loan.h</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1abfb921358376bfa58ec6baae3320c770"/><section>
+    <title>processItemReturn()</title>
+<indexterm><primary>processItemReturn</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>processItemReturn</secondary></indexterm>
+<para><computeroutput>void Loan::processItemReturn ( )</computeroutput></para><para>
+
+<para>Processa a devolução de um item. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00215">215</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1a1928b12d57c28943ac5c4a723a4958d1"/><section>
+    <title>registerLoan()</title>
+<indexterm><primary>registerLoan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>registerLoan</secondary></indexterm>
+<para><computeroutput>int Loan::registerLoan ( )</computeroutput></para><para>
+
+<para>Regista um novo empréstimo. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>1 se o empréstimo foi registado com sucesso, 0 caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00172">172</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1af7abb6f12158445f235a37ca3637f1a4"/><section>
+    <title>searchLoan()</title>
+<indexterm><primary>searchLoan</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>searchLoan</secondary></indexterm>
+<para><computeroutput>void Loan::searchLoan ( )</computeroutput></para><para>
+
+<para>Procura um empréstimo específico. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00254">254</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_loan_1ae36fddb1675ec8b6dc21dbc6502c7417"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Loan</secondary></indexterm>
+<indexterm><primary>Loan</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>void Loan::show_data ( )</computeroutput></para><para>
+
+<para>Exibe os dados do empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_loan_8cpp_source_1l00138">138</link> of file <link linkend="_loan_8cpp_source">loan.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_loan_8h">loan.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_loan_8cpp">loan.cpp</link></section>
+</section>

@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['additem_0',['addItem',['../class_book.html#a7bb673aa5a1331d18868730ecd2f4c7c',1,'Book::addItem()'],['../class_educational.html#a6cbd7f3cfcd19047ce7a576fc51a30f9',1,'Educational::addItem()'],['../class_item.html#ad33c5bc591b8dd865d9e431d5e048063',1,'Item::addItem()'],['../class_magazine.html#a198d6358b8c217411ecd6208e279d169',1,'Magazine::addItem()'],['../class_newspaper.html#a8fb94f76ef25c64573ff9194e9bba08d',1,'Newspaper::addItem()'],['../class_scientific.html#aa8c2732b622318130b38e4b517d836d0',1,'Scientific::addItem()'],['../class_sci_fi.html#a628dbd67b86a0d7091760c401635970c',1,'SciFi::addItem()']]],
+  ['addreader_1',['addReader',['../class_common.html#a61e4cbe688e8120b6a575f7710e2e163',1,'Common::addReader()'],['../class_reader.html#add630406d557ec3685029a193f2e5166',1,'Reader::addReader()'],['../class_senior.html#a2442825792630aef08b26732a62a5345',1,'Senior::addReader()'],['../class_student.html#a5cc3e813c6f7d37988a9aa2fe6b1e13a',1,'Student::addReader()'],['../class_teacher.html#aecd762edd165b44612d1fdc3d7f1f990',1,'Teacher::addReader()']]]
+];

@@ -1,0 +1,61 @@
+\doxysection{book.\+h}
+\hypertarget{book_8h_source}{}\label{book_8h_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/book.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/book.h}}
+\mbox{\hyperlink{book_8h}{Ir para a documenta√ß√£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00012}00012\ \textcolor{preprocessor}{\#ifndef\ BOOK\_H}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00013}00013\ \textcolor{preprocessor}{\#define\ BOOK\_H}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00014}00014\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00015}00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{item_8h}{./item.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00017}00017\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00026}\mbox{\hyperlink{class_book}{00026}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_book_a29a30274c93c306068a96a96bc7988d9}{Book}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_item_af380456d00434fc74f5973beb8eb03bd}{Item}}\ \{}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00027}00027\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00028}00028\ \ \ \ \ \textcolor{keywordtype}{int}\ isbn;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00029}00029\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_settings}{Settings}}*\ settings;\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00031}00031\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00041}00041\ \ \ \ \ \mbox{\hyperlink{class_book_a2eac9e235a08763158f78533f7a83e1f}{Book}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}},\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}});}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00051}00051\ \ \ \ \ \mbox{\hyperlink{class_book_a2eac9e235a08763158f78533f7a83e1f}{Book}}(\textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}},\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}});}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00058}00058\ \ \ \ \ \mbox{\hyperlink{class_book_a2eac9e235a08763158f78533f7a83e1f}{Book}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}});}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00059}00059\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00063}00063\ \ \ \ \ \mbox{\hyperlink{class_book_a2eac9e235a08763158f78533f7a83e1f}{Book}}();}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00068}\mbox{\hyperlink{class_book_a0ba8eceb34ea1301bc08942e37824767}{00068}}\ \ \ \ \ \mbox{\hyperlink{class_book_a0ba8eceb34ea1301bc08942e37824767}{\string~Book}}()\ \{\}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00069}00069\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00070}00070\ \ \ \ \ \textcolor{comment}{//\ Getters\ e\ Setters}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00071}\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{00071}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ isbn;\ \}\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00072}\mbox{\hyperlink{class_book_a80893c3d5b121daee021ae92ab437a1e}{00072}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_a80893c3d5b121daee021ae92ab437a1e}{\_isbn}}(\textcolor{keywordtype}{int}\ val)\ \{\ isbn\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00073}00073\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00079}\mbox{\hyperlink{class_book_a4cb19d55bef76dac5e5ab0c56e5f3a0d}{00079}}\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_settings}{Settings}}*\ \mbox{\hyperlink{class_book_a4cb19d55bef76dac5e5ab0c56e5f3a0d}{\_settings}}()\ \{\ \textcolor{keywordflow}{return}\ settings;\ \}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00080}00080\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00086}\mbox{\hyperlink{class_book_ad573d68b6f3faf6249b6068caf3dadbe}{00086}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_ad573d68b6f3faf6249b6068caf3dadbe}{\_settings}}(\mbox{\hyperlink{class_settings}{Settings}}*\ val)\ \{\ settings\ =\ val;\ \}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00087}00087\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00093}\mbox{\hyperlink{class_book_a171fe7e615f3c5aeacde9ae7e534b14e}{00093}}\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_book_a171fe7e615f3c5aeacde9ae7e534b14e}{file\_data}}()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00094}00094\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_item_a8de933ee60a03e19ec2df5d653f9bc47}{Item::file\_data}}()\ +\ \textcolor{charliteral}{'\(\backslash\)t'}\ +\ to\_string(isbn);}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00095}00095\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00096}00096\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00102}\mbox{\hyperlink{class_book_a39177b31d4312af5359a4099885d9e45}{00102}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_a39177b31d4312af5359a4099885d9e45}{show\_data}}(\textcolor{keywordtype}{string}\ data\ =\ \textcolor{stringliteral}{"{}"{}})\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00103}00103\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_item_a334ae2ab0b3382f00de8d8b8cfacfe70}{Item::show\_data}}(\textcolor{stringliteral}{"{}ISBN:\ "{}}\ +\ to\_string(isbn)\ +\ \textcolor{charliteral}{'\(\backslash\)n'}\ +\ data);}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00104}00104\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00105}00105\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00111}00111\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_a3b73209669013c51cfd5b45c63553842}{\_menu}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00112}00112\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00113}00113\ \ \ \ \ \textcolor{comment}{//\ MÈtodos\ virtuais\ para\ gest„o de\ livros}}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00114}\mbox{\hyperlink{class_book_a7bb673aa5a1331d18868730ecd2f4c7c}{00114}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_a7bb673aa5a1331d18868730ecd2f4c7c}{addItem}}()\textcolor{keyword}{\ override\ }\{\}\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00115}\mbox{\hyperlink{class_book_a25b03fe751e8cd70c5efe0d0f7a014b7}{00115}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_a25b03fe751e8cd70c5efe0d0f7a014b7}{removeItem}}()\textcolor{keyword}{\ override\ }\{\}\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00116}\mbox{\hyperlink{class_book_a3285e1f4cae06b62d781d87ca0ce506a}{00116}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_a3285e1f4cae06b62d781d87ca0ce506a}{listItem}}()\textcolor{keyword}{\ override\ }\{\}\ \ \ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00117}\mbox{\hyperlink{class_book_ad933ccf7b106a5f3c4abb3a0ccf848bc}{00117}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_ad933ccf7b106a5f3c4abb3a0ccf848bc}{searchItem}}()\textcolor{keyword}{\ override\ }\{\}\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00118}\mbox{\hyperlink{class_book_a92dcf1c4b26acc1ed0255b87253ff7b8}{00118}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_book_a92dcf1c4b26acc1ed0255b87253ff7b8}{updateItem}}()\textcolor{keyword}{\ override\ }\{\}\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00119}00119\ \};}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00120}00120\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00129}00129\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00130}00130\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}}(T*\ b1,\ T*\ b2);}
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00131}00131\ }
+\DoxyCodeLine{\Hypertarget{book_8h_source_l00132}00132\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

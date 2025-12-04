@@ -1,0 +1,236 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>poo_project: Código-Fonte de C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/teacher.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">poo_project
+   </div>
+   <div id="projectbrief">Joel Martins - 28262 / Hugo Henrique Freitas - 23018 / Tiago Xu Liu - 22693</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('teacher_8cpp_source.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">teacher.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="teacher_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="teacher_8h.html">./teacher.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="settings_8h.html">./settings.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">extern</span> <a class="code hl_class" href="class_g___list.html">G_List&lt;Settings&gt;</a>* <a class="code hl_variable" href="settings_8cpp.html#a6134b40b301799c9f9f31c77ae713793">s_l</a>;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">   16</a></span><a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher::Teacher</a>() : <a class="code hl_function" href="class_reader.html#adcda31b507720ab44044d7a21686fba2">Reader</a>() {}</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_teacher.html#a8938f8dae808585432cad356130f9837">   22</a></span><a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher::Teacher</a>(<span class="keywordtype">string</span> <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>) : <a class="code hl_function" href="class_reader.html#adcda31b507720ab44044d7a21686fba2">Reader</a>(<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>) {}</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_teacher.html#a80470af2deb3b37b415bf2c8c74944fe">   29</a></span><a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher::Teacher</a>(<span class="keywordtype">int</span> <a class="code hl_function" href="class_reader.html#ae70311d7f71e92415ed28e9bb8afbd5f">_cod</a>, <span class="keywordtype">string</span> <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>) : <a class="code hl_function" href="class_reader.html#adcda31b507720ab44044d7a21686fba2">Reader</a>(<a class="code hl_function" href="class_reader.html#ae70311d7f71e92415ed28e9bb8afbd5f">_cod</a>, <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>) {}</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="}">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_teacher.html#a4a9b26584ba2f63355ab8828806f9b50">   35</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_teacher.html#a4a9b26584ba2f63355ab8828806f9b50">Teacher::_menu</a>() {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    vector&lt;function&lt;void()&gt;&gt; func_arr = {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        [<span class="keyword">this</span>]() { <a class="code hl_function" href="class_teacher.html#aecd762edd165b44612d1fdc3d7f1f990">addReader</a>(); },</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        [<span class="keyword">this</span>]() { <a class="code hl_function" href="class_teacher.html#a62b9e3847b6a5581bd24c834c4475b67">removeReader</a>(); },</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        [<span class="keyword">this</span>]() { <a class="code hl_function" href="class_teacher.html#a3885e9d226ae7efd6849a9c757ce9a35">updateReader</a>(); },</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        [<span class="keyword">this</span>]() { <a class="code hl_function" href="class_teacher.html#a4b740eb4e682aa9494acf7b2c95d60ef">listReader</a>(); },</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        [<span class="keyword">this</span>]() { <a class="code hl_function" href="class_teacher.html#aaa0e9f3ca454159b806a1844b9c6b0f4">searchReader</a>(); }</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    };</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="usefull_8h.html#a34a01e53a778ee5f7c8278685aa46517">menu</a>(func_arr, { <span class="stringliteral">&quot;Add Teacher&quot;</span>, <span class="stringliteral">&quot;Remove Teacher&quot;</span>, <span class="stringliteral">&quot;Update Teacher&quot;</span>, <span class="stringliteral">&quot;List Teacher&quot;</span>, <span class="stringliteral">&quot;Search Teacher&quot;</span> }, <span class="stringliteral">&quot;Teacher Readers&quot;</span>);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>}</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_teacher.html#a3885e9d226ae7efd6849a9c757ce9a35">   49</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_teacher.html#a3885e9d226ae7efd6849a9c757ce9a35">Teacher::updateReader</a>() {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">string</span> _old = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Actual name:&quot;</span>);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_class" href="class_n_o_d_e.html">NODE&lt;Reader&gt;</a>* temp_node = <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;filtered_list(0)-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>(_old), <a class="code hl_function" href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a>);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordflow">if</span> (temp_node) {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>* temp_reader = (<a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>*)temp_node-&gt;<a class="code hl_function" href="class_n_o_d_e.html#a0f459e290a942c62e9504478ccf86564">_data</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordtype">string</span> _new = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Actual Name: &quot;</span> + temp_reader-&gt;<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>() + <span class="stringliteral">&quot;\n New Name: &quot;</span>);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;filtered_list(0)-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>(_new), <a class="code hl_function" href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a>)) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            temp_reader-&gt;<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>(_new);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            cout &lt;&lt; <span class="stringliteral">&quot;Name updated successfully from &quot;</span> &lt;&lt; _old &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; _new &lt;&lt; <span class="stringliteral">&quot;!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            cout &lt;&lt; _new &lt;&lt; <span class="stringliteral">&quot; already in use, try a different one please!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        }</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    }</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        cout &lt;&lt; _old &lt;&lt; <span class="stringliteral">&quot; does not exist in the system! Try other name.&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>}</div>
+</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="foldopen" id="foldopen00071" data-start="{" data-end="}">
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="class_teacher.html#aecd762edd165b44612d1fdc3d7f1f990">   71</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_teacher.html#aecd762edd165b44612d1fdc3d7f1f990">Teacher::addReader</a>() {</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    cout &lt;&lt; <span class="stringliteral">&quot;=====Add Teacher&#39;s Reader=====&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordtype">string</span> <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Teacher&#39;s Reader name:&quot;</span>);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>(<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>), <a class="code hl_function" href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a>)) {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;_push_back(<span class="keyword">new</span> <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>(<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>));</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        cout &lt;&lt; <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> &lt;&lt; <span class="stringliteral">&quot; added successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    }</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        cout &lt;&lt; <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> &lt;&lt; <span class="stringliteral">&quot; already in use, please try a different one!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    }</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>}</div>
+</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="foldopen" id="foldopen00086" data-start="{" data-end="}">
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="class_teacher.html#a62b9e3847b6a5581bd24c834c4475b67">   86</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_teacher.html#a62b9e3847b6a5581bd24c834c4475b67">Teacher::removeReader</a>() {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    cout &lt;&lt; <span class="stringliteral">&quot;=====Remove Teacher&#39;s Reader=====&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="keywordtype">string</span> <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Teacher&#39;s Reader name:&quot;</span>);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <a class="code hl_class" href="class_n_o_d_e.html">NODE&lt;Reader&gt;</a>* temp_node = <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>(<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>), <a class="code hl_function" href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a>);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <span class="keywordflow">if</span> (temp_node) {</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;remove(temp_node);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        cout &lt;&lt; <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> &lt;&lt; <span class="stringliteral">&quot; removed successfully!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    }</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        cout &lt;&lt; <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> &lt;&lt; <span class="stringliteral">&quot; not found, please try a different one!\n&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    }</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>}</div>
+</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="foldopen" id="foldopen00102" data-start="{" data-end="}">
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="class_teacher.html#a4b740eb4e682aa9494acf7b2c95d60ef">  102</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_teacher.html#a4b740eb4e682aa9494acf7b2c95d60ef">Teacher::listReader</a>() {</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    cout &lt;&lt; <span class="stringliteral">&quot;=====List Teacher&#39;s Reader&#39;s=====&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;show_filtered_data(2);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>}</div>
+</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span></div>
+<div class="foldopen" id="foldopen00110" data-start="{" data-end="}">
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="class_teacher.html#aaa0e9f3ca454159b806a1844b9c6b0f4">  110</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_teacher.html#aaa0e9f3ca454159b806a1844b9c6b0f4">Teacher::searchReader</a>() {</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    cout &lt;&lt; <span class="stringliteral">&quot;=====List Teacher&#39;s Reader=====&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordtype">string</span> <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> = <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">str_cin</a>(<span class="stringliteral">&quot;Teacher&#39;s Reader name:&quot;</span>);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <a class="code hl_class" href="class_n_o_d_e.html">NODE&lt;Reader&gt;</a>* temp_node = <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_function" href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher</a>(<a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a>), <a class="code hl_function" href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a>);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <span class="keywordflow">if</span> (temp_node) {</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>        temp_node-&gt;<a class="code hl_function" href="class_n_o_d_e.html#a82914b86594c6dd0b778f203d155c4cc">show_data</a>();</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    }</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        cout &lt;&lt; <a class="code hl_function" href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</a> &lt;&lt; <span class="stringliteral">&quot; not found, please try a different one!\n&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    }</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>}</div>
+</div>
+<div class="ttc" id="aclass_g___list_html"><div class="ttname"><a href="class_g___list.html">G_List</a></div><div class="ttdoc">Classe que representa uma lista genérica.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8h_source.html#l00057">gen_list.h:57</a></div></div>
+<div class="ttc" id="aclass_library_html_a1aafa334faa9b6f808856cc37081f7a5"><div class="ttname"><a href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">Library::str_cin</a></div><div class="ttdeci">string str_cin(string question)</div><div class="ttdoc">Lê uma string da entrada do utilizador.</div><div class="ttdef"><b>Definição</b> <a href="library_8cpp_source.html#l00135">library.cpp:135</a></div></div>
+<div class="ttc" id="aclass_library_html_afe742f244659125bb2a72d03ac57c72a"><div class="ttname"><a href="class_library.html#afe742f244659125bb2a72d03ac57c72a">Library::r_l</a></div><div class="ttdeci">G_List&lt; Reader &gt; * r_l</div><div class="ttdoc">Lista de leitores.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00033">library.h:33</a></div></div>
+<div class="ttc" id="aclass_n_o_d_e_html"><div class="ttname"><a href="class_n_o_d_e.html">NODE</a></div><div class="ttdoc">Classe que representa um nó de uma lista genérica.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8h_source.html#l00028">gen_list.h:28</a></div></div>
+<div class="ttc" id="aclass_n_o_d_e_html_a0f459e290a942c62e9504478ccf86564"><div class="ttname"><a href="class_n_o_d_e.html#a0f459e290a942c62e9504478ccf86564">NODE::_data</a></div><div class="ttdeci">T * _data()</div><div class="ttdoc">Retorna os dados armazenados no nó.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8cpp_source.html#l00091">gen_list.cpp:91</a></div></div>
+<div class="ttc" id="aclass_n_o_d_e_html_a82914b86594c6dd0b778f203d155c4cc"><div class="ttname"><a href="class_n_o_d_e.html#a82914b86594c6dd0b778f203d155c4cc">NODE::show_data</a></div><div class="ttdeci">void show_data()</div><div class="ttdoc">Exibe os dados armazenados no nó.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8cpp_source.html#l00132">gen_list.cpp:132</a></div></div>
+<div class="ttc" id="aclass_reader_html_adcda31b507720ab44044d7a21686fba2"><div class="ttname"><a href="class_reader.html#adcda31b507720ab44044d7a21686fba2">Reader::Reader</a></div><div class="ttdeci">Reader()</div><div class="ttdoc">Construtor padrão da classe Reader.</div><div class="ttdef"><b>Definição</b> <a href="reader_8cpp_source.html#l00022">reader.cpp:22</a></div></div>
+<div class="ttc" id="aclass_reader_html_ae1ac7673a0dfdf402cb2752c9fb35c5c"><div class="ttname"><a href="class_reader.html#ae1ac7673a0dfdf402cb2752c9fb35c5c">Reader::_name</a></div><div class="ttdeci">string _name() const</div><div class="ttdoc">Retorna o nome do leitor.</div><div class="ttdef"><b>Definição</b> <a href="reader_8h_source.html#l00059">reader.h:59</a></div></div>
+<div class="ttc" id="aclass_reader_html_ae70311d7f71e92415ed28e9bb8afbd5f"><div class="ttname"><a href="class_reader.html#ae70311d7f71e92415ed28e9bb8afbd5f">Reader::_cod</a></div><div class="ttdeci">int _cod() const</div><div class="ttdoc">Retorna o código do leitor.</div><div class="ttdef"><b>Definição</b> <a href="reader_8h_source.html#l00058">reader.h:58</a></div></div>
+<div class="ttc" id="aclass_teacher_html_a0d09b151c46e2abb647a2ae40cc5510c"><div class="ttname"><a href="class_teacher.html#a0d09b151c46e2abb647a2ae40cc5510c">Teacher::Teacher</a></div><div class="ttdeci">Teacher()</div><div class="ttdoc">Construtor padrão da classe Teacher.</div><div class="ttdef"><b>Definição</b> <a href="#l00016">teacher.cpp:16</a></div></div>
+<div class="ttc" id="aclass_teacher_html_a3885e9d226ae7efd6849a9c757ce9a35"><div class="ttname"><a href="class_teacher.html#a3885e9d226ae7efd6849a9c757ce9a35">Teacher::updateReader</a></div><div class="ttdeci">void updateReader() override</div><div class="ttdoc">Atualiza as informações de um professor.</div><div class="ttdef"><b>Definição</b> <a href="#l00049">teacher.cpp:49</a></div></div>
+<div class="ttc" id="aclass_teacher_html_a4a9b26584ba2f63355ab8828806f9b50"><div class="ttname"><a href="class_teacher.html#a4a9b26584ba2f63355ab8828806f9b50">Teacher::_menu</a></div><div class="ttdeci">int _menu() override</div><div class="ttdoc">Exibe o menu de opções para o professor.</div><div class="ttdef"><b>Definição</b> <a href="#l00035">teacher.cpp:35</a></div></div>
+<div class="ttc" id="aclass_teacher_html_a4b740eb4e682aa9494acf7b2c95d60ef"><div class="ttname"><a href="class_teacher.html#a4b740eb4e682aa9494acf7b2c95d60ef">Teacher::listReader</a></div><div class="ttdeci">void listReader() override</div><div class="ttdoc">Lista todos os professores.</div><div class="ttdef"><b>Definição</b> <a href="#l00102">teacher.cpp:102</a></div></div>
+<div class="ttc" id="aclass_teacher_html_a62b9e3847b6a5581bd24c834c4475b67"><div class="ttname"><a href="class_teacher.html#a62b9e3847b6a5581bd24c834c4475b67">Teacher::removeReader</a></div><div class="ttdeci">void removeReader() override</div><div class="ttdoc">Remove um professor existente.</div><div class="ttdef"><b>Definição</b> <a href="#l00086">teacher.cpp:86</a></div></div>
+<div class="ttc" id="aclass_teacher_html_aaa0e9f3ca454159b806a1844b9c6b0f4"><div class="ttname"><a href="class_teacher.html#aaa0e9f3ca454159b806a1844b9c6b0f4">Teacher::searchReader</a></div><div class="ttdeci">void searchReader() override</div><div class="ttdoc">Procura um professor específico.</div><div class="ttdef"><b>Definição</b> <a href="#l00110">teacher.cpp:110</a></div></div>
+<div class="ttc" id="aclass_teacher_html_aecd762edd165b44612d1fdc3d7f1f990"><div class="ttname"><a href="class_teacher.html#aecd762edd165b44612d1fdc3d7f1f990">Teacher::addReader</a></div><div class="ttdeci">void addReader() override</div><div class="ttdoc">Adiciona um novo professor.</div><div class="ttdef"><b>Definição</b> <a href="#l00071">teacher.cpp:71</a></div></div>
+<div class="ttc" id="areader_8h_html_a2a12d72e3ec4e44781770bebf41e19e1"><div class="ttname"><a href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a></div><div class="ttdeci">int cmpReaderName(T *aux1, T *aux2)</div><div class="ttdoc">Função de comparação para ordenar leitores por nome.</div><div class="ttdef"><b>Definição</b> <a href="reader_8cpp_source.html#l00095">reader.cpp:95</a></div></div>
+<div class="ttc" id="asettings_8cpp_html_a6134b40b301799c9f9f31c77ae713793"><div class="ttname"><a href="settings_8cpp.html#a6134b40b301799c9f9f31c77ae713793">s_l</a></div><div class="ttdeci">G_List&lt; Settings &gt; * s_l</div></div>
+<div class="ttc" id="asettings_8h_html"><div class="ttname"><a href="settings_8h.html">settings.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Settings, que define configurações de empréstimos e descontos.</div></div>
+<div class="ttc" id="ateacher_8h_html"><div class="ttname"><a href="teacher_8h.html">teacher.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Teacher, que representa um leitor professor na biblioteca.</div></div>
+<div class="ttc" id="ausefull_8h_html_a34a01e53a778ee5f7c8278685aa46517"><div class="ttname"><a href="usefull_8h.html#a34a01e53a778ee5f7c8278685aa46517">menu</a></div><div class="ttdeci">int menu(vector&lt; function&lt; void()&gt; &gt; func_arr, vector&lt; string &gt; menu_opt, string menu_name)</div><div class="ttdoc">Exibe um menu interativo.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8cpp_source.html#l00095">usefull.cpp:95</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d3e28cc1810185d93ff04124b2d556c6.html">OneDrive - ESTGV</a></li><li class="navelem"><a class="el" href="dir_a524d83aec94684447b1cf88cb70b214.html">E.I</a></li><li class="navelem"><a class="el" href="dir_27e60cc2d663ee4a26521778caf6b7ad.html">ANO_2</a></li><li class="navelem"><a class="el" href="dir_7008205f3c2c78649e1822cc28943f4c.html">P.O.O</a></li><li class="navelem"><a class="el" href="dir_c2229b6104a6252cda15d8ccfc5b04b4.html">poo_project</a></li><li class="navelem"><a class="el" href="dir_2573c1f96dcd91d49c8382d2bfbb47dc.html">files</a></li><li class="navelem"><a class="el" href="dir_0cc21616a9aa6c99775004ed7c09aea8.html">source</a></li><li class="navelem"><a class="el" href="teacher_8cpp.html">teacher.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

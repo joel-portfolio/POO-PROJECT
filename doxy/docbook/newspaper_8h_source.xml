@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_newspaper_8h_source" xml:lang="en-US">
+<title>newspaper.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_newspaper_8h_source_1l00001"/>00001 
+<anchor xml:id="_newspaper_8h_source_1l00011"/>00011 
+<anchor xml:id="_newspaper_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#ifndef&#32;NEWSPAPER_H</emphasis>
+<anchor xml:id="_newspaper_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#define&#32;NEWSPAPER_H</emphasis>
+<anchor xml:id="_newspaper_8h_source_1l00014"/>00014 
+<anchor xml:id="_newspaper_8h_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_item_8h">./item.h</link>&quot;</emphasis>
+<anchor xml:id="_newspaper_8h_source_1l00016"/>00016 
+<anchor xml:id="_newspaper_8h_source_1l00024"/><link linkend="_class_newspaper">00024</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e">Newspaper</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>
+<anchor xml:id="_newspaper_8h_source_1l00025"/>00025 {
+<anchor xml:id="_newspaper_8h_source_1l00026"/>00026 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_newspaper_8h_source_1l00027"/>00027 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;issn;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00028"/>00028 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<link linkend="_class_settings">Settings</link>*&#32;settings;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00029"/>00029 
+<anchor xml:id="_newspaper_8h_source_1l00030"/>00030 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_newspaper_8h_source_1l00040"/><link linkend="_class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e">00040</link> &#32;&#32;&#32;&#32;<link linkend="_class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e">Newspaper</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>)
+<anchor xml:id="_newspaper_8h_source_1l00041"/>00041 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)&#32;{
+<anchor xml:id="_newspaper_8h_source_1l00042"/>00042 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;issn&#32;=&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>;
+<anchor xml:id="_newspaper_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_newspaper_8h_source_1l00044"/>00044 
+<anchor xml:id="_newspaper_8h_source_1l00053"/><link linkend="_class_newspaper_1ab4d4ea8a05c96c60620f3ee0d6a93717">00053</link> &#32;&#32;&#32;&#32;<link linkend="_class_newspaper_1ab4d4ea8a05c96c60620f3ee0d6a93717">Newspaper</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>)
+<anchor xml:id="_newspaper_8h_source_1l00054"/>00054 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)&#32;{
+<anchor xml:id="_newspaper_8h_source_1l00055"/>00055 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;issn&#32;=&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>;
+<anchor xml:id="_newspaper_8h_source_1l00056"/>00056 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_newspaper_8h_source_1l00057"/>00057 
+<anchor xml:id="_newspaper_8h_source_1l00063"/>00063 &#32;&#32;&#32;&#32;<link linkend="_class_newspaper_1a25ca51099b565f2422ecc61f5ed1d8dd">Newspaper</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>);
+<anchor xml:id="_newspaper_8h_source_1l00064"/>00064 
+<anchor xml:id="_newspaper_8h_source_1l00068"/>00068 &#32;&#32;&#32;&#32;<link linkend="_class_newspaper_1a25ca51099b565f2422ecc61f5ed1d8dd">Newspaper</link>();
+<anchor xml:id="_newspaper_8h_source_1l00069"/>00069 
+<anchor xml:id="_newspaper_8h_source_1l00073"/><link linkend="_class_newspaper_1a753a0af66aab9a3c59d83e08c1a4813f">00073</link> &#32;&#32;&#32;&#32;<link linkend="_class_newspaper_1a753a0af66aab9a3c59d83e08c1a4813f">~Newspaper</link>()&#32;{}
+<anchor xml:id="_newspaper_8h_source_1l00074"/>00074 
+<anchor xml:id="_newspaper_8h_source_1l00075"/>00075 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Getters&#32;e&#32;Setters</emphasis>
+<anchor xml:id="_newspaper_8h_source_1l00076"/><link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">00076</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;issn;&#32;}&#32;
+<anchor xml:id="_newspaper_8h_source_1l00077"/><link linkend="_class_newspaper_1a20b8444ce0d2d7e43206a40b267afe76">00077</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1a20b8444ce0d2d7e43206a40b267afe76">_issn</link>(<emphasis role="keywordtype">string</emphasis>&#32;val)&#32;{&#32;issn&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_newspaper_8h_source_1l00078"/>00078 
+<anchor xml:id="_newspaper_8h_source_1l00084"/><link linkend="_class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed">00084</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<link linkend="_class_settings">Settings</link>*&#32;<link linkend="_class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed">_settings</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;settings;&#32;}
+<anchor xml:id="_newspaper_8h_source_1l00085"/>00085 
+<anchor xml:id="_newspaper_8h_source_1l00091"/><link linkend="_class_newspaper_1aae203ea4d77b75adf57b0cbef6bf14c6">00091</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1aae203ea4d77b75adf57b0cbef6bf14c6">_settings</link>(<link linkend="_class_settings">Settings</link>*&#32;val)&#32;{&#32;settings&#32;=&#32;val;&#32;}
+<anchor xml:id="_newspaper_8h_source_1l00092"/>00092 
+<anchor xml:id="_newspaper_8h_source_1l00098"/><link linkend="_class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09">00098</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09">file_data</link>()<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_newspaper_8h_source_1l00099"/>00099 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="stringliteral">&quot;i_n&quot;</emphasis>&#32;+&#32;<link linkend="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47">Item::file_data</link>()&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;issn;
+<anchor xml:id="_newspaper_8h_source_1l00100"/>00100 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_newspaper_8h_source_1l00101"/>00101 
+<anchor xml:id="_newspaper_8h_source_1l00107"/><link linkend="_class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9">00107</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_newspaper_8h_source_1l00108"/>00108 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">Item::show_data</link>(<emphasis role="stringliteral">&quot;ISSN:&#32;&quot;</emphasis>&#32;+&#32;issn&#32;+&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>&#32;+&#32;data);
+<anchor xml:id="_newspaper_8h_source_1l00109"/>00109 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_newspaper_8h_source_1l00110"/>00110 
+<anchor xml:id="_newspaper_8h_source_1l00116"/>00116 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_newspaper_1ad415331f9afdac1a120d8997a23999e4">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_newspaper_8h_source_1l00117"/>00117 
+<anchor xml:id="_newspaper_8h_source_1l00118"/>00118 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;virtuais&#32;para&#32;gestão&#32;de&#32;jornais</emphasis>
+<anchor xml:id="_newspaper_8h_source_1l00119"/>00119 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1a8fb94f76ef25c64573ff9194e9bba08d">addItem</link>()&#32;<emphasis role="keyword">override</emphasis>;&#32;&#32;&#32;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00120"/>00120 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1aac0abc8f18855a8d63ead50d0e6cdd0e">removeItem</link>()&#32;<emphasis role="keyword">override</emphasis>;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00121"/>00121 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1a238b615b94a862bc37579eeb6a3f82a0">updateItem</link>()&#32;<emphasis role="keyword">override</emphasis>;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00122"/>00122 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1a4aa8b193131fef1046953ef2ff1c9b35">listItem</link>()&#32;<emphasis role="keyword">override</emphasis>;&#32;&#32;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00123"/>00123 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_newspaper_1ab03c3a08eee0c87a050b279a51aa406c">searchItem</link>()&#32;<emphasis role="keyword">override</emphasis>;&#32;
+<anchor xml:id="_newspaper_8h_source_1l00124"/>00124 };
+<anchor xml:id="_newspaper_8h_source_1l00125"/>00125 
+<anchor xml:id="_newspaper_8h_source_1l00134"/>00134 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_newspaper_8h_source_1l00135"/>00135 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_newspaper_8h_1aba75727bc3f086703c5b27201049a8b9">cmpBookIssn</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_newspaper_8h_source_1l00136"/>00136 
+<anchor xml:id="_newspaper_8h_source_1l00137"/>00137 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

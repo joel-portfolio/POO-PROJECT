@@ -1,0 +1,73 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h \- Ficheiro de cabeçalho para a classe \fBBook\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./item\&.h'\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "class \fBBook\fP"
+.br
+.RI "Classe que representa um livro numa biblioteca\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcmpBookIsbn\fP (T *b1, T *b2)"
+.br
+.RI "Compara o ISBN de dois livros\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Ficheiro de cabeçalho para a classe \fBBook\fP\&. 
+
+Este ficheiro contém a declaração da classe \fBBook\fP, que representa um livro numa biblioteca\&. A classe \fBBook\fP herda da classe \fBItem\fP e inclui funcionalidades específicas para livros, como o ISBN\&.
+
+.PP
+\fBAuthor\fP
+.RS 4
+Hugo Freitas - PV23018 
+.RE
+.PP
+
+.PP
+Definition in file \fBbook\&.h\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpBookIsbn (T * b1, T * b2)\fR [inline]\fP"
+
+.PP
+Compara o ISBN de dois livros\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos livros a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIb1\fP Ponteiro para o primeiro livro\&. 
+.br
+\fIb2\fP Ponteiro para o segundo livro\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna a diferença entre os ISBNs dos livros\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB75\fP of file \fBbook\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_item_8cpp_source" xml:lang="en-US">
+<title>item.cpp</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_item_8cpp_source_1l00001"/>00001 
+<anchor xml:id="_item_8cpp_source_1l00011"/>00011 
+<anchor xml:id="_item_8cpp_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_educational_8h">./educational.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_scifi_8h">./scifi.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00014"/>00014 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_scientific_8h">./scientific.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_magazine_8h">./magazine.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_newspaper_8h">./newspaper.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00017"/>00017 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_library_8h">./library.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00018"/>00018 
+<anchor xml:id="_item_8cpp_source_1l00019"/>00019 <emphasis role="keywordtype">int</emphasis>&#32;Item::last_cod&#32;=&#32;0;&#32;
+<anchor xml:id="_item_8cpp_source_1l00020"/>00020 
+<anchor xml:id="_item_8cpp_source_1l00021"/>00021 <emphasis role="preprocessor">#pragma&#32;region&#32;CONST/DEST</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_item_8cpp_source_1l00030"/><link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">00030</link> <link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item::Item</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)
+<anchor xml:id="_item_8cpp_source_1l00031"/>00031 {
+<anchor xml:id="_item_8cpp_source_1l00032"/>00032 &#32;&#32;&#32;&#32;cod&#32;=&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>;
+<anchor xml:id="_item_8cpp_source_1l00033"/>00033 &#32;&#32;&#32;&#32;title&#32;=&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>;
+<anchor xml:id="_item_8cpp_source_1l00034"/>00034 &#32;&#32;&#32;&#32;author&#32;=&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>;
+<anchor xml:id="_item_8cpp_source_1l00035"/>00035 &#32;&#32;&#32;&#32;pub_date&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_date">Date</link>(<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>);
+<anchor xml:id="_item_8cpp_source_1l00036"/>00036 &#32;&#32;&#32;&#32;available&#32;=&#32;<emphasis role="keyword">true</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00037"/>00037 }
+<anchor xml:id="_item_8cpp_source_1l00038"/>00038 
+<anchor xml:id="_item_8cpp_source_1l00046"/><link linkend="_class_item_1a76f42ac083956b9baa51f37e5204ca53">00046</link> <link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item::Item</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)
+<anchor xml:id="_item_8cpp_source_1l00047"/>00047 {
+<anchor xml:id="_item_8cpp_source_1l00048"/>00048 &#32;&#32;&#32;&#32;cod&#32;=&#32;last_cod++;
+<anchor xml:id="_item_8cpp_source_1l00049"/>00049 &#32;&#32;&#32;&#32;title&#32;=&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>;
+<anchor xml:id="_item_8cpp_source_1l00050"/>00050 &#32;&#32;&#32;&#32;author&#32;=&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>;
+<anchor xml:id="_item_8cpp_source_1l00051"/>00051 &#32;&#32;&#32;&#32;pub_date&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_date">Date</link>(<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>);
+<anchor xml:id="_item_8cpp_source_1l00052"/>00052 &#32;&#32;&#32;&#32;available&#32;=&#32;<emphasis role="keyword">true</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00053"/>00053 }
+<anchor xml:id="_item_8cpp_source_1l00054"/>00054 
+<anchor xml:id="_item_8cpp_source_1l00060"/><link linkend="_class_item_1a2c7ca533a837ff8b4b0e50ef95bca408">00060</link> <link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item::Item</link>(<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)
+<anchor xml:id="_item_8cpp_source_1l00061"/>00061 {
+<anchor xml:id="_item_8cpp_source_1l00062"/>00062 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_item_8cpp_source_1l00063"/>00063 &#32;&#32;&#32;&#32;title&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00064"/>00064 &#32;&#32;&#32;&#32;author&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00065"/>00065 &#32;&#32;&#32;&#32;pub_date&#32;=&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>;
+<anchor xml:id="_item_8cpp_source_1l00066"/>00066 &#32;&#32;&#32;&#32;available&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00067"/>00067 }
+<anchor xml:id="_item_8cpp_source_1l00068"/>00068 
+<anchor xml:id="_item_8cpp_source_1l00074"/><link linkend="_class_item_1a685eefea26d4770e15b590c8cf21832f">00074</link> <link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item::Item</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00075"/>00075 &#32;&#32;&#32;&#32;cod&#32;=&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>;
+<anchor xml:id="_item_8cpp_source_1l00076"/>00076 &#32;&#32;&#32;&#32;title&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00077"/>00077 &#32;&#32;&#32;&#32;author&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00078"/>00078 &#32;&#32;&#32;&#32;pub_date&#32;=&#32;NULL;
+<anchor xml:id="_item_8cpp_source_1l00079"/>00079 &#32;&#32;&#32;&#32;available&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00080"/>00080 }
+<anchor xml:id="_item_8cpp_source_1l00081"/>00081 
+<anchor xml:id="_item_8cpp_source_1l00085"/><link linkend="_class_item_1a297720c02984eab37332ae795d22189d">00085</link> <link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item::Item</link>()
+<anchor xml:id="_item_8cpp_source_1l00086"/>00086 {
+<anchor xml:id="_item_8cpp_source_1l00087"/>00087 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_item_8cpp_source_1l00088"/>00088 &#32;&#32;&#32;&#32;title&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00089"/>00089 &#32;&#32;&#32;&#32;author&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00090"/>00090 &#32;&#32;&#32;&#32;pub_date&#32;=&#32;NULL;
+<anchor xml:id="_item_8cpp_source_1l00091"/>00091 &#32;&#32;&#32;&#32;available&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00092"/>00092 }
+<anchor xml:id="_item_8cpp_source_1l00093"/>00093 
+<anchor xml:id="_item_8cpp_source_1l00099"/><link linkend="_class_item_1aa12a6d67599c4b1b687d885f389be392">00099</link> <link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item::Item</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00100"/>00100 &#32;&#32;&#32;&#32;cod&#32;=&#32;0;
+<anchor xml:id="_item_8cpp_source_1l00101"/>00101 &#32;&#32;&#32;&#32;title&#32;=&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>;
+<anchor xml:id="_item_8cpp_source_1l00102"/>00102 &#32;&#32;&#32;&#32;author&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00103"/>00103 &#32;&#32;&#32;&#32;pub_date&#32;=&#32;NULL;
+<anchor xml:id="_item_8cpp_source_1l00104"/>00104 &#32;&#32;&#32;&#32;available&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00105"/>00105 }
+<anchor xml:id="_item_8cpp_source_1l00106"/>00106 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00107"/>00107 
+<anchor xml:id="_item_8cpp_source_1l00113"/><link linkend="_class_item_1a207f1afe651804710d5a5689c1922eb5">00113</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a207f1afe651804710d5a5689c1922eb5">Item::_menu</link>()&#32;{
+<anchor xml:id="_item_8cpp_source_1l00114"/>00114 &#32;&#32;&#32;&#32;vector&lt;Item*&gt;&#32;items_arr&#32;=&#32;{
+<anchor xml:id="_item_8cpp_source_1l00115"/>00115 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_book">Book</link>(),
+<anchor xml:id="_item_8cpp_source_1l00116"/>00116 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_magazine">Magazine</link>(),
+<anchor xml:id="_item_8cpp_source_1l00117"/>00117 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_newspaper">Newspaper</link>()
+<anchor xml:id="_item_8cpp_source_1l00118"/>00118 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_item_8cpp_source_1l00119"/>00119 &#32;&#32;&#32;&#32;vector&lt;function&lt;void()&gt;&gt;&#32;func_arr&#32;=&#32;{
+<anchor xml:id="_item_8cpp_source_1l00120"/>00120 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[0]-&gt;_menu();&#32;},
+<anchor xml:id="_item_8cpp_source_1l00121"/>00121 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[1]-&gt;_menu();&#32;},
+<anchor xml:id="_item_8cpp_source_1l00122"/>00122 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[2]-&gt;_menu();&#32;},
+<anchor xml:id="_item_8cpp_source_1l00123"/>00123 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;show_data();&#32;},
+<anchor xml:id="_item_8cpp_source_1l00124"/>00124 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;exportData();&#32;},
+<anchor xml:id="_item_8cpp_source_1l00125"/>00125 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;importData();&#32;}
+<anchor xml:id="_item_8cpp_source_1l00126"/>00126 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_item_8cpp_source_1l00127"/>00127 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a34a01e53a778ee5f7c8278685aa46517">menu</link>(func_arr,&#32;{&#32;<emphasis role="stringliteral">&quot;Book&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Magazine&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Newspaper&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Item&apos;s&quot;</emphasis>,<emphasis role="stringliteral">&quot;Export&#32;Item&apos;s&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Import&#32;Item&apos;s&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Item&apos;s&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00128"/>00128 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keyword">auto</emphasis>&#32;item&#32;:&#32;items_arr)
+<anchor xml:id="_item_8cpp_source_1l00129"/>00129 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;item;
+<anchor xml:id="_item_8cpp_source_1l00130"/>00130 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;opt;
+<anchor xml:id="_item_8cpp_source_1l00131"/>00131 }
+<anchor xml:id="_item_8cpp_source_1l00132"/>00132 
+<anchor xml:id="_item_8cpp_source_1l00141"/>00141 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8cpp_source_1l00142"/><link linkend="_item_8h_1a90bf6ee2b13fdab496905231e8da92bd">00142</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8cpp_1a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</link>(T*&#32;i1,&#32;T*&#32;i2)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00143"/>00143 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;v1&#32;=&#32;(<link linkend="_class_item">Item</link>*)i1,&#32;*&#32;v2&#32;=&#32;(<link linkend="_class_item">Item</link>*)i2;
+<anchor xml:id="_item_8cpp_source_1l00144"/>00144 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;v1-&gt;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>()&#32;-&#32;v2-&gt;_cod();
+<anchor xml:id="_item_8cpp_source_1l00145"/>00145 }
+<anchor xml:id="_item_8cpp_source_1l00146"/>00146 
+<anchor xml:id="_item_8cpp_source_1l00155"/>00155 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8cpp_source_1l00156"/><link linkend="_item_8h_1aa12268281f91428b82dcd16feb0a6960">00156</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8cpp_1aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</link>(T*&#32;i1,&#32;T*&#32;i2)
+<anchor xml:id="_item_8cpp_source_1l00157"/>00157 {
+<anchor xml:id="_item_8cpp_source_1l00158"/>00158 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;v1&#32;=&#32;(<link linkend="_class_item">Item</link>*)i1,&#32;*&#32;v2&#32;=&#32;(<link linkend="_class_item">Item</link>*)i2;
+<anchor xml:id="_item_8cpp_source_1l00159"/>00159 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;v1-&gt;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>().compare(v2-&gt;_title());
+<anchor xml:id="_item_8cpp_source_1l00160"/>00160 }
+<anchor xml:id="_item_8cpp_source_1l00161"/>00161 
+<anchor xml:id="_item_8cpp_source_1l00170"/>00170 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8cpp_source_1l00171"/><link linkend="_item_8h_1a1a1f2952ac86ba26e6f396bf3e8e33aa">00171</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8cpp_1a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</link>(T*&#32;i1,&#32;T*&#32;i2)
+<anchor xml:id="_item_8cpp_source_1l00172"/>00172 {
+<anchor xml:id="_item_8cpp_source_1l00173"/>00173 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;v1&#32;=&#32;(<link linkend="_class_item">Item</link>*)i1,&#32;*&#32;v2&#32;=&#32;(<link linkend="_class_item">Item</link>*)i2;
+<anchor xml:id="_item_8cpp_source_1l00174"/>00174 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;v1-&gt;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>().compare(v2-&gt;_author());
+<anchor xml:id="_item_8cpp_source_1l00175"/>00175 }
+<anchor xml:id="_item_8cpp_source_1l00176"/>00176 
+<anchor xml:id="_item_8cpp_source_1l00185"/>00185 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8cpp_source_1l00186"/><link linkend="_item_8h_1a20a2339f2bccef277fbe3b30071c4b80">00186</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8cpp_1a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</link>(T*&#32;i1,&#32;T*&#32;i2)
+<anchor xml:id="_item_8cpp_source_1l00187"/>00187 {
+<anchor xml:id="_item_8cpp_source_1l00188"/>00188 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;v1&#32;=&#32;(<link linkend="_class_item">Item</link>*)i1,&#32;*&#32;v2&#32;=&#32;(<link linkend="_class_item">Item</link>*)i2;
+<anchor xml:id="_item_8cpp_source_1l00189"/>00189 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;v1-&gt;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()&#32;-&#32;v2-&gt;_pub_date();
+<anchor xml:id="_item_8cpp_source_1l00190"/>00190 }
+<anchor xml:id="_item_8cpp_source_1l00191"/>00191 
+<anchor xml:id="_item_8cpp_source_1l00197"/>00197 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8cpp_source_1l00198"/><link linkend="_class_item_1a9e4b11a7dece84064b9d2cbe29656f19">00198</link> <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a9e4b11a7dece84064b9d2cbe29656f19">Item::g_editItem</link>()
+<anchor xml:id="_item_8cpp_source_1l00199"/>00199 {
+<anchor xml:id="_item_8cpp_source_1l00200"/>00200 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;isEducational,&#32;isScientific,&#32;isSciFi,&#32;isNewspaper,&#32;isMagazine,&#32;isBook;
+<anchor xml:id="_item_8cpp_source_1l00201"/>00201 &#32;&#32;&#32;&#32;isEducational&#32;=&#32;isScientific&#32;=&#32;isSciFi&#32;=&#32;isNewspaper&#32;=&#32;isMagazine&#32;=&#32;isBook&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00202"/>00202 &#32;&#32;&#32;&#32;vector&#32;&lt;string&gt;&#32;str_v&#32;=&#32;{&#32;<emphasis role="stringliteral">&quot;Category&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Title&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Author&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Publication&#32;Date&quot;</emphasis>&#32;};
+<anchor xml:id="_item_8cpp_source_1l00203"/>00203 &#32;&#32;&#32;&#32;isEducational&#32;=&#32;is_same&lt;T,&#32;Educational&gt;::value;
+<anchor xml:id="_item_8cpp_source_1l00204"/>00204 &#32;&#32;&#32;&#32;isScientific&#32;=&#32;is_same&lt;T,&#32;Scientific&gt;::value;
+<anchor xml:id="_item_8cpp_source_1l00205"/>00205 &#32;&#32;&#32;&#32;isSciFi&#32;=&#32;is_same&lt;T,&#32;SciFi&gt;::value;
+<anchor xml:id="_item_8cpp_source_1l00206"/>00206 &#32;&#32;&#32;&#32;isNewspaper&#32;=&#32;is_same&lt;T,&#32;Newspaper&gt;::value;
+<anchor xml:id="_item_8cpp_source_1l00207"/>00207 &#32;&#32;&#32;&#32;isMagazine&#32;=&#32;is_same&lt;T,&#32;Magazine&gt;::value;
+<anchor xml:id="_item_8cpp_source_1l00208"/>00208 &#32;&#32;&#32;&#32;isBook&#32;=&#32;isEducational&#32;||&#32;isScientific&#32;||&#32;isSciFi;
+<anchor xml:id="_item_8cpp_source_1l00209"/>00209 &#32;&#32;&#32;&#32;<emphasis role="keyword">this</emphasis>&#32;=&#32;(T*)<emphasis role="keyword">this</emphasis>;
+<anchor xml:id="_item_8cpp_source_1l00210"/>00210 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(is_same&lt;T,&#32;Book&gt;::value)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00211"/>00211 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.push_back(<emphasis role="stringliteral">&quot;ISBN&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00212"/>00212 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isEducational)
+<anchor xml:id="_item_8cpp_source_1l00213"/>00213 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.push_back(<emphasis role="stringliteral">&quot;Educational&#32;Level&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00214"/>00214 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isScientific)
+<anchor xml:id="_item_8cpp_source_1l00215"/>00215 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.push_back(<emphasis role="stringliteral">&quot;Field&#32;of&#32;Study&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00216"/>00216 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00217"/>00217 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isMagazine)
+<anchor xml:id="_item_8cpp_source_1l00218"/>00218 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.push_back(<emphasis role="stringliteral">&quot;Issue&#32;Number&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00219"/>00219 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isNewspaper)
+<anchor xml:id="_item_8cpp_source_1l00220"/>00220 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.push_back(<emphasis role="stringliteral">&quot;ISSN&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00221"/>00221 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>(str_v,&#32;<emphasis role="stringliteral">&quot;Item&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00222"/>00222 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;ivar1;
+<anchor xml:id="_item_8cpp_source_1l00223"/>00223 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;svar1;
+<anchor xml:id="_item_8cpp_source_1l00224"/>00224 
+<anchor xml:id="_item_8cpp_source_1l00225"/>00225 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;0)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00226"/>00226 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>*&#32;temp_i&#32;=&#32;NULL;
+<anchor xml:id="_item_8cpp_source_1l00227"/>00227 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v&#32;=&#32;{&#32;<emphasis role="stringliteral">&quot;Educational&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Scientific&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;SciFi&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Newspaper&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;Magazine&quot;</emphasis>&#32;};
+<anchor xml:id="_item_8cpp_source_1l00228"/>00228 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isBook&#32;||&#32;isMagazine)
+<anchor xml:id="_item_8cpp_source_1l00229"/>00229 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.pop_back();
+<anchor xml:id="_item_8cpp_source_1l00230"/>00230 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isBook&#32;||&#32;isNewspaper)
+<anchor xml:id="_item_8cpp_source_1l00231"/>00231 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.erase(str_v.begin()&#32;+&#32;3);
+<anchor xml:id="_item_8cpp_source_1l00232"/>00232 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isSciFi&#32;||&#32;!isBook)
+<anchor xml:id="_item_8cpp_source_1l00233"/>00233 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.erase(str_v.begin()&#32;+&#32;2);
+<anchor xml:id="_item_8cpp_source_1l00234"/>00234 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isScientific&#32;||&#32;!isBook)
+<anchor xml:id="_item_8cpp_source_1l00235"/>00235 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.erase(str_v.begin()&#32;+&#32;1);
+<anchor xml:id="_item_8cpp_source_1l00236"/>00236 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(isEducational&#32;||&#32;!isBook)
+<anchor xml:id="_item_8cpp_source_1l00237"/>00237 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str_v.erase(str_v.begin());
+<anchor xml:id="_item_8cpp_source_1l00238"/>00238 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>(str_v,&#32;<emphasis role="stringliteral">&quot;Select&#32;New&#32;Category&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00239"/>00239 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Educational&quot;</emphasis>)
+<anchor xml:id="_item_8cpp_source_1l00240"/>00240 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;temp_i&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_educational">Educational</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>(),&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>(),&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>(),&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()-&gt;_date(),&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</link>(),&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;New&#32;Education&#32;Level:&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00241"/>00241 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Scientific&quot;</emphasis>)
+<anchor xml:id="_item_8cpp_source_1l00242"/>00242 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;temp_i&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_scientific">Scientific</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>(),&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>(),&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>(),&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()-&gt;_date(),&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</link>(),&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;New&#32;Field&#32;of&#32;Study:&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00243"/>00243 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;SciFi&quot;</emphasis>)
+<anchor xml:id="_item_8cpp_source_1l00244"/>00244 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;temp_i&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_sci_fi">SciFi</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>(),&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>(),&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>(),&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()-&gt;_date(),&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</link>());
+<anchor xml:id="_item_8cpp_source_1l00245"/>00245 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Newspaper&quot;</emphasis>)
+<anchor xml:id="_item_8cpp_source_1l00246"/>00246 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;temp_i&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_newspaper">Newspaper</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>(),&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>(),&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>(),&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()-&gt;_date(),&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;New&#32;ISSN:&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00247"/>00247 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Magazine&quot;</emphasis>)
+<anchor xml:id="_item_8cpp_source_1l00248"/>00248 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;temp_i&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_magazine">Magazine</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>(),&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>(),&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>(),&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()-&gt;_date(),&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;New&#32;Issue&#32;Number:&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00249"/>00249 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;remove(<emphasis role="keyword">this</emphasis>,&#32;<link linkend="_item_8h_1a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</link>);
+<anchor xml:id="_item_8cpp_source_1l00250"/>00250 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;push_sorted(temp_i,&#32;<link linkend="_item_8h_1a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</link>);
+<anchor xml:id="_item_8cpp_source_1l00251"/>00251 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00252"/>00252 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;1)&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>(<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;Enter&#32;new&#32;title:&#32;&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00253"/>00253 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;2)&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>(<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;Enter&#32;new&#32;author:&#32;&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00254"/>00254 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;3)
+<anchor xml:id="_item_8cpp_source_1l00255"/>00255 &#32;&#32;&#32;&#32;{
+<anchor xml:id="_item_8cpp_source_1l00256"/>00256 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;temp_d&#32;=&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_date">Date</link>(<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;Enter&#32;new&#32;publication&#32;date&#32;(DD-MM-YYYY):&#32;&quot;</emphasis>));
+<anchor xml:id="_item_8cpp_source_1l00257"/>00257 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(temp_d-&gt;<link linkend="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c">valid</link>())
+<anchor xml:id="_item_8cpp_source_1l00258"/>00258 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>(temp_d);
+<anchor xml:id="_item_8cpp_source_1l00259"/>00259 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_item_8cpp_source_1l00260"/>00260 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;temp_d;
+<anchor xml:id="_item_8cpp_source_1l00261"/>00261 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Invalid&#32;date&#32;format.&#32;Try&#32;again!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00262"/>00262 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00263"/>00263 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00264"/>00264 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;4)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00265"/>00265 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;ISBN&quot;</emphasis>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00266"/>00266 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;int_t&#32;=&#32;<link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link>(<emphasis role="stringliteral">&quot;New&#32;ISBN:&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00267"/>00267 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;NODE&#32;&lt;Item&gt;*&#32;temp_i&#32;=&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;filtered_list(5)-&gt;find(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(int_t),&#32;<link linkend="_book_8h_1aa5adc205c95d6ae3276fc65ef32caa8a">cmpBookIsbn</link>);
+<anchor xml:id="_item_8cpp_source_1l00268"/>00268 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!temp_i)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00269"/>00269 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</link>(int_t);
+<anchor xml:id="_item_8cpp_source_1l00270"/>00270 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;ISBN&#32;changed&#32;successfully!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00271"/>00271 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00272"/>00272 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00273"/>00273 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Already&#32;exist&#32;a&#32;book&#32;with&#32;that&#32;ISBN!&#32;Try&#32;another&#32;one!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00274"/>00274 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00275"/>00275 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Issue&#32;Number&quot;</emphasis>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00276"/>00276 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;int_m&#32;=&#32;<link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link>(<emphasis role="stringliteral">&quot;New&#32;Issue&#32;Number:&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00277"/>00277 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;NODE&#32;&lt;Item&gt;*&#32;temp_i&#32;=&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;filtered_list(4)-&gt;find(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(int_m),&#32;<link linkend="_magazine_8h_1a09261913dd7bf2291f04eaa82e72625e">cmpBookIssueNumber</link>);
+<anchor xml:id="_item_8cpp_source_1l00278"/>00278 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!temp_i)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00279"/>00279 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">Magazine::_issue_number</link>(int_m);
+<anchor xml:id="_item_8cpp_source_1l00280"/>00280 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Issue&#32;Number&#32;changed&#32;successfully!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00281"/>00281 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00282"/>00282 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00283"/>00283 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Already&#32;exist&#32;a&#32;book&#32;with&#32;that&#32;Issue&#32;Number!&#32;Try&#32;another&#32;one!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00284"/>00284 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00285"/>00285 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;ISSN&quot;</emphasis>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00286"/>00286 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;int_m&#32;=&#32;<link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link>(<emphasis role="stringliteral">&quot;New&#32;ISSN:&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00287"/>00287 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;NODE&#32;&lt;Item&gt;*&#32;temp_i&#32;=&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;filtered_list(3)-&gt;find(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(int_m),&#32;<link linkend="_newspaper_8h_1aba75727bc3f086703c5b27201049a8b9">cmpBookIssn</link>);
+<anchor xml:id="_item_8cpp_source_1l00288"/>00288 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!temp_i)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00289"/>00289 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">Newspaper::_issn</link>(int_m);
+<anchor xml:id="_item_8cpp_source_1l00290"/>00290 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;ISSN&#32;changed&#32;successfully!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00291"/>00291 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00292"/>00292 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00293"/>00293 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Already&#32;exist&#32;a&#32;book&#32;with&#32;that&#32;ISSN!&#32;Try&#32;another&#32;one!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00294"/>00294 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00295"/>00295 
+<anchor xml:id="_item_8cpp_source_1l00296"/>00296 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00297"/>00297 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(opt&#32;==&#32;5)
+<anchor xml:id="_item_8cpp_source_1l00298"/>00298 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Educational&#32;Level&quot;</emphasis>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00299"/>00299 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;str_t&#32;=&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;New&#32;Educational&#32;Level:&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00300"/>00300 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;NODE&#32;&lt;Item&gt;*&#32;temp_i&#32;=&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;filtered_list(0)-&gt;find(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_educational">Educational</link>(0,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</link>(),&#32;str_t),&#32;<link linkend="_educational_8h_1a151e3876172031d3bd44442d49fd6a79">cmpEBEducationLevelbyISBN</link>);
+<anchor xml:id="_item_8cpp_source_1l00301"/>00301 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!temp_i)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00302"/>00302 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_educational_1ad227e9483b93d88a6321ec95aa958984">Educational::_education_level</link>(str_t);
+<anchor xml:id="_item_8cpp_source_1l00303"/>00303 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Education&#32;Level&#32;changed&#32;successfully!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00304"/>00304 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00305"/>00305 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00306"/>00306 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis><emphasis role="stringliteral">&quot;Already&#32;exist&#32;at&#32;least&#32;two&#32;books&#32;with&#32;that&#32;ISBN&#32;and&#32;Education&#32;Level!&#32;Try&#32;another&#32;one!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00307"/>00307 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00308"/>00308 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str_v[opt]&#32;==&#32;<emphasis role="stringliteral">&quot;Field&#32;of&#32;Study&quot;</emphasis>)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00309"/>00309 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;str_t&#32;=&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="stringliteral">&quot;New&#32;Field&#32;of&#32;Study:&quot;</emphasis>);
+<anchor xml:id="_item_8cpp_source_1l00310"/>00310 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;NODE&#32;&lt;Item&gt;*&#32;temp_i&#32;=&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;filtered_list(1)-&gt;find(<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_scientific">Scientific</link>(0,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">Book::_isbn</link>(),&#32;str_t),&#32;<link linkend="_scientific_8h_1aa216bd960108d786a20301593467e70d">cmpSBFieldStudybyISBN</link>);
+<anchor xml:id="_item_8cpp_source_1l00311"/>00311 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!temp_i)&#32;{
+<anchor xml:id="_item_8cpp_source_1l00312"/>00312 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">Scientific::_field_of_study</link>(str_t);
+<anchor xml:id="_item_8cpp_source_1l00313"/>00313 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Field&#32;of&#32;Study&#32;changed&#32;successfully!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00314"/>00314 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00315"/>00315 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+<anchor xml:id="_item_8cpp_source_1l00316"/>00316 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis><emphasis role="stringliteral">&quot;Already&#32;exist&#32;at&#32;least&#32;two&#32;books&#32;with&#32;that&#32;ISBN&#32;and&#32;Field&#32;of&#32;Study!&#32;Try&#32;another&#32;one!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8cpp_source_1l00317"/>00317 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8cpp_source_1l00318"/>00318 }
+</programlisting></section>

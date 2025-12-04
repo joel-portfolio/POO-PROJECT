@@ -1,0 +1,13 @@
+digraph "Newspaper::_settings"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Newspaper::_settings",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Retorna as configurações específicas para jornais."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Library::Library",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_library.html#a82338219d8bf51962ff5f60a0db21b19",tooltip="Construtor padrão da classe Library."];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Library::~Library",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_library.html#a62120f28a9b50cc5b151d868e42ab936",tooltip="Destrutor virtual da classe Library."];
+}

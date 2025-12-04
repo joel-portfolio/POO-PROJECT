@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_common_8h_source" xml:lang="en-US">
+<title>common.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_common_8h_source_1l00001"/>00001 
+<anchor xml:id="_common_8h_source_1l00007"/>00007 
+<anchor xml:id="_common_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;COMMON_H</emphasis>
+<anchor xml:id="_common_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;COMMON_H</emphasis>
+<anchor xml:id="_common_8h_source_1l00010"/>00010 
+<anchor xml:id="_common_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_reader_8h">./reader.h</link>&quot;</emphasis>
+<anchor xml:id="_common_8h_source_1l00012"/>00012 
+<anchor xml:id="_common_8h_source_1l00017"/><link linkend="_class_common">00017</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_common_1ab0898f6608707a3e07c22d88ecdae661">Common</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader</link>&#32;{
+<anchor xml:id="_common_8h_source_1l00018"/>00018 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_common_8h_source_1l00022"/>00022 &#32;&#32;&#32;&#32;<link linkend="_class_common_1ab0898f6608707a3e07c22d88ecdae661">Common</link>();
+<anchor xml:id="_common_8h_source_1l00023"/>00023 
+<anchor xml:id="_common_8h_source_1l00028"/>00028 &#32;&#32;&#32;&#32;<link linkend="_class_common_1ab0898f6608707a3e07c22d88ecdae661">Common</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>);
+<anchor xml:id="_common_8h_source_1l00029"/>00029 
+<anchor xml:id="_common_8h_source_1l00035"/>00035 &#32;&#32;&#32;&#32;<link linkend="_class_common_1ab0898f6608707a3e07c22d88ecdae661">Common</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>);
+<anchor xml:id="_common_8h_source_1l00036"/>00036 
+<anchor xml:id="_common_8h_source_1l00040"/>00040 &#32;&#32;&#32;&#32;<link linkend="_class_common_1aed37ca095e4f037f3f4f2acce1c3e057">~Common</link>();
+<anchor xml:id="_common_8h_source_1l00041"/>00041 
+<anchor xml:id="_common_8h_source_1l00046"/>00046 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_common_1a95a96a3c26a9899d6746d950ac8ba1c1">file_data</link>()&#32;<emphasis role="keyword">const&#32;override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00047"/>00047 
+<anchor xml:id="_common_8h_source_1l00052"/>00052 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_common_1ab4e5d5c080b5d0a230ccdf90715e5118">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)&#32;<emphasis role="keyword">const&#32;override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00053"/>00053 
+<anchor xml:id="_common_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_common_1a47e788e043de611a28de7a644a1f68a3">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00059"/>00059 
+<anchor xml:id="_common_8h_source_1l00063"/>00063 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_common_1ac6daa118a8fe720803ddaf637ccef72c">updateReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00064"/>00064 
+<anchor xml:id="_common_8h_source_1l00068"/>00068 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_common_1a61e4cbe688e8120b6a575f7710e2e163">addReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00069"/>00069 
+<anchor xml:id="_common_8h_source_1l00073"/>00073 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_common_1ac53360ae0296bb9599ad2b675cd850f3">removeReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00074"/>00074 
+<anchor xml:id="_common_8h_source_1l00078"/>00078 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_common_1ac71bb8fc88aa33379eef8be9c1b62fbc">listReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00079"/>00079 
+<anchor xml:id="_common_8h_source_1l00083"/>00083 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_common_1a1af59cac7ead681d63acb0f2be092361">searchReader</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_common_8h_source_1l00084"/>00084 };
+<anchor xml:id="_common_8h_source_1l00085"/>00085 
+<anchor xml:id="_common_8h_source_1l00086"/>00086 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_n_o_d_e" xml:lang="en-US">
+<title>NODE&lt; T &gt; Class Template Reference</title>
+<indexterm><primary>NODE&lt; T &gt;</primary></indexterm>
+<para>
+
+<para>Classe que representa um nó de uma lista genérica. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;gen_list.h&gt;</computeroutput>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE</link> ()</para>
+
+<para>Construtor padrão. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e_1a0886ffa5dcf11210e52400e11e5c840f">NODE</link> (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; *, T *, <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; *)</para>
+
+<para>Construtor com parâmetros. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e_1aac843395e5d0294290bfa50a408e10a3">~NODE</link> ()</para>
+
+<para>Destrutor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817">_next</link> ()</para>
+
+<para>Retorna o próximo nó. </para>
+</listitem>
+            <listitem><para><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975">_previous</link> ()</para>
+
+<para>Retorna o nó anterior. </para>
+</listitem>
+            <listitem><para>T * <link linkend="_class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564">_data</link> ()</para>
+
+<para>Retorna os dados armazenados no nó. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_n_o_d_e_1ad7bac9e51332c0c68adc059950850f1a">_next</link> (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; *var)</para>
+
+<para>Define o próximo nó. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_n_o_d_e_1af092a6b9970ad36bae2fa0ff230a0e2f">_previous</link> (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; *var)</para>
+
+<para>Define o nó anterior. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_n_o_d_e_1af3706bc42a2ec99362d1a02ec44d4825">_data</link> (T *var)</para>
+
+<para>Define os dados armazenados no nó. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_n_o_d_e_1a82914b86594c6dd0b778f203d155c4cc">show_data</link> ()</para>
+
+<para>Exibe os dados armazenados no nó. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_n_o_d_e_1ad9e0ffc4ef0efa21969fa812e943d8d6">file_data</link> ()</para>
+
+<para>Retorna os dados formatados para armazenamento em ficheiro. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+<simplesect><title>template&lt;class T&gt;<?linebreak?>class NODE&lt; T &gt;</title></simplesect>
+
+<para>Classe que representa um nó de uma lista genérica. </para>
+
+
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8h_source_1l00028">28</link> of file <link linkend="_gen__list_8h_source">gen_list.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0"/><section>
+    <title>NODE()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>NODE</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>NODE</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;<link linkend="_class_n_o_d_e">::NODE</link> ( )</computeroutput></para><para>
+
+<para>Construtor padrão. </para>
+</para>
+
+<para>Construtor padrão da classe <link linkend="_class_n_o_d_e">NODE</link>.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00032">32</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1a0886ffa5dcf11210e52400e11e5c840f"/><section>
+    <title>NODE()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>NODE</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>NODE</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;<link linkend="_class_n_o_d_e">::NODE</link> (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * _previous, T * X, <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * _next)</computeroutput></para><para>
+
+<para>Construtor com parâmetros. </para>
+</para>
+
+<para>Construtor da classe <link linkend="_class_n_o_d_e">NODE</link> com parâmetros.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_previous</entry><entry>
+<para>Ponteiro para o nó anterior. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>X</entry><entry>
+<para>Ponteiro para os dados. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_next</entry><entry>
+<para>Ponteiro para o próximo nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00046">46</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1aac843395e5d0294290bfa50a408e10a3"/><section>
+    <title>~NODE()</title>
+<indexterm><primary>~NODE</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>~NODE</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::~<link linkend="_class_n_o_d_e">NODE</link> ( )</computeroutput></para><para>
+
+<para>Destrutor. </para>
+</para>
+
+<para>Destrutor da classe <link linkend="_class_n_o_d_e">NODE</link>.</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00057">57</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564"/><section>
+    <title>_data()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_data</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>_data</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>T * <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::_data ( )</computeroutput></para><para>
+
+<para>Retorna os dados armazenados no nó. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para os dados. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00091">91</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1af3706bc42a2ec99362d1a02ec44d4825"/><section>
+    <title>_data()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_data</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>_data</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::_data (T * var)</computeroutput></para><para>
+
+<para>Define os dados armazenados no nó. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para os dados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00121">121</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817"/><section>
+    <title>_next()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_next</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>_next</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::_next ( )</computeroutput></para><para>
+
+<para>Retorna o próximo nó. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o próximo nó. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00071">71</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1ad7bac9e51332c0c68adc059950850f1a"/><section>
+    <title>_next()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_next</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>_next</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::_next (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * var)</computeroutput></para><para>
+
+<para>Define o próximo nó. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o próximo nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00101">101</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975"/><section>
+    <title>_previous()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_previous</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>_previous</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput><link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::_previous ( )</computeroutput></para><para>
+
+<para>Retorna o nó anterior. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o nó anterior. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00081">81</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1af092a6b9970ad36bae2fa0ff230a0e2f"/><section>
+    <title>_previous()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_previous</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>_previous</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::_previous (<link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt; * var)</computeroutput></para><para>
+
+<para>Define o nó anterior. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>var</entry><entry>
+<para>Ponteiro para o nó anterior. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00111">111</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1ad9e0ffc4ef0efa21969fa812e943d8d6"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>file_data</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>string <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::file_data ( )</computeroutput></para><para>
+
+<para>Retorna os dados formatados para armazenamento em ficheiro. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>String com os dados formatados. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00142">142</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_n_o_d_e_1a82914b86594c6dd0b778f203d155c4cc"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>NODE&lt; T &gt;</secondary></indexterm>
+<indexterm><primary>NODE&lt; T &gt;</primary><secondary>show_data</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void <link linkend="_class_n_o_d_e">NODE</link>&lt; T &gt;::show_data ( )</computeroutput></para><para>
+
+<para>Exibe os dados armazenados no nó. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo de dados armazenado no nó. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00132">132</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_gen__list_8h">gen_list.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_gen__list_8cpp">gen_list.cpp</link></section>
+</section>

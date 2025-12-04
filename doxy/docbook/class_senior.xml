@@ -1,0 +1,444 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_senior" xml:lang="en-US">
+<title>Senior Class Reference</title>
+<indexterm><primary>Senior</primary></indexterm>
+<para>
+
+<para>Classe que representa um leitor sénior na biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;senior.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Senior:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_senior.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_senior_1a9c06b23e50430f1dc6d9ea77e707b8a7">Senior</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_senior">Senior</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_senior_1aa157aebe62008275644bc737fa05e019">Senior</link> (string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_senior">Senior</link> com nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_senior_1aa878ecf02a27edbb0f81f5b6a2ecda5f">Senior</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>, string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_senior">Senior</link> com código e nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_senior_1a2fb35dc3721bb23cffe9a3b2c497c6bc">~Senior</link> ()</para>
+
+<para>Destrutor da classe <link linkend="_class_senior">Senior</link>. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_senior_1ac4dcff353991cfb709daa9f183937354">file_data</link> () const override</para>
+
+<para>Retorna os dados do leitor sénior num formato adequado para ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_senior_1a4aee80ac2c1fa93fd173df30cb50cede">show_data</link> (string data=&quot;&quot;) const override</para>
+
+<para>Exibe os dados do leitor sénior. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_senior_1a354319901c4140797ed2a775a4cc3e60">_menu</link> () override</para>
+
+<para>Exibe o menu de opções para o leitor sénior. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_senior_1a7d1ee18f32bbb0bf8f961ffbfb33ad08">updateReader</link> () override</para>
+
+<para>Atualiza as informações de um leitor sénior. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_senior_1a2442825792630aef08b26732a62a5345">addReader</link> () override</para>
+
+<para>Adiciona um novo leitor sénior. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_senior_1abb2bdb8f1cc3b706f37b1e38ea6c0150">removeReader</link> () override</para>
+
+<para>Remove um leitor sénior existente. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_senior_1a6cb1d4be25b72a0dd5976a973b9db186">listReader</link> () override</para>
+
+<para>Lista todos os leitores seniores. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_senior_1a5964d776b26412dc518890f516a1d490">searchReader</link> () override</para>
+
+<para>Procura um leitor sénior específico. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_reader">Reader</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1a55de6e9c64a6120f5c91c16eef3c8678">Reader</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f">Reader</link> (string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c">Reader</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>, string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código e nome. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_reader_1a357153a7085f8b606de954a80411e27a">~Reader</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link> () const</para>
+
+<para>Retorna o código do leitor. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link> () const</para>
+
+<para>Retorna o nome do leitor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_reader_1a66b646a2d339ee8bb384b698becf9d60">_cod</link> (int val)</para>
+
+<para>Define o código do leitor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_reader_1a688f019247e4f96d44c98ffc1fa38189">_name</link> (string val)</para>
+
+<para>Define o nome do leitor. </para>
+</listitem>
+        </itemizedlist>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Static Public Member Functions inherited from <link linkend="_class_reader">Reader</link>        <itemizedlist>
+            <listitem><para>static int <link linkend="_class_reader_1a6321ffdda311c4ca2a48932ac7a2c9f6">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_reader_1a352f4cba9a296f7f8fa449943b007d70">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa um leitor sénior na biblioteca. </para>
+
+
+
+<para>Esta classe herda da classe <link linkend="_class_reader">Reader</link> e implementa funcionalidades específicas para leitores seniores. </para>
+<para>
+Definition at line <link linkend="_senior_8h_source_1l00017">17</link> of file <link linkend="_senior_8h_source">senior.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_senior_1a9c06b23e50430f1dc6d9ea77e707b8a7"/><section>
+    <title>Senior()<computeroutput>[1/3]</computeroutput></title>
+<indexterm><primary>Senior</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>Senior</secondary></indexterm>
+<para><computeroutput>Senior::Senior ( )</computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_senior">Senior</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00014">14</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1aa157aebe62008275644bc737fa05e019"/><section>
+    <title>Senior()<computeroutput>[2/3]</computeroutput></title>
+<indexterm><primary>Senior</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>Senior</secondary></indexterm>
+<para><computeroutput>Senior::Senior (string _name)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_senior">Senior</link> com nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_name</entry><entry>
+<para>Nome do leitor sénior. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00020">20</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1aa878ecf02a27edbb0f81f5b6a2ecda5f"/><section>
+    <title>Senior()<computeroutput>[3/3]</computeroutput></title>
+<indexterm><primary>Senior</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>Senior</secondary></indexterm>
+<para><computeroutput>Senior::Senior (int _cod, string _name)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_senior">Senior</link> com código e nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do leitor sénior. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_name</entry><entry>
+<para>Nome do leitor sénior. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00027">27</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1a2fb35dc3721bb23cffe9a3b2c497c6bc"/><section>
+    <title>~Senior()</title>
+<indexterm><primary>~Senior</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>~Senior</secondary></indexterm>
+<para><computeroutput>Senior::~Senior ( )</computeroutput></para><para>
+
+<para>Destrutor da classe <link linkend="_class_senior">Senior</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00032">32</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_senior_1a354319901c4140797ed2a775a4cc3e60"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Senior::_menu ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe o menu de opções para o leitor sénior. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Opção selecionada no menu. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1ac7b0af01dde44001689d5fefdf470e58">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00054">54</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1a2442825792630aef08b26732a62a5345"/><section>
+    <title>addReader()</title>
+<indexterm><primary>addReader</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>addReader</secondary></indexterm>
+<para><computeroutput>void Senior::addReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Adiciona um novo leitor sénior. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1add630406d557ec3685029a193f2e5166">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00090">90</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1ac4dcff353991cfb709daa9f183937354"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>string Senior::file_data ( ) const<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dados do leitor sénior num formato adequado para ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados formatados. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00038">38</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1a6cb1d4be25b72a0dd5976a973b9db186"/><section>
+    <title>listReader()</title>
+<indexterm><primary>listReader</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>listReader</secondary></indexterm>
+<para><computeroutput>void Senior::listReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Lista todos os leitores seniores. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1a0eb9aedf871295faef3048b8d911b89a">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00121">121</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1abb2bdb8f1cc3b706f37b1e38ea6c0150"/><section>
+    <title>removeReader()</title>
+<indexterm><primary>removeReader</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>removeReader</secondary></indexterm>
+<para><computeroutput>void Senior::removeReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Remove um leitor sénior existente. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1a93c51ac904604422120c8d3bf53b2864">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00105">105</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1a5964d776b26412dc518890f516a1d490"/><section>
+    <title>searchReader()</title>
+<indexterm><primary>searchReader</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>searchReader</secondary></indexterm>
+<para><computeroutput>void Senior::searchReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Procura um leitor sénior específico. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1ae45d05bf4f32ad1ac82039e993279ce5">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00129">129</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1a4aee80ac2c1fa93fd173df30cb50cede"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>void Senior::show_data (string data = <computeroutput>&quot;&quot;</computeroutput>
+) const<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe os dados do leitor sénior. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>data</entry><entry>
+<para>Informação adicional a ser exibida. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Reimplemented from <link linkend="_class_reader_1a032dcae17ecffddfc02f6936295fe90c">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00046">46</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_senior_1a7d1ee18f32bbb0bf8f961ffbfb33ad08"/><section>
+    <title>updateReader()</title>
+<indexterm><primary>updateReader</primary><secondary>Senior</secondary></indexterm>
+<indexterm><primary>Senior</primary><secondary>updateReader</secondary></indexterm>
+<para><computeroutput>void Senior::updateReader ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Atualiza as informações de um leitor sénior. </para>
+</para>
+<para>
+Reimplemented from <link linkend="_class_reader_1ad2cd9edb9d975561f8192c5838ee84a5">Reader</link>.</para>
+<para>
+Definition at line <link linkend="_senior_8cpp_source_1l00068">68</link> of file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_senior_8h">senior.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_senior_8cpp">senior.cpp</link></section>
+</section>

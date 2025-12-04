@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\library">
+      <UniqueIdentifier>{5a96274e-14ba-4648-8b59-c0e285ad76e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\reader">
+      <UniqueIdentifier>{2fd63319-d475-4dda-959b-879de7dbf793}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\usefull">
+      <UniqueIdentifier>{18071344-3b1b-4927-b321-55be4a04b386}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\usefull">
+      <UniqueIdentifier>{878feaf0-de04-47ab-8895-036024ee160c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\reader">
+      <UniqueIdentifier>{ddd113a7-2fe3-4db7-8621-a7c985982029}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\library">
+      <UniqueIdentifier>{ef4e8090-5a23-4967-933b-697e90dc5984}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\loan">
+      <UniqueIdentifier>{08ceb43e-2518-4f2d-bf80-23770ea1b22f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\loan">
+      <UniqueIdentifier>{88eae85f-c1b9-4c03-87e6-6fb157b5ffbd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="files\source\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\gen_list.cpp">
+      <Filter>Source Files\usefull</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\settings.cpp">
+      <Filter>Source Files\usefull</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\usefull.cpp">
+      <Filter>Source Files\usefull</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\common.cpp">
+      <Filter>Source Files\reader</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\reader.cpp">
+      <Filter>Source Files\reader</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\senior.cpp">
+      <Filter>Source Files\reader</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\student.cpp">
+      <Filter>Source Files\reader</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\teacher.cpp">
+      <Filter>Source Files\reader</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\book.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\educational.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\item.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\magazine.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\newspaper.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\scientific.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\scifi.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\library.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\reservation.cpp">
+      <Filter>Source Files\loan</Filter>
+    </ClCompile>
+    <ClCompile Include="files\source\loan.cpp">
+      <Filter>Source Files\loan</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="files\header\book.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\educational.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\item.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\magazine.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\newspaper.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\scientific.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\scifi.h">
+      <Filter>Header Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\common.h">
+      <Filter>Header Files\reader</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\reader.h">
+      <Filter>Header Files\reader</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\senior.h">
+      <Filter>Header Files\reader</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\student.h">
+      <Filter>Header Files\reader</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\teacher.h">
+      <Filter>Header Files\reader</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\current_reader.h">
+      <Filter>Header Files\usefull</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\gen_list.h">
+      <Filter>Header Files\usefull</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\settings.h">
+      <Filter>Header Files\usefull</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\usefull.h">
+      <Filter>Header Files\usefull</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\loan.h">
+      <Filter>Header Files\loan</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\reservation.h">
+      <Filter>Header Files\loan</Filter>
+    </ClInclude>
+    <ClInclude Include="files\header\library.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="files\database\books.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="files\database\explanation.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="files\database\loans.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="files\database\reades.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="files\database\settings.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

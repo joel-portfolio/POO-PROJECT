@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_library" kind="class" language="C++" prot="public">
+    <compoundname>Library</compoundname>
+    <derivedcompoundref refid="class_item" prot="public" virt="non-virtual">Item</derivedcompoundref>
+    <derivedcompoundref refid="class_loan" prot="public" virt="non-virtual">Loan</derivedcompoundref>
+    <derivedcompoundref refid="class_reader" prot="public" virt="non-virtual">Reader</derivedcompoundref>
+    <derivedcompoundref refid="class_reservation" prot="public" virt="non-virtual">Reservation</derivedcompoundref>
+    <derivedcompoundref refid="class_settings" prot="public" virt="non-virtual">Settings</derivedcompoundref>
+    <includes refid="library_8h" local="no">library.h</includes>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" static="no" mutable="no">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_settings" kindref="compound">Settings</ref> &gt; *</type>
+        <definition>G_List&lt;Settings&gt;* Library::s_l</definition>
+        <argsstring></argsstring>
+        <name>s_l</name>
+        <qualifiedname>Library::s_l</qualifiedname>
+        <briefdescription>
+<para>Lista de configurações. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="30" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" static="no" mutable="no">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_loan" kindref="compound">Loan</ref> &gt; *</type>
+        <definition>G_List&lt;Loan&gt;* Library::l_l</definition>
+        <argsstring></argsstring>
+        <name>l_l</name>
+        <qualifiedname>Library::l_l</qualifiedname>
+        <briefdescription>
+<para>Lista de empréstimos. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="31" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" static="no" mutable="no">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_item" kindref="compound">Item</ref> &gt; *</type>
+        <definition>G_List&lt;Item&gt;* Library::i_l</definition>
+        <argsstring></argsstring>
+        <name>i_l</name>
+        <qualifiedname>Library::i_l</qualifiedname>
+        <briefdescription>
+<para>Lista de itens. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="32" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" static="no" mutable="no">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_reader" kindref="compound">Reader</ref> &gt; *</type>
+        <definition>G_List&lt;Reader&gt;* Library::r_l</definition>
+        <argsstring></argsstring>
+        <name>r_l</name>
+        <qualifiedname>Library::r_l</qualifiedname>
+        <briefdescription>
+<para>Lista de leitores. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="33" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" static="no" mutable="no">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_reservation" kindref="compound">Reservation</ref> &gt; *</type>
+        <definition>G_List&lt;Reservation&gt;* Library::reservation_l</definition>
+        <argsstring></argsstring>
+        <name>reservation_l</name>
+        <qualifiedname>Library::reservation_l</qualifiedname>
+        <briefdescription>
+<para>Lista de reservas. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="34" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Library::Library</definition>
+        <argsstring>()</argsstring>
+        <name>Library</name>
+        <qualifiedname>Library::Library</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_library" kindref="compound">Library</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Construtor da classe <ref refid="class_library" kindref="compound">Library</ref>.</para>
+<para>Inicializa as listas de configurações, itens, leitores, empréstimos e reservas. Define as configurações para livros, revistas e jornais. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="40" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="25" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>Library::~Library</definition>
+        <argsstring>()</argsstring>
+        <name>~Library</name>
+        <qualifiedname>Library::~Library</qualifiedname>
+        <briefdescription>
+<para>Destrutor virtual da classe <ref refid="class_library" kindref="compound">Library</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Destrutor da classe <ref refid="class_library" kindref="compound">Library</ref>.</para>
+<para>Libera a memória alocada para as listas e redefine as configurações para NULL. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="45" column="13" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="42" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_settings" kindref="compound">Settings</ref> &gt; *</type>
+        <definition>G_List&lt; Settings &gt; * Library::_s_l</definition>
+        <argsstring>()</argsstring>
+        <name>_s_l</name>
+        <qualifiedname>Library::_s_l</qualifiedname>
+        <briefdescription>
+<para>Retorna a lista de configurações. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Ponteiro para a lista de configurações. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="51" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="51" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_loan" kindref="compound">Loan</ref> &gt; *</type>
+        <definition>G_List&lt; Loan &gt; * Library::_l_l</definition>
+        <argsstring>()</argsstring>
+        <name>_l_l</name>
+        <qualifiedname>Library::_l_l</qualifiedname>
+        <briefdescription>
+<para>Retorna a lista de empréstimos. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Ponteiro para a lista de empréstimos. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="57" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="57" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_item" kindref="compound">Item</ref> &gt; *</type>
+        <definition>G_List&lt; Item &gt; * Library::_i_l</definition>
+        <argsstring>()</argsstring>
+        <name>_i_l</name>
+        <qualifiedname>Library::_i_l</qualifiedname>
+        <briefdescription>
+<para>Retorna a lista de itens. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Ponteiro para a lista de itens. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="63" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="63" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_g___list" kindref="compound">G_List</ref>&lt; <ref refid="class_reader" kindref="compound">Reader</ref> &gt; *</type>
+        <definition>G_List&lt; Reader &gt; * Library::_r_l</definition>
+        <argsstring>()</argsstring>
+        <name>_r_l</name>
+        <qualifiedname>Library::_r_l</qualifiedname>
+        <briefdescription>
+<para>Retorna a lista de leitores. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Ponteiro para a lista de leitores. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="69" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="69" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class T</type>
+          </param>
+        </templateparamlist>
+        <type><ref refid="class_settings" kindref="compound">Settings</ref> *</type>
+        <definition>Settings * Library::_settings</definition>
+        <argsstring>()</argsstring>
+        <name>_settings</name>
+        <qualifiedname>Library::_settings</qualifiedname>
+        <briefdescription>
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tipo de leitor (<ref refid="class_student" kindref="compound">Student</ref>, <ref refid="class_teacher" kindref="compound">Teacher</ref>, <ref refid="class_senior" kindref="compound">Senior</ref>, <ref refid="class_common" kindref="compound">Common</ref>). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para as configurações do leitor. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="77" column="14" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="112" bodyend="128"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_settings" kindref="compound">Settings</ref> *</type>
+        <definition>Settings * Library::getReaderSettings</definition>
+        <argsstring>(Reader *reader)</argsstring>
+        <name>getReaderSettings</name>
+        <qualifiedname>Library::getReaderSettings</qualifiedname>
+        <param>
+          <type><ref refid="class_reader" kindref="compound">Reader</ref> *</type>
+          <declname>reader</declname>
+        </param>
+        <briefdescription>
+<para>Retorna as configurações para um leitor específico. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>reader</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para o leitor. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Ponteiro para as configurações do leitor. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="84" column="14" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="94" bodyend="104"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1af79255475d968081209697762a7038ed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Library::login</definition>
+        <argsstring>()</argsstring>
+        <name>login</name>
+        <qualifiedname>Library::login</qualifiedname>
+        <briefdescription>
+<para>Realiza o login de um leitor na biblioteca. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Solicita o nome do leitor e verifica se ele está registrado. Se o leitor estiver registrado, exibe o menu principal. Caso contrário, exibe uma mensagem de erro. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="89" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="59" bodyend="87"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>string</type>
+        <definition>string Library::str_cin</definition>
+        <argsstring>(string question)</argsstring>
+        <name>str_cin</name>
+        <qualifiedname>Library::str_cin</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>question</declname>
+        </param>
+        <briefdescription>
+<para>Lê uma string da entrada do utilizador. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>question</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pergunta a ser exibida ao utilizador. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>String inserida pelo utilizador. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="96" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="135" bodyend="140"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int Library::int_cin</definition>
+        <argsstring>(string question)</argsstring>
+        <name>int_cin</name>
+        <qualifiedname>Library::int_cin</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>question</declname>
+        </param>
+        <briefdescription>
+<para>Lê um inteiro da entrada do utilizador. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>question</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pergunta a ser exibida ao utilizador. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Inteiro inserido pelo utilizador. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="103" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="147" bodyend="152"/>
+      </memberdef>
+      <memberdef kind="function" id="class_library_1a4aefefa65bc00e8aec744211da967509" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int Library::_menu</definition>
+        <argsstring>()</argsstring>
+        <name>_menu</name>
+        <qualifiedname>Library::_menu</qualifiedname>
+        <reimplementedby refid="class_book_1a3b73209669013c51cfd5b45c63553842">_menu</reimplementedby>
+        <reimplementedby refid="class_common_1a47e788e043de611a28de7a644a1f68a3">_menu</reimplementedby>
+        <reimplementedby refid="class_educational_1a5ae1a854e6ca393eba635e38a713173a">_menu</reimplementedby>
+        <reimplementedby refid="class_item_1a207f1afe651804710d5a5689c1922eb5">_menu</reimplementedby>
+        <reimplementedby refid="class_loan_1a9a458852504a8c577372fc963ff1b2f2">_menu</reimplementedby>
+        <reimplementedby refid="class_magazine_1a863873dd81b3a904049b9721a16514b4">_menu</reimplementedby>
+        <reimplementedby refid="class_newspaper_1ad415331f9afdac1a120d8997a23999e4">_menu</reimplementedby>
+        <reimplementedby refid="class_reader_1ac7b0af01dde44001689d5fefdf470e58">_menu</reimplementedby>
+        <reimplementedby refid="class_scientific_1a927878d6ab7e37ed8241456b3d0abf2d">_menu</reimplementedby>
+        <reimplementedby refid="class_sci_fi_1a2c4e77b72d9b9a0cd6ffedcc3258157e">_menu</reimplementedby>
+        <reimplementedby refid="class_senior_1a354319901c4140797ed2a775a4cc3e60">_menu</reimplementedby>
+        <reimplementedby refid="class_student_1a899705adcc0eb8431ba7ac44fb7744f9">_menu</reimplementedby>
+        <reimplementedby refid="class_teacher_1a4a9b26584ba2f63355ab8828806f9b50">_menu</reimplementedby>
+        <briefdescription>
+<para>Exibe o menu principal da biblioteca. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Opção selecionada pelo utilizador. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="109" column="17" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp" bodystart="158" bodyend="180"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa uma biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Esta classe gerencia listas de configurações, empréstimos, itens, leitores e reservas. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="3">
+        <label>Book</label>
+        <link refid="class_book"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>Common</label>
+        <link refid="class_common"/>
+        <childnode refid="10" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>Educational</label>
+        <link refid="class_educational"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="9">
+        <label>Loan</label>
+        <link refid="class_loan"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>Magazine</label>
+        <link refid="class_magazine"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>Newspaper</label>
+        <link refid="class_newspaper"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>Reader</label>
+        <link refid="class_reader"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>Reservation</label>
+        <link refid="class_reservation"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>SciFi</label>
+        <link refid="class_sci_fi"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>Scientific</label>
+        <link refid="class_scientific"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>Senior</label>
+        <link refid="class_senior"/>
+        <childnode refid="10" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>Settings</label>
+        <link refid="class_settings"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>Student</label>
+        <link refid="class_student"/>
+        <childnode refid="10" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>Teacher</label>
+        <link refid="class_teacher"/>
+        <childnode refid="10" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="4">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="5">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="2">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="1">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" line="28" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h" bodystart="28" bodyend="110"/>
+    <listofallmembers>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Library</scope><name>_i_l</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Library</scope><name>_l_l</name></member>
+      <member refid="class_library_1a4aefefa65bc00e8aec744211da967509" prot="public" virt="virtual"><scope>Library</scope><name>_menu</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Library</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Library</scope><name>_s_l</name></member>
+      <member refid="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" virt="non-virtual"><scope>Library</scope><name>_settings</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Library</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Library</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Library</scope><name>int_cin</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Library</scope><name>l_l</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Library</scope><name>Library</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Library</scope><name>login</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Library</scope><name>r_l</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Library</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Library</scope><name>s_l</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Library</scope><name>str_cin</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Library</scope><name>~Library</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

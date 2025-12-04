@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_reader_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reader.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/reader.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_reader">Reader</link>, que representa um leitor na biblioteca. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./library.h&quot;<?linebreak?>#include &lt;string&gt;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_reader">Reader</link></para>
+
+<para>Classe que representa um leitor na biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_reader_8h_1a317c4c0857e9919a28c4d1ca36bac28d">cmpReaderCod</link> (T *aux1, T *aux2)</para>
+
+<para>Função de comparação para ordenar leitores por código. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_reader_8h_1a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</link> (T *aux1, T *aux2)</para>
+
+<para>Função de comparação para ordenar leitores por nome. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_reader">Reader</link>, que representa um leitor na biblioteca. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Tiago Xu (pvXXXXX) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_reader_8h_1a317c4c0857e9919a28c4d1ca36bac28d"/><section>
+    <title>cmpReaderCod()</title>
+<indexterm><primary>cmpReaderCod</primary><secondary>reader.h</secondary></indexterm>
+<indexterm><primary>reader.h</primary><secondary>cmpReaderCod</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpReaderCod (T * aux1, T * aux2)</computeroutput></para><para>
+
+<para>Função de comparação para ordenar leitores por código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo genérico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>aux1</entry><entry>
+<para>Primeiro objeto a ser comparado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>aux2</entry><entry>
+<para>Segundo objeto a ser comparado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Diferença entre os códigos dos leitores. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00081">81</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_reader_8h_1a2a12d72e3ec4e44781770bebf41e19e1"/><section>
+    <title>cmpReaderName()</title>
+<indexterm><primary>cmpReaderName</primary><secondary>reader.h</secondary></indexterm>
+<indexterm><primary>reader.h</primary><secondary>cmpReaderName</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpReaderName (T * aux1, T * aux2)</computeroutput></para><para>
+
+<para>Função de comparação para ordenar leitores por nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo genérico. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>aux1</entry><entry>
+<para>Primeiro objeto a ser comparado. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>aux2</entry><entry>
+<para>Segundo objeto a ser comparado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Resultado da comparação entre os nomes dos leitores. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00095">95</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+</section>
+</section>

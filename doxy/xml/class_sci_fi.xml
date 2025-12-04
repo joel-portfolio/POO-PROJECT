@@ -1,0 +1,479 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_sci_fi" kind="class" language="C++" prot="public">
+    <compoundname>SciFi</compoundname>
+    <basecompoundref refid="class_book" prot="public" virt="non-virtual">Book</basecompoundref>
+    <includes refid="scifi_8h" local="no">scifi.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_sci_fi_1a39dd325487e23bbf4503c1706a95fe44" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>SciFi::SciFi</definition>
+        <argsstring>(int _cod, string _title, string _author, string _pub_date, int _isbn)</argsstring>
+        <name>SciFi</name>
+        <qualifiedname>SciFi::SciFi</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_title</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_author</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_pub_date</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>_isbn</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref> com todos os parâmetros. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do livro de ficção científica. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Título do livro de ficção científica. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_author</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Autor do livro de ficção científica. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_pub_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de publicação do livro de ficção científica (em formato de string). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_isbn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do livro de ficção científica (ISBN). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="37" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" bodystart="37" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a9337dc6ca1963ef4e5b6cd076aa47021" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>SciFi::SciFi</definition>
+        <argsstring>(string _title, string _author, string _pub_date, int _isbn)</argsstring>
+        <name>SciFi</name>
+        <qualifiedname>SciFi::SciFi</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_title</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_author</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_pub_date</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>_isbn</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref> sem o código. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Título do livro de ficção científica. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_author</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Autor do livro de ficção científica. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_pub_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de publicação do livro de ficção científica (em formato de string). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_isbn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do livro de ficção científica (ISBN). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="49" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" bodystart="49" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a27fd59bc41eae67f59b1111a0d349e9c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>SciFi::SciFi</definition>
+        <argsstring>()</argsstring>
+        <name>SciFi</name>
+        <qualifiedname>SciFi::SciFi</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="56" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="24" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1ae627fa85d9dc969aa865a63d1120a9ce" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>SciFi::~SciFi</definition>
+        <argsstring>()</argsstring>
+        <name>~SciFi</name>
+        <qualifiedname>SciFi::~SciFi</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="61" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" bodystart="61" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1af64ed88a7ea2d5dc2149b7e02a7e4086" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>string</type>
+        <definition>string SciFi::file_data</definition>
+        <argsstring>() const override</argsstring>
+        <name>file_data</name>
+        <qualifiedname>SciFi::file_data</qualifiedname>
+        <reimplements refid="class_book_1a171fe7e615f3c5aeacde9ae7e534b14e">file_data</reimplements>
+        <briefdescription>
+<para>Retorna os dados do livro de ficção científica em formato de string para armazenamento em ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados do livro de ficção científica separados por tabulações. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="68" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" bodystart="68" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a59378877333fe3c31fc188c029b7393b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>void</type>
+        <definition>void SciFi::show_data</definition>
+        <argsstring>(string data=&quot;&quot;) const override</argsstring>
+        <name>show_data</name>
+        <qualifiedname>SciFi::show_data</qualifiedname>
+        <reimplements refid="class_book_1a39177b31d4312af5359a4099885d9e45">show_data</reimplements>
+        <param>
+          <type>string</type>
+          <declname>data</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados do livro de ficção científica no ecrã. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Dados adicionais a serem exibidos (opcional). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="77" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" bodystart="77" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a2c4e77b72d9b9a0cd6ffedcc3258157e" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int SciFi::_menu</definition>
+        <argsstring>() override</argsstring>
+        <name>_menu</name>
+        <qualifiedname>SciFi::_menu</qualifiedname>
+        <reimplements refid="class_book_1a3b73209669013c51cfd5b45c63553842">_menu</reimplements>
+        <briefdescription>
+<para>Método para exibir o menu de gestão de livros de ficção científica. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>O código da opção selecionada no menu. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="86" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="31" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a628dbd67b86a0d7091760c401635970c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void SciFi::addItem</definition>
+        <argsstring>() override</argsstring>
+        <name>addItem</name>
+        <qualifiedname>SciFi::addItem</qualifiedname>
+        <reimplements refid="class_book_1a7bb673aa5a1331d18868730ecd2f4c7c">addItem</reimplements>
+        <briefdescription>
+<para>Adiciona um novo livro de ficção científica à lista de itens. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="91" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="46" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a73a42780d174e8ee68ec240b5c7aaac6" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void SciFi::removeItem</definition>
+        <argsstring>() override</argsstring>
+        <name>removeItem</name>
+        <qualifiedname>SciFi::removeItem</qualifiedname>
+        <reimplements refid="class_book_1a25b03fe751e8cd70c5efe0d0f7a014b7">removeItem</reimplements>
+        <briefdescription>
+<para>Remove um livro de ficção científica da lista de itens. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="96" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="62" bodyend="119"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1ae3b0a5d874d779f7d6c11d82f492b563" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void SciFi::updateItem</definition>
+        <argsstring>() override</argsstring>
+        <name>updateItem</name>
+        <qualifiedname>SciFi::updateItem</qualifiedname>
+        <reimplements refid="class_book_1a92dcf1c4b26acc1ed0255b87253ff7b8">updateItem</reimplements>
+        <briefdescription>
+<para>Atualiza os dados de um livro de ficção científica existente. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="101" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="124" bodyend="135"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1ab08bc276cb0cc1b1a1b852a5522122f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void SciFi::listItem</definition>
+        <argsstring>() override</argsstring>
+        <name>listItem</name>
+        <qualifiedname>SciFi::listItem</qualifiedname>
+        <reimplements refid="class_book_1a3285e1f4cae06b62d781d87ca0ce506a">listItem</reimplements>
+        <briefdescription>
+<para>Lista todos os livros de ficção científica disponíveis. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="106" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="140" bodyend="144"/>
+      </memberdef>
+      <memberdef kind="function" id="class_sci_fi_1a5742bc81cb60fdd52dbf5754405b6c34" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void SciFi::searchItem</definition>
+        <argsstring>() override</argsstring>
+        <name>searchItem</name>
+        <qualifiedname>SciFi::searchItem</qualifiedname>
+        <reimplements refid="class_book_1ad933ccf7b106a5f3c4abb3a0ccf848bc">searchItem</reimplements>
+        <briefdescription>
+<para>Pesquisa um livro de ficção científica com base em um atributo específico. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="111" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/scifi.cpp" bodystart="149" bodyend="207"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um livro de ficção científica numa biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>A classe <ref refid="class_sci_fi" kindref="compound">SciFi</ref> contém informações específicas sobre um livro de ficção científica, além das informações herdadas da classe <ref refid="class_book" kindref="compound">Book</ref> (ISBN, título, autor, etc.). </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Book</label>
+        <link refid="class_book"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="1">
+        <label>SciFi</label>
+        <link refid="class_sci_fi"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>Book</label>
+        <link refid="class_book"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="8">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="9">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="5">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>SciFi</label>
+        <link refid="class_sci_fi"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" line="25" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scifi.h" bodystart="26" bodyend="112"/>
+    <listofallmembers>
+      <member refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_author</name></member>
+      <member refid="class_item_1a582513cb9b0d791d6a1076754df52279" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_author</name></member>
+      <member refid="class_item_1a7c457e0701550211592c60add2d6665e" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_available</name></member>
+      <member refid="class_item_1ab569a2cff4d5b31631fd03cc25b44db0" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_available</name></member>
+      <member refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_cod</name></member>
+      <member refid="class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_cod</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_i_l</name></member>
+      <member refid="class_book_1add45a84f90b4aac9f126cfffaa758b70" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_isbn</name></member>
+      <member refid="class_book_1a80893c3d5b121daee021ae92ab437a1e" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_isbn</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_l_l</name></member>
+      <member refid="class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_last_cod</name></member>
+      <member refid="class_item_1a26ab70ab49ad40ae7643f46caf1d066b" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_last_cod</name></member>
+      <member refid="class_sci_fi_1a2c4e77b72d9b9a0cd6ffedcc3258157e" prot="public" virt="virtual"><scope>SciFi</scope><name>_menu</name></member>
+      <member refid="class_item_1a3258f782c22e97ceb307619653d7a6da" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_pub_date</name></member>
+      <member refid="class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_pub_date</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_s_l</name></member>
+      <member refid="class_book_1a4cb19d55bef76dac5e5ab0c56e5f3a0d" prot="public" virt="virtual"><scope>SciFi</scope><name>_settings</name></member>
+      <member refid="class_book_1ad573d68b6f3faf6249b6068caf3dadbe" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_settings</name></member>
+      <member refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_title</name></member>
+      <member refid="class_item_1a366c886c201df24eec7bf4c8907fbdf1" prot="public" virt="non-virtual"><scope>SciFi</scope><name>_title</name></member>
+      <member refid="class_sci_fi_1a628dbd67b86a0d7091760c401635970c" prot="public" virt="virtual"><scope>SciFi</scope><name>addItem</name></member>
+      <member refid="class_book_1a29a30274c93c306068a96a96bc7988d9" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Book</name></member>
+      <member refid="class_book_1a7d31f3aa71b1ae664e56b0d2b2c64204" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Book</name></member>
+      <member refid="class_book_1ac04d868629f962bef19b1191a95db0ad" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Book</name></member>
+      <member refid="class_book_1a2eac9e235a08763158f78533f7a83e1f" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Book</name></member>
+      <member refid="class_sci_fi_1af64ed88a7ea2d5dc2149b7e02a7e4086" prot="public" virt="virtual"><scope>SciFi</scope><name>file_data</name></member>
+      <member refid="class_item_1a9e4b11a7dece84064b9d2cbe29656f19" prot="public" virt="non-virtual"><scope>SciFi</scope><name>g_editItem</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>SciFi</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>SciFi</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>SciFi</scope><name>int_cin</name></member>
+      <member refid="class_item_1af380456d00434fc74f5973beb8eb03bd" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Item</name></member>
+      <member refid="class_item_1a76f42ac083956b9baa51f37e5204ca53" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Item</name></member>
+      <member refid="class_item_1a2c7ca533a837ff8b4b0e50ef95bca408" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Item</name></member>
+      <member refid="class_item_1a685eefea26d4770e15b590c8cf21832f" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Item</name></member>
+      <member refid="class_item_1a297720c02984eab37332ae795d22189d" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Item</name></member>
+      <member refid="class_item_1aa12a6d67599c4b1b687d885f389be392" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Item</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>SciFi</scope><name>l_l</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>SciFi</scope><name>Library</name></member>
+      <member refid="class_sci_fi_1ab08bc276cb0cc1b1a1b852a5522122f4" prot="public" virt="virtual"><scope>SciFi</scope><name>listItem</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>SciFi</scope><name>login</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>SciFi</scope><name>r_l</name></member>
+      <member refid="class_sci_fi_1a73a42780d174e8ee68ec240b5c7aaac6" prot="public" virt="virtual"><scope>SciFi</scope><name>removeItem</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>SciFi</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>SciFi</scope><name>s_l</name></member>
+      <member refid="class_sci_fi_1a39dd325487e23bbf4503c1706a95fe44" prot="public" virt="non-virtual"><scope>SciFi</scope><name>SciFi</name></member>
+      <member refid="class_sci_fi_1a9337dc6ca1963ef4e5b6cd076aa47021" prot="public" virt="non-virtual"><scope>SciFi</scope><name>SciFi</name></member>
+      <member refid="class_sci_fi_1a27fd59bc41eae67f59b1111a0d349e9c" prot="public" virt="non-virtual"><scope>SciFi</scope><name>SciFi</name></member>
+      <member refid="class_sci_fi_1a5742bc81cb60fdd52dbf5754405b6c34" prot="public" virt="virtual"><scope>SciFi</scope><name>searchItem</name></member>
+      <member refid="class_sci_fi_1a59378877333fe3c31fc188c029b7393b" prot="public" virt="virtual"><scope>SciFi</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>SciFi</scope><name>str_cin</name></member>
+      <member refid="class_sci_fi_1ae3b0a5d874d779f7d6c11d82f492b563" prot="public" virt="virtual"><scope>SciFi</scope><name>updateItem</name></member>
+      <member refid="class_book_1a0ba8eceb34ea1301bc08942e37824767" prot="public" virt="non-virtual"><scope>SciFi</scope><name>~Book</name></member>
+      <member refid="class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b" prot="public" virt="virtual"><scope>SciFi</scope><name>~Item</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>SciFi</scope><name>~Library</name></member>
+      <member refid="class_sci_fi_1ae627fa85d9dc969aa865a63d1120a9ce" prot="public" virt="non-virtual"><scope>SciFi</scope><name>~SciFi</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

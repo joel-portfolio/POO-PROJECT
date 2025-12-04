@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_reader" xml:lang="en-US">
+<title>Reader Class Reference</title>
+<indexterm><primary>Reader</primary></indexterm>
+<para>
+
+<para>Classe que representa um leitor na biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;reader.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Reader:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_reader.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_reader_1adcda31b507720ab44044d7a21686fba2">Reader</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1a55de6e9c64a6120f5c91c16eef3c8678">Reader</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f">Reader</link> (string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com nome. </para>
+</listitem>
+            <listitem><para><link linkend="_class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c">Reader</link> (int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link>, string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código e nome. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_reader_1a357153a7085f8b606de954a80411e27a">~Reader</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_reader">Reader</link>. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f">_cod</link> () const</para>
+
+<para>Retorna o código do leitor. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c">_name</link> () const</para>
+
+<para>Retorna o nome do leitor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_reader_1a66b646a2d339ee8bb384b698becf9d60">_cod</link> (int val)</para>
+
+<para>Define o código do leitor. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_reader_1a688f019247e4f96d44c98ffc1fa38189">_name</link> (string val)</para>
+
+<para>Define o nome do leitor. </para>
+</listitem>
+            <listitem><para>virtual string <link linkend="_class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">file_data</link> () const</para>
+
+<para>Retorna os dados do leitor num formato adequado para ficheiro. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_reader_1a032dcae17ecffddfc02f6936295fe90c">show_data</link> (string data=&quot;&quot;) const</para>
+
+<para>Exibe os dados do leitor. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_reader_1ac7b0af01dde44001689d5fefdf470e58">_menu</link> () override</para>
+
+<para>Exibe o menu de opções para o leitor. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_reader_1ad2cd9edb9d975561f8192c5838ee84a5">updateReader</link> ()</para>
+
+<para>Atualiza as informações do leitor. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_reader_1add630406d557ec3685029a193f2e5166">addReader</link> ()</para>
+
+<para>Adiciona um novo leitor. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_reader_1a93c51ac904604422120c8d3bf53b2864">removeReader</link> ()</para>
+
+<para>Remove um leitor existente. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_reader_1a0eb9aedf871295faef3048b8d911b89a">listReader</link> ()</para>
+
+<para>Lista todos os leitores. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_reader_1ae45d05bf4f32ad1ac82039e993279ce5">searchReader</link> ()</para>
+
+<para>Procura um leitor específico. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Static Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para>static int <link linkend="_class_reader_1a6321ffdda311c4ca2a48932ac7a2c9f6">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_reader_1a352f4cba9a296f7f8fa449943b007d70">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa um leitor na biblioteca. </para>
+
+
+
+<para>Esta classe armazena informações como código e nome do leitor. </para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00020">20</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_reader_1adcda31b507720ab44044d7a21686fba2"/><section>
+    <title>Reader()<computeroutput>[1/4]</computeroutput></title>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<para><computeroutput>Reader::Reader ( )</computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_reader">Reader</link>. </para>
+</para>
+
+<para>Inicializa o código com 0 e o nome como uma string vazia. </para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00022">22</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a55de6e9c64a6120f5c91c16eef3c8678"/><section>
+    <title>Reader()<computeroutput>[2/4]</computeroutput></title>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<para><computeroutput>Reader::Reader (int _cod)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do leitor. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00031">31</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f"/><section>
+    <title>Reader()<computeroutput>[3/4]</computeroutput></title>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<para><computeroutput>Reader::Reader (string _name)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_name</entry><entry>
+<para>Nome do leitor. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00040">40</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c"/><section>
+    <title>Reader()<computeroutput>[4/4]</computeroutput></title>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>Reader</secondary></indexterm>
+<para><computeroutput>Reader::Reader (int _cod, string _name)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_reader">Reader</link> com código e nome. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do leitor. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_name</entry><entry>
+<para>Nome do leitor. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00050">50</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a357153a7085f8b606de954a80411e27a"/><section>
+    <title>~Reader()</title>
+<indexterm><primary>~Reader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>~Reader</secondary></indexterm>
+<para><computeroutput>virtual Reader::~Reader ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Destrutor virtual da classe <link linkend="_class_reader">Reader</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00055">55</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f"/><section>
+    <title>_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_cod</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>int Reader::_cod ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o código do leitor. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00058">58</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a66b646a2d339ee8bb384b698becf9d60"/><section>
+    <title>_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_cod</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>void Reader::_cod (int val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o código do leitor. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00063">63</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a6321ffdda311c4ca2a48932ac7a2c9f6"/><section>
+    <title>_last_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static int Reader::_last_cod ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00060">60</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a352f4cba9a296f7f8fa449943b007d70"/><section>
+    <title>_last_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static void Reader::_last_cod (int val)<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Define o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00065">65</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1ac7b0af01dde44001689d5fefdf470e58"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Reader::_menu ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe o menu de opções para o leitor. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Opção selecionada no menu. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_library_1a4aefefa65bc00e8aec744211da967509">Library</link>.</para>
+<para>
+Reimplemented in <link linkend="_class_senior_1a354319901c4140797ed2a775a4cc3e60">Senior</link>, <link linkend="_class_student_1a899705adcc0eb8431ba7ac44fb7744f9">Student</link>, and <link linkend="_class_teacher_1a4a9b26584ba2f63355ab8828806f9b50">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00105">105</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c"/><section>
+    <title>_name()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_name</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_name</secondary></indexterm>
+<para><computeroutput>string Reader::_name ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o nome do leitor. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00059">59</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a688f019247e4f96d44c98ffc1fa38189"/><section>
+    <title>_name()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_name</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>_name</secondary></indexterm>
+<para><computeroutput>void Reader::_name (string val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o nome do leitor. </para>
+</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00064">64</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1add630406d557ec3685029a193f2e5166"/><section>
+    <title>addReader()</title>
+<indexterm><primary>addReader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>addReader</secondary></indexterm>
+<para><computeroutput>virtual void Reader::addReader ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Adiciona um novo leitor. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_common_1a61e4cbe688e8120b6a575f7710e2e163">Common</link>, <link linkend="_class_senior_1a2442825792630aef08b26732a62a5345">Senior</link>, <link linkend="_class_student_1a5cc3e813c6f7d37988a9aa2fe6b1e13a">Student</link>, and <link linkend="_class_teacher_1aecd762edd165b44612d1fdc3d7f1f990">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00087">87</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1aa31e74083efcf693eb38b7e80ebdbd21"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>string Reader::file_data ( ) const<computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dados do leitor num formato adequado para ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados formatados. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented in <link linkend="_class_common_1a95a96a3c26a9899d6746d950ac8ba1c1">Common</link>, <link linkend="_class_senior_1ac4dcff353991cfb709daa9f183937354">Senior</link>, <link linkend="_class_student_1acf00388cb91133f659582784744003da">Student</link>, and <link linkend="_class_teacher_1acb9b286026776d1c0567825093d8eb25">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00059">59</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a0eb9aedf871295faef3048b8d911b89a"/><section>
+    <title>listReader()</title>
+<indexterm><primary>listReader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>listReader</secondary></indexterm>
+<para><computeroutput>virtual void Reader::listReader ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Lista todos os leitores. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_common_1ac71bb8fc88aa33379eef8be9c1b62fbc">Common</link>, <link linkend="_class_senior_1a6cb1d4be25b72a0dd5976a973b9db186">Senior</link>, <link linkend="_class_student_1a48a601ede359a51ebaed6d449e7d3397">Student</link>, and <link linkend="_class_teacher_1a4b740eb4e682aa9494acf7b2c95d60ef">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00089">89</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a93c51ac904604422120c8d3bf53b2864"/><section>
+    <title>removeReader()</title>
+<indexterm><primary>removeReader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>removeReader</secondary></indexterm>
+<para><computeroutput>virtual void Reader::removeReader ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Remove um leitor existente. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_common_1ac53360ae0296bb9599ad2b675cd850f3">Common</link>, <link linkend="_class_senior_1abb2bdb8f1cc3b706f37b1e38ea6c0150">Senior</link>, <link linkend="_class_student_1ab3e7055b77a470ca7046e2045909e197">Student</link>, and <link linkend="_class_teacher_1a62b9e3847b6a5581bd24c834c4475b67">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00088">88</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1ae45d05bf4f32ad1ac82039e993279ce5"/><section>
+    <title>searchReader()</title>
+<indexterm><primary>searchReader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>searchReader</secondary></indexterm>
+<para><computeroutput>virtual void Reader::searchReader ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Procura um leitor específico. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_common_1a1af59cac7ead681d63acb0f2be092361">Common</link>, <link linkend="_class_senior_1a5964d776b26412dc518890f516a1d490">Senior</link>, <link linkend="_class_student_1a06fb6a59d02559bc04c64416976c0799">Student</link>, and <link linkend="_class_teacher_1aaa0e9f3ca454159b806a1844b9c6b0f4">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00090">90</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1a032dcae17ecffddfc02f6936295fe90c"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>void Reader::show_data (string data = <computeroutput>&quot;&quot;</computeroutput>
+) const<computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe os dados do leitor. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>data</entry><entry>
+<para>Informação adicional a ser exibida. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Reimplemented in <link linkend="_class_common_1ab4e5d5c080b5d0a230ccdf90715e5118">Common</link>, <link linkend="_class_senior_1a4aee80ac2c1fa93fd173df30cb50cede">Senior</link>, <link linkend="_class_student_1a96163be393fc71a85cfdb2549193a5b6">Student</link>, and <link linkend="_class_teacher_1aac64f7157cd1f89c6e939ef495b1a825">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8cpp_source_1l00067">67</link> of file <link linkend="_reader_8cpp_source">reader.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_reader_1ad2cd9edb9d975561f8192c5838ee84a5"/><section>
+    <title>updateReader()</title>
+<indexterm><primary>updateReader</primary><secondary>Reader</secondary></indexterm>
+<indexterm><primary>Reader</primary><secondary>updateReader</secondary></indexterm>
+<para><computeroutput>virtual void Reader::updateReader ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Atualiza as informações do leitor. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_common_1ac6daa118a8fe720803ddaf637ccef72c">Common</link>, <link linkend="_class_senior_1a7d1ee18f32bbb0bf8f961ffbfb33ad08">Senior</link>, <link linkend="_class_student_1afedfa8cc0ee0b9ebbdc9849d8173749d">Student</link>, and <link linkend="_class_teacher_1a3885e9d226ae7efd6849a9c757ce9a35">Teacher</link>.</para>
+<para>
+Definition at line <link linkend="_reader_8h_source_1l00086">86</link> of file <link linkend="_reader_8h_source">reader.h</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_reader_8h">reader.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_reader_8cpp">reader.cpp</link></section>
+</section>

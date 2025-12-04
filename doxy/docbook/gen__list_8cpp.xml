@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_gen__list_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp</primary></indexterm>
+<para>
+
+<para>Implementação das funções e classes definidas em <computeroutput><link linkend="_gen__list_8h">gen_list.h</link></computeroutput>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./common.h&quot;<?linebreak?>#include &quot;./senior.h&quot;<?linebreak?>#include &quot;./student.h&quot;<?linebreak?>#include &quot;./teacher.h&quot;<?linebreak?>#include &quot;./educational.h&quot;<?linebreak?>#include &quot;./scientific.h&quot;<?linebreak?>#include &quot;./scifi.h&quot;<?linebreak?>#include &quot;./newspaper.h&quot;<?linebreak?>#include &quot;./magazine.h&quot;<?linebreak?>#include &quot;./reservation.h&quot;<?linebreak?>#include &lt;string&gt;<?linebreak?>#include &quot;./loan.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_gen__list_8cpp_1aca6ec04fc2af1cc0ef298cb5bb1675d6">checkItemLoanType</link> (T *v1, T *v2)</para>
+
+<para>Verifica se dois itens de empréstimo são do mesmo tipo. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>T * <link linkend="_gen__list_8cpp_1a819c11cfd915b89af61e3d9492d5dd23">getLineContent</link> (vector&lt; string &gt; vars)</para>
+
+<para>Converte uma linha de texto em um objeto do tipo T. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Variables    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_library">Library</link> * <link linkend="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6">library</link></para>
+
+<para>Vari�vel global que representa a inst�ncia da biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Implementação das funções e classes definidas em <computeroutput><link linkend="_gen__list_8h">gen_list.h</link></computeroutput>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Joel Martins (pv28262) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_gen__list_8cpp_1aca6ec04fc2af1cc0ef298cb5bb1675d6"/><section>
+    <title>checkItemLoanType()</title>
+<indexterm><primary>checkItemLoanType</primary><secondary>gen_list.cpp</secondary></indexterm>
+<indexterm><primary>gen_list.cpp</primary><secondary>checkItemLoanType</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int checkItemLoanType (T * v1, T * v2)</computeroutput></para><para>
+
+<para>Verifica se dois itens de empréstimo são do mesmo tipo. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos itens. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>v1</entry><entry>
+<para>Primeiro item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>v2</entry><entry>
+<para>Segundo item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>1 se os itens forem do mesmo tipo, 0 caso contrário. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00800">800</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+<anchor xml:id="_gen__list_8cpp_1a819c11cfd915b89af61e3d9492d5dd23"/><section>
+    <title>getLineContent()</title>
+<indexterm><primary>getLineContent</primary><secondary>gen_list.cpp</secondary></indexterm>
+<indexterm><primary>gen_list.cpp</primary><secondary>getLineContent</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>T * getLineContent (vector&lt; string &gt; vars)</computeroutput></para><para>
+
+<para>Converte uma linha de texto em um objeto do tipo T. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo do objeto. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>vars</entry><entry>
+<para>Vetor de strings contendo os dados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Ponteiro para o objeto criado. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_gen__list_8cpp_source_1l00813">813</link> of file <link linkend="_gen__list_8cpp_source">gen_list.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Variable Documentation</title>
+<anchor xml:id="_gen__list_8cpp_1af4a9c826dbd030fcd71ae6b1974b7ee6"/><section>
+    <title>library</title>
+<indexterm><primary>library</primary><secondary>gen_list.cpp</secondary></indexterm>
+<indexterm><primary>gen_list.cpp</primary><secondary>library</secondary></indexterm>
+<para><computeroutput><link linkend="_class_library">Library</link>* library<computeroutput>[extern]</computeroutput></computeroutput></para><para>
+
+<para>Vari�vel global que representa a inst�ncia da biblioteca. </para>
+</para>
+
+<para>Esta vari�vel � utilizada para acessar e gerenciar todas as funcionalidades da biblioteca. </para>
+<para>
+Definition at line <link linkend="_main_8cpp_source_1l00016">16</link> of file <link linkend="_main_8cpp_source">main.cpp</link>.</para>
+</section>
+</section>
+</section>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_scientific_8h_source" xml:lang="en-US">
+<title>scientific.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/scientific.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_scientific_8h_source_1l00001"/>00001 
+<anchor xml:id="_scientific_8h_source_1l00012"/>00012 
+<anchor xml:id="_scientific_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#ifndef&#32;SCIENTIFIC_H</emphasis>
+<anchor xml:id="_scientific_8h_source_1l00014"/>00014 <emphasis role="preprocessor">#define&#32;SCIENTIFIC_H</emphasis>
+<anchor xml:id="_scientific_8h_source_1l00015"/>00015 
+<anchor xml:id="_scientific_8h_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_book_8h">./book.h</link>&quot;</emphasis>
+<anchor xml:id="_scientific_8h_source_1l00017"/>00017 
+<anchor xml:id="_scientific_8h_source_1l00026"/><link linkend="_class_scientific">00026</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_scientific_1a4571be9814a872dfb6bd9cea3df62055">Scientific</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>
+<anchor xml:id="_scientific_8h_source_1l00027"/>00027 {
+<anchor xml:id="_scientific_8h_source_1l00028"/>00028 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_scientific_8h_source_1l00029"/>00029 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;field_of_study;&#32;
+<anchor xml:id="_scientific_8h_source_1l00030"/>00030 
+<anchor xml:id="_scientific_8h_source_1l00031"/>00031 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_scientific_8h_source_1l00042"/><link linkend="_class_scientific_1a4571be9814a872dfb6bd9cea3df62055">00042</link> &#32;&#32;&#32;&#32;<link linkend="_class_scientific_1a4571be9814a872dfb6bd9cea3df62055">Scientific</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">_field_of_study</link>)
+<anchor xml:id="_scientific_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)&#32;{
+<anchor xml:id="_scientific_8h_source_1l00044"/>00044 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;field_of_study&#32;=&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">_field_of_study</link>;
+<anchor xml:id="_scientific_8h_source_1l00045"/>00045 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_scientific_8h_source_1l00046"/>00046 
+<anchor xml:id="_scientific_8h_source_1l00056"/><link linkend="_class_scientific_1a8d755bf0657950a2bf19f7032dba2aa8">00056</link> &#32;&#32;&#32;&#32;<link linkend="_class_scientific_1a8d755bf0657950a2bf19f7032dba2aa8">Scientific</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">_field_of_study</link>)
+<anchor xml:id="_scientific_8h_source_1l00057"/>00057 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">Book</link>(<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)&#32;{
+<anchor xml:id="_scientific_8h_source_1l00058"/>00058 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;field_of_study&#32;=&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">_field_of_study</link>;
+<anchor xml:id="_scientific_8h_source_1l00059"/>00059 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_scientific_8h_source_1l00060"/>00060 
+<anchor xml:id="_scientific_8h_source_1l00066"/>00066 &#32;&#32;&#32;&#32;<link linkend="_class_scientific_1a876be801f14b393ad812ad57ad6517f1">Scientific</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">_field_of_study</link>);
+<anchor xml:id="_scientific_8h_source_1l00067"/>00067 
+<anchor xml:id="_scientific_8h_source_1l00071"/>00071 &#32;&#32;&#32;&#32;<link linkend="_class_scientific_1a876be801f14b393ad812ad57ad6517f1">Scientific</link>();
+<anchor xml:id="_scientific_8h_source_1l00072"/>00072 
+<anchor xml:id="_scientific_8h_source_1l00076"/><link linkend="_class_scientific_1ae74c498c493fe7c8d7241032a1917d4f">00076</link> &#32;&#32;&#32;&#32;<link linkend="_class_scientific_1ae74c498c493fe7c8d7241032a1917d4f">~Scientific</link>()&#32;{}
+<anchor xml:id="_scientific_8h_source_1l00077"/>00077 
+<anchor xml:id="_scientific_8h_source_1l00083"/><link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">00083</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_scientific_1a13a790dc864e2c84c11d1ba26aeeaa5f">_field_of_study</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;field_of_study;&#32;}
+<anchor xml:id="_scientific_8h_source_1l00084"/>00084 
+<anchor xml:id="_scientific_8h_source_1l00090"/><link linkend="_class_scientific_1af864503a8f055f0ed24d758f99a31fdb">00090</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1af864503a8f055f0ed24d758f99a31fdb">_field_of_study</link>(<emphasis role="keywordtype">string</emphasis>&#32;val)&#32;{&#32;field_of_study&#32;=&#32;val;&#32;}
+<anchor xml:id="_scientific_8h_source_1l00091"/>00091 
+<anchor xml:id="_scientific_8h_source_1l00097"/><link linkend="_class_scientific_1a4944782808ff414824062421fca267d7">00097</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_scientific_1a4944782808ff414824062421fca267d7">file_data</link>()<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_scientific_8h_source_1l00098"/>00098 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="stringliteral">&quot;i_b_s&quot;</emphasis>&#32;+&#32;<link linkend="_class_book_1a171fe7e615f3c5aeacde9ae7e534b14e">Book::file_data</link>()&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;field_of_study;
+<anchor xml:id="_scientific_8h_source_1l00099"/>00099 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_scientific_8h_source_1l00100"/>00100 
+<anchor xml:id="_scientific_8h_source_1l00106"/><link linkend="_class_scientific_1ad29db680707b626da682d9d2b4a510ce">00106</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1ad29db680707b626da682d9d2b4a510ce">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_scientific_8h_source_1l00107"/>00107 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_book_1a39177b31d4312af5359a4099885d9e45">Book::show_data</link>(<emphasis role="stringliteral">&quot;Field&#32;of&#32;Study:&#32;&quot;</emphasis>&#32;+&#32;field_of_study&#32;+&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>&#32;+&#32;data);
+<anchor xml:id="_scientific_8h_source_1l00108"/>00108 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_scientific_8h_source_1l00109"/>00109 
+<anchor xml:id="_scientific_8h_source_1l00115"/>00115 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_scientific_1a927878d6ab7e37ed8241456b3d0abf2d">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_scientific_8h_source_1l00116"/>00116 
+<anchor xml:id="_scientific_8h_source_1l00120"/>00120 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1aa8c2732b622318130b38e4b517d836d0">addItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_scientific_8h_source_1l00121"/>00121 
+<anchor xml:id="_scientific_8h_source_1l00125"/>00125 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1a3cda94c472ed7aaeeaebab11f16abbd7">removeItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_scientific_8h_source_1l00126"/>00126 
+<anchor xml:id="_scientific_8h_source_1l00130"/>00130 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1a7f5883d8f37a5ae2860a0be140ac2d26">updateItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_scientific_8h_source_1l00131"/>00131 
+<anchor xml:id="_scientific_8h_source_1l00135"/>00135 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1a50d90416d7a27be158cb66fe2e0c9461">listItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_scientific_8h_source_1l00136"/>00136 
+<anchor xml:id="_scientific_8h_source_1l00140"/>00140 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_scientific_1af1bd65b316f21bd3793917d9d0d04771">searchItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_scientific_8h_source_1l00141"/>00141 };
+<anchor xml:id="_scientific_8h_source_1l00142"/>00142 
+<anchor xml:id="_scientific_8h_source_1l00151"/>00151 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_scientific_8h_source_1l00152"/>00152 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_scientific_8h_1acd245f3d7d5f194af865fe513584008f">cmpSBFieldStudy</link>(T*&#32;s1,&#32;T*&#32;s2);
+<anchor xml:id="_scientific_8h_source_1l00153"/>00153 
+<anchor xml:id="_scientific_8h_source_1l00162"/>00162 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_scientific_8h_source_1l00163"/>00163 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_scientific_8h_1aa216bd960108d786a20301593467e70d">cmpSBFieldStudybyISBN</link>(T*&#32;s1,&#32;T*&#32;s2);
+<anchor xml:id="_scientific_8h_source_1l00164"/>00164 
+<anchor xml:id="_scientific_8h_source_1l00165"/>00165 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

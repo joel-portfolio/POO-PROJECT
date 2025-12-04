@@ -1,0 +1,330 @@
+.TH "Settings" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Settings \- Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <settings\&.h>\fP
+.PP
+Inherits \fBLibrary\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBSettings\fP (int \fB_cod\fP, float \fB_loan_days\fP, int \fB_max_books\fP, float \fB_discount\fP, bool \fB_can_prorrogation_reservation\fP)"
+.br
+.RI "Construtor da classe \fBSettings\fP\&. "
+.ti -1c
+.RI "\fBSettings\fP (int \fB_cod\fP)"
+.br
+.RI "Construtor da classe \fBSettings\fP com apenas o código\&. "
+.ti -1c
+.RI "\fBSettings\fP ()"
+.br
+.RI "Construtor padrão da classe \fBSettings\fP\&. "
+.ti -1c
+.RI "\fB~Settings\fP ()"
+.br
+.RI "Destrutor da classe \fBSettings\fP\&. "
+.ti -1c
+.RI "void \fB_cod\fP (int val)"
+.br
+.RI "Define o código das configurações\&. "
+.ti -1c
+.RI "void \fB_loan_days\fP (float val)"
+.br
+.RI "Define os dias de empréstimo\&. "
+.ti -1c
+.RI "void \fB_max_books\fP (int val)"
+.br
+.RI "Define o número máximo de livros\&. "
+.ti -1c
+.RI "void \fB_discount\fP (float val)"
+.br
+.RI "Define o desconto aplicável\&. "
+.ti -1c
+.RI "void \fB_can_prorrogation_reservation\fP (bool val)"
+.br
+.RI "Define se a prorrogação é permitida\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código das configurações\&. "
+.ti -1c
+.RI "float \fB_loan_days\fP () const"
+.br
+.RI "Retorna os dias de empréstimo\&. "
+.ti -1c
+.RI "int \fB_max_books\fP () const"
+.br
+.RI "Retorna o número máximo de livros\&. "
+.ti -1c
+.RI "float \fB_discount\fP () const"
+.br
+.RI "Retorna o desconto aplicável\&. "
+.ti -1c
+.RI "bool \fB_can_prorrogation_reservation\fP () const"
+.br
+.RI "Retorna se a prorrogação é permitida\&. "
+.ti -1c
+.RI "virtual string \fBfile_data\fP () const"
+.br
+.RI "Retorna os dados das configurações num formato adequado para ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP (bool onlySettings=false) const"
+.br
+.RI "Exibe os dados das configurações\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.ti -1c
+.RI "virtual int \fB_menu\fP ()"
+.br
+.RI "Exibe o menu principal da biblioteca\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores\&. 
+
+Esta classe armazena informações como dias de empréstimo, número máximo de livros, descontos e permissões de prorrogação\&. 
+.PP
+Definition at line \fB23\fP of file \fBsettings\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Settings::Settings (int _cod, float _loan_days, int _max_books, float _discount, bool _can_prorrogation_reservation)"
+
+.PP
+Construtor da classe \fBSettings\fP\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código das configurações\&. 
+.br
+\fI_loan_days\fP Dias de empréstimo permitidos\&. 
+.br
+\fI_max_books\fP Número máximo de livros que podem ser requisitados\&. 
+.br
+\fI_discount\fP Desconto aplicável a multas\&. 
+.br
+\fI_can_prorrogation_reservation\fP Permite prorrogação de reservas\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB21\fP of file \fBsettings\&.cpp\fP\&.
+.SS "Settings::Settings (int _cod)"
+
+.PP
+Construtor da classe \fBSettings\fP com apenas o código\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código das configurações\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB33\fP of file \fBsettings\&.cpp\fP\&.
+.SS "Settings::Settings ()\fR [inline]\fP"
+
+.PP
+Construtor padrão da classe \fBSettings\fP\&. Inicializa todos os valores com zero ou falso\&. 
+.PP
+Definition at line \fB53\fP of file \fBsettings\&.h\fP\&.
+.SS "Settings::~Settings ()"
+
+.PP
+Destrutor da classe \fBSettings\fP\&. 
+.PP
+Definition at line \fB43\fP of file \fBsettings\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "bool Settings::_can_prorrogation_reservation () const\fR [inline]\fP"
+
+.PP
+Retorna se a prorrogação é permitida\&. 
+.PP
+Definition at line \fB79\fP of file \fBsettings\&.h\fP\&.
+.SS "void Settings::_can_prorrogation_reservation (bool val)\fR [inline]\fP"
+
+.PP
+Define se a prorrogação é permitida\&. 
+.PP
+Definition at line \fB71\fP of file \fBsettings\&.h\fP\&.
+.SS "int Settings::_cod () const\fR [inline]\fP"
+
+.PP
+Retorna o código das configurações\&. 
+.PP
+Definition at line \fB75\fP of file \fBsettings\&.h\fP\&.
+.SS "void Settings::_cod (int val)\fR [inline]\fP"
+
+.PP
+Define o código das configurações\&. 
+.PP
+Definition at line \fB67\fP of file \fBsettings\&.h\fP\&.
+.SS "float Settings::_discount () const\fR [inline]\fP"
+
+.PP
+Retorna o desconto aplicável\&. 
+.PP
+Definition at line \fB78\fP of file \fBsettings\&.h\fP\&.
+.SS "void Settings::_discount (float val)\fR [inline]\fP"
+
+.PP
+Define o desconto aplicável\&. 
+.PP
+Definition at line \fB70\fP of file \fBsettings\&.h\fP\&.
+.SS "static int Settings::_last_cod ()\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Retorna o último código utilizado\&. 
+.PP
+Definition at line \fB80\fP of file \fBsettings\&.h\fP\&.
+.SS "static void Settings::_last_cod (int val)\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Define o último código utilizado\&. 
+.PP
+Definition at line \fB72\fP of file \fBsettings\&.h\fP\&.
+.SS "float Settings::_loan_days () const\fR [inline]\fP"
+
+.PP
+Retorna os dias de empréstimo\&. 
+.PP
+Definition at line \fB76\fP of file \fBsettings\&.h\fP\&.
+.SS "void Settings::_loan_days (float val)\fR [inline]\fP"
+
+.PP
+Define os dias de empréstimo\&. 
+.PP
+Definition at line \fB68\fP of file \fBsettings\&.h\fP\&.
+.SS "int Settings::_max_books () const\fR [inline]\fP"
+
+.PP
+Retorna o número máximo de livros\&. 
+.PP
+Definition at line \fB77\fP of file \fBsettings\&.h\fP\&.
+.SS "void Settings::_max_books (int val)\fR [inline]\fP"
+
+.PP
+Define o número máximo de livros\&. 
+.PP
+Definition at line \fB69\fP of file \fBsettings\&.h\fP\&.
+.SS "string Settings::file_data () const\fR [virtual]\fP"
+
+.PP
+Retorna os dados das configurações num formato adequado para ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados formatados\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB50\fP of file \fBsettings\&.cpp\fP\&.
+.SS "void Settings::show_data (bool onlySettings = \fRfalse\fP) const\fR [inline]\fP"
+
+.PP
+Exibe os dados das configurações\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIonlySettings\fP Se verdadeiro, exibe apenas o código das configurações\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB92\fP of file \fBsettings\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

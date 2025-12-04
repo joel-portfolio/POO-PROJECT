@@ -1,0 +1,22 @@
+digraph "Item"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",label="Item",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Classe que representa um item numa biblioteca."];
+  Node2 -> Node1 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Library",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_library.html",tooltip="Classe que representa uma biblioteca."];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Book",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_book.html",tooltip="Classe que representa um livro numa biblioteca."];
+  Node3 -> Node4 [id="edge3_Node000003_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Educational",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_educational.html",tooltip="Classe que representa um livro educativo numa biblioteca."];
+  Node3 -> Node5 [id="edge4_Node000003_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="SciFi",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_sci_fi.html",tooltip="Classe que representa um livro de ficção científica numa biblioteca."];
+  Node3 -> Node6 [id="edge5_Node000003_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="Scientific",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_scientific.html",tooltip="Classe que representa um livro científico numa biblioteca."];
+  Node1 -> Node7 [id="edge6_Node000001_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="Magazine",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_magazine.html",tooltip="Classe que representa uma revista numa biblioteca."];
+  Node1 -> Node8 [id="edge7_Node000001_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="Newspaper",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$class_newspaper.html",tooltip="Classe que representa um jornal numa biblioteca."];
+}

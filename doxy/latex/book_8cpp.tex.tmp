@@ -1,0 +1,88 @@
+\doxysection{Referência ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/source/book.cpp}
+\hypertarget{book_8cpp}{}\label{book_8cpp}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/book.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/book.cpp}}
+
+
+Ficheiro de implementa��o para a classe \doxylink{class_book}{Book}.  
+
+
+{\ttfamily \#include "{}./book.\+h"{}}\newline
+{\ttfamily \#include "{}./educational.\+h"{}}\newline
+{\ttfamily \#include "{}./scientific.\+h"{}}\newline
+{\ttfamily \#include "{}./scifi.\+h"{}}\newline
+{\ttfamily \#include "{}./gen\+\_\+list.\+h"{}}\newline
+Diagrama de dependências de inclusão para book.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{book_8cpp_aa5adc205c95d6ae3276fc65ef32caa8a}{cmp\+Book\+Isbn}} (T \texorpdfstring{$\ast$}{*}b1, T \texorpdfstring{$\ast$}{*}b2)
+\begin{DoxyCompactList}\small\item\em Compara o ISBN de dois livros. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variáveis}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{book_8cpp_ae2cbc18b6044e8991052d4fc32cbd7ab}{i\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista global de itens. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Ficheiro de implementa��o para a classe \doxylink{class_book}{Book}. 
+
+Este ficheiro cont�m a implementa��o dos m�todos da classe \doxylink{class_book}{Book}, que representa um livro numa biblioteca. Inclui funcionalidades para criar, gerir e manipular livros, bem como m�todos para comparar ISBNs e exibir menus espec�ficos.
+
+\begin{DoxyAuthor}{Autor}
+Hugo Freitas -\/ PV23018 
+\end{DoxyAuthor}
+
+
+Definido no ficheiro \mbox{\hyperlink{book_8cpp_source}{book.\+cpp}}.
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{book_8cpp_aa5adc205c95d6ae3276fc65ef32caa8a}\index{book.cpp@{book.cpp}!cmpBookIsbn@{cmpBookIsbn}}
+\index{cmpBookIsbn@{cmpBookIsbn}!book.cpp@{book.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpBookIsbn()}{cmpBookIsbn()}}
+{\footnotesize\ttfamily \label{book_8cpp_aa5adc205c95d6ae3276fc65ef32caa8a} 
+template$<$class T$>$ \\
+int cmp\+Book\+Isbn (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{b1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{b2}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Compara o ISBN de dois livros. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo dos livros a serem comparados. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em b1} & Ponteiro para o primeiro livro. \\
+\hline
+{\em b2} & Ponteiro para o segundo livro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna a diferen�a entre os ISBNs dos livros. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{book_8cpp_source_l00075}{75}} do ficheiro \mbox{\hyperlink{book_8cpp_source}{book.\+cpp}}.
+
+Grafo de chamadas desta função\+:
+% FIG 1
+Este é o diagrama das funções que utilizam esta função\+:
+% FIG 2
+
+
+\doxysubsection{Documentação das variáveis}
+\Hypertarget{book_8cpp_ae2cbc18b6044e8991052d4fc32cbd7ab}\index{book.cpp@{book.cpp}!i\_l@{i\_l}}
+\index{i\_l@{i\_l}!book.cpp@{book.cpp}}
+\doxysubsubsection{\texorpdfstring{i\_l}{i\_l}}
+{\footnotesize\ttfamily \label{book_8cpp_ae2cbc18b6044e8991052d4fc32cbd7ab} 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$\mbox{\hyperlink{class_item}{Item}}$>$\texorpdfstring{$\ast$}{*} i\+\_\+l\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Lista global de itens. 
+

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_teacher_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/teacher.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/teacher.cpp</primary></indexterm>
+<para>
+
+<para>Implementação da classe <link linkend="_class_teacher">Teacher</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./teacher.h&quot;<?linebreak?>#include &quot;./settings.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Variables    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_teacher_8cpp_1a6134b40b301799c9f9f31c77ae713793">s_l</link></para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Implementação da classe <link linkend="_class_teacher">Teacher</link>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Tiago Xu (pvXXXXX) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_teacher_8cpp_source">teacher.cpp</link>.</para>
+</section>
+<section>
+<title>Variable Documentation</title>
+<anchor xml:id="_teacher_8cpp_1a6134b40b301799c9f9f31c77ae713793"/><section>
+    <title>s_l</title>
+<indexterm><primary>s_l</primary><secondary>teacher.cpp</secondary></indexterm>
+<indexterm><primary>teacher.cpp</primary><secondary>s_l</secondary></indexterm>
+<para><computeroutput><link linkend="_class_g___list">G_List</link>&lt;<link linkend="_class_settings">Settings</link>&gt;* s_l<computeroutput>[extern]</computeroutput></computeroutput></para></section>
+</section>
+</section>

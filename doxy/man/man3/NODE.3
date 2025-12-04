@@ -1,0 +1,274 @@
+.TH "NODE< T >" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+NODE< T > \- Classe que representa um nó de uma lista genérica\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <gen_list\&.h>\fP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBNODE\fP ()"
+.br
+.RI "Construtor padrão\&. "
+.ti -1c
+.RI "\fBNODE\fP (\fBNODE\fP< T > *, T *, \fBNODE\fP< T > *)"
+.br
+.RI "Construtor com parâmetros\&. "
+.ti -1c
+.RI "\fB~NODE\fP ()"
+.br
+.RI "Destrutor\&. "
+.ti -1c
+.RI "\fBNODE\fP< T > * \fB_next\fP ()"
+.br
+.RI "Retorna o próximo nó\&. "
+.ti -1c
+.RI "\fBNODE\fP< T > * \fB_previous\fP ()"
+.br
+.RI "Retorna o nó anterior\&. "
+.ti -1c
+.RI "T * \fB_data\fP ()"
+.br
+.RI "Retorna os dados armazenados no nó\&. "
+.ti -1c
+.RI "void \fB_next\fP (\fBNODE\fP< T > *var)"
+.br
+.RI "Define o próximo nó\&. "
+.ti -1c
+.RI "void \fB_previous\fP (\fBNODE\fP< T > *var)"
+.br
+.RI "Define o nó anterior\&. "
+.ti -1c
+.RI "void \fB_data\fP (T *var)"
+.br
+.RI "Define os dados armazenados no nó\&. "
+.ti -1c
+.RI "void \fBshow_data\fP ()"
+.br
+.RI "Exibe os dados armazenados no nó\&. "
+.ti -1c
+.RI "string \fBfile_data\fP ()"
+.br
+.RI "Retorna os dados formatados para armazenamento em ficheiro\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.SS "template<class T>
+.br
+class NODE< T >"Classe que representa um nó de uma lista genérica\&. 
+
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB28\fP of file \fBgen_list\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "template<class T> \fBNODE\fP< T >\fB::NODE\fP ()"
+
+.PP
+Construtor padrão\&. Construtor padrão da classe \fBNODE\fP\&.
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB32\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T >\fB::NODE\fP (\fBNODE\fP< T > * _previous, T * X, \fBNODE\fP< T > * _next)"
+
+.PP
+Construtor com parâmetros\&. Construtor da classe \fBNODE\fP com parâmetros\&.
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fI_previous\fP Ponteiro para o nó anterior\&. 
+.br
+\fIX\fP Ponteiro para os dados\&. 
+.br
+\fI_next\fP Ponteiro para o próximo nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB46\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T >::~\fBNODE\fP ()"
+
+.PP
+Destrutor\&. Destrutor da classe \fBNODE\fP\&.
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB57\fP of file \fBgen_list\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "template<class T> T * \fBNODE\fP< T >::_data ()"
+
+.PP
+Retorna os dados armazenados no nó\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para os dados\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB91\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBNODE\fP< T >::_data (T * var)"
+
+.PP
+Define os dados armazenados no nó\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para os dados\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB121\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T > * \fBNODE\fP< T >::_next ()"
+
+.PP
+Retorna o próximo nó\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o próximo nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB71\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBNODE\fP< T >::_next (\fBNODE\fP< T > * var)"
+
+.PP
+Define o próximo nó\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o próximo nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB101\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T > * \fBNODE\fP< T >::_previous ()"
+
+.PP
+Retorna o nó anterior\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o nó anterior\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB81\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBNODE\fP< T >::_previous (\fBNODE\fP< T > * var)"
+
+.PP
+Define o nó anterior\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o nó anterior\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB111\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> string \fBNODE\fP< T >::file_data ()"
+
+.PP
+Retorna os dados formatados para armazenamento em ficheiro\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados formatados\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB142\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBNODE\fP< T >::show_data ()"
+
+.PP
+Exibe os dados armazenados no nó\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado no nó\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB132\fP of file \fBgen_list\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

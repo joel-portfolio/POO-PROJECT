@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_magazine_8h_source" xml:lang="en-US">
+<title>magazine.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/magazine.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_magazine_8h_source_1l00001"/>00001 
+<anchor xml:id="_magazine_8h_source_1l00012"/>00012 
+<anchor xml:id="_magazine_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#ifndef&#32;MAGAZINE_H</emphasis>
+<anchor xml:id="_magazine_8h_source_1l00014"/>00014 <emphasis role="preprocessor">#define&#32;MAGAZINE_H</emphasis>
+<anchor xml:id="_magazine_8h_source_1l00015"/>00015 
+<anchor xml:id="_magazine_8h_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_item_8h">./item.h</link>&quot;</emphasis>
+<anchor xml:id="_magazine_8h_source_1l00017"/>00017 
+<anchor xml:id="_magazine_8h_source_1l00025"/><link linkend="_class_magazine">00025</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_magazine_1aea1e4d5a71f5de54ad12e15f50345dda">Magazine</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>
+<anchor xml:id="_magazine_8h_source_1l00026"/>00026 {
+<anchor xml:id="_magazine_8h_source_1l00027"/>00027 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_magazine_8h_source_1l00028"/>00028 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;issue_number;&#32;
+<anchor xml:id="_magazine_8h_source_1l00029"/>00029 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<link linkend="_class_settings">Settings</link>*&#32;settings;&#32;
+<anchor xml:id="_magazine_8h_source_1l00030"/>00030 
+<anchor xml:id="_magazine_8h_source_1l00031"/>00031 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_magazine_8h_source_1l00041"/><link linkend="_class_magazine_1aea1e4d5a71f5de54ad12e15f50345dda">00041</link> &#32;&#32;&#32;&#32;<link linkend="_class_magazine_1aea1e4d5a71f5de54ad12e15f50345dda">Magazine</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">_issue_number</link>)
+<anchor xml:id="_magazine_8h_source_1l00042"/>00042 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)&#32;{
+<anchor xml:id="_magazine_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;issue_number&#32;=&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">_issue_number</link>;
+<anchor xml:id="_magazine_8h_source_1l00044"/>00044 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00045"/>00045 
+<anchor xml:id="_magazine_8h_source_1l00054"/><link linkend="_class_magazine_1a02cf4bb358a58832c1c5309bc19e6d0e">00054</link> &#32;&#32;&#32;&#32;<link linkend="_class_magazine_1a02cf4bb358a58832c1c5309bc19e6d0e">Magazine</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">_issue_number</link>)
+<anchor xml:id="_magazine_8h_source_1l00055"/>00055 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)&#32;{
+<anchor xml:id="_magazine_8h_source_1l00056"/>00056 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;issue_number&#32;=&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">_issue_number</link>;
+<anchor xml:id="_magazine_8h_source_1l00057"/>00057 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00058"/>00058 
+<anchor xml:id="_magazine_8h_source_1l00064"/>00064 &#32;&#32;&#32;&#32;<link linkend="_class_magazine_1a92b200cf2267d747230e2ff226a4e482">Magazine</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">_issue_number</link>);
+<anchor xml:id="_magazine_8h_source_1l00065"/>00065 
+<anchor xml:id="_magazine_8h_source_1l00069"/>00069 &#32;&#32;&#32;&#32;<link linkend="_class_magazine_1a92b200cf2267d747230e2ff226a4e482">Magazine</link>();
+<anchor xml:id="_magazine_8h_source_1l00070"/>00070 
+<anchor xml:id="_magazine_8h_source_1l00074"/><link linkend="_class_magazine_1a0ba688d442bd6666825132522049da05">00074</link> &#32;&#32;&#32;&#32;<link linkend="_class_magazine_1a0ba688d442bd6666825132522049da05">~Magazine</link>()&#32;{}
+<anchor xml:id="_magazine_8h_source_1l00075"/>00075 
+<anchor xml:id="_magazine_8h_source_1l00081"/><link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">00081</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_magazine_1a1ee7d51621f462e0dc3a6b3a5c19c251">_issue_number</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;issue_number;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00082"/>00082 
+<anchor xml:id="_magazine_8h_source_1l00088"/><link linkend="_class_magazine_1a4f195899ddaa4450c3b61a1fdba1b939">00088</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1a4f195899ddaa4450c3b61a1fdba1b939">_issue_number</link>(<emphasis role="keywordtype">string</emphasis>&#32;val)&#32;{&#32;issue_number&#32;=&#32;val;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00089"/>00089 
+<anchor xml:id="_magazine_8h_source_1l00095"/><link linkend="_class_magazine_1a7aab0ef3e683e73921a5650e2e626596">00095</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<link linkend="_class_settings">Settings</link>*&#32;<link linkend="_class_magazine_1a7aab0ef3e683e73921a5650e2e626596">_settings</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;settings;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00096"/>00096 
+<anchor xml:id="_magazine_8h_source_1l00102"/><link linkend="_class_magazine_1a91ba1d74ae170bc23de5691deddae1bc">00102</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1a91ba1d74ae170bc23de5691deddae1bc">_settings</link>(<link linkend="_class_settings">Settings</link>*&#32;val)&#32;{&#32;settings&#32;=&#32;val;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00103"/>00103 
+<anchor xml:id="_magazine_8h_source_1l00109"/><link linkend="_class_magazine_1a8b8375489c7fa4bbf8a2ce286f439e38">00109</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_magazine_1a8b8375489c7fa4bbf8a2ce286f439e38">file_data</link>()<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_magazine_8h_source_1l00110"/>00110 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="stringliteral">&quot;i_m&quot;</emphasis>&#32;+&#32;<link linkend="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47">Item::file_data</link>()&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;issue_number;
+<anchor xml:id="_magazine_8h_source_1l00111"/>00111 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00112"/>00112 
+<anchor xml:id="_magazine_8h_source_1l00118"/><link linkend="_class_magazine_1aa10145182afb4c924162fa399bcb07ab">00118</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1aa10145182afb4c924162fa399bcb07ab">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)<emphasis role="keyword">&#32;const&#32;override&#32;</emphasis>{
+<anchor xml:id="_magazine_8h_source_1l00119"/>00119 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">Item::show_data</link>(<emphasis role="stringliteral">&quot;Issue&#32;Number:&#32;&quot;</emphasis>&#32;+&#32;issue_number&#32;+&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>&#32;+&#32;data);
+<anchor xml:id="_magazine_8h_source_1l00120"/>00120 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_magazine_8h_source_1l00121"/>00121 
+<anchor xml:id="_magazine_8h_source_1l00127"/>00127 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_magazine_1a863873dd81b3a904049b9721a16514b4">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_magazine_8h_source_1l00128"/>00128 
+<anchor xml:id="_magazine_8h_source_1l00132"/>00132 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1a198d6358b8c217411ecd6208e279d169">addItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_magazine_8h_source_1l00133"/>00133 
+<anchor xml:id="_magazine_8h_source_1l00137"/>00137 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1aa060c77847680d149e4ebaaf351fbc51">removeItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_magazine_8h_source_1l00138"/>00138 
+<anchor xml:id="_magazine_8h_source_1l00142"/>00142 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1ab841d195aec93b53f6a23ca146085ef0">updateItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_magazine_8h_source_1l00143"/>00143 
+<anchor xml:id="_magazine_8h_source_1l00147"/>00147 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1a4497913afb384772691a4543f161b96d">listItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_magazine_8h_source_1l00148"/>00148 
+<anchor xml:id="_magazine_8h_source_1l00152"/>00152 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_magazine_1ae13ff89128b3f17b95f9719a9f6e6c6c">searchItem</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_magazine_8h_source_1l00153"/>00153 };
+<anchor xml:id="_magazine_8h_source_1l00154"/>00154 
+<anchor xml:id="_magazine_8h_source_1l00163"/>00163 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_magazine_8h_source_1l00164"/>00164 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_magazine_8h_1a09261913dd7bf2291f04eaa82e72625e">cmpBookIssueNumber</link>(T*&#32;var1,&#32;T*&#32;var2);
+<anchor xml:id="_magazine_8h_source_1l00165"/>00165 
+<anchor xml:id="_magazine_8h_source_1l00166"/>00166 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

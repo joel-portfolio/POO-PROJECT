@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_book_8h" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/book.h</primary></indexterm>
+<para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_book">Book</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./item.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_book">Book</link></para>
+
+<para>Classe que representa um livro numa biblioteca. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_book_8h_1aa5adc205c95d6ae3276fc65ef32caa8a">cmpBookIsbn</link> (T *b1, T *b2)</para>
+
+<para>Compara o ISBN de dois livros. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_book">Book</link>. </para>
+
+<para>Este ficheiro contém a declaração da classe <link linkend="_class_book">Book</link>, que representa um livro numa biblioteca. A classe <link linkend="_class_book">Book</link> herda da classe <link linkend="_class_item">Item</link> e inclui funcionalidades específicas para livros, como o ISBN.</para>
+
+<para><formalpara><title>Author</title>
+
+<para>Hugo Freitas - PV23018 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_book_8h_source">book.h</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_book_8h_1aa5adc205c95d6ae3276fc65ef32caa8a"/><section>
+    <title>cmpBookIsbn()</title>
+<indexterm><primary>cmpBookIsbn</primary><secondary>book.h</secondary></indexterm>
+<indexterm><primary>book.h</primary><secondary>cmpBookIsbn</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpBookIsbn (T * b1, T * b2)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Compara o ISBN de dois livros. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos livros a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>b1</entry><entry>
+<para>Ponteiro para o primeiro livro. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>b2</entry><entry>
+<para>Ponteiro para o segundo livro. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Retorna a diferença entre os ISBNs dos livros. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_book_8cpp_source_1l00075">75</link> of file <link linkend="_book_8cpp_source">book.cpp</link>.</para>
+</section>
+</section>
+</section>

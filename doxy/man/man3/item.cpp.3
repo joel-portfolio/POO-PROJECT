@@ -1,0 +1,162 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp \- Ficheiro de implementação para a classe \fBItem\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./educational\&.h'\fP
+.br
+\fR#include '\&./scifi\&.h'\fP
+.br
+\fR#include '\&./scientific\&.h'\fP
+.br
+\fR#include '\&./magazine\&.h'\fP
+.br
+\fR#include '\&./newspaper\&.h'\fP
+.br
+\fR#include '\&./library\&.h'\fP
+.br
+
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcmpItemCod\fP (T *i1, T *i2)"
+.br
+.RI "Compara o código de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpItemTitle\fP (T *i1, T *i2)"
+.br
+.RI "Compara o título de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpItemAuthor\fP (T *i1, T *i2)"
+.br
+.RI "Compara o autor de dois itens\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpPubDate\fP (T *i1, T *i2)"
+.br
+.RI "Compara a data de publicação de dois itens\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Ficheiro de implementação para a classe \fBItem\fP\&. 
+
+Este ficheiro contém a implementação dos métodos da classe \fBItem\fP, que representa um item genérico numa biblioteca\&. Inclui funcionalidades para criar, gerir e manipular itens\&.
+
+.PP
+\fBAuthor\fP
+.RS 4
+Hugo Freitas - PV23018 
+.RE
+.PP
+
+.PP
+Definition in file \fBitem\&.cpp\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpItemAuthor (T * i1, T * i2)"
+
+.PP
+Compara o autor de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna o resultado da comparação dos autores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB171\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int cmpItemCod (T * i1, T * i2)"
+
+.PP
+Compara o código de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna a diferença entre os códigos dos itens\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB142\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int cmpItemTitle (T * i1, T * i2)"
+
+.PP
+Compara o título de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna o resultado da comparação dos títulos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB156\fP of file \fBitem\&.cpp\fP\&.
+.SS "template<class T> int cmpPubDate (T * i1, T * i2)"
+
+.PP
+Compara a data de publicação de dois itens\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens a serem comparados\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIi1\fP Ponteiro para o primeiro item\&. 
+.br
+\fIi2\fP Ponteiro para o segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Retorna a diferença entre as datas de publicação\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB186\fP of file \fBitem\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

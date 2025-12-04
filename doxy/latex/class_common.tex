@@ -1,0 +1,357 @@
+\doxysection{ReferÃªncia Ã  classe Common}
+\hypertarget{class_common}{}\label{class_common}\index{Common@{Common}}
+
+
+Classe que representa um leitor comum na biblioteca.  
+
+
+
+
+{\ttfamily \#include $<$common.\+h$>$}
+
+Diagrama de heranÃ§as da classe Common\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_common}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Membros pÃºblicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_common_ab0898f6608707a3e07c22d88ecdae661}{Common}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_common}{Common}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_common_a484167739659b5c42e750e1e2a6cba69}{Common}} (string \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\+\_\+name}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_common}{Common} com nome. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_common_a4093be9200f4250f55ba81d4092b2c7b}{Common}} (int \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\+\_\+cod}}, string \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\+\_\+name}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_common}{Common} com código e nome. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_common_aed37ca095e4f037f3f4f2acce1c3e057}{\texorpdfstring{$\sim$}{\string~}\+Common}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor da classe \doxylink{class_common}{Common}. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_common_a95a96a3c26a9899d6746d950ac8ba1c1}{file\+\_\+data}} () const override
+\begin{DoxyCompactList}\small\item\em Retorna os dados do leitor comum num formato adequado para ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_common_ab4e5d5c080b5d0a230ccdf90715e5118}{show\+\_\+data}} (string data="{}"{}) const override
+\begin{DoxyCompactList}\small\item\em Exibe os dados do leitor comum. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_common_a47e788e043de611a28de7a644a1f68a3}{\+\_\+menu}} () override
+\begin{DoxyCompactList}\small\item\em Exibe o menu de opções para o leitor comum. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_common_ac6daa118a8fe720803ddaf637ccef72c}{update\+Reader}} () override
+\begin{DoxyCompactList}\small\item\em Atualiza as informações de um leitor comum. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_common_a61e4cbe688e8120b6a575f7710e2e163}{add\+Reader}} () override
+\begin{DoxyCompactList}\small\item\em Adiciona um novo leitor comum. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_common_ac53360ae0296bb9599ad2b675cd850f3}{remove\+Reader}} () override
+\begin{DoxyCompactList}\small\item\em Remove um leitor comum existente. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_common_ac71bb8fc88aa33379eef8be9c1b62fbc}{list\+Reader}} () override
+\begin{DoxyCompactList}\small\item\em Lista todos os leitores comuns. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_common_a1af59cac7ead681d63acb0f2be092361}{search\+Reader}} () override
+\begin{DoxyCompactList}\small\item\em Procura um leitor comum específico. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Membros pÃºblicos herdados de \mbox{\hyperlink{class_reader}{Reader}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_reader}{Reader}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_reader_a55de6e9c64a6120f5c91c16eef3c8678}{Reader}} (int \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\+\_\+cod}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_reader}{Reader} com código. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_reader_ac97e4d7b57f5a95a1acd6f59078d217f}{Reader}} (string \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\+\_\+name}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_reader}{Reader} com nome. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_reader_a3a8fe2eef5d70b26a6965f0d62601b3c}{Reader}} (int \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\+\_\+cod}}, string \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\+\_\+name}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_reader}{Reader} com código e nome. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_reader_a357153a7085f8b606de954a80411e27a}{\texorpdfstring{$\sim$}{\string~}\+Reader}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual da classe \doxylink{class_reader}{Reader}. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\+\_\+cod}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o código do leitor. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\+\_\+name}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o nome do leitor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_reader_a66b646a2d339ee8bb384b698becf9d60}{\+\_\+cod}} (int val)
+\begin{DoxyCompactList}\small\item\em Define o código do leitor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_reader_a688f019247e4f96d44c98ffc1fa38189}{\+\_\+name}} (string val)
+\begin{DoxyCompactList}\small\item\em Define o nome do leitor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_reader_ac7b0af01dde44001689d5fefdf470e58}{\+\_\+menu}} () override
+\begin{DoxyCompactList}\small\item\em Exibe o menu de opções para o leitor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Membros pÃºblicos herdados de \mbox{\hyperlink{class_library}{Library}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_library}{Library}. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_library_a62120f28a9b50cc5b151d868e42ab936}{\texorpdfstring{$\sim$}{\string~}\+Library}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual da classe \doxylink{class_library}{Library}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_settings}{Settings}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a1f86daa5c099a22342dd54204023d178}{\+\_\+s\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de configurações. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_loan}{Loan}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a7235187bf8a60ee1648f4b9aa6d254fa}{\+\_\+l\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de empréstimos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a8558547b90e0b60f5c0e8df31984008b}{\+\_\+i\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de itens. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reader}{Reader}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a301c2e5d0d6e643cbe0656a8ec266b2f}{\+\_\+r\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de leitores. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ae75158f5b8c69822b9d942d23b7d9478}{\+\_\+settings}} ()
+\begin{DoxyCompactList}\small\item\em Retorna as configurações específicas para um tipo de leitor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{get\+Reader\+Settings}} (\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}reader)
+\begin{DoxyCompactList}\small\item\em Retorna as configurações para um leitor específico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_library_af79255475d968081209697762a7038ed}{login}} ()
+\begin{DoxyCompactList}\small\item\em Realiza o login de um leitor na biblioteca. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\+\_\+cin}} (string question)
+\begin{DoxyCompactList}\small\item\em Lê uma string da entrada do utilizador. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\+\_\+cin}} (string question)
+\begin{DoxyCompactList}\small\item\em Lê um inteiro da entrada do utilizador. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Outros membros herdados}
+\doxysubsection*{Membros pÃºblicos estÃ¡ticos herdados de \mbox{\hyperlink{class_reader}{Reader}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_reader_a6321ffdda311c4ca2a48932ac7a2c9f6}{\+\_\+last\+\_\+cod}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o último código utilizado. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_reader_a352f4cba9a296f7f8fa449943b007d70}{\+\_\+last\+\_\+cod}} (int val)
+\begin{DoxyCompactList}\small\item\em Define o último código utilizado. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Atributos Protegidos herdados de \mbox{\hyperlink{class_library}{Library}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_settings}{Settings}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a171241fb02fa019fe29ffcb794a5d99b}{s\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de configurações. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_loan}{Loan}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de empréstimos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de itens. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reader}{Reader}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de leitores. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reservation}{Reservation}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{reservation\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de reservas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Classe que representa um leitor comum na biblioteca. 
+
+Esta classe herda da classe \doxylink{class_reader}{Reader} e implementa funcionalidades específicas para leitores comuns. 
+
+Definido na linha \mbox{\hyperlink{common_8h_source_l00017}{17}} do ficheiro \mbox{\hyperlink{common_8h_source}{common.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o dos Construtores \& Destrutor}
+\Hypertarget{class_common_ab0898f6608707a3e07c22d88ecdae661}\index{Common@{Common}!Common@{Common}}
+\index{Common@{Common}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{Common()}{Common()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily \label{class_common_ab0898f6608707a3e07c22d88ecdae661} 
+Common\+::\+Common (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Construtor padrão da classe \doxylink{class_common}{Common}. 
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00014}{14}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_a484167739659b5c42e750e1e2a6cba69}\index{Common@{Common}!Common@{Common}}
+\index{Common@{Common}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{Common()}{Common()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily \label{class_common_a484167739659b5c42e750e1e2a6cba69} 
+Common\+::\+Common (\begin{DoxyParamCaption}\item[{string}]{\+\_\+name}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_common}{Common} com nome. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+name} & Nome do leitor comum. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00020}{20}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_a4093be9200f4250f55ba81d4092b2c7b}\index{Common@{Common}!Common@{Common}}
+\index{Common@{Common}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{Common()}{Common()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily \label{class_common_a4093be9200f4250f55ba81d4092b2c7b} 
+Common\+::\+Common (\begin{DoxyParamCaption}\item[{int}]{\+\_\+cod}{, }\item[{string}]{\+\_\+name}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_common}{Common} com código e nome. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+cod} & Código do leitor comum. \\
+\hline
+{\em \+\_\+name} & Nome do leitor comum. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00027}{27}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_aed37ca095e4f037f3f4f2acce1c3e057}\index{Common@{Common}!````~Common@{\texorpdfstring{$\sim$}{\string~}Common}}
+\index{````~Common@{\texorpdfstring{$\sim$}{\string~}Common}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Common()}{\string~Common()}}
+{\footnotesize\ttfamily \label{class_common_aed37ca095e4f037f3f4f2acce1c3e057} 
+Common\+::\texorpdfstring{$\sim$}{\string~}\+Common (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destrutor da classe \doxylink{class_common}{Common}. 
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00032}{32}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{class_common_a47e788e043de611a28de7a644a1f68a3}\index{Common@{Common}!\_menu@{\_menu}}
+\index{\_menu@{\_menu}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{\_menu()}{\_menu()}}
+{\footnotesize\ttfamily \label{class_common_a47e788e043de611a28de7a644a1f68a3} 
+int Common\+::\+\_\+menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Exibe o menu de opções para o leitor comum. 
+
+\begin{DoxyReturn}{Retorna}
+Opção selecionada no menu. 
+\end{DoxyReturn}
+
+
+Reimplementado de \mbox{\hyperlink{class_library_a4aefefa65bc00e8aec744211da967509}{Library}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00054}{54}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_a61e4cbe688e8120b6a575f7710e2e163}\index{Common@{Common}!addReader@{addReader}}
+\index{addReader@{addReader}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{addReader()}{addReader()}}
+{\footnotesize\ttfamily \label{class_common_a61e4cbe688e8120b6a575f7710e2e163} 
+void Common\+::add\+Reader (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Adiciona um novo leitor comum. 
+
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_add630406d557ec3685029a193f2e5166}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00090}{90}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_a95a96a3c26a9899d6746d950ac8ba1c1}\index{Common@{Common}!file\_data@{file\_data}}
+\index{file\_data@{file\_data}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{file\_data()}{file\_data()}}
+{\footnotesize\ttfamily \label{class_common_a95a96a3c26a9899d6746d950ac8ba1c1} 
+string Common\+::file\+\_\+data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Retorna os dados do leitor comum num formato adequado para ficheiro. 
+
+\begin{DoxyReturn}{Retorna}
+String com os dados formatados. 
+\end{DoxyReturn}
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_aa31e74083efcf693eb38b7e80ebdbd21}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00038}{38}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_ac71bb8fc88aa33379eef8be9c1b62fbc}\index{Common@{Common}!listReader@{listReader}}
+\index{listReader@{listReader}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{listReader()}{listReader()}}
+{\footnotesize\ttfamily \label{class_common_ac71bb8fc88aa33379eef8be9c1b62fbc} 
+void Common\+::list\+Reader (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Lista todos os leitores comuns. 
+
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_a0eb9aedf871295faef3048b8d911b89a}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00121}{121}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_ac53360ae0296bb9599ad2b675cd850f3}\index{Common@{Common}!removeReader@{removeReader}}
+\index{removeReader@{removeReader}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{removeReader()}{removeReader()}}
+{\footnotesize\ttfamily \label{class_common_ac53360ae0296bb9599ad2b675cd850f3} 
+void Common\+::remove\+Reader (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Remove um leitor comum existente. 
+
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_a93c51ac904604422120c8d3bf53b2864}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00105}{105}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_a1af59cac7ead681d63acb0f2be092361}\index{Common@{Common}!searchReader@{searchReader}}
+\index{searchReader@{searchReader}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{searchReader()}{searchReader()}}
+{\footnotesize\ttfamily \label{class_common_a1af59cac7ead681d63acb0f2be092361} 
+void Common\+::search\+Reader (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Procura um leitor comum específico. 
+
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_ae45d05bf4f32ad1ac82039e993279ce5}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00129}{129}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_ab4e5d5c080b5d0a230ccdf90715e5118}\index{Common@{Common}!show\_data@{show\_data}}
+\index{show\_data@{show\_data}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{show\_data()}{show\_data()}}
+{\footnotesize\ttfamily \label{class_common_ab4e5d5c080b5d0a230ccdf90715e5118} 
+void Common\+::show\+\_\+data (\begin{DoxyParamCaption}\item[{string}]{data}{ = {\ttfamily "{}"{}}}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Exibe os dados do leitor comum. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em data} & Informação adicional a ser exibida. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_a032dcae17ecffddfc02f6936295fe90c}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00046}{46}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+\Hypertarget{class_common_ac6daa118a8fe720803ddaf637ccef72c}\index{Common@{Common}!updateReader@{updateReader}}
+\index{updateReader@{updateReader}!Common@{Common}}
+\doxysubsubsection{\texorpdfstring{updateReader()}{updateReader()}}
+{\footnotesize\ttfamily \label{class_common_ac6daa118a8fe720803ddaf637ccef72c} 
+void Common\+::update\+Reader (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Atualiza as informações de um leitor comum. 
+
+
+
+Reimplementado de \mbox{\hyperlink{class_reader_ad2cd9edb9d975561f8192c5838ee84a5}{Reader}}.
+
+
+
+Definido na linha \mbox{\hyperlink{common_8cpp_source_l00068}{68}} do ficheiro \mbox{\hyperlink{common_8cpp_source}{common.\+cpp}}.
+
+
+
+A documentaÃ§Ã£o para esta classe foi gerada a partir dos seguintes ficheiros\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/header/\mbox{\hyperlink{common_8h}{common.\+h}}\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/source/\mbox{\hyperlink{common_8cpp}{common.\+cpp}}\end{DoxyCompactItemize}

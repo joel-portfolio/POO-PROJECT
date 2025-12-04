@@ -1,0 +1,553 @@
+\doxysection{ReferÃªncia Ã  classe Loan}
+\hypertarget{class_loan}{}\label{class_loan}\index{Loan@{Loan}}
+
+
+Classe que representa um empréstimo na biblioteca.  
+
+
+
+
+{\ttfamily \#include $<$loan.\+h$>$}
+
+Diagrama de heranÃ§as da classe Loan\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_loan}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Membros pÃºblicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}} (\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}\+\_\+i)
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_loan}{Loan} com item. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_loan_a4a0dd38423a33dfb660d5861a6de01c4}{Loan}} (\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\+\_\+item}}=NULL, \mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}\+\_\+p=NULL)
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_loan}{Loan} com item e leitor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_loan_aa8b623a09a26a5e8bdcb78fb47a7d021}{Loan}} (\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}\+\_\+p)
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_loan}{Loan} com leitor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_loan_ac3d98152dfdeb5d7f771a11dc711403f}{Loan}} (int l\+\_\+cod, \mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\+\_\+item}}, \mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\+\_\+reader}}, \mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\+\_\+s\+\_\+date}}, \mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\+\_\+f\+\_\+date}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_loan}{Loan} com código, item, leitor, datas de início e fim. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_loan_a851a439029cd28892b98cfeeb8c9e085}{Loan}} (int l\+\_\+cod, \mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\+\_\+item}}, \mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\+\_\+reader}}, \mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\+\_\+s\+\_\+date}}, \mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\+\_\+f\+\_\+date}}, bool \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\+\_\+delivered}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_loan}{Loan} com código, item, leitor, datas de início e fim, e estado de entrega. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_loan_af9335b7d91302827cb031fd69fa6ef17}{Loan}} (bool \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\+\_\+delivered}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_loan}{Loan} com estado de entrega. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_loan_afc8c41c1392127aafa0ca8ca7fd9f479}{\texorpdfstring{$\sim$}{\string~}\+Loan}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor da classe \doxylink{class_loan}{Loan}. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_loan_a3bc4511d2e18c1a8d1b9ffb00c70ef26}{\+\_\+cod}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o código do empréstimo. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_loan_afbc91b159c6bfd23442333cae09b8855}{fine}} ()
+\begin{DoxyCompactList}\small\item\em Calcula a multa do empréstimo. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_loan_abb3108f133614115efc07d22f2fa9591}{gen\+Cod}} ()
+\begin{DoxyCompactList}\small\item\em Gera um novo código de empréstimo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\+\_\+item}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o item emprestado. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\+\_\+reader}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o leitor que realizou o empréstimo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\+\_\+s\+\_\+date}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a data de início do empréstimo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\+\_\+f\+\_\+date}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a data de fim do empréstimo. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\+\_\+delivered}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o estado de entrega do item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_adee9f690c89291a0cf974fa670b59dcf}{\+\_\+f\+\_\+date}} (\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}var)
+\begin{DoxyCompactList}\small\item\em Define a data de fim do empréstimo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_a19883a01bdc293733a76107ad22b0c18}{\+\_\+delivered}} (bool val)
+\begin{DoxyCompactList}\small\item\em Define o estado de entrega do item. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_loan_ae41516bce00314e0501cfff16a95201b}{file\+\_\+data}} () const
+\begin{DoxyCompactList}\small\item\em Retorna os dados do empréstimo num formato adequado para ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_ae36fddb1675ec8b6dc21dbc6502c7417}{show\+\_\+data}} ()
+\begin{DoxyCompactList}\small\item\em Exibe os dados do empréstimo. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_loan_a9a458852504a8c577372fc963ff1b2f2}{\+\_\+menu}} () override
+\begin{DoxyCompactList}\small\item\em Exibe o menu de opções para o empréstimo. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_loan_a1928b12d57c28943ac5c4a723a4958d1}{register\+Loan}} ()
+\begin{DoxyCompactList}\small\item\em Regista um novo empréstimo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_abfb921358376bfa58ec6baae3320c770}{process\+Item\+Return}} ()
+\begin{DoxyCompactList}\small\item\em Processa a devolução de um item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_af7abb6f12158445f235a37ca3637f1a4}{search\+Loan}} ()
+\begin{DoxyCompactList}\small\item\em Procura um empréstimo específico. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Membros pÃºblicos herdados de \mbox{\hyperlink{class_library}{Library}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_library}{Library}. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_library_a62120f28a9b50cc5b151d868e42ab936}{\texorpdfstring{$\sim$}{\string~}\+Library}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual da classe \doxylink{class_library}{Library}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_settings}{Settings}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a1f86daa5c099a22342dd54204023d178}{\+\_\+s\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de configurações. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_loan}{Loan}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a7235187bf8a60ee1648f4b9aa6d254fa}{\+\_\+l\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de empréstimos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a8558547b90e0b60f5c0e8df31984008b}{\+\_\+i\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de itens. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reader}{Reader}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a301c2e5d0d6e643cbe0656a8ec266b2f}{\+\_\+r\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de leitores. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ae75158f5b8c69822b9d942d23b7d9478}{\+\_\+settings}} ()
+\begin{DoxyCompactList}\small\item\em Retorna as configurações específicas para um tipo de leitor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{get\+Reader\+Settings}} (\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}reader)
+\begin{DoxyCompactList}\small\item\em Retorna as configurações para um leitor específico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_library_af79255475d968081209697762a7038ed}{login}} ()
+\begin{DoxyCompactList}\small\item\em Realiza o login de um leitor na biblioteca. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\+\_\+cin}} (string question)
+\begin{DoxyCompactList}\small\item\em Lê uma string da entrada do utilizador. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\+\_\+cin}} (string question)
+\begin{DoxyCompactList}\small\item\em Lê um inteiro da entrada do utilizador. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Membros pÃºblicos estÃ¡ticos}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_loan_a1ecc33bfa6982506bc59f553b1122173}{\+\_\+last\+\_\+cod}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o último código utilizado. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_loan_af3e73fc6fee3700198b09a2f9f5f91cf}{\+\_\+last\+\_\+cod}} (int val)
+\begin{DoxyCompactList}\small\item\em Define o último código utilizado. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Outros membros herdados}
+\doxysubsection*{Atributos Protegidos herdados de \mbox{\hyperlink{class_library}{Library}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_settings}{Settings}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a171241fb02fa019fe29ffcb794a5d99b}{s\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de configurações. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_loan}{Loan}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de empréstimos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de itens. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reader}{Reader}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de leitores. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reservation}{Reservation}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{reservation\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de reservas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Classe que representa um empréstimo na biblioteca. 
+
+Esta classe armazena informações sobre o empréstimo de um item a um leitor, incluindo datas de início e fim, e o estado de entrega. 
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00028}{28}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o dos Construtores \& Destrutor}
+\Hypertarget{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}\index{Loan@{Loan}!Loan@{Loan}}
+\index{Loan@{Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{Loan()}{Loan()}\hspace{0.1cm}{\footnotesize\ttfamily [1/6]}}
+{\footnotesize\ttfamily \label{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d} 
+Loan\+::\+Loan (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}}]{\+\_\+i}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_loan}{Loan} com item. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+i} & \doxylink{class_item}{Item} a ser emprestado. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00028}{28}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_a4a0dd38423a33dfb660d5861a6de01c4}\index{Loan@{Loan}!Loan@{Loan}}
+\index{Loan@{Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{Loan()}{Loan()}\hspace{0.1cm}{\footnotesize\ttfamily [2/6]}}
+{\footnotesize\ttfamily \label{class_loan_a4a0dd38423a33dfb660d5861a6de01c4} 
+Loan\+::\+Loan (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}}]{\+\_\+item}{ = {\ttfamily NULL}, }\item[{\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}}]{\+\_\+reader}{ = {\ttfamily NULL}}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_loan}{Loan} com item e leitor. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+item} & \doxylink{class_item}{Item} a ser emprestado. \\
+\hline
+{\em \+\_\+p} & Leitor que realizou o empréstimo.\\
+\hline
+{\em \+\_\+item} & \doxylink{class_item}{Item} a ser emprestado. \\
+\hline
+{\em \+\_\+reader} & Leitor que realizou o empréstimo. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00042}{42}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_aa8b623a09a26a5e8bdcb78fb47a7d021}\index{Loan@{Loan}!Loan@{Loan}}
+\index{Loan@{Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{Loan()}{Loan()}\hspace{0.1cm}{\footnotesize\ttfamily [3/6]}}
+{\footnotesize\ttfamily \label{class_loan_aa8b623a09a26a5e8bdcb78fb47a7d021} 
+Loan\+::\+Loan (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}}]{\+\_\+p}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_loan}{Loan} com leitor. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+p} & Leitor que realizou o empréstimo. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00055}{55}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_ac3d98152dfdeb5d7f771a11dc711403f}\index{Loan@{Loan}!Loan@{Loan}}
+\index{Loan@{Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{Loan()}{Loan()}\hspace{0.1cm}{\footnotesize\ttfamily [4/6]}}
+{\footnotesize\ttfamily \label{class_loan_ac3d98152dfdeb5d7f771a11dc711403f} 
+Loan\+::\+Loan (\begin{DoxyParamCaption}\item[{int}]{l\+\_\+cod}{, }\item[{\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}}]{\+\_\+item}{, }\item[{\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}}]{\+\_\+reader}{, }\item[{\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}}]{\+\_\+s\+\_\+date}{, }\item[{\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}}]{\+\_\+f\+\_\+date}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_loan}{Loan} com código, item, leitor, datas de início e fim. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em l\+\_\+cod} & Código do empréstimo. \\
+\hline
+{\em \+\_\+item} & \doxylink{class_item}{Item} a ser emprestado. \\
+\hline
+{\em \+\_\+reader} & Leitor que realizou o empréstimo. \\
+\hline
+{\em \+\_\+s\+\_\+date} & Data de início do empréstimo. \\
+\hline
+{\em \+\_\+f\+\_\+date} & Data de fim do empréstimo. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00072}{72}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_a851a439029cd28892b98cfeeb8c9e085}\index{Loan@{Loan}!Loan@{Loan}}
+\index{Loan@{Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{Loan()}{Loan()}\hspace{0.1cm}{\footnotesize\ttfamily [5/6]}}
+{\footnotesize\ttfamily \label{class_loan_a851a439029cd28892b98cfeeb8c9e085} 
+Loan\+::\+Loan (\begin{DoxyParamCaption}\item[{int}]{l\+\_\+cod}{, }\item[{\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*}}]{\+\_\+item}{, }\item[{\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}}]{\+\_\+reader}{, }\item[{\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}}]{\+\_\+s\+\_\+date}{, }\item[{\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}}]{\+\_\+f\+\_\+date}{, }\item[{bool}]{\+\_\+delivered}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_loan}{Loan} com código, item, leitor, datas de início e fim, e estado de entrega. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em l\+\_\+cod} & Código do empréstimo. \\
+\hline
+{\em \+\_\+item} & \doxylink{class_item}{Item} a ser emprestado. \\
+\hline
+{\em \+\_\+reader} & Leitor que realizou o empréstimo. \\
+\hline
+{\em \+\_\+s\+\_\+date} & Data de início do empréstimo. \\
+\hline
+{\em \+\_\+f\+\_\+date} & Data de fim do empréstimo. \\
+\hline
+{\em \+\_\+delivered} & Estado de entrega do item. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00090}{90}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_af9335b7d91302827cb031fd69fa6ef17}\index{Loan@{Loan}!Loan@{Loan}}
+\index{Loan@{Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{Loan()}{Loan()}\hspace{0.1cm}{\footnotesize\ttfamily [6/6]}}
+{\footnotesize\ttfamily \label{class_loan_af9335b7d91302827cb031fd69fa6ef17} 
+Loan\+::\+Loan (\begin{DoxyParamCaption}\item[{bool}]{\+\_\+delivered}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_loan}{Loan} com estado de entrega. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+delivered} & Estado de entrega do item. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00103}{103}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_afc8c41c1392127aafa0ca8ca7fd9f479}\index{Loan@{Loan}!````~Loan@{\texorpdfstring{$\sim$}{\string~}Loan}}
+\index{````~Loan@{\texorpdfstring{$\sim$}{\string~}Loan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Loan()}{\string~Loan()}}
+{\footnotesize\ttfamily \label{class_loan_afc8c41c1392127aafa0ca8ca7fd9f479} 
+Loan\+::\texorpdfstring{$\sim$}{\string~}\+Loan (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Destrutor da classe \doxylink{class_loan}{Loan}. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00088}{88}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{class_loan_a3bc4511d2e18c1a8d1b9ffb00c70ef26}\index{Loan@{Loan}!\_cod@{\_cod}}
+\index{\_cod@{\_cod}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_cod()}{\_cod()}}
+{\footnotesize\ttfamily \label{class_loan_a3bc4511d2e18c1a8d1b9ffb00c70ef26} 
+int Loan\+::\+\_\+cod (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna o código do empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00094}{94}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}\index{Loan@{Loan}!\_delivered@{\_delivered}}
+\index{\_delivered@{\_delivered}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_delivered()}{\_delivered()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5} 
+bool Loan\+::\+\_\+delivered (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna o estado de entrega do item. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00101}{101}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_a19883a01bdc293733a76107ad22b0c18}\index{Loan@{Loan}!\_delivered@{\_delivered}}
+\index{\_delivered@{\_delivered}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_delivered()}{\_delivered()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_loan_a19883a01bdc293733a76107ad22b0c18} 
+void Loan\+::\+\_\+delivered (\begin{DoxyParamCaption}\item[{bool}]{val}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Define o estado de entrega do item. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00106}{106}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_aa4b98d825acabadf577bcc7bffa043f6}\index{Loan@{Loan}!\_f\_date@{\_f\_date}}
+\index{\_f\_date@{\_f\_date}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_f\_date()}{\_f\_date()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_loan_aa4b98d825acabadf577bcc7bffa043f6} 
+\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*} Loan\+::\+\_\+f\+\_\+date (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna a data de fim do empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00100}{100}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_adee9f690c89291a0cf974fa670b59dcf}\index{Loan@{Loan}!\_f\_date@{\_f\_date}}
+\index{\_f\_date@{\_f\_date}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_f\_date()}{\_f\_date()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_loan_adee9f690c89291a0cf974fa670b59dcf} 
+void Loan\+::\+\_\+f\+\_\+date (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}}]{var}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Define a data de fim do empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00105}{105}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_aab82c9674ab0bf71ff62e0b03742b213}\index{Loan@{Loan}!\_item@{\_item}}
+\index{\_item@{\_item}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_item()}{\_item()}}
+{\footnotesize\ttfamily \label{class_loan_aab82c9674ab0bf71ff62e0b03742b213} 
+\mbox{\hyperlink{class_item}{Item}} \texorpdfstring{$\ast$}{*} Loan\+::\+\_\+item (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna o item emprestado. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00097}{97}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_a1ecc33bfa6982506bc59f553b1122173}\index{Loan@{Loan}!\_last\_cod@{\_last\_cod}}
+\index{\_last\_cod@{\_last\_cod}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_last\_cod()}{\_last\_cod()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_loan_a1ecc33bfa6982506bc59f553b1122173} 
+static int Loan\+::\+\_\+last\+\_\+cod (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Retorna o último código utilizado. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00102}{102}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_af3e73fc6fee3700198b09a2f9f5f91cf}\index{Loan@{Loan}!\_last\_cod@{\_last\_cod}}
+\index{\_last\_cod@{\_last\_cod}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_last\_cod()}{\_last\_cod()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_loan_af3e73fc6fee3700198b09a2f9f5f91cf} 
+static void Loan\+::\+\_\+last\+\_\+cod (\begin{DoxyParamCaption}\item[{int}]{val}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Define o último código utilizado. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00107}{107}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_a9a458852504a8c577372fc963ff1b2f2}\index{Loan@{Loan}!\_menu@{\_menu}}
+\index{\_menu@{\_menu}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_menu()}{\_menu()}}
+{\footnotesize\ttfamily \label{class_loan_a9a458852504a8c577372fc963ff1b2f2} 
+int Loan\+::\+\_\+menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Exibe o menu de opções para o empréstimo. 
+
+\begin{DoxyReturn}{Retorna}
+Opção selecionada no menu. 
+\end{DoxyReturn}
+
+
+Reimplementado de \mbox{\hyperlink{class_library_a4aefefa65bc00e8aec744211da967509}{Library}}.
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00152}{152}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_af521004a6d979d3f6c9d93e2be397e2c}\index{Loan@{Loan}!\_reader@{\_reader}}
+\index{\_reader@{\_reader}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_reader()}{\_reader()}}
+{\footnotesize\ttfamily \label{class_loan_af521004a6d979d3f6c9d93e2be397e2c} 
+\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*} Loan\+::\+\_\+reader (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna o leitor que realizou o empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00098}{98}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_aa6740ca20dbbad17c5f00b632a098716}\index{Loan@{Loan}!\_s\_date@{\_s\_date}}
+\index{\_s\_date@{\_s\_date}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{\_s\_date()}{\_s\_date()}}
+{\footnotesize\ttfamily \label{class_loan_aa6740ca20dbbad17c5f00b632a098716} 
+\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*} Loan\+::\+\_\+s\+\_\+date (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna a data de início do empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00099}{99}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_ae41516bce00314e0501cfff16a95201b}\index{Loan@{Loan}!file\_data@{file\_data}}
+\index{file\_data@{file\_data}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{file\_data()}{file\_data()}}
+{\footnotesize\ttfamily \label{class_loan_ae41516bce00314e0501cfff16a95201b} 
+string Loan\+::file\+\_\+data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Retorna os dados do empréstimo num formato adequado para ficheiro. 
+
+\begin{DoxyReturn}{Retorna}
+String com os dados formatados. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00127}{127}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_afbc91b159c6bfd23442333cae09b8855}\index{Loan@{Loan}!fine@{fine}}
+\index{fine@{fine}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{fine()}{fine()}}
+{\footnotesize\ttfamily \label{class_loan_afbc91b159c6bfd23442333cae09b8855} 
+float Loan\+::fine (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Calcula a multa do empréstimo. 
+
+\begin{DoxyReturn}{Retorna}
+Valor da multa em euros. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00118}{118}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_abb3108f133614115efc07d22f2fa9591}\index{Loan@{Loan}!genCod@{genCod}}
+\index{genCod@{genCod}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{genCod()}{genCod()}}
+{\footnotesize\ttfamily \label{class_loan_abb3108f133614115efc07d22f2fa9591} 
+int Loan\+::gen\+Cod (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gera um novo código de empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8h_source_l00096}{96}} do ficheiro \mbox{\hyperlink{loan_8h_source}{loan.\+h}}.
+
+\Hypertarget{class_loan_abfb921358376bfa58ec6baae3320c770}\index{Loan@{Loan}!processItemReturn@{processItemReturn}}
+\index{processItemReturn@{processItemReturn}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{processItemReturn()}{processItemReturn()}}
+{\footnotesize\ttfamily \label{class_loan_abfb921358376bfa58ec6baae3320c770} 
+void Loan\+::process\+Item\+Return (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Processa a devolução de um item. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00215}{215}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_a1928b12d57c28943ac5c4a723a4958d1}\index{Loan@{Loan}!registerLoan@{registerLoan}}
+\index{registerLoan@{registerLoan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{registerLoan()}{registerLoan()}}
+{\footnotesize\ttfamily \label{class_loan_a1928b12d57c28943ac5c4a723a4958d1} 
+int Loan\+::register\+Loan (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Regista um novo empréstimo. 
+
+\begin{DoxyReturn}{Retorna}
+1 se o empréstimo foi registado com sucesso, 0 caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00172}{172}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_af7abb6f12158445f235a37ca3637f1a4}\index{Loan@{Loan}!searchLoan@{searchLoan}}
+\index{searchLoan@{searchLoan}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{searchLoan()}{searchLoan()}}
+{\footnotesize\ttfamily \label{class_loan_af7abb6f12158445f235a37ca3637f1a4} 
+void Loan\+::search\+Loan (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Procura um empréstimo específico. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00254}{254}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+\Hypertarget{class_loan_ae36fddb1675ec8b6dc21dbc6502c7417}\index{Loan@{Loan}!show\_data@{show\_data}}
+\index{show\_data@{show\_data}!Loan@{Loan}}
+\doxysubsubsection{\texorpdfstring{show\_data()}{show\_data()}}
+{\footnotesize\ttfamily \label{class_loan_ae36fddb1675ec8b6dc21dbc6502c7417} 
+void Loan\+::show\+\_\+data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Exibe os dados do empréstimo. 
+
+
+
+Definido na linha \mbox{\hyperlink{loan_8cpp_source_l00138}{138}} do ficheiro \mbox{\hyperlink{loan_8cpp_source}{loan.\+cpp}}.
+
+
+
+A documentaÃ§Ã£o para esta classe foi gerada a partir dos seguintes ficheiros\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/header/\mbox{\hyperlink{loan_8h}{loan.\+h}}\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/source/\mbox{\hyperlink{loan_8cpp}{loan.\+cpp}}\end{DoxyCompactItemize}

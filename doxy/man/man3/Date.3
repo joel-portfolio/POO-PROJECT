@@ -1,0 +1,202 @@
+.TH "Date" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Date \- Classe para manipulação de datas\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <usefull\&.h>\fP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBDate\fP ()"
+.br
+.RI "Construtor padrão que inicializa a data atual\&. "
+.ti -1c
+.RI "\fBDate\fP (string)"
+.br
+.RI "Construtor que inicializa a data a partir de uma string no formato "dd-mm-aaaa"\&. "
+.ti -1c
+.RI "\fBDate\fP (\fBDate\fP &)"
+.br
+.RI "Construtor de cópia\&. "
+.ti -1c
+.RI "\fBDate\fP (float)"
+.br
+.RI "Construtor que inicializa a data com base em um número de dias\&. "
+.ti -1c
+.RI "\fB~Date\fP ()"
+.br
+.RI "Destrutor\&. "
+.ti -1c
+.RI "int \fB_date\fP (char opt)"
+.br
+.RI "Retorna o dia, mês ou ano da data\&. "
+.ti -1c
+.RI "string \fB_date\fP ()"
+.br
+.RI "Retorna a data no formato "dd-mm-aaaa"\&. "
+.ti -1c
+.RI "bool \fBvalid\fP ()"
+.br
+.RI "Verifica se a data é válida\&. "
+.ti -1c
+.RI "int \fBdays_since_start\fP ()"
+.br
+.RI "Calcula o número de dias desde o início do calendário (01-01-0000)\&. "
+.ti -1c
+.RI "int \fBoperator\-\fP (\fBDate\fP &other)"
+.br
+.RI "Sobrecarga do operador de subtração para calcular a diferença entre duas datas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe para manipulação de datas\&. 
+
+Esta classe permite criar, manipular e validar datas\&. 
+.PP
+Definition at line \fB39\fP of file \fBusefull\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Date::Date ()"
+
+.PP
+Construtor padrão que inicializa a data atual\&. Construtor padrão da classe \fBDate\fP\&.
+
+.PP
+Inicializa a data com o dia, mês e ano atuais\&. 
+.PP
+Definition at line \fB185\fP of file \fBusefull\&.cpp\fP\&.
+.SS "Date::Date (string str_date)"
+
+.PP
+Construtor que inicializa a data a partir de uma string no formato "dd-mm-aaaa"\&. Construtor da classe \fBDate\fP a partir de uma string\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIstr_date\fP String no formato "dd-mm-aaaa"\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB202\fP of file \fBusefull\&.cpp\fP\&.
+.SS "Date::Date (\fBDate\fP & s_date)"
+
+.PP
+Construtor de cópia\&. Construtor de cópia da classe \fBDate\fP\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIs_date\fP Objeto \fBDate\fP a ser copiado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB223\fP of file \fBusefull\&.cpp\fP\&.
+.SS "Date::Date (float dead_line)"
+
+.PP
+Construtor que inicializa a data com base em um número de dias\&. Construtor da classe \fBDate\fP a partir de um número de dias\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIdead_line\fP Número de dias a partir da data atual\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB241\fP of file \fBusefull\&.cpp\fP\&.
+.SS "Date::~Date ()"
+
+.PP
+Destrutor\&. Destrutor da classe \fBDate\fP\&. 
+.PP
+Definition at line \fB263\fP of file \fBusefull\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "string Date::_date ()"
+
+.PP
+Retorna a data no formato "dd-mm-aaaa"\&. 
+.PP
+\fBReturns\fP
+.RS 4
+A data formatada como string\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB287\fP of file \fBusefull\&.cpp\fP\&.
+.SS "int Date::_date (char opt)"
+
+.PP
+Retorna o dia, mês ou ano da data\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIopt\fP Caractere que indica o que retornar: 'd' para dia, 'm' para mês, 'y' para ano\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O valor correspondente ao caractere fornecido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB274\fP of file \fBusefull\&.cpp\fP\&.
+.SS "int Date::days_since_start ()"
+
+.PP
+Calcula o número de dias desde o início do calendário (01-01-0000)\&. 
+.PP
+\fBReturns\fP
+.RS 4
+O número de dias desde o início do calendário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB312\fP of file \fBusefull\&.cpp\fP\&.
+.SS "int Date::operator\- (\fBDate\fP & other)"
+
+.PP
+Sobrecarga do operador de subtração para calcular a diferença entre duas datas\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIother\fP Outra data para comparar\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A diferença em dias entre as duas datas\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB330\fP of file \fBusefull\&.cpp\fP\&.
+.SS "bool Date::valid ()"
+
+.PP
+Verifica se a data é válida\&. 
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP se a data for válida, \fRfalse\fP caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB295\fP of file \fBusefull\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

@@ -1,0 +1,778 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_item" xml:lang="en-US">
+<title>Item Class Reference</title>
+<indexterm><primary>Item</primary></indexterm>
+<para>
+
+<para>Classe que representa um item numa biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;item.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Item:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_item.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link> (int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>, string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>, string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>, string <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> com todos os parâmetros. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a76f42ac083956b9baa51f37e5204ca53">Item</link> (string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>, string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>, string <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> sem o código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a2c7ca533a837ff8b4b0e50ef95bca408">Item</link> (<link linkend="_class_date">Date</link> *<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com a data de publicação. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a685eefea26d4770e15b590c8cf21832f">Item</link> (int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com o código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_item">Item</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1aa12a6d67599c4b1b687d885f389be392">Item</link> (string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com o título. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b">~Item</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_item">Item</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_settings">Settings</link> * <link linkend="_class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7">_settings</link> ()</para>
+
+<para>Método virtual para obter as configurações do item. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link> () const</para>
+
+<para>Retorna o código do item. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link> () const</para>
+
+<para>Retorna o título do item. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link> () const</para>
+
+<para>Retorna o autor do item. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date">Date</link> * <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link> () const</para>
+
+<para>Retorna a data de publicação do item. </para>
+</listitem>
+            <listitem><para>bool <link linkend="_class_item_1a7c457e0701550211592c60add2d6665e">_available</link> () const</para>
+
+<para>Retorna o estado de disponibilidade do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8">_cod</link> (int val)</para>
+
+<para>Define o código do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1a366c886c201df24eec7bf4c8907fbdf1">_title</link> (string val)</para>
+
+<para>Define o título do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1a582513cb9b0d791d6a1076754df52279">_author</link> (string val)</para>
+
+<para>Define o autor do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee">_pub_date</link> (<link linkend="_class_date">Date</link> *val)</para>
+
+<para>Define a data de publicação do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1ab569a2cff4d5b31631fd03cc25b44db0">_available</link> (bool val)</para>
+
+<para>Define o estado de disponibilidade do item. </para>
+</listitem>
+            <listitem><para>virtual string <link linkend="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47">file_data</link> () const</para>
+
+<para>Retorna os dados do item em formato de string para armazenamento em ficheiro. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">show_data</link> (string data=&quot;&quot;) const</para>
+
+<para>Exibe os dados do item no ecrã. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_item_1a207f1afe651804710d5a5689c1922eb5">_menu</link> () override</para>
+
+<para>Método virtual para exibir o menu de gestão de itens. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_item_1ad33c5bc591b8dd865d9e431d5e048063">addItem</link> ()</para>
+
+<para>Adiciona um item. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_item_1a6eb69782b50148c1c32b47afa364dbd5">removeItem</link> ()</para>
+
+<para>Remove um item. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_item_1a39b7c146849600f8ca400fd808882806">listItem</link> ()</para>
+
+<para>Lista os itens. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_item_1a8812b971d37a358aea23dd89f3804de0">searchItem</link> ()</para>
+
+<para>Pesquisa um item. </para>
+</listitem>
+            <listitem><para>virtual void <link linkend="_class_item_1ac9b498dd097f6ed506494af9d555889e">updateItem</link> ()</para>
+
+<para>Atualiza um item. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>void <link linkend="_class_item_1a9e4b11a7dece84064b9d2cbe29656f19">g_editItem</link> ()</para>
+
+<para>Método template para editar um item. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Static Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para>static int <link linkend="_class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_item_1a26ab70ab49ad40ae7643f46caf1d066b">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa um item numa biblioteca. </para>
+
+
+
+<para>A classe <link linkend="_class_item">Item</link> contém informações sobre um item, como código, título, autor, data de publicação e disponibilidade. Também inclui métodos para manipulação desses dados e funcionalidades de gestão de itens. </para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00029">29</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_item_1af380456d00434fc74f5973beb8eb03bd"/><section>
+    <title>Item()<computeroutput>[1/6]</computeroutput></title>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<para><computeroutput>Item::Item (int _cod, string _title, string _author, string _pub_date)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> com todos os parâmetros. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_title</entry><entry>
+<para>Título do item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_author</entry><entry>
+<para>Autor do item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_pub_date</entry><entry>
+<para>Data de publicação do item (em formato de string). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00030">30</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a76f42ac083956b9baa51f37e5204ca53"/><section>
+    <title>Item()<computeroutput>[2/6]</computeroutput></title>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<para><computeroutput>Item::Item (string _title, string _author, string _pub_date)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> sem o código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_title</entry><entry>
+<para>Título do item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_author</entry><entry>
+<para>Autor do item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_pub_date</entry><entry>
+<para>Data de publicação do item (em formato de string). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00046">46</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a2c7ca533a837ff8b4b0e50ef95bca408"/><section>
+    <title>Item()<computeroutput>[3/6]</computeroutput></title>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<para><computeroutput>Item::Item (<link linkend="_class_date">Date</link> * _pub_date)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com a data de publicação. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_pub_date</entry><entry>
+<para>Ponteiro para a data de publicação do item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00060">60</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a685eefea26d4770e15b590c8cf21832f"/><section>
+    <title>Item()<computeroutput>[4/6]</computeroutput></title>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<para><computeroutput>Item::Item (int _cod)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com o código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00074">74</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a297720c02984eab37332ae795d22189d"/><section>
+    <title>Item()<computeroutput>[5/6]</computeroutput></title>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<para><computeroutput>Item::Item ( )</computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_item">Item</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00085">85</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1aa12a6d67599c4b1b687d885f389be392"/><section>
+    <title>Item()<computeroutput>[6/6]</computeroutput></title>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>Item</secondary></indexterm>
+<para><computeroutput>Item::Item (string _title)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com o título. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_title</entry><entry>
+<para>Título do item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00099">99</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b"/><section>
+    <title>~Item()</title>
+<indexterm><primary>~Item</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>~Item</secondary></indexterm>
+<para><computeroutput>virtual Item::~Item ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Destrutor virtual da classe <link linkend="_class_item">Item</link>. </para>
+</para>
+
+<para>Liberta a memória alocada para a data de publicação. </para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00090">90</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b"/><section>
+    <title>_author()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_author</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_author</secondary></indexterm>
+<para><computeroutput>string Item::_author ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o autor do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00107">107</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a582513cb9b0d791d6a1076754df52279"/><section>
+    <title>_author()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_author</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_author</secondary></indexterm>
+<para><computeroutput>void Item::_author (string val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o autor do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00115">115</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a7c457e0701550211592c60add2d6665e"/><section>
+    <title>_available()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_available</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_available</secondary></indexterm>
+<para><computeroutput>bool Item::_available ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o estado de disponibilidade do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00109">109</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1ab569a2cff4d5b31631fd03cc25b44db0"/><section>
+    <title>_available()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_available</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_available</secondary></indexterm>
+<para><computeroutput>void Item::_available (bool val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o estado de disponibilidade do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00117">117</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a3d9244d8854c1d623e5da26aba848b31"/><section>
+    <title>_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_cod</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>int Item::_cod ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o código do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00105">105</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8"/><section>
+    <title>_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_cod</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>void Item::_cod (int val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o código do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00113">113</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b"/><section>
+    <title>_last_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static int Item::_last_cod ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00110">110</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a26ab70ab49ad40ae7643f46caf1d066b"/><section>
+    <title>_last_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static void Item::_last_cod (int val)<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Define o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00118">118</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a207f1afe651804710d5a5689c1922eb5"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Item::_menu ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Método virtual para exibir o menu de gestão de itens. </para>
+</para>
+
+<para>Método para exibir o menu de gestão de itens.</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Retorna o código da opção selecionada no menu. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_library_1a4aefefa65bc00e8aec744211da967509">Library</link>.</para>
+<para>
+Reimplemented in <link linkend="_class_magazine_1a863873dd81b3a904049b9721a16514b4">Magazine</link>, <link linkend="_class_newspaper_1ad415331f9afdac1a120d8997a23999e4">Newspaper</link>, <link linkend="_class_scientific_1a927878d6ab7e37ed8241456b3d0abf2d">Scientific</link>, and <link linkend="_class_sci_fi_1a2c4e77b72d9b9a0cd6ffedcc3258157e">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00113">113</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a3258f782c22e97ceb307619653d7a6da"/><section>
+    <title>_pub_date()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_pub_date</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_pub_date</secondary></indexterm>
+<para><computeroutput><link linkend="_class_date">Date</link> * Item::_pub_date ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna a data de publicação do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00108">108</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee"/><section>
+    <title>_pub_date()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_pub_date</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_pub_date</secondary></indexterm>
+<para><computeroutput>void Item::_pub_date (<link linkend="_class_date">Date</link> * val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define a data de publicação do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00116">116</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7"/><section>
+    <title>_settings()</title>
+<indexterm><primary>_settings</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_settings</secondary></indexterm>
+<para><computeroutput>virtual <link linkend="_class_settings">Settings</link> * Item::_settings ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Método virtual para obter as configurações do item. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Retorna um ponteiro para as configurações do item. Se não houver configurações, retorna NULL. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a4cb19d55bef76dac5e5ab0c56e5f3a0d">Book</link>, <link linkend="_class_magazine_1a7aab0ef3e683e73921a5650e2e626596">Magazine</link>, and <link linkend="_class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed">Newspaper</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00099">99</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1aadd5a3b854b69fcfefd4b64638c20344"/><section>
+    <title>_title()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_title</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_title</secondary></indexterm>
+<para><computeroutput>string Item::_title ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o título do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00106">106</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a366c886c201df24eec7bf4c8907fbdf1"/><section>
+    <title>_title()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_title</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>_title</secondary></indexterm>
+<para><computeroutput>void Item::_title (string val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o título do item. </para>
+</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00114">114</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1ad33c5bc591b8dd865d9e431d5e048063"/><section>
+    <title>addItem()</title>
+<indexterm><primary>addItem</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>addItem</secondary></indexterm>
+<para><computeroutput>virtual void Item::addItem ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Adiciona um item. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a7bb673aa5a1331d18868730ecd2f4c7c">Book</link>, <link linkend="_class_educational_1a6cbd7f3cfcd19047ce7a576fc51a30f9">Educational</link>, <link linkend="_class_magazine_1a198d6358b8c217411ecd6208e279d169">Magazine</link>, <link linkend="_class_newspaper_1a8fb94f76ef25c64573ff9194e9bba08d">Newspaper</link>, <link linkend="_class_scientific_1aa8c2732b622318130b38e4b517d836d0">Scientific</link>, and <link linkend="_class_sci_fi_1a628dbd67b86a0d7091760c401635970c">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00151">151</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>virtual string Item::file_data ( ) const<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dados do item em formato de string para armazenamento em ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados do item separados por tabulações. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a171fe7e615f3c5aeacde9ae7e534b14e">Book</link>, <link linkend="_class_educational_1a7b34e7b669863af2b71595c7307c9b84">Educational</link>, <link linkend="_class_magazine_1a8b8375489c7fa4bbf8a2ce286f439e38">Magazine</link>, <link linkend="_class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09">Newspaper</link>, <link linkend="_class_scientific_1a4944782808ff414824062421fca267d7">Scientific</link>, and <link linkend="_class_sci_fi_1af64ed88a7ea2d5dc2149b7e02a7e4086">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00125">125</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a9e4b11a7dece84064b9d2cbe29656f19"/><section>
+    <title>g_editItem()</title>
+<indexterm><primary>g_editItem</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>g_editItem</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>void Item::g_editItem ( )</computeroutput></para><para>
+
+<para>Método template para editar um item. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo do item a ser editado. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00198">198</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a39b7c146849600f8ca400fd808882806"/><section>
+    <title>listItem()</title>
+<indexterm><primary>listItem</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>listItem</secondary></indexterm>
+<para><computeroutput>virtual void Item::listItem ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Lista os itens. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a3285e1f4cae06b62d781d87ca0ce506a">Book</link>, <link linkend="_class_educational_1aa518ee8d3534254949066c7bf3742d40">Educational</link>, <link linkend="_class_magazine_1a4497913afb384772691a4543f161b96d">Magazine</link>, <link linkend="_class_newspaper_1a4aa8b193131fef1046953ef2ff1c9b35">Newspaper</link>, <link linkend="_class_scientific_1a50d90416d7a27be158cb66fe2e0c9461">Scientific</link>, and <link linkend="_class_sci_fi_1ab08bc276cb0cc1b1a1b852a5522122f4">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00153">153</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a6eb69782b50148c1c32b47afa364dbd5"/><section>
+    <title>removeItem()</title>
+<indexterm><primary>removeItem</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>removeItem</secondary></indexterm>
+<para><computeroutput>virtual void Item::removeItem ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Remove um item. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a25b03fe751e8cd70c5efe0d0f7a014b7">Book</link>, <link linkend="_class_educational_1af5f76da6165742bec94d9122ef8f01ae">Educational</link>, <link linkend="_class_magazine_1aa060c77847680d149e4ebaaf351fbc51">Magazine</link>, <link linkend="_class_newspaper_1aac0abc8f18855a8d63ead50d0e6cdd0e">Newspaper</link>, <link linkend="_class_scientific_1a3cda94c472ed7aaeeaebab11f16abbd7">Scientific</link>, and <link linkend="_class_sci_fi_1a73a42780d174e8ee68ec240b5c7aaac6">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00152">152</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a8812b971d37a358aea23dd89f3804de0"/><section>
+    <title>searchItem()</title>
+<indexterm><primary>searchItem</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>searchItem</secondary></indexterm>
+<para><computeroutput>virtual void Item::searchItem ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Pesquisa um item. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1ad933ccf7b106a5f3c4abb3a0ccf848bc">Book</link>, <link linkend="_class_educational_1a06306fa9b88a351a03be65185891c65c">Educational</link>, <link linkend="_class_magazine_1ae13ff89128b3f17b95f9719a9f6e6c6c">Magazine</link>, <link linkend="_class_newspaper_1ab03c3a08eee0c87a050b279a51aa406c">Newspaper</link>, <link linkend="_class_scientific_1af1bd65b316f21bd3793917d9d0d04771">Scientific</link>, and <link linkend="_class_sci_fi_1a5742bc81cb60fdd52dbf5754405b6c34">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00154">154</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>virtual void Item::show_data (string data = <computeroutput>&quot;&quot;</computeroutput>
+) const<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe os dados do item no ecrã. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>data</entry><entry>
+<para>Dados adicionais a serem exibidos (opcional). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Reimplemented in <link linkend="_class_book_1a39177b31d4312af5359a4099885d9e45">Book</link>, <link linkend="_class_educational_1a372556a5e7bc1a013024e297182a72ec">Educational</link>, <link linkend="_class_magazine_1aa10145182afb4c924162fa399bcb07ab">Magazine</link>, <link linkend="_class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9">Newspaper</link>, <link linkend="_class_scientific_1ad29db680707b626da682d9d2b4a510ce">Scientific</link>, and <link linkend="_class_sci_fi_1a59378877333fe3c31fc188c029b7393b">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00134">134</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<anchor xml:id="_class_item_1ac9b498dd097f6ed506494af9d555889e"/><section>
+    <title>updateItem()</title>
+<indexterm><primary>updateItem</primary><secondary>Item</secondary></indexterm>
+<indexterm><primary>Item</primary><secondary>updateItem</secondary></indexterm>
+<para><computeroutput>virtual void Item::updateItem ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Atualiza um item. </para>
+</para>
+<para>
+Reimplemented in <link linkend="_class_book_1a92dcf1c4b26acc1ed0255b87253ff7b8">Book</link>, <link linkend="_class_educational_1adb82a54afe40c58b971d1f6e6166014e">Educational</link>, <link linkend="_class_magazine_1ab841d195aec93b53f6a23ca146085ef0">Magazine</link>, <link linkend="_class_newspaper_1a238b615b94a862bc37579eeb6a3f82a0">Newspaper</link>, <link linkend="_class_scientific_1a7f5883d8f37a5ae2860a0be140ac2d26">Scientific</link>, and <link linkend="_class_sci_fi_1ae3b0a5d874d779f7d6c11d82f492b563">SciFi</link>.</para>
+<para>
+Definition at line <link linkend="_item_8h_source_1l00155">155</link> of file <link linkend="_item_8h_source">item.h</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_item_8h">item.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_item_8cpp">item.cpp</link></section>
+</section>

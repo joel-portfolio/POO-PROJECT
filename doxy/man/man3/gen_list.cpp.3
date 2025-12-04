@@ -1,0 +1,134 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/gen_list.cpp \- Implementação das funções e classes definidas em \fR\fBgen_list\&.h\fP\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./common\&.h'\fP
+.br
+\fR#include '\&./senior\&.h'\fP
+.br
+\fR#include '\&./student\&.h'\fP
+.br
+\fR#include '\&./teacher\&.h'\fP
+.br
+\fR#include '\&./educational\&.h'\fP
+.br
+\fR#include '\&./scientific\&.h'\fP
+.br
+\fR#include '\&./scifi\&.h'\fP
+.br
+\fR#include '\&./newspaper\&.h'\fP
+.br
+\fR#include '\&./magazine\&.h'\fP
+.br
+\fR#include '\&./reservation\&.h'\fP
+.br
+\fR#include <string>\fP
+.br
+\fR#include '\&./loan\&.h'\fP
+.br
+
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcheckItemLoanType\fP (T *v1, T *v2)"
+.br
+.RI "Verifica se dois itens de empréstimo são do mesmo tipo\&. "
+.ti -1c
+.RI "template<class T> T * \fBgetLineContent\fP (vector< string > vars)"
+.br
+.RI "Converte uma linha de texto em um objeto do tipo T\&. "
+.in -1c
+.SS "Variables"
+
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP * \fBlibrary\fP"
+.br
+.RI "Vari�vel global que representa a inst�ncia da biblioteca\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Implementação das funções e classes definidas em \fR\fBgen_list\&.h\fP\fP\&. 
+
+
+.PP
+\fBAuthor\fP
+.RS 4
+Joel Martins (pv28262) 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBgen_list\&.cpp\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int checkItemLoanType (T * v1, T * v2)"
+
+.PP
+Verifica se dois itens de empréstimo são do mesmo tipo\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo dos itens\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIv1\fP Primeiro item\&. 
+.br
+\fIv2\fP Segundo item\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+1 se os itens forem do mesmo tipo, 0 caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB800\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> T * getLineContent (vector< string > vars)"
+
+.PP
+Converte uma linha de texto em um objeto do tipo T\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo do objeto\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvars\fP Vetor de strings contendo os dados\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o objeto criado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB813\fP of file \fBgen_list\&.cpp\fP\&.
+.SH "Variable Documentation"
+.PP 
+.SS "\fBLibrary\fP* library\fR [extern]\fP"
+
+.PP
+Vari�vel global que representa a inst�ncia da biblioteca\&. Esta vari�vel � utilizada para acessar e gerenciar todas as funcionalidades da biblioteca\&. 
+.PP
+Definition at line \fB16\fP of file \fBmain\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

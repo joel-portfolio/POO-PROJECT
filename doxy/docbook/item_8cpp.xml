@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_item_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/item.cpp</primary></indexterm>
+<para>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_item">Item</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./educational.h&quot;<?linebreak?>#include &quot;./scifi.h&quot;<?linebreak?>#include &quot;./scientific.h&quot;<?linebreak?>#include &quot;./magazine.h&quot;<?linebreak?>#include &quot;./newspaper.h&quot;<?linebreak?>#include &quot;./library.h&quot;<?linebreak?></programlisting><simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_item_8cpp_1a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</link> (T *i1, T *i2)</para>
+
+<para>Compara o código de dois itens. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_item_8cpp_1aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</link> (T *i1, T *i2)</para>
+
+<para>Compara o título de dois itens. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_item_8cpp_1a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</link> (T *i1, T *i2)</para>
+
+<para>Compara o autor de dois itens. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>int <link linkend="_item_8cpp_1a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</link> (T *i1, T *i2)</para>
+
+<para>Compara a data de publicação de dois itens. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Ficheiro de implementação para a classe <link linkend="_class_item">Item</link>. </para>
+
+<para>Este ficheiro contém a implementação dos métodos da classe <link linkend="_class_item">Item</link>, que representa um item genérico numa biblioteca. Inclui funcionalidades para criar, gerir e manipular itens.</para>
+
+<para><formalpara><title>Author</title>
+
+<para>Hugo Freitas - PV23018 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_item_8cpp_1a1a1f2952ac86ba26e6f396bf3e8e33aa"/><section>
+    <title>cmpItemAuthor()</title>
+<indexterm><primary>cmpItemAuthor</primary><secondary>item.cpp</secondary></indexterm>
+<indexterm><primary>item.cpp</primary><secondary>cmpItemAuthor</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpItemAuthor (T * i1, T * i2)</computeroutput></para><para>
+
+<para>Compara o autor de dois itens. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos itens a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>i1</entry><entry>
+<para>Ponteiro para o primeiro item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>i2</entry><entry>
+<para>Ponteiro para o segundo item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Retorna o resultado da comparação dos autores. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00171">171</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_item_8cpp_1a90bf6ee2b13fdab496905231e8da92bd"/><section>
+    <title>cmpItemCod()</title>
+<indexterm><primary>cmpItemCod</primary><secondary>item.cpp</secondary></indexterm>
+<indexterm><primary>item.cpp</primary><secondary>cmpItemCod</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpItemCod (T * i1, T * i2)</computeroutput></para><para>
+
+<para>Compara o código de dois itens. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos itens a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>i1</entry><entry>
+<para>Ponteiro para o primeiro item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>i2</entry><entry>
+<para>Ponteiro para o segundo item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Retorna a diferença entre os códigos dos itens. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00142">142</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_item_8cpp_1aa12268281f91428b82dcd16feb0a6960"/><section>
+    <title>cmpItemTitle()</title>
+<indexterm><primary>cmpItemTitle</primary><secondary>item.cpp</secondary></indexterm>
+<indexterm><primary>item.cpp</primary><secondary>cmpItemTitle</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpItemTitle (T * i1, T * i2)</computeroutput></para><para>
+
+<para>Compara o título de dois itens. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos itens a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>i1</entry><entry>
+<para>Ponteiro para o primeiro item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>i2</entry><entry>
+<para>Ponteiro para o segundo item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Retorna o resultado da comparação dos títulos. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00156">156</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+<anchor xml:id="_item_8cpp_1a20a2339f2bccef277fbe3b30071c4b80"/><section>
+    <title>cmpPubDate()</title>
+<indexterm><primary>cmpPubDate</primary><secondary>item.cpp</secondary></indexterm>
+<indexterm><primary>item.cpp</primary><secondary>cmpPubDate</secondary></indexterm>
+<computeroutput>template&lt;class T&gt; </computeroutput><para><computeroutput>int cmpPubDate (T * i1, T * i2)</computeroutput></para><para>
+
+<para>Compara a data de publicação de dois itens. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Template Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>T</entry><entry>
+<para>Tipo dos itens a serem comparados. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>i1</entry><entry>
+<para>Ponteiro para o primeiro item. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>i2</entry><entry>
+<para>Ponteiro para o segundo item. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Retorna a diferença entre as datas de publicação. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_item_8cpp_source_1l00186">186</link> of file <link linkend="_item_8cpp_source">item.cpp</link>.</para>
+</section>
+</section>
+</section>

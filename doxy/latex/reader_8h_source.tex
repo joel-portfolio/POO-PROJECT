@@ -1,0 +1,64 @@
+\doxysection{reader.\+h}
+\hypertarget{reader_8h_source}{}\label{reader_8h_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/reader.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/reader.h}}
+\mbox{\hyperlink{reader_8h}{Ir para a documentaÃ§Ã£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00008}00008\ \textcolor{preprocessor}{\#ifndef\ READER\_H}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00009}00009\ \textcolor{preprocessor}{\#define\ READER\_H}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00011}00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{library_8h}{./library.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00012}00012\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00014}00014\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00020}\mbox{\hyperlink{class_reader}{00020}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}}\ \{}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00021}00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00022}00022\ \ \ \ \ \textcolor{keywordtype}{int}\ cod;\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00023}00023\ \ \ \ \ \textcolor{keywordtype}{string}\ name;\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00024}00024\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ last\_cod;\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00026}00026\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00031}00031\ \ \ \ \ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}();}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00032}00032\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00037}00037\ \ \ \ \ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\_cod}});}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00043}00043\ \ \ \ \ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}(\textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}});}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00050}00050\ \ \ \ \ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\_cod}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}});}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00051}00051\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00055}\mbox{\hyperlink{class_reader_a357153a7085f8b606de954a80411e27a}{00055}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{class_reader_a357153a7085f8b606de954a80411e27a}{\string~Reader}}()\ \{\}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00057}00057\ \ \ \ \ \textcolor{comment}{//\ Métodos\ Getters}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00058}\mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{00058}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\_cod}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ cod;\ \}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00059}\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{00059}}\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ name;\ \}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00060}\mbox{\hyperlink{class_reader_a6321ffdda311c4ca2a48932ac7a2c9f6}{00060}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reader_a6321ffdda311c4ca2a48932ac7a2c9f6}{\_last\_cod}}()\ \{\ \textcolor{keywordflow}{return}\ last\_cod;\ \}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00062}00062\ \ \ \ \ \textcolor{comment}{//\ Métodos\ Setters}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00063}\mbox{\hyperlink{class_reader_a66b646a2d339ee8bb384b698becf9d60}{00063}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_a66b646a2d339ee8bb384b698becf9d60}{\_cod}}(\textcolor{keywordtype}{int}\ val)\ \{\ cod\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00064}\mbox{\hyperlink{class_reader_a688f019247e4f96d44c98ffc1fa38189}{00064}}\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_a688f019247e4f96d44c98ffc1fa38189}{\_name}}(\textcolor{keywordtype}{string}\ val)\ \{\ name\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00065}\mbox{\hyperlink{class_reader_a352f4cba9a296f7f8fa449943b007d70}{00065}}\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_a352f4cba9a296f7f8fa449943b007d70}{\_last\_cod}}(\textcolor{keywordtype}{int}\ val)\ \{\ last\_cod\ =\ val;\ \}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00071}00071\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_aa31e74083efcf693eb38b7e80ebdbd21}{file\_data}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00077}00077\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_a032dcae17ecffddfc02f6936295fe90c}{show\_data}}(\textcolor{keywordtype}{string}\ data\ =\ \textcolor{stringliteral}{"{}"{}})\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00083}00083\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reader_ac7b0af01dde44001689d5fefdf470e58}{\_menu}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00084}00084\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00085}00085\ \ \ \ \ \textcolor{comment}{//\ Métodos\ virtuais\ para\ operações\ específicas}}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00086}\mbox{\hyperlink{class_reader_ad2cd9edb9d975561f8192c5838ee84a5}{00086}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_ad2cd9edb9d975561f8192c5838ee84a5}{updateReader}}()\ \{\}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00087}\mbox{\hyperlink{class_reader_add630406d557ec3685029a193f2e5166}{00087}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_add630406d557ec3685029a193f2e5166}{addReader}}()\ \{\}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00088}\mbox{\hyperlink{class_reader_a93c51ac904604422120c8d3bf53b2864}{00088}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_a93c51ac904604422120c8d3bf53b2864}{removeReader}}()\ \{\}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00089}\mbox{\hyperlink{class_reader_a0eb9aedf871295faef3048b8d911b89a}{00089}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_a0eb9aedf871295faef3048b8d911b89a}{listReader}}()\ \{\}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00090}\mbox{\hyperlink{class_reader_ae45d05bf4f32ad1ac82039e993279ce5}{00090}}\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_reader_ae45d05bf4f32ad1ac82039e993279ce5}{searchReader}}()\ \{\}\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00091}00091\ \};}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00092}00092\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00100}00100\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00101}00101\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{reader_8h_a317c4c0857e9919a28c4d1ca36bac28d}{cmpReaderCod}}(T*\ aux1,\ T*\ aux2);}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00102}00102\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00110}00110\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00111}00111\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}}(T*\ aux1,\ T*\ aux2);}
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00112}00112\ }
+\DoxyCodeLine{\Hypertarget{reader_8h_source_l00113}00113\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

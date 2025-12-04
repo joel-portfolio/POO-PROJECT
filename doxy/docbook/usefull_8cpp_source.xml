@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_usefull_8cpp_source" xml:lang="en-US">
+<title>usefull.cpp</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/usefull.cpp</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_usefull_8cpp_source_1l00001"/>00001 
+<anchor xml:id="_usefull_8cpp_source_1l00007"/>00007 
+<anchor xml:id="_usefull_8cpp_source_1l00008"/>00008 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_usefull_8h">./usefull.h</link>&quot;</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00009"/>00009 
+<anchor xml:id="_usefull_8cpp_source_1l00015"/><link linkend="_usefull_8h_1a4c6e52e08cf51924f5b35db9b24bf57c">00015</link> <emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_usefull_8cpp_1a4c6e52e08cf51924f5b35db9b24bf57c">stob</link>(<emphasis role="keywordtype">string</emphasis>&amp;&#32;str)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00016"/>00016 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;str&#32;==&#32;<emphasis role="stringliteral">&quot;true&quot;</emphasis>&#32;||&#32;str&#32;==&#32;<emphasis role="stringliteral">&quot;TRUE&quot;</emphasis>&#32;||&#32;!str.empty();
+<anchor xml:id="_usefull_8cpp_source_1l00017"/>00017 }
+<anchor xml:id="_usefull_8cpp_source_1l00018"/>00018 
+<anchor xml:id="_usefull_8cpp_source_1l00019"/>00019 <emphasis role="preprocessor">#pragma&#32;region&#32;file&#32;manager</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00027"/><link linkend="_usefull_8h_1a62c44c2fae1ac24046c34e339daee3c9">00027</link> fstream&#32;<link linkend="_usefull_8cpp_1a62c44c2fae1ac24046c34e339daee3c9">openRWFile</link>(<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">string</emphasis>&amp;&#32;file_name,&#32;ios_base::openmode&#32;mode)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00028"/>00028 &#32;&#32;&#32;&#32;fstream&#32;file(file_name,&#32;mode);
+<anchor xml:id="_usefull_8cpp_source_1l00029"/>00029 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!file)&#32;<emphasis role="keywordflow">throw</emphasis>&#32;runtime_error(<emphasis role="stringliteral">&quot;Error:&#32;Could&#32;not&#32;open&#32;file&#32;&quot;</emphasis>&#32;+&#32;file_name);
+<anchor xml:id="_usefull_8cpp_source_1l00030"/>00030 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;file;
+<anchor xml:id="_usefull_8cpp_source_1l00031"/>00031 }
+<anchor xml:id="_usefull_8cpp_source_1l00032"/>00032 
+<anchor xml:id="_usefull_8cpp_source_1l00041"/>00041 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">typename</emphasis>&#32;T&gt;
+<anchor xml:id="_usefull_8cpp_source_1l00042"/><link linkend="_usefull_8h_1ae7931f607a0b0355ffcd361c34fa8e40">00042</link> <emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_usefull_8cpp_1a02adc2f958f7713a7f3a05b7f4080500">_getline</link>(T&amp;&#32;input,&#32;<emphasis role="keywordtype">string</emphasis>&amp;&#32;str,&#32;<emphasis role="keywordtype">char</emphasis>&#32;delim)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00043"/>00043 &#32;&#32;&#32;&#32;str.clear();
+<anchor xml:id="_usefull_8cpp_source_1l00044"/>00044 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">char</emphasis>&#32;ch;
+<anchor xml:id="_usefull_8cpp_source_1l00045"/>00045 
+<anchor xml:id="_usefull_8cpp_source_1l00046"/>00046 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;<emphasis role="keyword">constexpr</emphasis>&#32;(is_same&lt;T,&#32;string&gt;::value)&#32;{&#32;<emphasis role="comment">//&#32;Handle&#32;std::string&#32;as&#32;input</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00047"/>00047 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;istringstream&#32;stream(input);&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Convert&#32;string&#32;to&#32;stream</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00048"/>00048 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(stream.get(ch)&#32;&amp;&amp;&#32;ch&#32;!=&#32;delim)&#32;&#32;<emphasis role="comment">//&#32;Read&#32;until&#32;delimiter</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00049"/>00049 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str&#32;+=&#32;ch;
+<anchor xml:id="_usefull_8cpp_source_1l00050"/>00050 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00051"/>00051 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{&#32;&#32;<emphasis role="comment">//&#32;Handle&#32;std::istream&#32;and&#32;derived&#32;types&#32;(e.g.,&#32;ifstream)</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00052"/>00052 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">static_assert</emphasis>(is_base_of&lt;istream,&#32;T&gt;::value,&#32;<emphasis role="stringliteral">&quot;Input&#32;must&#32;be&#32;an&#32;istream&#32;or&#32;string&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00053"/>00053 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(input.get(ch)&#32;&amp;&amp;&#32;ch&#32;!=&#32;delim)&#32;&#32;&#32;<emphasis role="comment">//&#32;Read&#32;from&#32;stream&#32;until&#32;delimiter</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00054"/>00054 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;str&#32;+=&#32;ch;
+<anchor xml:id="_usefull_8cpp_source_1l00055"/>00055 
+<anchor xml:id="_usefull_8cpp_source_1l00056"/>00056 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(str.empty()&#32;&amp;&amp;&#32;input.fail())&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Set&#32;failbit&#32;if&#32;no&#32;data&#32;was&#32;read</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00057"/>00057 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;input.setstate(ios::failbit);
+<anchor xml:id="_usefull_8cpp_source_1l00058"/>00058 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00059"/>00059 
+<anchor xml:id="_usefull_8cpp_source_1l00060"/>00060 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;!str.empty();&#32;&#32;<emphasis role="comment">//&#32;Return&#32;true&#32;if&#32;something&#32;was&#32;read,&#32;false&#32;otherwise</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00061"/>00061 }
+<anchor xml:id="_usefull_8cpp_source_1l00062"/>00062 
+<anchor xml:id="_usefull_8cpp_source_1l00069"/><link linkend="_usefull_8h_1afdce14c77b9cb933b91043b990cadf0a">00069</link> vector&lt;string&gt;&#32;<link linkend="_usefull_8cpp_1a581bf3f1c0a66256cdede455b2b6a36e">_scanline</link>(<emphasis role="keywordtype">string</emphasis>&amp;&#32;line,&#32;<emphasis role="keywordtype">char</emphasis>&#32;delim)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00070"/>00070 &#32;&#32;&#32;&#32;vector&lt;string&gt;&#32;arr&#32;=&#32;{};
+<anchor xml:id="_usefull_8cpp_source_1l00071"/>00071 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;aux;
+<anchor xml:id="_usefull_8cpp_source_1l00072"/>00072 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(<link linkend="_usefull_8cpp_1a02adc2f958f7713a7f3a05b7f4080500">_getline</link>(line,&#32;aux,&#32;delim))
+<anchor xml:id="_usefull_8cpp_source_1l00073"/>00073 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!aux.empty())
+<anchor xml:id="_usefull_8cpp_source_1l00074"/>00074 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;arr.push_back(aux);
+<anchor xml:id="_usefull_8cpp_source_1l00075"/>00075 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;arr;
+<anchor xml:id="_usefull_8cpp_source_1l00076"/>00076 }
+<anchor xml:id="_usefull_8cpp_source_1l00077"/>00077 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00078"/>00078 
+<anchor xml:id="_usefull_8cpp_source_1l00079"/>00079 <emphasis role="preprocessor">#pragma&#32;region&#32;menu</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00084"/><link linkend="_usefull_8h_1a0354430e86a2aa2578a1934e8d8c08bd">00084</link> <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(<emphasis role="keywordtype">int</emphasis>&#32;color)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00085"/>00085 &#32;&#32;&#32;&#32;SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE),&#32;color);
+<anchor xml:id="_usefull_8cpp_source_1l00086"/>00086 }
+<anchor xml:id="_usefull_8cpp_source_1l00087"/>00087 
+<anchor xml:id="_usefull_8cpp_source_1l00095"/><link linkend="_usefull_8h_1a34a01e53a778ee5f7c8278685aa46517">00095</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_usefull_8cpp_1a34a01e53a778ee5f7c8278685aa46517">menu</link>(vector&lt;function&lt;<emphasis role="keywordtype">void</emphasis>()&gt;&gt;&#32;func_arr,&#32;vector&lt;string&gt;&#32;menu_opt,&#32;<emphasis role="keywordtype">string</emphasis>&#32;menu_name)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00096"/>00096 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;isMain&#32;=&#32;menu_name&#32;==&#32;<emphasis role="stringliteral">&quot;Main&quot;</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00097"/>00097 
+<anchor xml:id="_usefull_8cpp_source_1l00098"/>00098 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!isMain)&#32;menu_opt.insert(menu_opt.begin(),&#32;<emphasis role="stringliteral">&quot;Back&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00099"/>00099 &#32;&#32;&#32;&#32;menu_opt.push_back(<emphasis role="stringliteral">&quot;Exit&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00100"/>00100 &#32;&#32;&#32;&#32;func_arr.push_back([]()&#32;{&#32;exit(0);&#32;});
+<anchor xml:id="_usefull_8cpp_source_1l00101"/>00101 
+<anchor xml:id="_usefull_8cpp_source_1l00102"/>00102 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">do</emphasis>&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00103"/>00103 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;selectedIndex&#32;=&#32;0;
+<anchor xml:id="_usefull_8cpp_source_1l00104"/>00104 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">char</emphasis>&#32;key;
+<anchor xml:id="_usefull_8cpp_source_1l00105"/>00105 
+<anchor xml:id="_usefull_8cpp_source_1l00106"/>00106 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(<emphasis role="keyword">true</emphasis>)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00107"/>00107 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;system(<emphasis role="stringliteral">&quot;cls&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00108"/>00108 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(11);
+<anchor xml:id="_usefull_8cpp_source_1l00109"/>00109 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;style(count_if(menu_name.begin(),&#32;menu_name.end(),&#32;[](<emphasis role="keywordtype">char</emphasis>&#32;ch)&#32;{&#32;return&#32;ch&#32;!=&#32;<emphasis role="stringliteral">&apos;&#32;&apos;</emphasis>;&#32;}),&#32;<emphasis role="charliteral">&apos;=&apos;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00110"/>00110 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;#==&quot;</emphasis>&#32;&lt;&lt;&#32;style&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;========#\n|&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;menu_name&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;&apos;s&#32;Menu&#32;&#32;|\n#==&quot;</emphasis>&#32;&lt;&lt;&#32;style&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;========#\n&quot;</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00111"/>00111 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(15);
+<anchor xml:id="_usefull_8cpp_source_1l00112"/>00112 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Use&#32;&lt;UP&gt;&#32;&amp;&#32;&lt;DOWN&gt;&#32;para&#32;navegar,&#32;&lt;ENTER&gt;&#32;para&#32;selecionar.\n&quot;</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00113"/>00113 
+<anchor xml:id="_usefull_8cpp_source_1l00114"/>00114 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keywordtype">size_t</emphasis>&#32;i&#32;=&#32;0;&#32;i&#32;&lt;&#32;menu_opt.size();&#32;++i)&#32;{&#32;<emphasis role="comment">//&#32;Print&#32;menu&#32;options</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00115"/>00115 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(i&#32;==&#32;selectedIndex&#32;?&#32;10&#32;:&#32;15);
+<anchor xml:id="_usefull_8cpp_source_1l00116"/>00116 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;(i&#32;==&#32;selectedIndex&#32;?&#32;<emphasis role="stringliteral">&quot;&gt;&#32;&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;&#32;&#32;&quot;</emphasis>)&#32;&lt;&lt;&#32;menu_opt[i]&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_usefull_8cpp_source_1l00117"/>00117 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00118"/>00118 
+<anchor xml:id="_usefull_8cpp_source_1l00119"/>00119 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;key&#32;=&#32;_getch();
+<anchor xml:id="_usefull_8cpp_source_1l00120"/>00120 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1a4938c0ed65b4eaf781b6f6308aee623c">EX_KEY</link>)&#32;{&#32;<emphasis role="comment">//&#32;Se&#32;for&#32;tecla&#32;de&#32;navegação&#32;(arrow&#32;key)</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00121"/>00121 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;key&#32;=&#32;_getch();
+<anchor xml:id="_usefull_8cpp_source_1l00122"/>00122 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1a1a2d53733dd172942d9e255989fa29a0">UP_ARR</link>)
+<anchor xml:id="_usefull_8cpp_source_1l00123"/>00123 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;selectedIndex&#32;=&#32;(selectedIndex&#32;&gt;&#32;0)&#32;?&#32;selectedIndex&#32;-&#32;1&#32;:&#32;((int)menu_opt.size())&#32;-&#32;1;
+<anchor xml:id="_usefull_8cpp_source_1l00124"/>00124 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1a5d5b260fb14eda949ff331fb18857caa">DOWN_ARR</link>)
+<anchor xml:id="_usefull_8cpp_source_1l00125"/>00125 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;selectedIndex&#32;=&#32;(selectedIndex&#32;&lt;&#32;((int)menu_opt.size())&#32;-&#32;1)&#32;?&#32;selectedIndex&#32;+&#32;1&#32;:&#32;0;
+<anchor xml:id="_usefull_8cpp_source_1l00126"/>00126 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00127"/>00127 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1af4bced5cf8ed55746d4b5d34f9a0fe39">ENTER</link>)&#32;<emphasis role="comment">//&#32;Se&#32;for&#32;ENTER,&#32;sair&#32;do&#32;loop</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00128"/>00128 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">break</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00129"/>00129 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00130"/>00130 
+<anchor xml:id="_usefull_8cpp_source_1l00131"/>00131 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!isMain&#32;&amp;&amp;&#32;!selectedIndex)&#32;<emphasis role="keywordflow">return</emphasis>&#32;0;
+<anchor xml:id="_usefull_8cpp_source_1l00132"/>00132 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00133"/>00133 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;system(<emphasis role="stringliteral">&quot;cls&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00134"/>00134 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;func_arr[selectedIndex&#32;-&#32;(isMain&#32;?&#32;0&#32;:&#32;1)]();
+<anchor xml:id="_usefull_8cpp_source_1l00135"/>00135 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(selectedIndex)&#32;_getch();
+<anchor xml:id="_usefull_8cpp_source_1l00136"/>00136 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00137"/>00137 &#32;&#32;&#32;&#32;}&#32;<emphasis role="keywordflow">while</emphasis>&#32;(<emphasis role="keyword">true</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00138"/>00138 }
+<anchor xml:id="_usefull_8cpp_source_1l00139"/>00139 
+<anchor xml:id="_usefull_8cpp_source_1l00146"/><link linkend="_usefull_8h_1a172e51c8d0588d88e02656eaf3784350">00146</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_usefull_8cpp_1a172e51c8d0588d88e02656eaf3784350">opt_menu</link>(vector&lt;string&gt;&#32;menu_opt,&#32;<emphasis role="keywordtype">string</emphasis>&#32;title)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00147"/>00147 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;selectedIndex&#32;=&#32;0;
+<anchor xml:id="_usefull_8cpp_source_1l00148"/>00148 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">char</emphasis>&#32;key;
+<anchor xml:id="_usefull_8cpp_source_1l00149"/>00149 
+<anchor xml:id="_usefull_8cpp_source_1l00150"/>00150 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">while</emphasis>&#32;(<emphasis role="keyword">true</emphasis>)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00151"/>00151 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;system(<emphasis role="stringliteral">&quot;cls&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00152"/>00152 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(11);
+<anchor xml:id="_usefull_8cpp_source_1l00153"/>00153 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;=====&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;title&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;&#32;=====&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_usefull_8cpp_source_1l00154"/>00154 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(15);
+<anchor xml:id="_usefull_8cpp_source_1l00155"/>00155 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Use&#32;&lt;LEFT&gt;&#32;&amp;&#32;&lt;RIGHT&gt;&#32;to&#32;navigate,&#32;&lt;ENTER&gt;&#32;to&#32;select.\n\n&quot;</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00156"/>00156 
+<anchor xml:id="_usefull_8cpp_source_1l00157"/>00157 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keywordtype">size_t</emphasis>&#32;i&#32;=&#32;0;&#32;i&#32;&lt;&#32;menu_opt.size();&#32;++i)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00158"/>00158 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<link linkend="_usefull_8cpp_1a0354430e86a2aa2578a1934e8d8c08bd">setTextColor</link>(i&#32;==&#32;selectedIndex&#32;?&#32;10&#32;:&#32;15);
+<anchor xml:id="_usefull_8cpp_source_1l00159"/>00159 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;(i&#32;==&#32;selectedIndex&#32;?&#32;<emphasis role="stringliteral">&quot;&#32;[&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;&#32;&#32;&quot;</emphasis>)&#32;&lt;&lt;&#32;menu_opt[i]&#32;&lt;&lt;&#32;(i&#32;==&#32;selectedIndex&#32;?&#32;<emphasis role="stringliteral">&quot;]&#32;&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;&#32;&#32;&quot;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00160"/>00160 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;((i&#32;+&#32;1)&#32;%&#32;4&#32;==&#32;0)&#32;<emphasis role="comment">//&#32;opt&#32;number&#32;per&#32;line&#32;[4]</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00161"/>00161 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_usefull_8cpp_source_1l00162"/>00162 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00163"/>00163 
+<anchor xml:id="_usefull_8cpp_source_1l00164"/>00164 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;key&#32;=&#32;_getch();
+<anchor xml:id="_usefull_8cpp_source_1l00165"/>00165 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1a4938c0ed65b4eaf781b6f6308aee623c">EX_KEY</link>)&#32;{&#32;<emphasis role="comment">//&#32;Se&#32;for&#32;tecla&#32;de&#32;navegação&#32;(arrow&#32;key)</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00166"/>00166 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;key&#32;=&#32;_getch();
+<anchor xml:id="_usefull_8cpp_source_1l00167"/>00167 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1a2f0b803bfb4fcc39d3ad0d3601f3e7c7">LEFT_ARR</link>)
+<anchor xml:id="_usefull_8cpp_source_1l00168"/>00168 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;selectedIndex&#32;=&#32;(selectedIndex&#32;&gt;&#32;0)&#32;?&#32;selectedIndex&#32;-&#32;1&#32;:&#32;((int)menu_opt.size())&#32;-&#32;1;
+<anchor xml:id="_usefull_8cpp_source_1l00169"/>00169 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1a1c745c93d295a3cb445c4b387867e376">RIGHT_ARR</link>)
+<anchor xml:id="_usefull_8cpp_source_1l00170"/>00170 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;selectedIndex&#32;=&#32;(selectedIndex&#32;&lt;&#32;((int)menu_opt.size())&#32;-&#32;1)&#32;?&#32;selectedIndex&#32;+&#32;1&#32;:&#32;0;
+<anchor xml:id="_usefull_8cpp_source_1l00171"/>00171 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00172"/>00172 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(key&#32;==&#32;<link linkend="_usefull_8h_1af4bced5cf8ed55746d4b5d34f9a0fe39">ENTER</link>)&#32;<emphasis role="comment">//&#32;Se&#32;for&#32;ENTER,&#32;sair&#32;do&#32;loop</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00173"/>00173 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">break</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00174"/>00174 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00175"/>00175 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;selectedIndex;
+<anchor xml:id="_usefull_8cpp_source_1l00176"/>00176 }
+<anchor xml:id="_usefull_8cpp_source_1l00177"/>00177 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00178"/>00178 
+<anchor xml:id="_usefull_8cpp_source_1l00179"/>00179 <emphasis role="preprocessor">#pragma&#32;region&#32;DATE</emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00180"/><link linkend="_usefull_8cpp_1af08ec37a8c99d747fb60fa15bc28678b">00180</link> <emphasis role="preprocessor">#define&#32;_CRT_SECURE_NO_WARNINGS</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_usefull_8cpp_source_1l00185"/><link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">00185</link> <link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date::Date</link>()&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00186"/>00186 &#32;&#32;&#32;&#32;time_t&#32;t&#32;=&#32;time(NULL);
+<anchor xml:id="_usefull_8cpp_source_1l00187"/>00187 &#32;&#32;&#32;&#32;tm*&#32;localTime&#32;=&#32;localtime(&amp;t);
+<anchor xml:id="_usefull_8cpp_source_1l00188"/>00188 
+<anchor xml:id="_usefull_8cpp_source_1l00189"/>00189 &#32;&#32;&#32;&#32;day&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;3);
+<anchor xml:id="_usefull_8cpp_source_1l00190"/>00190 &#32;&#32;&#32;&#32;month&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;3);
+<anchor xml:id="_usefull_8cpp_source_1l00191"/>00191 &#32;&#32;&#32;&#32;year&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;5);
+<anchor xml:id="_usefull_8cpp_source_1l00192"/>00192 
+<anchor xml:id="_usefull_8cpp_source_1l00193"/>00193 &#32;&#32;&#32;&#32;snprintf(day,&#32;3,&#32;<emphasis role="stringliteral">&quot;%02d&quot;</emphasis>,&#32;localTime-&gt;tm_mday);
+<anchor xml:id="_usefull_8cpp_source_1l00194"/>00194 &#32;&#32;&#32;&#32;snprintf(month,&#32;3,&#32;<emphasis role="stringliteral">&quot;%02d&quot;</emphasis>,&#32;localTime-&gt;tm_mon&#32;+&#32;1);
+<anchor xml:id="_usefull_8cpp_source_1l00195"/>00195 &#32;&#32;&#32;&#32;snprintf(year,&#32;5,&#32;<emphasis role="stringliteral">&quot;%04d&quot;</emphasis>,&#32;localTime-&gt;tm_year&#32;+&#32;1900);
+<anchor xml:id="_usefull_8cpp_source_1l00196"/>00196 }
+<anchor xml:id="_usefull_8cpp_source_1l00197"/>00197 
+<anchor xml:id="_usefull_8cpp_source_1l00202"/><link linkend="_class_date_1ac56ef1a34434d2d8393e166af89e445d">00202</link> <link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date::Date</link>(<emphasis role="keywordtype">string</emphasis>&#32;str_date)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00203"/>00203 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;aux;
+<anchor xml:id="_usefull_8cpp_source_1l00204"/>00204 &#32;&#32;&#32;&#32;stringstream&#32;ss(str_date);
+<anchor xml:id="_usefull_8cpp_source_1l00205"/>00205 
+<anchor xml:id="_usefull_8cpp_source_1l00206"/>00206 &#32;&#32;&#32;&#32;getline(ss,&#32;aux,&#32;<emphasis role="charliteral">&apos;-&apos;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00207"/>00207 &#32;&#32;&#32;&#32;day&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(aux.length()&#32;+&#32;1);
+<anchor xml:id="_usefull_8cpp_source_1l00208"/>00208 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(day)&#32;strcpy(day,&#32;aux.c_str());
+<anchor xml:id="_usefull_8cpp_source_1l00209"/>00209 
+<anchor xml:id="_usefull_8cpp_source_1l00210"/>00210 &#32;&#32;&#32;&#32;getline(ss,&#32;aux,&#32;<emphasis role="charliteral">&apos;-&apos;</emphasis>);
+<anchor xml:id="_usefull_8cpp_source_1l00211"/>00211 &#32;&#32;&#32;&#32;month&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(aux.length()&#32;+&#32;1);
+<anchor xml:id="_usefull_8cpp_source_1l00212"/>00212 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(month)&#32;strcpy(month,&#32;aux.c_str());
+<anchor xml:id="_usefull_8cpp_source_1l00213"/>00213 
+<anchor xml:id="_usefull_8cpp_source_1l00214"/>00214 &#32;&#32;&#32;&#32;getline(ss,&#32;aux);
+<anchor xml:id="_usefull_8cpp_source_1l00215"/>00215 &#32;&#32;&#32;&#32;year&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(aux.length()&#32;+&#32;1);
+<anchor xml:id="_usefull_8cpp_source_1l00216"/>00216 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(year)&#32;strcpy(year,&#32;aux.c_str());
+<anchor xml:id="_usefull_8cpp_source_1l00217"/>00217 }
+<anchor xml:id="_usefull_8cpp_source_1l00218"/>00218 
+<anchor xml:id="_usefull_8cpp_source_1l00223"/><link linkend="_class_date_1ad1681dbf884ecb551623b7237fae2296">00223</link> <link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date::Date</link>(<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>&amp;&#32;s_date)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00224"/>00224 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(!s_date.<link linkend="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c">valid</link>())&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00225"/>00225 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cerr&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Invalid&#32;Date!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_usefull_8cpp_source_1l00226"/>00226 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00227"/>00227 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00228"/>00228 &#32;&#32;&#32;&#32;day&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;3);
+<anchor xml:id="_usefull_8cpp_source_1l00229"/>00229 &#32;&#32;&#32;&#32;month&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;3);
+<anchor xml:id="_usefull_8cpp_source_1l00230"/>00230 &#32;&#32;&#32;&#32;year&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;5);
+<anchor xml:id="_usefull_8cpp_source_1l00231"/>00231 
+<anchor xml:id="_usefull_8cpp_source_1l00232"/>00232 &#32;&#32;&#32;&#32;snprintf(day,&#32;3,&#32;<emphasis role="stringliteral">&quot;%s&quot;</emphasis>,&#32;s_date.day);
+<anchor xml:id="_usefull_8cpp_source_1l00233"/>00233 &#32;&#32;&#32;&#32;snprintf(month,&#32;3,&#32;<emphasis role="stringliteral">&quot;%s&quot;</emphasis>,&#32;s_date.month);
+<anchor xml:id="_usefull_8cpp_source_1l00234"/>00234 &#32;&#32;&#32;&#32;snprintf(year,&#32;5,&#32;<emphasis role="stringliteral">&quot;%s&quot;</emphasis>,&#32;s_date.year);
+<anchor xml:id="_usefull_8cpp_source_1l00235"/>00235 }
+<anchor xml:id="_usefull_8cpp_source_1l00236"/>00236 
+<anchor xml:id="_usefull_8cpp_source_1l00241"/><link linkend="_class_date_1ae2790e336c95f0b15e7a13418beeca6c">00241</link> <link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date::Date</link>(<emphasis role="keywordtype">float</emphasis>&#32;dead_line)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00242"/>00242 &#32;&#32;&#32;&#32;time_t&#32;t&#32;=&#32;time(NULL);
+<anchor xml:id="_usefull_8cpp_source_1l00243"/>00243 &#32;&#32;&#32;&#32;tm*&#32;localTime&#32;=&#32;localtime(&amp;t);
+<anchor xml:id="_usefull_8cpp_source_1l00244"/>00244 
+<anchor xml:id="_usefull_8cpp_source_1l00245"/>00245 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;daysToAdd&#32;=&#32;<emphasis role="keyword">static_cast&lt;</emphasis><emphasis role="keywordtype">int</emphasis><emphasis role="keyword">&gt;</emphasis>(dead_line);
+<anchor xml:id="_usefull_8cpp_source_1l00246"/>00246 
+<anchor xml:id="_usefull_8cpp_source_1l00247"/>00247 &#32;&#32;&#32;&#32;localTime-&gt;tm_mday&#32;+=&#32;daysToAdd&#32;+&#32;(dead_line&#32;-&#32;daysToAdd&#32;&gt;=&#32;0.5f);
+<anchor xml:id="_usefull_8cpp_source_1l00248"/>00248 
+<anchor xml:id="_usefull_8cpp_source_1l00249"/>00249 &#32;&#32;&#32;&#32;mktime(localTime);
+<anchor xml:id="_usefull_8cpp_source_1l00250"/>00250 
+<anchor xml:id="_usefull_8cpp_source_1l00251"/>00251 &#32;&#32;&#32;&#32;day&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;3);
+<anchor xml:id="_usefull_8cpp_source_1l00252"/>00252 &#32;&#32;&#32;&#32;month&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;3);
+<anchor xml:id="_usefull_8cpp_source_1l00253"/>00253 &#32;&#32;&#32;&#32;year&#32;=&#32;(<emphasis role="keywordtype">char</emphasis>*)malloc(<emphasis role="keyword">sizeof</emphasis>(<emphasis role="keywordtype">char</emphasis>)&#32;*&#32;5);
+<anchor xml:id="_usefull_8cpp_source_1l00254"/>00254 
+<anchor xml:id="_usefull_8cpp_source_1l00255"/>00255 &#32;&#32;&#32;&#32;snprintf(day,&#32;3,&#32;<emphasis role="stringliteral">&quot;%2d&quot;</emphasis>,&#32;localTime-&gt;tm_mday);
+<anchor xml:id="_usefull_8cpp_source_1l00256"/>00256 &#32;&#32;&#32;&#32;snprintf(month,&#32;3,&#32;<emphasis role="stringliteral">&quot;%2d&quot;</emphasis>,&#32;localTime-&gt;tm_mon&#32;+&#32;1);
+<anchor xml:id="_usefull_8cpp_source_1l00257"/>00257 &#32;&#32;&#32;&#32;snprintf(year,&#32;5,&#32;<emphasis role="stringliteral">&quot;%4d&quot;</emphasis>,&#32;localTime-&gt;tm_year&#32;+&#32;1900);
+<anchor xml:id="_usefull_8cpp_source_1l00258"/>00258 }
+<anchor xml:id="_usefull_8cpp_source_1l00259"/>00259 
+<anchor xml:id="_usefull_8cpp_source_1l00263"/><link linkend="_class_date_1ade4b469433b7966cc034cbcc6799233b">00263</link> <link linkend="_class_date_1ade4b469433b7966cc034cbcc6799233b">Date::~Date</link>()&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00264"/>00264 &#32;&#32;&#32;&#32;free(day);
+<anchor xml:id="_usefull_8cpp_source_1l00265"/>00265 &#32;&#32;&#32;&#32;free(month);
+<anchor xml:id="_usefull_8cpp_source_1l00266"/>00266 &#32;&#32;&#32;&#32;free(year);
+<anchor xml:id="_usefull_8cpp_source_1l00267"/>00267 }
+<anchor xml:id="_usefull_8cpp_source_1l00268"/>00268 
+<anchor xml:id="_usefull_8cpp_source_1l00274"/><link linkend="_class_date_1a6836ebf599fcfde2c21068074995326c">00274</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6">Date::_date</link>(<emphasis role="keywordtype">char</emphasis>&#32;opt)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00275"/>00275 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">switch</emphasis>&#32;(opt)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00276"/>00276 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<emphasis role="charliteral">&apos;d&apos;</emphasis>:&#32;<emphasis role="keywordflow">return</emphasis>&#32;atoi(day);
+<anchor xml:id="_usefull_8cpp_source_1l00277"/>00277 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<emphasis role="charliteral">&apos;m&apos;</emphasis>:&#32;<emphasis role="keywordflow">return</emphasis>&#32;atoi(month);
+<anchor xml:id="_usefull_8cpp_source_1l00278"/>00278 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<emphasis role="charliteral">&apos;y&apos;</emphasis>:&#32;<emphasis role="keywordflow">return</emphasis>&#32;atoi(year);
+<anchor xml:id="_usefull_8cpp_source_1l00279"/>00279 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">default</emphasis>:&#32;<emphasis role="keywordflow">return</emphasis>&#32;NULL;
+<anchor xml:id="_usefull_8cpp_source_1l00280"/>00280 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_usefull_8cpp_source_1l00281"/>00281 }
+<anchor xml:id="_usefull_8cpp_source_1l00282"/>00282 
+<anchor xml:id="_usefull_8cpp_source_1l00287"/><link linkend="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6">00287</link> <emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_date_1a3ceacc8efa10d7d028cd495795da3bb6">Date::_date</link>()&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00288"/>00288 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;string(day)&#32;+&#32;<emphasis role="stringliteral">&quot;-&quot;</emphasis>&#32;+&#32;string(month)&#32;+&#32;<emphasis role="stringliteral">&quot;-&quot;</emphasis>&#32;+&#32;string(year)&#32;+&#32;<emphasis role="stringliteral">&quot;\0&quot;</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00289"/>00289 }
+<anchor xml:id="_usefull_8cpp_source_1l00290"/>00290 
+<anchor xml:id="_usefull_8cpp_source_1l00295"/><link linkend="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c">00295</link> <emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_date_1aac550f4cabb06d83c27e3149f5c4f28c">Date::valid</link>()&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00296"/>00296 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;validD&#32;=&#32;<emphasis role="keyword">false</emphasis>;
+<anchor xml:id="_usefull_8cpp_source_1l00297"/>00297 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;_y&#32;=&#32;atoi(year),&#32;_m&#32;=&#32;atoi(month),&#32;_d&#32;=&#32;atoi(day);
+<anchor xml:id="_usefull_8cpp_source_1l00298"/>00298 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;(_m&#32;==&#32;2)
+<anchor xml:id="_usefull_8cpp_source_1l00299"/>00299 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;validD&#32;=&#32;(_d&#32;&gt;=&#32;1&#32;&amp;&amp;&#32;_d&#32;&lt;=&#32;(is_leap_year()&#32;?&#32;29&#32;:&#32;28));
+<anchor xml:id="_usefull_8cpp_source_1l00300"/>00300 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(_m&#32;==&#32;1&#32;||&#32;_m&#32;==&#32;3&#32;||&#32;_m&#32;==&#32;5&#32;||&#32;_m&#32;==&#32;7&#32;||&#32;_m&#32;==&#32;8&#32;||&#32;_m&#32;==&#32;10&#32;||&#32;_m&#32;==&#32;12)
+<anchor xml:id="_usefull_8cpp_source_1l00301"/>00301 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;validD&#32;=&#32;(_d&#32;&gt;=&#32;1&#32;&amp;&amp;&#32;_d&#32;&lt;=&#32;31);
+<anchor xml:id="_usefull_8cpp_source_1l00302"/>00302 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>&#32;<emphasis role="keywordflow">if</emphasis>&#32;(_m&#32;==&#32;4&#32;||&#32;_m&#32;==&#32;6&#32;||&#32;_m&#32;==&#32;9&#32;||&#32;_m&#32;==&#32;11)
+<anchor xml:id="_usefull_8cpp_source_1l00303"/>00303 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;validD&#32;=&#32;(_d&#32;&gt;=&#32;1&#32;&amp;&amp;&#32;_d&#32;&lt;=&#32;30);
+<anchor xml:id="_usefull_8cpp_source_1l00304"/>00304 
+<anchor xml:id="_usefull_8cpp_source_1l00305"/>00305 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;!(_m&#32;&lt;&#32;1&#32;||&#32;_m&#32;&gt;&#32;12)&#32;&amp;&amp;&#32;validD;
+<anchor xml:id="_usefull_8cpp_source_1l00306"/>00306 }
+<anchor xml:id="_usefull_8cpp_source_1l00307"/>00307 
+<anchor xml:id="_usefull_8cpp_source_1l00312"/><link linkend="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe">00312</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe">Date::days_since_start</link>()&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00313"/>00313 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;days_in_month[]&#32;=&#32;{&#32;31,&#32;28,&#32;31,&#32;30,&#32;31,&#32;30,&#32;31,&#32;31,&#32;30,&#32;31,&#32;30,&#32;31&#32;};
+<anchor xml:id="_usefull_8cpp_source_1l00314"/>00314 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;aux&#32;=&#32;atoi(day);
+<anchor xml:id="_usefull_8cpp_source_1l00315"/>00315 
+<anchor xml:id="_usefull_8cpp_source_1l00316"/>00316 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keywordtype">int</emphasis>&#32;i&#32;=&#32;0;&#32;i&#32;&lt;&#32;atoi(month)&#32;-&#32;1;&#32;++i)
+<anchor xml:id="_usefull_8cpp_source_1l00317"/>00317 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;aux&#32;+=&#32;(i&#32;==&#32;1&#32;&amp;&amp;&#32;is_leap_year())&#32;?&#32;29&#32;:&#32;days_in_month[i];
+<anchor xml:id="_usefull_8cpp_source_1l00318"/>00318 
+<anchor xml:id="_usefull_8cpp_source_1l00319"/>00319 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keywordtype">int</emphasis>&#32;i&#32;=&#32;0;&#32;i&#32;&lt;&#32;atoi(year);&#32;++i)
+<anchor xml:id="_usefull_8cpp_source_1l00320"/>00320 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;aux&#32;+=&#32;(is_leap_year()&#32;?&#32;366&#32;:&#32;365);
+<anchor xml:id="_usefull_8cpp_source_1l00321"/>00321 
+<anchor xml:id="_usefull_8cpp_source_1l00322"/>00322 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;aux;
+<anchor xml:id="_usefull_8cpp_source_1l00323"/>00323 }
+<anchor xml:id="_usefull_8cpp_source_1l00324"/>00324 
+<anchor xml:id="_usefull_8cpp_source_1l00330"/><link linkend="_class_date_1acfd4b18c84124a64ca93b7c5a1ac553f">00330</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_date_1acfd4b18c84124a64ca93b7c5a1ac553f">Date::operator-</link>(<link linkend="_class_date_1a4e59ed4ba66eec61c27460c5d09fa1bd">Date</link>&amp;&#32;other)&#32;{
+<anchor xml:id="_usefull_8cpp_source_1l00331"/>00331 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;abs(this-&gt;<link linkend="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe">days_since_start</link>()&#32;-&#32;other.<link linkend="_class_date_1a30bfd54119c8be41c2a4b8f24c2f72fe">days_since_start</link>());
+<anchor xml:id="_usefull_8cpp_source_1l00332"/>00332 }
+<anchor xml:id="_usefull_8cpp_source_1l00333"/>00333 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+</programlisting></section>

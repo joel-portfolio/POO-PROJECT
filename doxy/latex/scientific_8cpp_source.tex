@@ -1,0 +1,231 @@
+\doxysection{scientific.\+cpp}
+\hypertarget{scientific_8cpp_source}{}\label{scientific_8cpp_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/scientific.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/scientific.cpp}}
+\mbox{\hyperlink{scientific_8cpp}{Ir para a documenta√ß√£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00013}00013\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{scientific_8h}{./scientific.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00014}00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{gen__list_8h}{./gen\_list.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00015}00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{educational_8h}{./educational.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00016}00016\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{scifi_8h}{./scifi.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00017}00017\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00018}00018\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ \mbox{\hyperlink{book_8cpp_ae2cbc18b6044e8991052d4fc32cbd7ab}{i\_l}};\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00028}00028\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00029}\mbox{\hyperlink{scientific_8h_acd245f3d7d5f194af865fe513584008f}{00029}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{scientific_8cpp_acd245f3d7d5f194af865fe513584008f}{cmpSBFieldStudy}}(T*\ s1,\ T*\ s2)\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00030}00030\ \ \ \ \ \mbox{\hyperlink{class_scientific}{Scientific}}*\ c1\ =\ (\mbox{\hyperlink{class_scientific}{Scientific}}*)s1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00031}00031\ \ \ \ \ \mbox{\hyperlink{class_scientific}{Scientific}}*\ c2\ =\ (\mbox{\hyperlink{class_scientific}{Scientific}}*)s2;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00032}00032\ \ \ \ \ \textcolor{keywordflow}{return}\ c1-\/>\mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{\_field\_of\_study}}().compare(c2-\/>\mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{\_field\_of\_study}}());}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00033}00033\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00034}00034\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00043}00043\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00044}\mbox{\hyperlink{scientific_8h_aa216bd960108d786a20301593467e70d}{00044}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{scientific_8cpp_aa216bd960108d786a20301593467e70d}{cmpSBFieldStudybyISBN}}(T*\ s1,\ T*\ s2)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00045}00045\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00046}00046\ \ \ \ \ \textcolor{keywordflow}{if}\ (!s1\ ||\ !s2)\ \textcolor{keywordflow}{return}\ 0;\ \textcolor{comment}{//\ Evita\ ponteiros\ nulos}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00048}00048\ \ \ \ \ \mbox{\hyperlink{class_scientific}{Scientific}}*\ sc1\ =\ (\mbox{\hyperlink{class_scientific}{Scientific}}*)s1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00049}00049\ \ \ \ \ \mbox{\hyperlink{class_scientific}{Scientific}}*\ sc2\ =\ (\mbox{\hyperlink{class_scientific}{Scientific}}*)s2;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00051}00051\ \ \ \ \ \textcolor{keywordflow}{if}\ (!sc1\ ||\ !sc2)\ \textcolor{keywordflow}{return}\ 0;\ \textcolor{comment}{//\ Garante\ que\ os\ objetos\ s„o da\ classe\ correta}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00053}00053\ \ \ \ \ \textcolor{comment}{//\ ComparaÁ„o\ prim·ria\ pelo\ campo\ de\ estudo}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00054}00054\ \ \ \ \ \textcolor{keywordtype}{int}\ cmp\ =\ sc1-\/>\mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{\_field\_of\_study}}().compare(sc2-\/>\mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{\_field\_of\_study}}());}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00055}00055\ \ \ \ \ \textcolor{keywordflow}{if}\ (cmp\ !=\ 0)\ \textcolor{keywordflow}{return}\ cmp;\ \textcolor{comment}{//\ Se\ forem\ diferentes,\ retorna\ o\ resultado}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00057}00057\ \ \ \ \ \textcolor{comment}{//\ Se\ os\ campos\ de\ estudo\ forem\ iguais,\ compara\ pelo\ ISBN}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00058}00058\ \ \ \ \ \textcolor{keywordflow}{return}\ (sc1-\/>\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}()\ <\ sc2-\/>\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}())\ ?\ -\/1\ :\ (sc1-\/>\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}()\ >\ sc2-\/>\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}()\ ?\ 1\ :\ 0);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00059}00059\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00066}\mbox{\hyperlink{class_scientific_ade5f05837012be1ede9d804cd46b45dc}{00066}}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific::Scientific}}(\textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{\_field\_of\_study}})}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00067}00067\ \ \ \ \ :\ \mbox{\hyperlink{class_book_a29a30274c93c306068a96a96bc7988d9}{Book}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00068}00068\ \ \ \ \ field\_of\_study\ =\ \mbox{\hyperlink{class_scientific_a13a790dc864e2c84c11d1ba26aeeaa5f}{\_field\_of\_study}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00069}00069\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00074}\mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{00074}}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific::Scientific}}()\ :\ \mbox{\hyperlink{class_book_a29a30274c93c306068a96a96bc7988d9}{Book}}()\ \{\}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00075}00075\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00081}\mbox{\hyperlink{class_scientific_a927878d6ab7e37ed8241456b3d0abf2d}{00081}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_scientific_a927878d6ab7e37ed8241456b3d0abf2d}{Scientific::\_menu}}()}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00082}00082\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00083}00083\ \ \ \ \ vector<function<void()>>\ func\_arr\ =\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00084}00084\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_scientific_aa8c2732b622318130b38e4b517d836d0}{addItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00085}00085\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_scientific_a3cda94c472ed7aaeeaebab11f16abbd7}{removeItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00086}00086\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_scientific_a7f5883d8f37a5ae2860a0be140ac2d26}{updateItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00087}00087\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_scientific_a50d90416d7a27be158cb66fe2e0c9461}{listItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00088}00088\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_scientific_af1bd65b316f21bd3793917d9d0d04771}{searchItem}}();\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00089}00089\ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00090}00090\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}{menu}}(func\_arr,\ \{\ \textcolor{stringliteral}{"{}Add\ Scientific\ Book"{}},\ \textcolor{stringliteral}{"{}Remove\ Scientific\ Book"{}},\ \textcolor{stringliteral}{"{}Edit\ Scientific\ Book"{}},\ \textcolor{stringliteral}{"{}List\ Scientific\ Book"{}}\ \},\ \textcolor{stringliteral}{"{}Scientific"{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00091}00091\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00092}00092\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00096}\mbox{\hyperlink{class_scientific_aa8c2732b622318130b38e4b517d836d0}{00096}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_scientific_aa8c2732b622318130b38e4b517d836d0}{Scientific::addItem}}()}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00097}00097\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00098}00098\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n[+]\ Adding\ a\ Scientific\ Book"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00099}00099\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ title:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00100}00100\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ author:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00101}00101\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ publication\ date\ (YYYY-\/MM-\/DD):\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00102}00102\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Enter\ ISBN:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00103}00103\ \ \ \ \ \textcolor{keywordflow}{if}\ (!(\mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(1)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a4571be9814a872dfb6bd9cea3df62055}{Scientific}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}},\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}})))}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00104}00104\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>push\_sorted(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_educational}{Educational}}(\mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}},\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}},\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}},\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ Field\ of\ Study:\ "{}})),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00105}00105\ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00106}00106\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ <<\ \textcolor{stringliteral}{"{}\ already\ used\ by\ other\ book!\ Please\ try\ a\ different\ one."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00107}00107\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00108}00108\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00112}\mbox{\hyperlink{class_scientific_a3cda94c472ed7aaeeaebab11f16abbd7}{00112}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_scientific_a3cda94c472ed7aaeeaebab11f16abbd7}{Scientific::removeItem}}()}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00113}00113\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00114}00114\ \ \ \ \ \textcolor{keywordtype}{string}\ msg\ =\ \textcolor{stringliteral}{"{}"{}},\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00115}00115\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ tmp\_list\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(1);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00116}00116\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}Author"{}},\textcolor{stringliteral}{"{}Title"{}},\textcolor{stringliteral}{"{}pub\_date"{}},\textcolor{stringliteral}{"{}ISBN"{}},\textcolor{stringliteral}{"{}Field\ of\ Study"{}}\ \},\ \textcolor{stringliteral}{"{}Por\ que\ atributo\ deseja\ remover\ o\ livro?"{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00117}00117\ \ \ \ \ \textcolor{keywordflow}{if}\ (opt\ ==\ 5)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00118}00118\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00119}00119\ \ \ \ \ \ \ \ \ svar1\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Insert\ Field\ of\ Study:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00120}00120\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{scientific_8h_acd245f3d7d5f194af865fe513584008f}{cmpSBFieldStudy}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00121}00121\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00122}00122\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00123}00123\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00124}00124\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00125}00125\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00126}00126\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00127}00127\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00128}00128\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 4)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00129}00129\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00130}00130\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Scientific\ book\ ISBN:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00131}00131\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ temp\_node\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}},\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00132}00132\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00133}00133\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(temp\_node);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00134}00134\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00135}00135\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00136}00136\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ to\_string(\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}})\ +\ \textcolor{stringliteral}{"{}\ not\ found,\ please\ try\ a\ different\ one!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00137}00137\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00138}00138\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 3)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00139}00139\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00140}00140\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Pub\ Date\ (DD-\/MM-\/YYYY):"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00141}00141\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00142}00142\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!\mbox{\hyperlink{class_date}{Date}}(svar1).valid())}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00143}00143\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00144}00144\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Formato\ de\ data\ incorreto!\ Tente\ novamente."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00145}00145\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00146}00146\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00147}00147\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{item_8h_a6376edeb446b04f35446eef9bc733614}{cmpItemPubDate}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00148}00148\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00149}00149\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00150}00150\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00151}00151\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00152}00152\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00153}00153\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00154}00154\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00155}00155\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 2)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00156}00156\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00157}00157\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Title:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00158}00158\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00159}00159\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00160}00160\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00161}00161\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00162}00162\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00163}00163\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00164}00164\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00165}00165\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00166}00166\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00167}00167\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 1)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00168}00168\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00169}00169\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Author:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00170}00170\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00171}00171\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{item_8h_a1a1f2952ac86ba26e6f396bf3e8e33aa}{cmpItemAuthor}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00172}00172\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00173}00173\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00174}00174\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00175}00175\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00176}00176\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00177}00177\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00178}00178\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00179}00179\ \ \ \ \ cout\ <<\ ((msg\ !=\ \textcolor{stringliteral}{"{}"{}})\ ?\ msg\ :\ \textcolor{stringliteral}{"{}Scientific\ Book\ removed\ successfully!"{}})\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00180}00180\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00181}00181\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00185}\mbox{\hyperlink{class_scientific_a7f5883d8f37a5ae2860a0be140ac2d26}{00185}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_scientific_a7f5883d8f37a5ae2860a0be140ac2d26}{Scientific::updateItem}}()}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00186}00186\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00187}00187\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}[+]\ Updating\ Scientific\ Book"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00188}00188\ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>show\_filtered\_data(1);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00189}00189\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}What¥s\ the\ COD\ of\ the\ book\ you\ pretend\ to\ Update?\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00190}00190\ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ temp\_node\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(1)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00191}00191\ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00192}00192\ \ \ \ \ \ \ \ \ temp\_node-\/>\mbox{\hyperlink{class_n_o_d_e_a0f459e290a942c62e9504478ccf86564}{\_data}}()-\/>g\_editItem<\mbox{\hyperlink{class_scientific_a4571be9814a872dfb6bd9cea3df62055}{Scientific}}>();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00193}00193\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00194}00194\ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00195}00195\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}the\ book("{}}\ <<\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}\ <<\ \textcolor{stringliteral}{"{})\ that\ you\ looking\ for\ don¥t\ exist!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00196}00196\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00197}00197\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00201}\mbox{\hyperlink{class_scientific_a50d90416d7a27be158cb66fe2e0c9461}{00201}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_scientific_a50d90416d7a27be158cb66fe2e0c9461}{Scientific::listItem}}()}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00202}00202\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00203}00203\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}[+]\ Listing\ Scientific\ Books"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00204}00204\ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>show\_filtered\_data(1);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00205}00205\ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00206}00206\ }
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00210}\mbox{\hyperlink{class_scientific_af1bd65b316f21bd3793917d9d0d04771}{00210}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_scientific_af1bd65b316f21bd3793917d9d0d04771}{Scientific::searchItem}}()}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00211}00211\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00212}00212\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}[+]\ Searching\ Scientific\ Book"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00213}00213\ \ \ \ \ \textcolor{keywordtype}{string}\ msg\ =\ \textcolor{stringliteral}{"{}"{}},\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00214}00214\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ tmp\_list\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(1);}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00215}00215\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}Author"{}},\textcolor{stringliteral}{"{}Title"{}},\textcolor{stringliteral}{"{}pub\_date"{}},\textcolor{stringliteral}{"{}ISBN"{}},\textcolor{stringliteral}{"{}Field\ of\ Study"{}}\ \},\ \textcolor{stringliteral}{"{}Por\ que\ atributo\ deseja\ remover\ o\ livro?"{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00216}00216\ \ \ \ \ \textcolor{keywordflow}{if}\ (opt\ ==\ 5)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00217}00217\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00218}00218\ \ \ \ \ \ \ \ \ svar1\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Insert\ Field\ of\ Study:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00219}00219\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{scientific_8h_acd245f3d7d5f194af865fe513584008f}{cmpSBFieldStudy}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00220}00220\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00221}00221\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00222}00222\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00223}00223\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00224}00224\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00225}00225\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00226}00226\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00227}00227\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 4)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00228}00228\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00229}00229\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Scientific\ book\ ISBN:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00230}00230\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ temp\_node\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}},\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00231}00231\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00232}00232\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_node-\/>\mbox{\hyperlink{class_n_o_d_e_a0f459e290a942c62e9504478ccf86564}{\_data}}()-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00233}00233\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00234}00234\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00235}00235\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ to\_string(\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}})\ +\ \textcolor{stringliteral}{"{}\ not\ found,\ please\ try\ a\ different\ one!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00236}00236\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00237}00237\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 3)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00238}00238\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00239}00239\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Pub\ Date\ (DD-\/MM-\/YYYY):"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00240}00240\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00241}00241\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!\mbox{\hyperlink{class_date}{Date}}(svar1).valid())}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00242}00242\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00243}00243\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Formato\ de\ data\ incorreto!\ Tente\ novamente."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00244}00244\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00245}00245\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00246}00246\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{item_8h_a6376edeb446b04f35446eef9bc733614}{cmpItemPubDate}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00247}00247\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00248}00248\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00249}00249\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00250}00250\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00251}00251\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00252}00252\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00253}00253\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00254}00254\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 2)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00255}00255\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00256}00256\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Title:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00257}00257\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00258}00258\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00259}00259\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00260}00260\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00261}00261\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00262}00262\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00263}00263\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00264}00264\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00265}00265\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00266}00266\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 1)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00267}00267\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00268}00268\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Author:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00269}00269\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00270}00270\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(svar1),\ \mbox{\hyperlink{item_8h_a1a1f2952ac86ba26e6f396bf3e8e33aa}{cmpItemAuthor}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00271}00271\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ Scientific\ Book\ you\ pretend\ remove:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00272}00272\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_scientific_a876be801f14b393ad812ad57ad6517f1}{Scientific}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00273}00273\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00274}00274\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00275}00275\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00276}00276\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with\ "{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}\ and\ "{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}\ does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00277}00277\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00278}00278\ \ \ \ \ cout\ <<\ ((msg\ !=\ \textcolor{stringliteral}{"{}"{}})\ ?\ msg\ :\ \textcolor{stringliteral}{"{}Scientific\ Book\ removed\ successfully!"{}})\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scientific_8cpp_source_l00279}00279\ \}}
+
+\end{DoxyCode}

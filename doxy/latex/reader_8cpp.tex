@@ -1,0 +1,120 @@
+\doxysection{ReferÃªncia ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/source/reader.cpp}
+\hypertarget{reader_8cpp}{}\label{reader_8cpp}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/reader.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/reader.cpp}}
+
+
+Implementação da classe \doxylink{class_reader}{Reader}.  
+
+
+{\ttfamily \#include "{}./common.\+h"{}}\newline
+{\ttfamily \#include "{}./senior.\+h"{}}\newline
+{\ttfamily \#include "{}./student.\+h"{}}\newline
+{\ttfamily \#include "{}./teacher.\+h"{}}\newline
+{\ttfamily \#include "{}./gen\+\_\+list.\+h"{}}\newline
+{\ttfamily \#include "{}./settings.\+h"{}}\newline
+\doxysubsubsection*{FunÃ§Ãµes}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{reader_8cpp_a317c4c0857e9919a28c4d1ca36bac28d}{cmp\+Reader\+Cod}} (T \texorpdfstring{$\ast$}{*}aux1, T \texorpdfstring{$\ast$}{*}aux2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar leitores por código. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{reader_8cpp_a2a12d72e3ec4e44781770bebf41e19e1}{cmp\+Reader\+Name}} (T \texorpdfstring{$\ast$}{*}aux1, T \texorpdfstring{$\ast$}{*}aux2)
+\begin{DoxyCompactList}\small\item\em Função de comparação para ordenar leitores por nome. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{VariÃ¡veis}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_library}{Library}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{reader_8cpp_af4a9c826dbd030fcd71ae6b1974b7ee6}{library}}
+\begin{DoxyCompactList}\small\item\em Variável global que representa a instância da biblioteca. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Implementação da classe \doxylink{class_reader}{Reader}. 
+
+\begin{DoxyAuthor}{Autor}
+Tiago Xu (pv\+XXXXX) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{VersÃ£o}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{reader_8cpp_source}{reader.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{reader_8cpp_a317c4c0857e9919a28c4d1ca36bac28d}\index{reader.cpp@{reader.cpp}!cmpReaderCod@{cmpReaderCod}}
+\index{cmpReaderCod@{cmpReaderCod}!reader.cpp@{reader.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpReaderCod()}{cmpReaderCod()}}
+{\footnotesize\ttfamily \label{reader_8cpp_a317c4c0857e9919a28c4d1ca36bac28d} 
+template$<$class T$>$ \\
+int cmp\+Reader\+Cod (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{aux1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{aux2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar leitores por código. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em aux1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em aux2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Diferença entre os códigos dos leitores. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{reader_8cpp_source_l00081}{81}} do ficheiro \mbox{\hyperlink{reader_8cpp_source}{reader.\+cpp}}.
+
+\Hypertarget{reader_8cpp_a2a12d72e3ec4e44781770bebf41e19e1}\index{reader.cpp@{reader.cpp}!cmpReaderName@{cmpReaderName}}
+\index{cmpReaderName@{cmpReaderName}!reader.cpp@{reader.cpp}}
+\doxysubsubsection{\texorpdfstring{cmpReaderName()}{cmpReaderName()}}
+{\footnotesize\ttfamily \label{reader_8cpp_a2a12d72e3ec4e44781770bebf41e19e1} 
+template$<$class T$>$ \\
+int cmp\+Reader\+Name (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{aux1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{aux2}{}\end{DoxyParamCaption})}
+
+
+
+Função de comparação para ordenar leitores por nome. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo genérico. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em aux1} & Primeiro objeto a ser comparado. \\
+\hline
+{\em aux2} & Segundo objeto a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Resultado da comparação entre os nomes dos leitores. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{reader_8cpp_source_l00095}{95}} do ficheiro \mbox{\hyperlink{reader_8cpp_source}{reader.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das variÃ¡veis}
+\Hypertarget{reader_8cpp_af4a9c826dbd030fcd71ae6b1974b7ee6}\index{reader.cpp@{reader.cpp}!library@{library}}
+\index{library@{library}!reader.cpp@{reader.cpp}}
+\doxysubsubsection{\texorpdfstring{library}{library}}
+{\footnotesize\ttfamily \label{reader_8cpp_af4a9c826dbd030fcd71ae6b1974b7ee6} 
+\mbox{\hyperlink{class_library}{Library}}\texorpdfstring{$\ast$}{*} library\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Variável global que representa a instância da biblioteca. 
+
+Esta variável é utilizada para acessar e gerenciar todas as funcionalidades da biblioteca. 
+
+Definido na linha \mbox{\hyperlink{main_8cpp_source_l00016}{16}} do ficheiro \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+

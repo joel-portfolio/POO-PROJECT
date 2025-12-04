@@ -1,0 +1,490 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_settings" xml:lang="en-US">
+<title>Settings Class Reference</title>
+<indexterm><primary>Settings</primary></indexterm>
+<para>
+
+<para>Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;settings.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Settings:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_settings.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_settings_1a7b31fdcf128f1370b1c05b0da92dce1f">Settings</link> (int <link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">_cod</link>, float <link linkend="_class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3">_loan_days</link>, int <link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">_max_books</link>, float <link linkend="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d">_discount</link>, bool <link linkend="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b">_can_prorrogation_reservation</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_settings">Settings</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings_1a8fd036a8b3afacdbbcd109366c885b6d">Settings</link> (int <link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">_cod</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_settings">Settings</link> com apenas o código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings_1ab7169a6eefce79566dd07db3b1e5e967">Settings</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_settings">Settings</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings_1a4a65be5921dfc9fddc476e5320541d89">~Settings</link> ()</para>
+
+<para>Destrutor da classe <link linkend="_class_settings">Settings</link>. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589">_cod</link> (int val)</para>
+
+<para>Define o código das configurações. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3">_loan_days</link> (float val)</para>
+
+<para>Define os dias de empréstimo. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_settings_1aee46de02973c906a0f83f9c059afa2cf">_max_books</link> (int val)</para>
+
+<para>Define o número máximo de livros. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d">_discount</link> (float val)</para>
+
+<para>Define o desconto aplicável. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b">_can_prorrogation_reservation</link> (bool val)</para>
+
+<para>Define se a prorrogação é permitida. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_settings_1aa504e46a081af983efb61e34cfb1b576">_cod</link> () const</para>
+
+<para>Retorna o código das configurações. </para>
+</listitem>
+            <listitem><para>float <link linkend="_class_settings_1a78646badae49dda60172aae635188f6f">_loan_days</link> () const</para>
+
+<para>Retorna os dias de empréstimo. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_settings_1a5a5262e0f94384c44a2606998190ccca">_max_books</link> () const</para>
+
+<para>Retorna o número máximo de livros. </para>
+</listitem>
+            <listitem><para>float <link linkend="_class_settings_1a9f01cc6cb9c0b2a1f47b6617b7850d65">_discount</link> () const</para>
+
+<para>Retorna o desconto aplicável. </para>
+</listitem>
+            <listitem><para>bool <link linkend="_class_settings_1a71455e28b7da469aabba214c7aa42552">_can_prorrogation_reservation</link> () const</para>
+
+<para>Retorna se a prorrogação é permitida. </para>
+</listitem>
+            <listitem><para>virtual string <link linkend="_class_settings_1aa396303930b4c2ef21c9ddc56754ddac">file_data</link> () const</para>
+
+<para>Retorna os dados das configurações num formato adequado para ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_settings_1a8692209eb152d7c8779c6fe0bdc95470">show_data</link> (bool onlySettings=false) const</para>
+
+<para>Exibe os dados das configurações. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>virtual int <link linkend="_class_library_1a4aefefa65bc00e8aec744211da967509">_menu</link> ()</para>
+
+<para>Exibe o menu principal da biblioteca. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Static Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para>static void <link linkend="_class_settings_1a5fd3f8b6ab4e108ec4a66803588a4850">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+            <listitem><para>static int <link linkend="_class_settings_1ab880015b096f938348a5a8b52a234090">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores. </para>
+
+
+
+<para>Esta classe armazena informações como dias de empréstimo, número máximo de livros, descontos e permissões de prorrogação. </para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00023">23</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_settings_1a7b31fdcf128f1370b1c05b0da92dce1f"/><section>
+    <title>Settings()<computeroutput>[1/3]</computeroutput></title>
+<indexterm><primary>Settings</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>Settings</secondary></indexterm>
+<para><computeroutput>Settings::Settings (int _cod, float _loan_days, int _max_books, float _discount, bool _can_prorrogation_reservation)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_settings">Settings</link>. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código das configurações. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_loan_days</entry><entry>
+<para>Dias de empréstimo permitidos. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_max_books</entry><entry>
+<para>Número máximo de livros que podem ser requisitados. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_discount</entry><entry>
+<para>Desconto aplicável a multas. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_can_prorrogation_reservation</entry><entry>
+<para>Permite prorrogação de reservas. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_settings_8cpp_source_1l00021">21</link> of file <link linkend="_settings_8cpp_source">settings.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a8fd036a8b3afacdbbcd109366c885b6d"/><section>
+    <title>Settings()<computeroutput>[2/3]</computeroutput></title>
+<indexterm><primary>Settings</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>Settings</secondary></indexterm>
+<para><computeroutput>Settings::Settings (int _cod)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_settings">Settings</link> com apenas o código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código das configurações. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_settings_8cpp_source_1l00033">33</link> of file <link linkend="_settings_8cpp_source">settings.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1ab7169a6eefce79566dd07db3b1e5e967"/><section>
+    <title>Settings()<computeroutput>[3/3]</computeroutput></title>
+<indexterm><primary>Settings</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>Settings</secondary></indexterm>
+<para><computeroutput>Settings::Settings ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_settings">Settings</link>. </para>
+</para>
+
+<para>Inicializa todos os valores com zero ou falso. </para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00053">53</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a4a65be5921dfc9fddc476e5320541d89"/><section>
+    <title>~Settings()</title>
+<indexterm><primary>~Settings</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>~Settings</secondary></indexterm>
+<para><computeroutput>Settings::~Settings ( )</computeroutput></para><para>
+
+<para>Destrutor da classe <link linkend="_class_settings">Settings</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8cpp_source_1l00043">43</link> of file <link linkend="_settings_8cpp_source">settings.cpp</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_settings_1a71455e28b7da469aabba214c7aa42552"/><section>
+    <title>_can_prorrogation_reservation()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_can_prorrogation_reservation</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_can_prorrogation_reservation</secondary></indexterm>
+<para><computeroutput>bool Settings::_can_prorrogation_reservation ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna se a prorrogação é permitida. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00079">79</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a9a50106e67564c6bc04d5780296c5d0b"/><section>
+    <title>_can_prorrogation_reservation()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_can_prorrogation_reservation</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_can_prorrogation_reservation</secondary></indexterm>
+<para><computeroutput>void Settings::_can_prorrogation_reservation (bool val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define se a prorrogação é permitida. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00071">71</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1aa504e46a081af983efb61e34cfb1b576"/><section>
+    <title>_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_cod</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>int Settings::_cod ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o código das configurações. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00075">75</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589"/><section>
+    <title>_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_cod</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_cod</secondary></indexterm>
+<para><computeroutput>void Settings::_cod (int val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o código das configurações. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00067">67</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a9f01cc6cb9c0b2a1f47b6617b7850d65"/><section>
+    <title>_discount()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_discount</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_discount</secondary></indexterm>
+<para><computeroutput>float Settings::_discount ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o desconto aplicável. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00078">78</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d"/><section>
+    <title>_discount()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_discount</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_discount</secondary></indexterm>
+<para><computeroutput>void Settings::_discount (float val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o desconto aplicável. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00070">70</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1ab880015b096f938348a5a8b52a234090"/><section>
+    <title>_last_cod()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static int Settings::_last_cod ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00080">80</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a5fd3f8b6ab4e108ec4a66803588a4850"/><section>
+    <title>_last_cod()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_last_cod</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_last_cod</secondary></indexterm>
+<para><computeroutput>static void Settings::_last_cod (int val)<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Define o último código utilizado. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00072">72</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a78646badae49dda60172aae635188f6f"/><section>
+    <title>_loan_days()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_loan_days</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_loan_days</secondary></indexterm>
+<para><computeroutput>float Settings::_loan_days ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dias de empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00076">76</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3"/><section>
+    <title>_loan_days()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_loan_days</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_loan_days</secondary></indexterm>
+<para><computeroutput>void Settings::_loan_days (float val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define os dias de empréstimo. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00068">68</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a5a5262e0f94384c44a2606998190ccca"/><section>
+    <title>_max_books()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_max_books</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_max_books</secondary></indexterm>
+<para><computeroutput>int Settings::_max_books ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o número máximo de livros. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00077">77</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1aee46de02973c906a0f83f9c059afa2cf"/><section>
+    <title>_max_books()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_max_books</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>_max_books</secondary></indexterm>
+<para><computeroutput>void Settings::_max_books (int val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o número máximo de livros. </para>
+</para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00069">69</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1aa396303930b4c2ef21c9ddc56754ddac"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>string Settings::file_data ( ) const<computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dados das configurações num formato adequado para ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados formatados. </para>
+</formalpara>
+</para>
+<para>
+Definition at line <link linkend="_settings_8cpp_source_1l00050">50</link> of file <link linkend="_settings_8cpp_source">settings.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_settings_1a8692209eb152d7c8779c6fe0bdc95470"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Settings</secondary></indexterm>
+<indexterm><primary>Settings</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>void Settings::show_data (bool onlySettings = <computeroutput>false</computeroutput>
+) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Exibe os dados das configurações. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>onlySettings</entry><entry>
+<para>Se verdadeiro, exibe apenas o código das configurações. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_settings_8h_source_1l00092">92</link> of file <link linkend="_settings_8h_source">settings.h</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_settings_8h">settings.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_settings_8cpp">settings.cpp</link></section>
+</section>

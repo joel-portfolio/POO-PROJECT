@@ -1,0 +1,365 @@
+.TH "Student" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Student \- Classe que representa um leitor estudante na biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <student\&.h>\fP
+.PP
+Inherits \fBReader\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBStudent\fP ()"
+.br
+.RI "Construtor padrão da classe \fBStudent\fP\&. "
+.ti -1c
+.RI "\fBStudent\fP (string \fB_name\fP, string \fB_department\fP)"
+.br
+.RI "Construtor da classe \fBStudent\fP com nome e departamento\&. "
+.ti -1c
+.RI "\fBStudent\fP (int \fB_cod\fP, string \fB_name\fP, string \fB_department\fP)"
+.br
+.RI "Construtor da classe \fBStudent\fP com código, nome e departamento\&. "
+.ti -1c
+.RI "\fB~Student\fP ()"
+.br
+.RI "Destrutor da classe \fBStudent\fP\&. "
+.ti -1c
+.RI "string \fB_department\fP ()"
+.br
+.RI "Retorna o departamento do estudante\&. "
+.ti -1c
+.RI "void \fB_department\fP (string val)"
+.br
+.RI "Define o departamento do estudante\&. "
+.ti -1c
+.RI "string \fBfile_data\fP () const override"
+.br
+.RI "Retorna os dados do estudante num formato adequado para ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP (string data='') const override"
+.br
+.RI "Exibe os dados do estudante\&. "
+.ti -1c
+.RI "int \fB_menu\fP () override"
+.br
+.RI "Exibe o menu de opções para o estudante\&. "
+.ti -1c
+.RI "void \fBupdateReader\fP () override"
+.br
+.RI "Atualiza as informações de um estudante\&. "
+.ti -1c
+.RI "void \fBaddReader\fP () override"
+.br
+.RI "Adiciona um novo estudante\&. "
+.ti -1c
+.RI "void \fBremoveReader\fP () override"
+.br
+.RI "Remove um estudante existente\&. "
+.ti -1c
+.RI "void \fBlistReader\fP () override"
+.br
+.RI "Lista todos os estudantes\&. "
+.ti -1c
+.RI "void \fBsearchReader\fP () override"
+.br
+.RI "Procura um estudante específico\&. "
+.in -1c
+
+Public Member Functions inherited from \fBReader\fP
+.in +1c
+.ti -1c
+.RI "\fBReader\fP ()"
+.br
+.RI "Construtor padrão da classe \fBReader\fP\&. "
+.ti -1c
+.RI "\fBReader\fP (int \fB_cod\fP)"
+.br
+.RI "Construtor da classe \fBReader\fP com código\&. "
+.ti -1c
+.RI "\fBReader\fP (string \fB_name\fP)"
+.br
+.RI "Construtor da classe \fBReader\fP com nome\&. "
+.ti -1c
+.RI "\fBReader\fP (int \fB_cod\fP, string \fB_name\fP)"
+.br
+.RI "Construtor da classe \fBReader\fP com código e nome\&. "
+.ti -1c
+.RI "virtual \fB~Reader\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBReader\fP\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código do leitor\&. "
+.ti -1c
+.RI "string \fB_name\fP () const"
+.br
+.RI "Retorna o nome do leitor\&. "
+.ti -1c
+.RI "void \fB_cod\fP (int val)"
+.br
+.RI "Define o código do leitor\&. "
+.ti -1c
+.RI "void \fB_name\fP (string val)"
+.br
+.RI "Define o nome do leitor\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Static Public Member Functions inherited from \fBReader\fP
+.in +1c
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.in -1c
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa um leitor estudante na biblioteca\&. 
+
+Esta classe herda da classe \fBReader\fP e adiciona funcionalidades específicas para estudantes, como o departamento\&. 
+.PP
+Definition at line \fB17\fP of file \fBstudent\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Student::Student ()"
+
+.PP
+Construtor padrão da classe \fBStudent\fP\&. 
+.PP
+Definition at line \fB16\fP of file \fBstudent\&.cpp\fP\&.
+.SS "Student::Student (string _name, string _department)"
+
+.PP
+Construtor da classe \fBStudent\fP com nome e departamento\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_name\fP Nome do estudante\&. 
+.br
+\fI_department\fP Departamento do estudante\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB25\fP of file \fBstudent\&.cpp\fP\&.
+.SS "Student::Student (int _cod, string _name, string _department)"
+
+.PP
+Construtor da classe \fBStudent\fP com código, nome e departamento\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código do estudante\&. 
+.br
+\fI_name\fP Nome do estudante\&. 
+.br
+\fI_department\fP Departamento do estudante\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB35\fP of file \fBstudent\&.cpp\fP\&.
+.SS "Student::~Student ()\fR [inline]\fP"
+
+.PP
+Destrutor da classe \fBStudent\fP\&. 
+.PP
+Definition at line \fB45\fP of file \fBstudent\&.h\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "string Student::_department ()\fR [inline]\fP"
+
+.PP
+Retorna o departamento do estudante\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Departamento do estudante\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB51\fP of file \fBstudent\&.h\fP\&.
+.SS "void Student::_department (string val)\fR [inline]\fP"
+
+.PP
+Define o departamento do estudante\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP Departamento a ser definido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB57\fP of file \fBstudent\&.h\fP\&.
+.SS "int Student::_menu ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe o menu de opções para o estudante\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Opção selecionada no menu\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB43\fP of file \fBstudent\&.cpp\fP\&.
+.SS "void Student::addReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Adiciona um novo estudante\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB110\fP of file \fBstudent\&.cpp\fP\&.
+.SS "string Student::file_data () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna os dados do estudante num formato adequado para ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados formatados\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBReader\fP\&.
+.SS "void Student::listReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Lista todos os estudantes\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB141\fP of file \fBstudent\&.cpp\fP\&.
+.SS "void Student::removeReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Remove um estudante existente\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB125\fP of file \fBstudent\&.cpp\fP\&.
+.SS "void Student::searchReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Procura um estudante específico\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB149\fP of file \fBstudent\&.cpp\fP\&.
+.SS "void Student::show_data (string data = \fR''\fP) const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe os dados do estudante\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIdata\fP Informação adicional a ser exibida\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBReader\fP\&.
+.SS "void Student::updateReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Atualiza as informações de um estudante\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB57\fP of file \fBstudent\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

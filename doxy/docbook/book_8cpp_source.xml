@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_book_8cpp_source" xml:lang="en-US">
+<title>book.cpp</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/book.cpp</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_book_8cpp_source_1l00001"/>00001 
+<anchor xml:id="_book_8cpp_source_1l00011"/>00011 
+<anchor xml:id="_book_8cpp_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_book_8h">./book.h</link>&quot;</emphasis>
+<anchor xml:id="_book_8cpp_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_educational_8h">./educational.h</link>&quot;</emphasis>
+<anchor xml:id="_book_8cpp_source_1l00014"/>00014 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_scientific_8h">./scientific.h</link>&quot;</emphasis>
+<anchor xml:id="_book_8cpp_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_scifi_8h">./scifi.h</link>&quot;</emphasis>
+<anchor xml:id="_book_8cpp_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_gen__list_8h">./gen_list.h</link>&quot;</emphasis>
+<anchor xml:id="_book_8cpp_source_1l00017"/>00017 
+<anchor xml:id="_book_8cpp_source_1l00018"/>00018 <emphasis role="keyword">extern</emphasis>&#32;<link linkend="_class_g___list">G_List&lt;Item&gt;</link>*&#32;<link linkend="_book_8cpp_1ae2cbc18b6044e8991052d4fc32cbd7ab">i_l</link>;&#32;
+<anchor xml:id="_book_8cpp_source_1l00019"/>00019 
+<anchor xml:id="_book_8cpp_source_1l00020"/>00020 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_book_8cpp_source_1l00021"/>00021 
+<anchor xml:id="_book_8cpp_source_1l00022"/>00022 <link linkend="_class_settings">Settings</link>*&#32;Book::settings&#32;=&#32;NULL;&#32;
+<anchor xml:id="_book_8cpp_source_1l00023"/>00023 
+<anchor xml:id="_book_8cpp_source_1l00033"/><link linkend="_class_book_1a29a30274c93c306068a96a96bc7988d9">00033</link> <link linkend="_class_book_1a2eac9e235a08763158f78533f7a83e1f">Book::Book</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)
+<anchor xml:id="_book_8cpp_source_1l00034"/>00034 &#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)&#32;{
+<anchor xml:id="_book_8cpp_source_1l00035"/>00035 &#32;&#32;&#32;&#32;isbn&#32;=&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>;
+<anchor xml:id="_book_8cpp_source_1l00036"/>00036 }
+<anchor xml:id="_book_8cpp_source_1l00037"/>00037 
+<anchor xml:id="_book_8cpp_source_1l00046"/><link linkend="_class_book_1a7d31f3aa71b1ae664e56b0d2b2c64204">00046</link> <link linkend="_class_book_1a2eac9e235a08763158f78533f7a83e1f">Book::Book</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>,&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)
+<anchor xml:id="_book_8cpp_source_1l00047"/>00047 &#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)&#32;{
+<anchor xml:id="_book_8cpp_source_1l00048"/>00048 &#32;&#32;&#32;&#32;isbn&#32;=&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>;
+<anchor xml:id="_book_8cpp_source_1l00049"/>00049 }
+<anchor xml:id="_book_8cpp_source_1l00050"/>00050 
+<anchor xml:id="_book_8cpp_source_1l00056"/><link linkend="_class_book_1ac04d868629f962bef19b1191a95db0ad">00056</link> <link linkend="_class_book_1a2eac9e235a08763158f78533f7a83e1f">Book::Book</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>)
+<anchor xml:id="_book_8cpp_source_1l00057"/>00057 &#32;&#32;&#32;&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>(0,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)&#32;{
+<anchor xml:id="_book_8cpp_source_1l00058"/>00058 &#32;&#32;&#32;&#32;isbn&#32;=&#32;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>;
+<anchor xml:id="_book_8cpp_source_1l00059"/>00059 }
+<anchor xml:id="_book_8cpp_source_1l00060"/>00060 
+<anchor xml:id="_book_8cpp_source_1l00064"/><link linkend="_class_book_1a2eac9e235a08763158f78533f7a83e1f">00064</link> <link linkend="_class_book_1a2eac9e235a08763158f78533f7a83e1f">Book::Book</link>()&#32;:&#32;<link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>()&#32;{}
+<anchor xml:id="_book_8cpp_source_1l00065"/>00065 
+<anchor xml:id="_book_8cpp_source_1l00074"/>00074 <emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_book_8cpp_source_1l00075"/><link linkend="_book_8h_1aa5adc205c95d6ae3276fc65ef32caa8a">00075</link> <emphasis role="keyword">inline</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_book_8cpp_1aa5adc205c95d6ae3276fc65ef32caa8a">cmpBookIsbn</link>(T*&#32;b1,&#32;T*&#32;b2)
+<anchor xml:id="_book_8cpp_source_1l00076"/>00076 {
+<anchor xml:id="_book_8cpp_source_1l00077"/>00077 &#32;&#32;&#32;&#32;<link linkend="_class_book">Book</link>*&#32;v1&#32;=&#32;(<link linkend="_class_book">Book</link>*)b1,&#32;*&#32;v2&#32;=&#32;(<link linkend="_class_book">Book</link>*)b2;
+<anchor xml:id="_book_8cpp_source_1l00078"/>00078 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;v1-&gt;<link linkend="_class_book_1add45a84f90b4aac9f126cfffaa758b70">_isbn</link>()&#32;-&#32;v2-&gt;_isbn();
+<anchor xml:id="_book_8cpp_source_1l00079"/>00079 }
+<anchor xml:id="_book_8cpp_source_1l00080"/>00080 
+<anchor xml:id="_book_8cpp_source_1l00086"/><link linkend="_class_book_1a3b73209669013c51cfd5b45c63553842">00086</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_book_1a3b73209669013c51cfd5b45c63553842">Book::_menu</link>()
+<anchor xml:id="_book_8cpp_source_1l00087"/>00087 {
+<anchor xml:id="_book_8cpp_source_1l00088"/>00088 &#32;&#32;&#32;&#32;vector&lt;Book*&gt;&#32;items_arr&#32;=&#32;{
+<anchor xml:id="_book_8cpp_source_1l00089"/>00089 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_educational">Educational</link>(),
+<anchor xml:id="_book_8cpp_source_1l00090"/>00090 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_scientific">Scientific</link>(),
+<anchor xml:id="_book_8cpp_source_1l00091"/>00091 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">new</emphasis>&#32;<link linkend="_class_sci_fi">SciFi</link>()
+<anchor xml:id="_book_8cpp_source_1l00092"/>00092 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_book_8cpp_source_1l00093"/>00093 &#32;&#32;&#32;&#32;vector&lt;function&lt;void()&gt;&gt;&#32;func_arr&#32;=&#32;{
+<anchor xml:id="_book_8cpp_source_1l00094"/>00094 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[0]-&gt;_menu();&#32;},
+<anchor xml:id="_book_8cpp_source_1l00095"/>00095 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[1]-&gt;_menu();&#32;},
+<anchor xml:id="_book_8cpp_source_1l00096"/>00096 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[items_arr]()&#32;{&#32;items_arr[2]-&gt;_menu();&#32;},
+<anchor xml:id="_book_8cpp_source_1l00097"/>00097 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;[<emphasis role="keyword">this</emphasis>]()&#32;{&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>-&gt;show_filtered_data(5);&#32;}
+<anchor xml:id="_book_8cpp_source_1l00098"/>00098 &#32;&#32;&#32;&#32;};
+<anchor xml:id="_book_8cpp_source_1l00099"/>00099 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;<link linkend="_usefull_8h_1a34a01e53a778ee5f7c8278685aa46517">menu</link>(func_arr,&#32;{&#32;<emphasis role="stringliteral">&quot;Educational&#32;Menu&quot;</emphasis>,<emphasis role="stringliteral">&quot;Scientific&#32;Menu&quot;</emphasis>,<emphasis role="stringliteral">&quot;SciFi&#32;Menu&quot;</emphasis>,&#32;<emphasis role="stringliteral">&quot;List&#32;Book&apos;s&quot;</emphasis>&#32;},&#32;<emphasis role="stringliteral">&quot;Readers&quot;</emphasis>);
+<anchor xml:id="_book_8cpp_source_1l00100"/>00100 
+<anchor xml:id="_book_8cpp_source_1l00101"/>00101 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">for</emphasis>&#32;(<emphasis role="keyword">auto</emphasis>&#32;item&#32;:&#32;items_arr)
+<anchor xml:id="_book_8cpp_source_1l00102"/>00102 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;item;
+<anchor xml:id="_book_8cpp_source_1l00103"/>00103 
+<anchor xml:id="_book_8cpp_source_1l00104"/>00104 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;opt;
+<anchor xml:id="_book_8cpp_source_1l00105"/>00105 }
+</programlisting></section>

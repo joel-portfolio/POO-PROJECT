@@ -1,0 +1,13 @@
+digraph "checkType"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="checkType",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Verifica se dois objetos são do mesmo tipo."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="G_List::filtered_list",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_g___list.html#a83010af9d7341a85d83d0ccf40e72153",tooltip="Retorna uma lista filtrada."];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="G_List::show_filtered_data",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_g___list.html#addb8e54f076dc87f65bd777e5f1ebfa5",tooltip="Exibe dados filtrados."];
+}

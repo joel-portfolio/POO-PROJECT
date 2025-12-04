@@ -1,0 +1,378 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_common" kind="class" language="C++" prot="public">
+    <compoundname>Common</compoundname>
+    <basecompoundref refid="class_reader" prot="public" virt="non-virtual">Reader</basecompoundref>
+    <includes refid="common_8h" local="no">common.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_common_1ab0898f6608707a3e07c22d88ecdae661" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Common::Common</definition>
+        <argsstring>()</argsstring>
+        <name>Common</name>
+        <qualifiedname>Common::Common</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_common" kindref="compound">Common</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="22" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="14" bodyend="14"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1a484167739659b5c42e750e1e2a6cba69" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Common::Common</definition>
+        <argsstring>(string _name)</argsstring>
+        <name>Common</name>
+        <qualifiedname>Common::Common</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_name</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_common" kindref="compound">Common</ref> com nome. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do leitor comum. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="28" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="20" bodyend="20"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1a4093be9200f4250f55ba81d4092b2c7b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Common::Common</definition>
+        <argsstring>(int _cod, string _name)</argsstring>
+        <name>Common</name>
+        <qualifiedname>Common::Common</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_name</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_common" kindref="compound">Common</ref> com código e nome. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do leitor comum. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nome do leitor comum. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="35" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="27" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1aed37ca095e4f037f3f4f2acce1c3e057" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Common::~Common</definition>
+        <argsstring>()</argsstring>
+        <name>~Common</name>
+        <qualifiedname>Common::~Common</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_common" kindref="compound">Common</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="40" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="32" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1a95a96a3c26a9899d6746d950ac8ba1c1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>string</type>
+        <definition>string Common::file_data</definition>
+        <argsstring>() const override</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Common::file_data</qualifiedname>
+        <reimplements refid="class_reader_1aa31e74083efcf693eb38b7e80ebdbd21">file_data</reimplements>
+        <briefdescription>
+<para>Retorna os dados do leitor comum num formato adequado para ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados formatados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="46" column="12" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="38" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1ab4e5d5c080b5d0a230ccdf90715e5118" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Common::show_data</definition>
+        <argsstring>(string data=&quot;&quot;) const override</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Common::show_data</qualifiedname>
+        <reimplements refid="class_reader_1a032dcae17ecffddfc02f6936295fe90c">show_data</reimplements>
+        <param>
+          <type>string</type>
+          <declname>data</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados do leitor comum. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Informação adicional a ser exibida. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="52" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="46" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1a47e788e043de611a28de7a644a1f68a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int Common::_menu</definition>
+        <argsstring>() override</argsstring>
+        <name>_menu</name>
+        <qualifiedname>Common::_menu</qualifiedname>
+        <reimplements refid="class_library_1a4aefefa65bc00e8aec744211da967509">_menu</reimplements>
+        <briefdescription>
+<para>Exibe o menu de opções para o leitor comum. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Opção selecionada no menu. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="58" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="54" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1ac6daa118a8fe720803ddaf637ccef72c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Common::updateReader</definition>
+        <argsstring>() override</argsstring>
+        <name>updateReader</name>
+        <qualifiedname>Common::updateReader</qualifiedname>
+        <reimplements refid="class_reader_1ad2cd9edb9d975561f8192c5838ee84a5">updateReader</reimplements>
+        <briefdescription>
+<para>Atualiza as informações de um leitor comum. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="63" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="68" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1a61e4cbe688e8120b6a575f7710e2e163" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Common::addReader</definition>
+        <argsstring>() override</argsstring>
+        <name>addReader</name>
+        <qualifiedname>Common::addReader</qualifiedname>
+        <reimplements refid="class_reader_1add630406d557ec3685029a193f2e5166">addReader</reimplements>
+        <briefdescription>
+<para>Adiciona um novo leitor comum. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="68" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="90" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1ac53360ae0296bb9599ad2b675cd850f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Common::removeReader</definition>
+        <argsstring>() override</argsstring>
+        <name>removeReader</name>
+        <qualifiedname>Common::removeReader</qualifiedname>
+        <reimplements refid="class_reader_1a93c51ac904604422120c8d3bf53b2864">removeReader</reimplements>
+        <briefdescription>
+<para>Remove um leitor comum existente. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="73" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="105" bodyend="116"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1ac71bb8fc88aa33379eef8be9c1b62fbc" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Common::listReader</definition>
+        <argsstring>() override</argsstring>
+        <name>listReader</name>
+        <qualifiedname>Common::listReader</qualifiedname>
+        <reimplements refid="class_reader_1a0eb9aedf871295faef3048b8d911b89a">listReader</reimplements>
+        <briefdescription>
+<para>Lista todos os leitores comuns. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="78" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="121" bodyend="124"/>
+      </memberdef>
+      <memberdef kind="function" id="class_common_1a1af59cac7ead681d63acb0f2be092361" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Common::searchReader</definition>
+        <argsstring>() override</argsstring>
+        <name>searchReader</name>
+        <qualifiedname>Common::searchReader</qualifiedname>
+        <reimplements refid="class_reader_1ae45d05bf4f32ad1ac82039e993279ce5">searchReader</reimplements>
+        <briefdescription>
+<para>Procura um leitor comum específico. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="83" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/common.cpp" bodystart="129" bodyend="139"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um leitor comum na biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Esta classe herda da classe <ref refid="class_reader" kindref="compound">Reader</ref> e implementa funcionalidades específicas para leitores comuns. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>Common</label>
+        <link refid="class_common"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="2">
+        <label>Reader</label>
+        <link refid="class_reader"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>Common</label>
+        <link refid="class_common"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="5">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="8">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="4">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Reader</label>
+        <link refid="class_reader"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" line="17" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/common.h" bodystart="17" bodyend="84"/>
+    <listofallmembers>
+      <member refid="class_reader_1ae70311d7f71e92415ed28e9bb8afbd5f" prot="public" virt="non-virtual"><scope>Common</scope><name>_cod</name></member>
+      <member refid="class_reader_1a66b646a2d339ee8bb384b698becf9d60" prot="public" virt="non-virtual"><scope>Common</scope><name>_cod</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Common</scope><name>_i_l</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Common</scope><name>_l_l</name></member>
+      <member refid="class_reader_1a6321ffdda311c4ca2a48932ac7a2c9f6" prot="public" virt="non-virtual"><scope>Common</scope><name>_last_cod</name></member>
+      <member refid="class_reader_1a352f4cba9a296f7f8fa449943b007d70" prot="public" virt="non-virtual"><scope>Common</scope><name>_last_cod</name></member>
+      <member refid="class_common_1a47e788e043de611a28de7a644a1f68a3" prot="public" virt="virtual"><scope>Common</scope><name>_menu</name></member>
+      <member refid="class_reader_1ae1ac7673a0dfdf402cb2752c9fb35c5c" prot="public" virt="non-virtual"><scope>Common</scope><name>_name</name></member>
+      <member refid="class_reader_1a688f019247e4f96d44c98ffc1fa38189" prot="public" virt="non-virtual"><scope>Common</scope><name>_name</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Common</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Common</scope><name>_s_l</name></member>
+      <member refid="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" virt="non-virtual"><scope>Common</scope><name>_settings</name></member>
+      <member refid="class_common_1a61e4cbe688e8120b6a575f7710e2e163" prot="public" virt="virtual"><scope>Common</scope><name>addReader</name></member>
+      <member refid="class_common_1ab0898f6608707a3e07c22d88ecdae661" prot="public" virt="non-virtual"><scope>Common</scope><name>Common</name></member>
+      <member refid="class_common_1a484167739659b5c42e750e1e2a6cba69" prot="public" virt="non-virtual"><scope>Common</scope><name>Common</name></member>
+      <member refid="class_common_1a4093be9200f4250f55ba81d4092b2c7b" prot="public" virt="non-virtual"><scope>Common</scope><name>Common</name></member>
+      <member refid="class_common_1a95a96a3c26a9899d6746d950ac8ba1c1" prot="public" virt="virtual"><scope>Common</scope><name>file_data</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Common</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Common</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Common</scope><name>int_cin</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Common</scope><name>l_l</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Common</scope><name>Library</name></member>
+      <member refid="class_common_1ac71bb8fc88aa33379eef8be9c1b62fbc" prot="public" virt="virtual"><scope>Common</scope><name>listReader</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Common</scope><name>login</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Common</scope><name>r_l</name></member>
+      <member refid="class_reader_1adcda31b507720ab44044d7a21686fba2" prot="public" virt="non-virtual"><scope>Common</scope><name>Reader</name></member>
+      <member refid="class_reader_1a55de6e9c64a6120f5c91c16eef3c8678" prot="public" virt="non-virtual"><scope>Common</scope><name>Reader</name></member>
+      <member refid="class_reader_1ac97e4d7b57f5a95a1acd6f59078d217f" prot="public" virt="non-virtual"><scope>Common</scope><name>Reader</name></member>
+      <member refid="class_reader_1a3a8fe2eef5d70b26a6965f0d62601b3c" prot="public" virt="non-virtual"><scope>Common</scope><name>Reader</name></member>
+      <member refid="class_common_1ac53360ae0296bb9599ad2b675cd850f3" prot="public" virt="virtual"><scope>Common</scope><name>removeReader</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Common</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Common</scope><name>s_l</name></member>
+      <member refid="class_common_1a1af59cac7ead681d63acb0f2be092361" prot="public" virt="virtual"><scope>Common</scope><name>searchReader</name></member>
+      <member refid="class_common_1ab4e5d5c080b5d0a230ccdf90715e5118" prot="public" virt="virtual"><scope>Common</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Common</scope><name>str_cin</name></member>
+      <member refid="class_common_1ac6daa118a8fe720803ddaf637ccef72c" prot="public" virt="virtual"><scope>Common</scope><name>updateReader</name></member>
+      <member refid="class_common_1aed37ca095e4f037f3f4f2acce1c3e057" prot="public" virt="non-virtual"><scope>Common</scope><name>~Common</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Common</scope><name>~Library</name></member>
+      <member refid="class_reader_1a357153a7085f8b606de954a80411e27a" prot="public" virt="virtual"><scope>Common</scope><name>~Reader</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

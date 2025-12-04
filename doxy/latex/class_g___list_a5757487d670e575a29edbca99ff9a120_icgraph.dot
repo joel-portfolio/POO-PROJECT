@@ -1,0 +1,17 @@
+digraph "G_List::_end"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="G_List::_end",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Retorna o fim da lista."];
+  Node1 -> Node2 [id="edge5_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Loan::registerLoan",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_loan.html#a1928b12d57c28943ac5c4a723a4958d1",tooltip="Regista um novo empréstimo."];
+  Node2 -> Node3 [id="edge6_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Loan::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_loan.html#a9a458852504a8c577372fc963ff1b2f2",tooltip="Exibe o menu de opções para o empréstimo."];
+  Node1 -> Node4 [id="edge7_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Student::updateReader",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_student.html#afedfa8cc0ee0b9ebbdc9849d8173749d",tooltip="Atualiza as informações de um estudante."];
+  Node4 -> Node5 [id="edge8_Node000004_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="Student::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_student.html#a899705adcc0eb8431ba7ac44fb7744f9",tooltip="Exibe o menu de opções para o estudante."];
+}

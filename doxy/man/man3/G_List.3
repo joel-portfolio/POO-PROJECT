@@ -1,0 +1,628 @@
+.TH "G_List< T >" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+G_List< T > \- Classe que representa uma lista genérica\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <gen_list\&.h>\fP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP ()"
+.br
+.RI "Construtor padrão\&. "
+.ti -1c
+.RI "\fB~G_List\fP ()"
+.br
+.RI "Destrutor\&. "
+.ti -1c
+.RI "void \fB_push_front\fP (T *)"
+.br
+.RI "Insere um elemento no início da lista\&. "
+.ti -1c
+.RI "void \fB_push_back\fP (T *)"
+.br
+.RI "Insere um elemento no fim da lista\&. "
+.ti -1c
+.RI "void \fBpush_sorted\fP (T *, int(*_function)(T *, T *))"
+.br
+.RI "Insere um elemento de forma ordenada\&. "
+.ti -1c
+.RI "void \fBpop_front\fP ()"
+.br
+.RI "Remove o primeiro elemento da lista\&. "
+.ti -1c
+.RI "void \fBpop_back\fP ()"
+.br
+.RI "Remove o último elemento da lista\&. "
+.ti -1c
+.RI "int \fB_size\fP ()"
+.br
+.RI "Retorna o tamanho da lista\&. "
+.ti -1c
+.RI "bool \fBempty\fP ()"
+.br
+.RI "Verifica se a lista está vazia\&. "
+.ti -1c
+.RI "\fBNODE\fP< T > * \fB_start\fP ()"
+.br
+.RI "Retorna o início da lista\&. "
+.ti -1c
+.RI "\fBNODE\fP< T > * \fB_end\fP ()"
+.br
+.RI "Retorna o fim da lista\&. "
+.ti -1c
+.RI "void \fBremove\fP (T *, int(*_function)(T *, T *))"
+.br
+.RI "Remove um elemento da lista\&. "
+.ti -1c
+.RI "void \fBremove\fP (\fBNODE\fP< T > *)"
+.br
+.RI "Remove um nó específico da lista\&. "
+.ti -1c
+.RI "\fBNODE\fP< T > * \fBfind\fP (T *, int(*_function)(T *, T *))"
+.br
+.RI "Encontra um nó na lista\&. "
+.ti -1c
+.RI "\fBNODE\fP< T > * \fBget\fP (int)"
+.br
+.RI "Retorna o nó na posição especificada\&. "
+.ti -1c
+.RI "\fBG_List\fP< T > * \fBcount\fP (T *, int(*_function)(T *, T *))"
+.br
+.RI "Conta elementos que satisfazem uma condição\&. "
+.ti -1c
+.RI "void \fBfetchData\fP (string fname='')"
+.br
+.RI "Carrega dados de um ficheiro\&. "
+.ti -1c
+.RI "void \fBstoreData\fP (string fname='')"
+.br
+.RI "Armazena dados em um ficheiro\&. "
+.ti -1c
+.RI "void \fBexportData\fP ()"
+.br
+.RI "Exporta dados para um ficheiro\&. "
+.ti -1c
+.RI "void \fBimportData\fP ()"
+.br
+.RI "Importa dados de um ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP ()"
+.br
+.RI "Exibe os dados da lista\&. "
+.ti -1c
+.RI "void \fBshow_filtered_data\fP (int opt=99)"
+.br
+.RI "Exibe dados filtrados\&. "
+.ti -1c
+.RI "\fBG_List\fP< T > * \fBfiltered_list\fP (int opt=99)"
+.br
+.RI "Retorna uma lista filtrada\&. "
+.ti -1c
+.RI "vector< T > \fBto_vector\fP ()"
+.br
+.RI "Converte a lista para um vetor\&. "
+.ti -1c
+.RI "\fBG_List\fP< T > * \fBsearchClassFunc\fP (int)"
+.br
+.RI "Procura elementos com base em uma função\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.SS "template<class T>
+.br
+class G_List< T >"Classe que representa uma lista genérica\&. 
+
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB57\fP of file \fBgen_list\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "template<class T> \fBG_List\fP< T >\fB::G_List\fP ()"
+
+.PP
+Construtor padrão\&. Construtor padrão da classe \fBG_List\fP\&.
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB157\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBG_List\fP< T >::~\fBG_List\fP ()"
+
+.PP
+Destrutor\&. Destrutor da classe \fBG_List\fP\&.
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB169\fP of file \fBgen_list\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "template<class T> \fBNODE\fP< T > * \fBG_List\fP< T >::_end ()"
+
+.PP
+Retorna o fim da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o fim da lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB314\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::_push_back (T * var)"
+
+.PP
+Insere um elemento no fim da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o elemento a ser inserido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB197\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::_push_front (T * var)"
+
+.PP
+Insere um elemento no início da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o elemento a ser inserido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB184\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> int \fBG_List\fP< T >::_size ()"
+
+.PP
+Retorna o tamanho da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Tamanho da lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB284\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T > * \fBG_List\fP< T >::_start ()"
+
+.PP
+Retorna o início da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o início da lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB304\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBG_List\fP< T > * \fBG_List\fP< T >::count (T * var, int(* _function )(T *, T *))"
+
+.PP
+Conta elementos que satisfazem uma condição\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o elemento de comparação\&. 
+.br
+\fI_function\fP Função de comparação\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para uma nova lista com os elementos que satisfazem a condição\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB411\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> bool \fBG_List\fP< T >::empty ()"
+
+.PP
+Verifica se a lista está vazia\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP se a lista estiver vazia, \fRfalse\fP caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB294\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::exportData ()"
+
+.PP
+Exporta dados para um ficheiro\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB582\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::fetchData (string fname = \fR''\fP)"
+
+.PP
+Carrega dados de um ficheiro\&. Carrega dados de um ficheiro para a lista de reservas\&.
+
+.PP
+Carrega dados de um ficheiro para a lista de configurações\&.
+
+.PP
+Carrega dados de um ficheiro para a lista de leitores\&.
+
+.PP
+Carrega dados de um ficheiro para a lista de empréstimos\&.
+
+.PP
+Carrega dados de um ficheiro para a lista de itens\&.
+
+.PP
+Carrega dados de um ficheiro para a lista genérica\&.
+
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. Se vazio, usa o nome do tipo T como nome do ficheiro\&.
+.RE
+.PP
+Esta função lê dados de um ficheiro e insere-os na lista de forma ordenada\&. O ficheiro é aberto no modo de leitura e escrita\&. Se o ficheiro não existir, é criado\&. A função utiliza a função \fRgetLineContent\fP para converter cada linha do ficheiro em um objeto do tipo T\&. O último código (último ID) é atualizado após a leitura dos dados\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. Se vazio, usa "Item\&.txt" como nome do ficheiro\&.
+.RE
+.PP
+Esta função lê dados de um ficheiro e insere-os na lista de itens de forma ordenada\&. O ficheiro é aberto no modo de leitura e escrita\&. Se o ficheiro não existir, é criado\&. A função utiliza a função \fRgetLineContent\fP para converter cada linha do ficheiro em um objeto do tipo \fBItem\fP\&. O último código (último ID) é atualizado após a leitura dos dados\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. Se vazio, usa "Loan\&.txt" como nome do ficheiro\&.
+.RE
+.PP
+Esta função lê dados de um ficheiro e insere-os na lista de empréstimos de forma ordenada\&. O ficheiro é aberto no modo de leitura e escrita\&. Se o ficheiro não existir, é criado\&. A função utiliza a função \fRgetLineContent\fP para converter cada linha do ficheiro em um objeto do tipo \fBLoan\fP\&. O último código (último ID) é atualizado após a leitura dos dados\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. Se vazio, usa "Reader\&.txt" como nome do ficheiro\&.
+.RE
+.PP
+Esta função lê dados de um ficheiro e insere-os na lista de leitores de forma ordenada\&. O ficheiro é aberto no modo de leitura e escrita\&. Se o ficheiro não existir, é criado\&. A função utiliza a função \fRgetLineContent\fP para converter cada linha do ficheiro em um objeto do tipo \fBReader\fP\&. O último código (último ID) é atualizado após a leitura dos dados\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. Se vazio, usa "Settings\&.txt" como nome do ficheiro\&.
+.RE
+.PP
+Esta função lê dados de um ficheiro e insere-os na lista de configurações de forma ordenada\&. O ficheiro é aberto no modo de leitura e escrita\&. Se o ficheiro não existir, é criado\&. A função utiliza a função \fRgetLineContent\fP para converter cada linha do ficheiro em um objeto do tipo \fBSettings\fP\&. O último código (último ID) é atualizado após a leitura dos dados\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. Se vazio, usa "Reservation\&.txt" como nome do ficheiro\&.
+.RE
+.PP
+Esta função lê dados de um ficheiro e insere-os na lista de reservas de forma ordenada\&. O ficheiro é aberto no modo de leitura e escrita\&. Se o ficheiro não existir, é criado\&. A função utiliza a função \fRgetLineContent\fP para converter cada linha do ficheiro em um objeto do tipo \fBReservation\fP\&. O último código (último ID) é atualizado após a leitura dos dados\&. 
+.PP
+Definition at line \fB434\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBG_List\fP< \fBItem\fP > * \fBG_List\fP< T >::filtered_list (int opt = \fR99\fP)"
+
+.PP
+Retorna uma lista filtrada\&. Retorna uma lista filtrada de itens\&.
+
+.PP
+Retorna uma lista filtrada de leitores\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIopt\fP Opção de filtro\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para a lista filtrada\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB641\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T > * \fBG_List\fP< T >::find (T * var, int(* _function )(T *, T *))"
+
+.PP
+Encontra um nó na lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o elemento a ser encontrado\&. 
+.br
+\fI_function\fP Função de comparação para encontrar o nó\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o nó encontrado\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB391\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBNODE\fP< T > * \fBG_List\fP< T >::get (int index)"
+
+.PP
+Retorna o nó na posição especificada\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIindex\fP Índice do nó\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para o nó na posição especificada\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB325\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::importData ()"
+
+.PP
+Importa dados de um ficheiro\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB595\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::pop_back ()"
+
+.PP
+Remove o último elemento da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB261\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::pop_front ()"
+
+.PP
+Remove o primeiro elemento da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB244\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::push_sorted (T * var, int(* _function )(T *, T *))"
+
+.PP
+Insere um elemento de forma ordenada\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o elemento a ser inserido\&. 
+.br
+\fI_function\fP Função de comparação para ordenação\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB211\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::remove (\fBNODE\fP< T > * node)"
+
+.PP
+Remove um nó específico da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fInode\fP Ponteiro para o nó a ser removido\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB361\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::remove (T * var, int(* _function )(T *, T *))"
+
+.PP
+Remove um elemento da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIvar\fP Ponteiro para o elemento a ser removido\&. 
+.br
+\fI_function\fP Função de comparação para encontrar o elemento\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB351\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> \fBG_List\fP< T > * \fBG_List\fP< T >::searchClassFunc (int )"
+
+.PP
+Procura elementos com base em uma função\&. 
+.SS "template<class T> void \fBG_List\fP< T >::show_data ()"
+
+.PP
+Exibe os dados da lista\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB629\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::show_filtered_data (int opt = \fR99\fP)"
+
+.PP
+Exibe dados filtrados\&. Exibe dados filtrados de itens\&.
+
+.PP
+Exibe dados filtrados de empréstimos\&.
+
+.PP
+Exibe dados filtrados de leitores\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIopt\fP Opção de filtro\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB688\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> void \fBG_List\fP< T >::storeData (string fname = \fR''\fP)"
+
+.PP
+Armazena dados em um ficheiro\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIfname\fP Nome do ficheiro\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB564\fP of file \fBgen_list\&.cpp\fP\&.
+.SS "template<class T> vector< T > \fBG_List\fP< T >::to_vector ()"
+
+.PP
+Converte a lista para um vetor\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de dados armazenado na lista\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Vetor contendo os elementos da lista\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB613\fP of file \fBgen_list\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

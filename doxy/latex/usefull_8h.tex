@@ -1,0 +1,369 @@
+\doxysection{ReferÃªncia ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/header/usefull.h}
+\hypertarget{usefull_8h}{}\label{usefull_8h}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/usefull.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/usefull.h}}
+
+
+Ficheiro de cabeçalho que contém funções e classes utilitárias para o projeto.  
+
+
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$conio.\+h$>$}\newline
+{\ttfamily \#include $<$windows.\+h$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+{\ttfamily \#include $<$functional$>$}\newline
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$time.\+h$>$}\newline
+\doxysubsubsection*{Componentes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_date}{Date}}
+\begin{DoxyCompactList}\small\item\em Classe para manipulação de datas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{usefull_8h_a5924a4a2ac1a09a8c6679579dc22249e}{error}}(msg)
+\begin{DoxyCompactList}\small\item\em Macro para exibir mensagens de erro. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{usefull_8h_af4bced5cf8ed55746d4b5d34f9a0fe39}{ENTER}}~13
+\begin{DoxyCompactList}\small\item\em Código da tecla ENTER. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{usefull_8h_a2f0b803bfb4fcc39d3ad0d3601f3e7c7}{LEFT\+\_\+\+ARR}}~75
+\begin{DoxyCompactList}\small\item\em Código da seta para a esquerda. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{usefull_8h_a1c745c93d295a3cb445c4b387867e376}{RIGHT\+\_\+\+ARR}}~77
+\begin{DoxyCompactList}\small\item\em Código da seta para a direita. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{usefull_8h_a1a2d53733dd172942d9e255989fa29a0}{UP\+\_\+\+ARR}}~72
+\begin{DoxyCompactList}\small\item\em Código da seta para cima. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{usefull_8h_a5d5b260fb14eda949ff331fb18857caa}{DOWN\+\_\+\+ARR}}~80
+\begin{DoxyCompactList}\small\item\em Código da seta para baixo. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{usefull_8h_a4938c0ed65b4eaf781b6f6308aee623c}{EX\+\_\+\+KEY}}~-\/32
+\begin{DoxyCompactList}\small\item\em Código da tecla de extensão (para teclas de navegação). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{FunÃ§Ãµes}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{usefull_8h_a0354430e86a2aa2578a1934e8d8c08bd}{set\+Text\+Color}} (int color)
+\begin{DoxyCompactList}\small\item\em Define a cor do texto no console. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}{menu}} (vector$<$ function$<$ void()$>$ $>$ func\+\_\+arr, vector$<$ string $>$ menu\+\_\+opt, string menu\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Exibe um menu interativo. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\+\_\+menu}} (vector$<$ string $>$ menu\+\_\+opt, string title)
+\begin{DoxyCompactList}\small\item\em Exibe um menu de opções. \end{DoxyCompactList}\item 
+fstream \mbox{\hyperlink{usefull_8h_a62c44c2fae1ac24046c34e339daee3c9}{open\+RWFile}} (const string \&file\+\_\+name, ios\+\_\+base\+::openmode mode)
+\begin{DoxyCompactList}\small\item\em Abre um ficheiro para leitura/escrita. \end{DoxyCompactList}\item 
+{\footnotesize template$<$typename T$>$ }\\bool \mbox{\hyperlink{usefull_8h_ae7931f607a0b0355ffcd361c34fa8e40}{\+\_\+getline}} (T \&input, string \&str, char delim=\textquotesingle{}\textbackslash{}n\textquotesingle{})
+\begin{DoxyCompactList}\small\item\em Lê uma linha de um input até um delimitador. \end{DoxyCompactList}\item 
+vector$<$ string $>$ \mbox{\hyperlink{usefull_8h_afdce14c77b9cb933b91043b990cadf0a}{\+\_\+scanline}} (string \&line, char delim=\textquotesingle{}\textbackslash{}t\textquotesingle{})
+\begin{DoxyCompactList}\small\item\em Divide uma linha em substrings com base em um delimitador. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{usefull_8h_a4c6e52e08cf51924f5b35db9b24bf57c}{stob}} (string \&str)
+\begin{DoxyCompactList}\small\item\em Converte uma string para booleano. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Ficheiro de cabeçalho que contém funções e classes utilitárias para o projeto. 
+
+\begin{DoxyAuthor}{Autor}
+Joel Martins (pv28262) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{VersÃ£o}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das macros}
+\Hypertarget{usefull_8h_a5d5b260fb14eda949ff331fb18857caa}\index{usefull.h@{usefull.h}!DOWN\_ARR@{DOWN\_ARR}}
+\index{DOWN\_ARR@{DOWN\_ARR}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{DOWN\_ARR}{DOWN\_ARR}}
+{\footnotesize\ttfamily \label{usefull_8h_a5d5b260fb14eda949ff331fb18857caa} 
+\#define DOWN\+\_\+\+ARR~80}
+
+
+
+Código da seta para baixo. 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00031}{31}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+\Hypertarget{usefull_8h_af4bced5cf8ed55746d4b5d34f9a0fe39}\index{usefull.h@{usefull.h}!ENTER@{ENTER}}
+\index{ENTER@{ENTER}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{ENTER}{ENTER}}
+{\footnotesize\ttfamily \label{usefull_8h_af4bced5cf8ed55746d4b5d34f9a0fe39} 
+\#define ENTER~13}
+
+
+
+Código da tecla ENTER. 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00027}{27}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+\Hypertarget{usefull_8h_a5924a4a2ac1a09a8c6679579dc22249e}\index{usefull.h@{usefull.h}!error@{error}}
+\index{error@{error}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{error}{error}}
+{\footnotesize\ttfamily \label{usefull_8h_a5924a4a2ac1a09a8c6679579dc22249e} 
+\#define error(\begin{DoxyParamCaption}\item[{}]{msg}{}\end{DoxyParamCaption})}
+
+{\bfseries Valor\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{cout\ <<\ \textcolor{stringliteral}{"{}ERROR:\ "{}}\ <<\ msg\ <<\ endl;}
+
+\end{DoxyCode}
+
+
+Macro para exibir mensagens de erro. 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00026}{26}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+\Hypertarget{usefull_8h_a4938c0ed65b4eaf781b6f6308aee623c}\index{usefull.h@{usefull.h}!EX\_KEY@{EX\_KEY}}
+\index{EX\_KEY@{EX\_KEY}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{EX\_KEY}{EX\_KEY}}
+{\footnotesize\ttfamily \label{usefull_8h_a4938c0ed65b4eaf781b6f6308aee623c} 
+\#define EX\+\_\+\+KEY~-\/32}
+
+
+
+Código da tecla de extensão (para teclas de navegação). 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00032}{32}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+\Hypertarget{usefull_8h_a2f0b803bfb4fcc39d3ad0d3601f3e7c7}\index{usefull.h@{usefull.h}!LEFT\_ARR@{LEFT\_ARR}}
+\index{LEFT\_ARR@{LEFT\_ARR}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{LEFT\_ARR}{LEFT\_ARR}}
+{\footnotesize\ttfamily \label{usefull_8h_a2f0b803bfb4fcc39d3ad0d3601f3e7c7} 
+\#define LEFT\+\_\+\+ARR~75}
+
+
+
+Código da seta para a esquerda. 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00028}{28}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+\Hypertarget{usefull_8h_a1c745c93d295a3cb445c4b387867e376}\index{usefull.h@{usefull.h}!RIGHT\_ARR@{RIGHT\_ARR}}
+\index{RIGHT\_ARR@{RIGHT\_ARR}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{RIGHT\_ARR}{RIGHT\_ARR}}
+{\footnotesize\ttfamily \label{usefull_8h_a1c745c93d295a3cb445c4b387867e376} 
+\#define RIGHT\+\_\+\+ARR~77}
+
+
+
+Código da seta para a direita. 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00029}{29}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+\Hypertarget{usefull_8h_a1a2d53733dd172942d9e255989fa29a0}\index{usefull.h@{usefull.h}!UP\_ARR@{UP\_ARR}}
+\index{UP\_ARR@{UP\_ARR}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{UP\_ARR}{UP\_ARR}}
+{\footnotesize\ttfamily \label{usefull_8h_a1a2d53733dd172942d9e255989fa29a0} 
+\#define UP\+\_\+\+ARR~72}
+
+
+
+Código da seta para cima. 
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8h_source_l00030}{30}} do ficheiro \mbox{\hyperlink{usefull_8h_source}{usefull.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{usefull_8h_ae7931f607a0b0355ffcd361c34fa8e40}\index{usefull.h@{usefull.h}!\_getline@{\_getline}}
+\index{\_getline@{\_getline}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{\_getline()}{\_getline()}}
+{\footnotesize\ttfamily \label{usefull_8h_ae7931f607a0b0355ffcd361c34fa8e40} 
+template$<$typename T$>$ \\
+bool \+\_\+getline (\begin{DoxyParamCaption}\item[{T \&}]{input}{, }\item[{string \&}]{str}{, }\item[{char}]{delim}{}\end{DoxyParamCaption})}
+
+
+
+Lê uma linha de um input até um delimitador. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo do input (pode ser {\ttfamily istream} ou {\ttfamily string}). \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em input} & Input de onde a linha será lida. \\
+\hline
+{\em str} & String onde o conteúdo será armazenado. \\
+\hline
+{\em delim} & Delimitador (padrão\+: \textquotesingle{}~\newline
+\textquotesingle{}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+{\ttfamily true} se algo foi lido, {\ttfamily false} caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00042}{42}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8h_afdce14c77b9cb933b91043b990cadf0a}\index{usefull.h@{usefull.h}!\_scanline@{\_scanline}}
+\index{\_scanline@{\_scanline}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{\_scanline()}{\_scanline()}}
+{\footnotesize\ttfamily \label{usefull_8h_afdce14c77b9cb933b91043b990cadf0a} 
+vector$<$ string $>$ \+\_\+scanline (\begin{DoxyParamCaption}\item[{string \&}]{line}{, }\item[{char}]{delim}{}\end{DoxyParamCaption})}
+
+
+
+Divide uma linha em substrings com base em um delimitador. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em line} & Linha a ser dividida. \\
+\hline
+{\em delim} & Delimitador (padrão\+: \textquotesingle{}\textbackslash{}t\textquotesingle{}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Vetor de substrings. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00069}{69}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}\index{usefull.h@{usefull.h}!menu@{menu}}
+\index{menu@{menu}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{menu()}{menu()}}
+{\footnotesize\ttfamily \label{usefull_8h_a34a01e53a778ee5f7c8278685aa46517} 
+int menu (\begin{DoxyParamCaption}\item[{vector$<$ function$<$ void()$>$ $>$}]{func\+\_\+arr}{, }\item[{vector$<$ string $>$}]{menu\+\_\+opt}{, }\item[{string}]{menu\+\_\+name}{}\end{DoxyParamCaption})}
+
+
+
+Exibe um menu interativo. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em func\+\_\+arr} & Vetor de funções a serem executadas para cada opção do menu. \\
+\hline
+{\em menu\+\_\+opt} & Vetor de strings com as opções do menu. \\
+\hline
+{\em menu\+\_\+name} & Nome do menu. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O índice da opção selecionada. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00095}{95}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8h_a62c44c2fae1ac24046c34e339daee3c9}\index{usefull.h@{usefull.h}!openRWFile@{openRWFile}}
+\index{openRWFile@{openRWFile}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{openRWFile()}{openRWFile()}}
+{\footnotesize\ttfamily \label{usefull_8h_a62c44c2fae1ac24046c34e339daee3c9} 
+fstream open\+RWFile (\begin{DoxyParamCaption}\item[{const string \&}]{file\+\_\+name}{, }\item[{ios\+\_\+base\+::openmode}]{mode}{}\end{DoxyParamCaption})}
+
+
+
+Abre um ficheiro para leitura/escrita. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em file\+\_\+name} & Nome do ficheiro. \\
+\hline
+{\em mode} & Modo de abertura do ficheiro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O ficheiro aberto.
+\end{DoxyReturn}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em file\+\_\+name} & Nome do ficheiro. \\
+\hline
+{\em mode} & Modo de abertura do ficheiro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O ficheiro aberto. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{ExcepÃ§Ãµes}
+{\em runtime\+\_\+error} & Se o ficheiro não puder ser aberto. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00027}{27}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8h_a172e51c8d0588d88e02656eaf3784350}\index{usefull.h@{usefull.h}!opt\_menu@{opt\_menu}}
+\index{opt\_menu@{opt\_menu}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{opt\_menu()}{opt\_menu()}}
+{\footnotesize\ttfamily \label{usefull_8h_a172e51c8d0588d88e02656eaf3784350} 
+int opt\+\_\+menu (\begin{DoxyParamCaption}\item[{vector$<$ string $>$}]{menu\+\_\+opt}{, }\item[{string}]{title}{}\end{DoxyParamCaption})}
+
+
+
+Exibe um menu de opções. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em menu\+\_\+opt} & Vetor de strings com as opções do menu. \\
+\hline
+{\em title} & Título do menu. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O índice da opção selecionada. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00146}{146}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8h_a0354430e86a2aa2578a1934e8d8c08bd}\index{usefull.h@{usefull.h}!setTextColor@{setTextColor}}
+\index{setTextColor@{setTextColor}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{setTextColor()}{setTextColor()}}
+{\footnotesize\ttfamily \label{usefull_8h_a0354430e86a2aa2578a1934e8d8c08bd} 
+void set\+Text\+Color (\begin{DoxyParamCaption}\item[{int}]{color}{}\end{DoxyParamCaption})}
+
+
+
+Define a cor do texto no console. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em color} & Código da cor a ser aplicada. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00084}{84}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8h_a4c6e52e08cf51924f5b35db9b24bf57c}\index{usefull.h@{usefull.h}!stob@{stob}}
+\index{stob@{stob}!usefull.h@{usefull.h}}
+\doxysubsubsection{\texorpdfstring{stob()}{stob()}}
+{\footnotesize\ttfamily \label{usefull_8h_a4c6e52e08cf51924f5b35db9b24bf57c} 
+bool stob (\begin{DoxyParamCaption}\item[{string \&}]{str}{}\end{DoxyParamCaption})}
+
+
+
+Converte uma string para booleano. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em str} & String a ser convertida. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+{\ttfamily true} se a string for "{}true"{} ou "{}\+TRUE"{}, {\ttfamily false} caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00015}{15}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+

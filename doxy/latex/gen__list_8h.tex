@@ -1,0 +1,133 @@
+\doxysection{Referência ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/header/gen\+\_\+list.h}
+\hypertarget{gen__list_8h}{}\label{gen__list_8h}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/gen\_list.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/gen\_list.h}}
+
+
+Ficheiro de cabeçalho para a implementação de uma lista genérica.  
+
+
+{\ttfamily \#include $<$typeinfo$>$}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include "{}./usefull.\+h"{}}\newline
+\doxysubsubsection*{Componentes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_n_o_d_e}{NODE$<$ T $>$}}
+\begin{DoxyCompactList}\small\item\em Classe que representa um nó de uma lista genérica. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_g___list}{G\+\_\+\+List$<$ T $>$}}
+\begin{DoxyCompactList}\small\item\em Classe que representa uma lista genérica. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{gen__list_8h_a132ef796bf54280c0a717cee0c84cd50}{check\+Type}} (T \texorpdfstring{$\ast$}{*}v1, T \texorpdfstring{$\ast$}{*}v2)
+\begin{DoxyCompactList}\small\item\em Verifica se dois objetos são do mesmo tipo. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\int \mbox{\hyperlink{gen__list_8h_a3b8765b3120da222720d8897d3795eb6}{check\+Item\+Loan\+Type}} (T \texorpdfstring{$\ast$}{*}, T \texorpdfstring{$\ast$}{*})
+\begin{DoxyCompactList}\small\item\em Verifica se dois itens de empréstimo são do mesmo tipo. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\T \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{gen__list_8h_a273a7d3373124ea132d9147b30a0319f}{get\+Line\+Content}} (vector$<$ string $>$)
+\begin{DoxyCompactList}\small\item\em Converte uma linha de texto em um objeto do tipo T. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Ficheiro de cabeçalho para a implementação de uma lista genérica. 
+
+\begin{DoxyAuthor}{Autor}
+Joel Martins (pv28262) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Versão}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{gen__list_8h_source}{gen\+\_\+list.\+h}}.
+
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{gen__list_8h_a3b8765b3120da222720d8897d3795eb6}\index{gen\_list.h@{gen\_list.h}!checkItemLoanType@{checkItemLoanType}}
+\index{checkItemLoanType@{checkItemLoanType}!gen\_list.h@{gen\_list.h}}
+\doxysubsubsection{\texorpdfstring{checkItemLoanType()}{checkItemLoanType()}}
+{\footnotesize\ttfamily \label{gen__list_8h_a3b8765b3120da222720d8897d3795eb6} 
+template$<$class T$>$ \\
+int check\+Item\+Loan\+Type (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{v1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{v2}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se dois itens de empréstimo são do mesmo tipo. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo dos itens. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em v1} & Primeiro item. \\
+\hline
+{\em v2} & Segundo item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+1 se os itens forem do mesmo tipo, 0 caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00800}{800}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+
+\Hypertarget{gen__list_8h_a132ef796bf54280c0a717cee0c84cd50}\index{gen\_list.h@{gen\_list.h}!checkType@{checkType}}
+\index{checkType@{checkType}!gen\_list.h@{gen\_list.h}}
+\doxysubsubsection{\texorpdfstring{checkType()}{checkType()}}
+{\footnotesize\ttfamily \label{gen__list_8h_a132ef796bf54280c0a717cee0c84cd50} 
+template$<$class T$>$ \\
+int check\+Type (\begin{DoxyParamCaption}\item[{T \texorpdfstring{$\ast$}{*}}]{v1}{, }\item[{T \texorpdfstring{$\ast$}{*}}]{v2}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se dois objetos são do mesmo tipo. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo dos objetos. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em v1} & Primeiro objeto. \\
+\hline
+{\em v2} & Segundo objeto. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+1 se os objetos forem do mesmo tipo, 0 caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8h_source_l00107}{107}} do ficheiro \mbox{\hyperlink{gen__list_8h_source}{gen\+\_\+list.\+h}}.
+
+\Hypertarget{gen__list_8h_a273a7d3373124ea132d9147b30a0319f}\index{gen\_list.h@{gen\_list.h}!getLineContent@{getLineContent}}
+\index{getLineContent@{getLineContent}!gen\_list.h@{gen\_list.h}}
+\doxysubsubsection{\texorpdfstring{getLineContent()}{getLineContent()}}
+{\footnotesize\ttfamily \label{gen__list_8h_a273a7d3373124ea132d9147b30a0319f} 
+template$<$class T$>$ \\
+T \texorpdfstring{$\ast$}{*} get\+Line\+Content (\begin{DoxyParamCaption}\item[{vector$<$ string $>$}]{vars}{}\end{DoxyParamCaption})}
+
+
+
+Converte uma linha de texto em um objeto do tipo T. 
+
+
+\begin{DoxyTemplParams}{Parâmetros de template}
+{\em T} & Tipo do objeto. \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Parâmetros}
+{\em vars} & Vetor de strings contendo os dados. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Ponteiro para o objeto criado. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{gen__list_8cpp_source_l00813}{813}} do ficheiro \mbox{\hyperlink{gen__list_8cpp_source}{gen\+\_\+list.\+cpp}}.
+

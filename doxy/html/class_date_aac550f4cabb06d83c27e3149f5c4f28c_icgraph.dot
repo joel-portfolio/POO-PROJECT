@@ -1,0 +1,13 @@
+digraph "Date::valid"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Date::valid",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Verifica se a data é válida."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Date::Date",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_date.html#ad1681dbf884ecb551623b7237fae2296",tooltip="Construtor de cópia."];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Item::g_editItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_item.html#a9e4b11a7dece84064b9d2cbe29656f19",tooltip="Método template para editar um item."];
+}

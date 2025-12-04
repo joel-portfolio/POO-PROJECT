@@ -1,0 +1,179 @@
+\doxysection{scifi.\+cpp}
+\hypertarget{scifi_8cpp_source}{}\label{scifi_8cpp_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/scifi.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/scifi.cpp}}
+\mbox{\hyperlink{scifi_8cpp}{Ir para a documenta√ß√£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00014}00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{scifi_8h}{./scifi.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00015}00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{gen__list_8h}{./gen\_list.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00016}00016\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{educational_8h}{./educational.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00017}00017\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{scientific_8h}{./scientific.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00019}00019\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ \mbox{\hyperlink{book_8cpp_ae2cbc18b6044e8991052d4fc32cbd7ab}{i\_l}};\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00024}\mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{00024}}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi::SciFi}}()\ :\ \mbox{\hyperlink{class_book_a29a30274c93c306068a96a96bc7988d9}{Book}}()\ \{\}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00031}\mbox{\hyperlink{class_sci_fi_a2c4e77b72d9b9a0cd6ffedcc3258157e}{00031}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_sci_fi_a2c4e77b72d9b9a0cd6ffedcc3258157e}{SciFi::\_menu}}()}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00032}00032\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00033}00033\ \ \ \ \ vector<function<void()>>\ func\_arr\ =\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00034}00034\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_sci_fi_a628dbd67b86a0d7091760c401635970c}{addItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00035}00035\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_sci_fi_a73a42780d174e8ee68ec240b5c7aaac6}{removeItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00036}00036\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_sci_fi_ae3b0a5d874d779f7d6c11d82f492b563}{updateItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00037}00037\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_sci_fi_ab08bc276cb0cc1b1a1b852a5522122f4}{listItem}}();\ \},}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00038}00038\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_sci_fi_a5742bc81cb60fdd52dbf5754405b6c34}{searchItem}}();\ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00039}00039\ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00040}00040\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}{menu}}(func\_arr,\ \{\ \textcolor{stringliteral}{"{}Add\ SciFi\ Book"{}},\ \textcolor{stringliteral}{"{}Remove\ SciFi\ Book"{}},\ \textcolor{stringliteral}{"{}Edit\ SciFi\ Book"{}},\ \textcolor{stringliteral}{"{}List\ SciFi\ Book"{}}\ \},\ \textcolor{stringliteral}{"{}SciFi"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00041}00041\ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00046}\mbox{\hyperlink{class_sci_fi_a628dbd67b86a0d7091760c401635970c}{00046}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sci_fi_a628dbd67b86a0d7091760c401635970c}{SciFi::addItem}}()}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00047}00047\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00048}00048\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n[+]\ Adding\ an\ SciFi\ Book"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00049}00049\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ title:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00050}00050\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ author:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00051}00051\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Enter\ publication\ date\ (YYYY-\/MM-\/DD):\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00052}00052\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Enter\ ISBN:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00053}00053\ \ \ \ \ \textcolor{keywordflow}{if}\ (!(\mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(1)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a39dd325487e23bbf4503c1706a95fe44}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}})))}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00054}00054\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>push\_sorted(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(\mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}},\ \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}},\ \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00055}00055\ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00056}00056\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ <<\ \textcolor{stringliteral}{"{}already\ used\ by\ other\ book!\ Please\ try\ a\ different\ one."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00057}00057\ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00062}\mbox{\hyperlink{class_sci_fi_a73a42780d174e8ee68ec240b5c7aaac6}{00062}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sci_fi_a73a42780d174e8ee68ec240b5c7aaac6}{SciFi::removeItem}}()}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00063}00063\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00064}00064\ \ \ \ \ \textcolor{keywordtype}{string}\ msg\ =\ \textcolor{stringliteral}{"{}"{}},\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00065}00065\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ tmp\_list\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(2);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00066}00066\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}Author"{}},\textcolor{stringliteral}{"{}Title"{}},\textcolor{stringliteral}{"{}pub\_date"{}},\textcolor{stringliteral}{"{}ISBN"{}}\ \},\ \textcolor{stringliteral}{"{}Por\ que\ atributo\ deseja\ remover\ o\ livro?"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00067}00067\ \ \ \ \ \textcolor{keywordflow}{if}\ (opt\ ==\ 4)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00068}00068\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00069}00069\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}SciFi\ book\ ISBN:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00070}00070\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ temp\_node\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00071}00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(temp\_node);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00073}00073\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00074}00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00075}00075\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ to\_string(\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}})\ +\ \textcolor{stringliteral}{"{}not\ found,\ please\ try\ a\ diffrent\ one!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00076}00076\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00077}00077\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 3)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00078}00078\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00079}00079\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Pub\ Date(DD-\/MM-\/YYYY):"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00080}00080\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00081}00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!\mbox{\hyperlink{class_date}{Date}}(svar1).valid())}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00082}00082\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Formato\ de\ data\ incorreto!\ Tente\ novamente."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00084}00084\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00085}00085\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00086}00086\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ svar1,\ 0),\ \mbox{\hyperlink{item_8h_a6376edeb446b04f35446eef9bc733614}{cmpItemPubDate}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00087}00087\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ SciFi\ Book\ you\ pretend\ remove:"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00088}00088\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00089}00089\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00090}00090\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00091}00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00092}00092\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with"{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}and"{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00093}00093\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00094}00094\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 2)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00095}00095\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00096}00096\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Title:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00097}00097\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00098}00098\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ svar1,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00099}00099\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ SciFi\ Book\ you\ pretend\ remove:"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00100}00100\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00101}00101\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00102}00102\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00103}00103\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00104}00104\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with"{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}and"{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00105}00105\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00106}00106\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 1)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00107}00107\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00108}00108\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Author:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00109}00109\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00110}00110\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ svar1,\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a1a1f2952ac86ba26e6f396bf3e8e33aa}{cmpItemAuthor}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00111}00111\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ SciFi\ Book\ you\ pretend\ remove:"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00112}00112\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00113}00113\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00114}00114\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>remove(tmp\_item);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00115}00115\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00116}00116\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with"{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}and"{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00117}00117\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00118}00118\ \ \ \ \ cout\ <<\ ((msg\ !=\ \textcolor{stringliteral}{"{}"{}})\ ?\ msg\ :\ \textcolor{stringliteral}{"{}SciFi\ Book\ removed\ successfully!"{}})\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00119}00119\ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00120}00120\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00124}\mbox{\hyperlink{class_sci_fi_ae3b0a5d874d779f7d6c11d82f492b563}{00124}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sci_fi_ae3b0a5d874d779f7d6c11d82f492b563}{SciFi::updateItem}}()}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00125}00125\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00126}00126\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}[+]\ Updating\ SciFi\ Book"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00127}00127\ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>show\_filtered\_data(2);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00128}00128\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}What¥s\ the\ COD\ of\ the\ book\ you\ pretend\ to\ Update?\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00129}00129\ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ temp\_node\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(2)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(\mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00130}00130\ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00131}00131\ \ \ \ \ \ \ \ \ temp\_node-\/>\mbox{\hyperlink{class_n_o_d_e_a0f459e290a942c62e9504478ccf86564}{\_data}}()-\/>g\_editItem<\mbox{\hyperlink{class_sci_fi_a39dd325487e23bbf4503c1706a95fe44}{SciFi}}>();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00132}00132\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00133}00133\ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00134}00134\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}the\ book("{}}\ <<\ \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\_cod}}\ <<\ \textcolor{stringliteral}{"{})\ that\ you\ looking\ for\ don¥t\ exist!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00135}00135\ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00136}00136\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00140}\mbox{\hyperlink{class_sci_fi_ab08bc276cb0cc1b1a1b852a5522122f4}{00140}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sci_fi_ab08bc276cb0cc1b1a1b852a5522122f4}{SciFi::listItem}}()}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00141}00141\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00142}00142\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}[+]\ Listing\ SciFi\ Books"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00143}00143\ \ \ \ \ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>show\_filtered\_data(2);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00144}00144\ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00145}00145\ }
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00149}\mbox{\hyperlink{class_sci_fi_a5742bc81cb60fdd52dbf5754405b6c34}{00149}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sci_fi_a5742bc81cb60fdd52dbf5754405b6c34}{SciFi::searchItem}}()}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00150}00150\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00151}00151\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}[+]\ Searching\ SciFi\ Book"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00152}00152\ \ \ \ \ \textcolor{keywordtype}{string}\ msg\ =\ \textcolor{stringliteral}{"{}"{}},\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00153}00153\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ tmp\_list\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>filtered\_list(2);}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00154}00154\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}Author"{}},\textcolor{stringliteral}{"{}Title"{}},\textcolor{stringliteral}{"{}pub\_date"{}},\textcolor{stringliteral}{"{}ISBN"{}}\ \},\ \textcolor{stringliteral}{"{}Por\ que\ atributo\ deseja\ remover\ o\ livro?"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00155}00155\ \ \ \ \ \textcolor{keywordflow}{if}\ (opt\ ==\ 4)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00156}00156\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00157}00157\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}SciFi\ book\ ISBN:\ "{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00158}00158\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ temp\_node\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}}),\ \mbox{\hyperlink{book_8h_aa5adc205c95d6ae3276fc65ef32caa8a}{cmpBookIsbn}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00159}00159\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00160}00160\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_node-\/>\mbox{\hyperlink{class_n_o_d_e_a0f459e290a942c62e9504478ccf86564}{\_data}}()-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00161}00161\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00162}00162\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00163}00163\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ to\_string(\mbox{\hyperlink{class_book_add45a84f90b4aac9f126cfffaa758b70}{\_isbn}})\ +\ \textcolor{stringliteral}{"{}not\ found,\ please\ try\ a\ diffrent\ one!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00164}00164\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00165}00165\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 3)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00166}00166\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00167}00167\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Pub\ Date(DD-\/MM-\/YYYY):"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00168}00168\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00169}00169\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!\mbox{\hyperlink{class_date}{Date}}(svar1).valid())}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00170}00170\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00171}00171\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Formato\ de\ data\ incorreto!\ Tente\ novamente."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00172}00172\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00173}00173\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00174}00174\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ svar1,\ 0),\ \mbox{\hyperlink{item_8h_a6376edeb446b04f35446eef9bc733614}{cmpItemPubDate}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00175}00175\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ SciFi\ Book\ you\ pretend\ remove:"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00176}00176\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00177}00177\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00178}00178\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00179}00179\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00180}00180\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with"{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}and"{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00181}00181\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00182}00182\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 2)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00183}00183\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00184}00184\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Title:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00185}00185\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00186}00186\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ svar1,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00187}00187\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ SciFi\ Book\ you\ pretend\ remove:"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00188}00188\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00189}00189\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00190}00190\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00191}00191\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00192}00192\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with"{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}and"{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00193}00193\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00194}00194\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (opt\ ==\ 1)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00195}00195\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00196}00196\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Insert\ Author:"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00197}00197\ \ \ \ \ \ \ \ \ cin\ >>\ svar1;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00198}00198\ \ \ \ \ \ \ \ \ tmp\_list-\/>\mbox{\hyperlink{class_g___list_ab0bb36cd25fc1dac2d246410522e09f5}{count}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(0,\ \textcolor{stringliteral}{"{}"{}},\ svar1,\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a1a1f2952ac86ba26e6f396bf3e8e33aa}{cmpItemAuthor}})-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00199}00199\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ aux\ =\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{stringliteral}{"{}Insert\ the\ COD\ from\ SciFi\ Book\ you\ pretend\ remove:"{}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00200}00200\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ tmp\_item\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_a798d53de9b2986b985b6b132b46a7423}{find}}(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_sci_fi_a27fd59bc41eae67f59b1111a0d349e9c}{SciFi}}(aux,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0),\ \mbox{\hyperlink{item_8h_a90bf6ee2b13fdab496905231e8da92bd}{cmpItemCod}});}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00201}00201\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (tmp\_item)}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00202}00202\ \ \ \ \ \ \ \ \ \ \ \ \ tmp\_item-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00203}00203\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00204}00204\ \ \ \ \ \ \ \ \ \ \ \ \ msg\ =\ \textcolor{stringliteral}{"{}book\ with"{}}\ +\ to\_string(aux)\ +\ \textcolor{stringliteral}{"{}and"{}}\ +\ svar1\ +\ \textcolor{stringliteral}{"{}does\ not\ exist!"{}};}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00205}00205\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00206}00206\ \ \ \ \ cout\ <<\ ((msg\ !=\ \textcolor{stringliteral}{"{}"{}})\ ?\ msg\ :\ \textcolor{stringliteral}{"{}SciFi\ Book\ removed\ successfully!"{}})\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{scifi_8cpp_source_l00207}00207\ \}}
+
+\end{DoxyCode}

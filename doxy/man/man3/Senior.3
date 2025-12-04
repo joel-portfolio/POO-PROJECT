@@ -1,0 +1,331 @@
+.TH "Senior" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Senior \- Classe que representa um leitor sénior na biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <senior\&.h>\fP
+.PP
+Inherits \fBReader\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBSenior\fP ()"
+.br
+.RI "Construtor padrão da classe \fBSenior\fP\&. "
+.ti -1c
+.RI "\fBSenior\fP (string \fB_name\fP)"
+.br
+.RI "Construtor da classe \fBSenior\fP com nome\&. "
+.ti -1c
+.RI "\fBSenior\fP (int \fB_cod\fP, string \fB_name\fP)"
+.br
+.RI "Construtor da classe \fBSenior\fP com código e nome\&. "
+.ti -1c
+.RI "\fB~Senior\fP ()"
+.br
+.RI "Destrutor da classe \fBSenior\fP\&. "
+.ti -1c
+.RI "string \fBfile_data\fP () const override"
+.br
+.RI "Retorna os dados do leitor sénior num formato adequado para ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP (string data='') const override"
+.br
+.RI "Exibe os dados do leitor sénior\&. "
+.ti -1c
+.RI "int \fB_menu\fP () override"
+.br
+.RI "Exibe o menu de opções para o leitor sénior\&. "
+.ti -1c
+.RI "void \fBupdateReader\fP () override"
+.br
+.RI "Atualiza as informações de um leitor sénior\&. "
+.ti -1c
+.RI "void \fBaddReader\fP () override"
+.br
+.RI "Adiciona um novo leitor sénior\&. "
+.ti -1c
+.RI "void \fBremoveReader\fP () override"
+.br
+.RI "Remove um leitor sénior existente\&. "
+.ti -1c
+.RI "void \fBlistReader\fP () override"
+.br
+.RI "Lista todos os leitores seniores\&. "
+.ti -1c
+.RI "void \fBsearchReader\fP () override"
+.br
+.RI "Procura um leitor sénior específico\&. "
+.in -1c
+
+Public Member Functions inherited from \fBReader\fP
+.in +1c
+.ti -1c
+.RI "\fBReader\fP ()"
+.br
+.RI "Construtor padrão da classe \fBReader\fP\&. "
+.ti -1c
+.RI "\fBReader\fP (int \fB_cod\fP)"
+.br
+.RI "Construtor da classe \fBReader\fP com código\&. "
+.ti -1c
+.RI "\fBReader\fP (string \fB_name\fP)"
+.br
+.RI "Construtor da classe \fBReader\fP com nome\&. "
+.ti -1c
+.RI "\fBReader\fP (int \fB_cod\fP, string \fB_name\fP)"
+.br
+.RI "Construtor da classe \fBReader\fP com código e nome\&. "
+.ti -1c
+.RI "virtual \fB~Reader\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBReader\fP\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código do leitor\&. "
+.ti -1c
+.RI "string \fB_name\fP () const"
+.br
+.RI "Retorna o nome do leitor\&. "
+.ti -1c
+.RI "void \fB_cod\fP (int val)"
+.br
+.RI "Define o código do leitor\&. "
+.ti -1c
+.RI "void \fB_name\fP (string val)"
+.br
+.RI "Define o nome do leitor\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Static Public Member Functions inherited from \fBReader\fP
+.in +1c
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.in -1c
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa um leitor sénior na biblioteca\&. 
+
+Esta classe herda da classe \fBReader\fP e implementa funcionalidades específicas para leitores seniores\&. 
+.PP
+Definition at line \fB17\fP of file \fBsenior\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Senior::Senior ()"
+
+.PP
+Construtor padrão da classe \fBSenior\fP\&. 
+.PP
+Definition at line \fB14\fP of file \fBsenior\&.cpp\fP\&.
+.SS "Senior::Senior (string _name)"
+
+.PP
+Construtor da classe \fBSenior\fP com nome\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_name\fP Nome do leitor sénior\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB20\fP of file \fBsenior\&.cpp\fP\&.
+.SS "Senior::Senior (int _cod, string _name)"
+
+.PP
+Construtor da classe \fBSenior\fP com código e nome\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código do leitor sénior\&. 
+.br
+\fI_name\fP Nome do leitor sénior\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB27\fP of file \fBsenior\&.cpp\fP\&.
+.SS "Senior::~Senior ()"
+
+.PP
+Destrutor da classe \fBSenior\fP\&. 
+.PP
+Definition at line \fB32\fP of file \fBsenior\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "int Senior::_menu ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe o menu de opções para o leitor sénior\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Opção selecionada no menu\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB54\fP of file \fBsenior\&.cpp\fP\&.
+.SS "void Senior::addReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Adiciona um novo leitor sénior\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB90\fP of file \fBsenior\&.cpp\fP\&.
+.SS "string Senior::file_data () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna os dados do leitor sénior num formato adequado para ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados formatados\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB38\fP of file \fBsenior\&.cpp\fP\&.
+.SS "void Senior::listReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Lista todos os leitores seniores\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB121\fP of file \fBsenior\&.cpp\fP\&.
+.SS "void Senior::removeReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Remove um leitor sénior existente\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB105\fP of file \fBsenior\&.cpp\fP\&.
+.SS "void Senior::searchReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Procura um leitor sénior específico\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB129\fP of file \fBsenior\&.cpp\fP\&.
+.SS "void Senior::show_data (string data = \fR''\fP) const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe os dados do leitor sénior\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIdata\fP Informação adicional a ser exibida\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB46\fP of file \fBsenior\&.cpp\fP\&.
+.SS "void Senior::updateReader ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Atualiza as informações de um leitor sénior\&. 
+.PP
+Reimplemented from \fBReader\fP\&.
+.PP
+Definition at line \fB68\fP of file \fBsenior\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

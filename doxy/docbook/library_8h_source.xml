@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_library_8h_source" xml:lang="en-US">
+<title>library.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/library.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_library_8h_source_1l00001"/>00001 
+<anchor xml:id="_library_8h_source_1l00007"/>00007 
+<anchor xml:id="_library_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;LIBRARY_H</emphasis>
+<anchor xml:id="_library_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;LIBRARY_H</emphasis>
+<anchor xml:id="_library_8h_source_1l00010"/>00010 
+<anchor xml:id="_library_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&lt;type_traits&gt;</emphasis>
+<anchor xml:id="_library_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_gen__list_8h">./gen_list.h</link>&quot;</emphasis>
+<anchor xml:id="_library_8h_source_1l00013"/>00013 
+<anchor xml:id="_library_8h_source_1l00014"/>00014 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_library_8h_source_1l00015"/>00015 
+<anchor xml:id="_library_8h_source_1l00016"/>00016 <emphasis role="comment">//&#32;Declarações&#32;antecipadas&#32;das&#32;classes</emphasis>
+<anchor xml:id="_library_8h_source_1l00017"/>00017 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_settings">Settings</link>;
+<anchor xml:id="_library_8h_source_1l00018"/>00018 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_loan">Loan</link>;
+<anchor xml:id="_library_8h_source_1l00019"/>00019 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_item">Item</link>;
+<anchor xml:id="_library_8h_source_1l00020"/>00020 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_reader">Reader</link>;
+<anchor xml:id="_library_8h_source_1l00021"/>00021 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_reservation">Reservation</link>;
+<anchor xml:id="_library_8h_source_1l00022"/>00022 
+<anchor xml:id="_library_8h_source_1l00028"/><link linkend="_class_library">00028</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link>&#32;{
+<anchor xml:id="_library_8h_source_1l00029"/>00029 <emphasis role="keyword">protected</emphasis>:
+<anchor xml:id="_library_8h_source_1l00030"/><link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">00030</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Settings&gt;</link>*&#32;<link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link>;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_library_8h_source_1l00031"/><link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">00031</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Loan&gt;</link>*&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_library_8h_source_1l00032"/><link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">00032</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Item&gt;</link>*&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_library_8h_source_1l00033"/><link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">00033</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Reader&gt;</link>*&#32;<link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link>;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_library_8h_source_1l00034"/><link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">00034</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Reservation&gt;</link>*&#32;<link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link>;&#32;
+<anchor xml:id="_library_8h_source_1l00035"/>00035 
+<anchor xml:id="_library_8h_source_1l00036"/>00036 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_library_8h_source_1l00040"/>00040 &#32;&#32;&#32;&#32;<link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link>();
+<anchor xml:id="_library_8h_source_1l00041"/>00041 
+<anchor xml:id="_library_8h_source_1l00045"/>00045 &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link>();
+<anchor xml:id="_library_8h_source_1l00046"/>00046 
+<anchor xml:id="_library_8h_source_1l00051"/><link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">00051</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Settings&gt;</link>*&#32;<link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link>;&#32;}
+<anchor xml:id="_library_8h_source_1l00052"/>00052 
+<anchor xml:id="_library_8h_source_1l00057"/><link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">00057</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Loan&gt;</link>*&#32;<link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link>;&#32;}
+<anchor xml:id="_library_8h_source_1l00058"/>00058 
+<anchor xml:id="_library_8h_source_1l00063"/><link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">00063</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Item&gt;</link>*&#32;<link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link>;&#32;}
+<anchor xml:id="_library_8h_source_1l00064"/>00064 
+<anchor xml:id="_library_8h_source_1l00069"/><link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">00069</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list">G_List&lt;Reader&gt;</link>*&#32;<link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link>;&#32;}
+<anchor xml:id="_library_8h_source_1l00070"/>00070 
+<anchor xml:id="_library_8h_source_1l00076"/>00076 &#32;&#32;&#32;&#32;<emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_library_8h_source_1l00077"/>00077 &#32;&#32;&#32;&#32;<link linkend="_class_settings">Settings</link>*&#32;<link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link>();
+<anchor xml:id="_library_8h_source_1l00078"/>00078 
+<anchor xml:id="_library_8h_source_1l00084"/>00084 &#32;&#32;&#32;&#32;<link linkend="_class_settings">Settings</link>*&#32;<link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link>(<link linkend="_class_reader">Reader</link>*&#32;reader);
+<anchor xml:id="_library_8h_source_1l00085"/>00085 
+<anchor xml:id="_library_8h_source_1l00089"/>00089 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link>();
+<anchor xml:id="_library_8h_source_1l00090"/>00090 
+<anchor xml:id="_library_8h_source_1l00096"/>00096 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link>(<emphasis role="keywordtype">string</emphasis>&#32;question);
+<anchor xml:id="_library_8h_source_1l00097"/>00097 
+<anchor xml:id="_library_8h_source_1l00103"/>00103 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link>(<emphasis role="keywordtype">string</emphasis>&#32;question);
+<anchor xml:id="_library_8h_source_1l00104"/>00104 
+<anchor xml:id="_library_8h_source_1l00109"/>00109 &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_library_1a4aefefa65bc00e8aec744211da967509">_menu</link>();
+<anchor xml:id="_library_8h_source_1l00110"/>00110 };
+<anchor xml:id="_library_8h_source_1l00111"/>00111 
+<anchor xml:id="_library_8h_source_1l00112"/>00112 <emphasis role="preprocessor">#endif&#32;</emphasis><emphasis role="comment">//&#32;LIBRARY_H</emphasis>
+</programlisting></section>

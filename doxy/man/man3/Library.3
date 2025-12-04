@@ -1,0 +1,299 @@
+.TH "Library" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Library \- Classe que representa uma biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <library\&.h>\fP
+.PP
+Inherited by \fBItem\fP, \fBLoan\fP, \fBReader\fP, \fBReservation\fP, and \fBSettings\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.ti -1c
+.RI "virtual int \fB_menu\fP ()"
+.br
+.RI "Exibe o menu principal da biblioteca\&. "
+.in -1c
+.SS "Protected Attributes"
+
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa uma biblioteca\&. 
+
+Esta classe gerencia listas de configurações, empréstimos, itens, leitores e reservas\&. 
+.PP
+Definition at line \fB28\fP of file \fBlibrary\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Library::Library ()"
+
+.PP
+Construtor padrão da classe \fBLibrary\fP\&. Construtor da classe \fBLibrary\fP\&.
+
+.PP
+Inicializa as listas de configurações, itens, leitores, empréstimos e reservas\&. Define as configurações para livros, revistas e jornais\&. 
+.PP
+Definition at line \fB25\fP of file \fBlibrary\&.cpp\fP\&.
+.SS "Library::~Library ()\fR [virtual]\fP"
+
+.PP
+Destrutor virtual da classe \fBLibrary\fP\&. Destrutor da classe \fBLibrary\fP\&.
+
+.PP
+Libera a memória alocada para as listas e redefine as configurações para NULL\&. 
+.PP
+Definition at line \fB42\fP of file \fBlibrary\&.cpp\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "\fBG_List\fP< \fBItem\fP > * Library::_i_l ()\fR [inline]\fP"
+
+.PP
+Retorna a lista de itens\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para a lista de itens\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB63\fP of file \fBlibrary\&.h\fP\&.
+.SS "\fBG_List\fP< \fBLoan\fP > * Library::_l_l ()\fR [inline]\fP"
+
+.PP
+Retorna a lista de empréstimos\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para a lista de empréstimos\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB57\fP of file \fBlibrary\&.h\fP\&.
+.SS "int Library::_menu ()\fR [virtual]\fP"
+
+.PP
+Exibe o menu principal da biblioteca\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Opção selecionada pelo utilizador\&. 
+.RE
+.PP
+
+.PP
+Reimplemented in \fBBook\fP, \fBCommon\fP, \fBEducational\fP, \fBItem\fP, \fBLoan\fP, \fBMagazine\fP, \fBNewspaper\fP, \fBReader\fP, \fBScientific\fP, \fBSciFi\fP, \fBSenior\fP, \fBStudent\fP, and \fBTeacher\fP\&.
+.PP
+Definition at line \fB158\fP of file \fBlibrary\&.cpp\fP\&.
+.SS "\fBG_List\fP< \fBReader\fP > * Library::_r_l ()\fR [inline]\fP"
+
+.PP
+Retorna a lista de leitores\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para a lista de leitores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB69\fP of file \fBlibrary\&.h\fP\&.
+.SS "\fBG_List\fP< \fBSettings\fP > * Library::_s_l ()\fR [inline]\fP"
+
+.PP
+Retorna a lista de configurações\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para a lista de configurações\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB51\fP of file \fBlibrary\&.h\fP\&.
+.SS "template<class T> \fBSettings\fP * Library::_settings ()"
+
+.PP
+Retorna as configurações específicas para um tipo de leitor\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo de leitor (\fBStudent\fP, \fBTeacher\fP, \fBSenior\fP, \fBCommon\fP)\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para as configurações do leitor\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB112\fP of file \fBlibrary\&.cpp\fP\&.
+.SS "\fBSettings\fP * Library::getReaderSettings (\fBReader\fP * reader)"
+
+.PP
+Retorna as configurações para um leitor específico\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIreader\fP Ponteiro para o leitor\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Ponteiro para as configurações do leitor\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB94\fP of file \fBlibrary\&.cpp\fP\&.
+.SS "int Library::int_cin (string question)"
+
+.PP
+Lê um inteiro da entrada do utilizador\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIquestion\fP Pergunta a ser exibida ao utilizador\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Inteiro inserido pelo utilizador\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB147\fP of file \fBlibrary\&.cpp\fP\&.
+.SS "void Library::login ()"
+
+.PP
+Realiza o login de um leitor na biblioteca\&. Solicita o nome do leitor e verifica se ele está registrado\&. Se o leitor estiver registrado, exibe o menu principal\&. Caso contrário, exibe uma mensagem de erro\&. 
+.PP
+Definition at line \fB59\fP of file \fBlibrary\&.cpp\fP\&.
+.SS "string Library::str_cin (string question)"
+
+.PP
+Lê uma string da entrada do utilizador\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIquestion\fP Pergunta a ser exibida ao utilizador\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+String inserida pelo utilizador\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB135\fP of file \fBlibrary\&.cpp\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "\fBG_List\fP<\fBItem\fP>* Library::i_l\fR [protected]\fP"
+
+.PP
+Lista de itens\&. 
+.PP
+Definition at line \fB32\fP of file \fBlibrary\&.h\fP\&.
+.SS "\fBG_List\fP<\fBLoan\fP>* Library::l_l\fR [protected]\fP"
+
+.PP
+Lista de empréstimos\&. 
+.PP
+Definition at line \fB31\fP of file \fBlibrary\&.h\fP\&.
+.SS "\fBG_List\fP<\fBReader\fP>* Library::r_l\fR [protected]\fP"
+
+.PP
+Lista de leitores\&. 
+.PP
+Definition at line \fB33\fP of file \fBlibrary\&.h\fP\&.
+.SS "\fBG_List\fP<\fBReservation\fP>* Library::reservation_l\fR [protected]\fP"
+
+.PP
+Lista de reservas\&. 
+.PP
+Definition at line \fB34\fP of file \fBlibrary\&.h\fP\&.
+.SS "\fBG_List\fP<\fBSettings\fP>* Library::s_l\fR [protected]\fP"
+
+.PP
+Lista de configurações\&. 
+.PP
+Definition at line \fB30\fP of file \fBlibrary\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

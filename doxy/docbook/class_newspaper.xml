@@ -1,0 +1,654 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_newspaper" xml:lang="en-US">
+<title>Newspaper Class Reference</title>
+<indexterm><primary>Newspaper</primary></indexterm>
+<para>
+
+<para>Classe que representa um jornal numa biblioteca. </para>
+ 
+</para>
+<para>
+<computeroutput>#include &lt;newspaper.h&gt;</computeroutput>
+</para>
+<para>Inheritance diagram for Newspaper:    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="class_newspaper.png"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><link linkend="_class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e">Newspaper</link> (int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>, string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>, string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>, string <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>, string <link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_newspaper">Newspaper</link> com todos os parâmetros. </para>
+</listitem>
+            <listitem><para><link linkend="_class_newspaper_1ab4d4ea8a05c96c60620f3ee0d6a93717">Newspaper</link> (string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>, string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>, string <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>, string <link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_newspaper">Newspaper</link> sem o código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_newspaper_1a0811d3c98f8e6d0bf47cc3c49f38b648">Newspaper</link> (string <link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_newspaper">Newspaper</link> apenas com o ISSN. </para>
+</listitem>
+            <listitem><para><link linkend="_class_newspaper_1a25ca51099b565f2422ecc61f5ed1d8dd">Newspaper</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_newspaper_1a753a0af66aab9a3c59d83e08c1a4813f">~Newspaper</link> ()</para>
+
+<para>Destrutor da classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65">_issn</link> () const</para>
+
+<para>Retorna o ISSN do jornal. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1a20b8444ce0d2d7e43206a40b267afe76">_issn</link> (string val)</para>
+
+<para>Define o ISSN do jornal. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09">file_data</link> () const override</para>
+
+<para>Retorna os dados do jornal em formato de string para armazenamento em ficheiro. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9">show_data</link> (string data=&quot;&quot;) const override</para>
+
+<para>Exibe os dados do jornal no ecrã. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_newspaper_1ad415331f9afdac1a120d8997a23999e4">_menu</link> () override</para>
+
+<para>Método para exibir o menu de gestão de jornais. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1a8fb94f76ef25c64573ff9194e9bba08d">addItem</link> () override</para>
+
+<para>Adiciona um jornal. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1aac0abc8f18855a8d63ead50d0e6cdd0e">removeItem</link> () override</para>
+
+<para>Remove um jornal. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1a238b615b94a862bc37579eeb6a3f82a0">updateItem</link> () override</para>
+
+<para>Atualiza um jornal. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1a4aa8b193131fef1046953ef2ff1c9b35">listItem</link> () override</para>
+
+<para>Lista os jornais. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_newspaper_1ab03c3a08eee0c87a050b279a51aa406c">searchItem</link> () override</para>
+
+<para>Pesquisa um jornal. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Public Member Functions inherited from <link linkend="_class_item">Item</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link> (int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>, string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>, string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>, string <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> com todos os parâmetros. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a76f42ac083956b9baa51f37e5204ca53">Item</link> (string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>, string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>, string <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> sem o código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a2c7ca533a837ff8b4b0e50ef95bca408">Item</link> (<link linkend="_class_date">Date</link> *<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com a data de publicação. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a685eefea26d4770e15b590c8cf21832f">Item</link> (int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com o código. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_item">Item</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_item_1aa12a6d67599c4b1b687d885f389be392">Item</link> (string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>)</para>
+
+<para>Construtor da classe <link linkend="_class_item">Item</link> apenas com o título. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b">~Item</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_item">Item</link>. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link> () const</para>
+
+<para>Retorna o código do item. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link> () const</para>
+
+<para>Retorna o título do item. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link> () const</para>
+
+<para>Retorna o autor do item. </para>
+</listitem>
+            <listitem><para><link linkend="_class_date">Date</link> * <link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link> () const</para>
+
+<para>Retorna a data de publicação do item. </para>
+</listitem>
+            <listitem><para>bool <link linkend="_class_item_1a7c457e0701550211592c60add2d6665e">_available</link> () const</para>
+
+<para>Retorna o estado de disponibilidade do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8">_cod</link> (int val)</para>
+
+<para>Define o código do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1a366c886c201df24eec7bf4c8907fbdf1">_title</link> (string val)</para>
+
+<para>Define o título do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1a582513cb9b0d791d6a1076754df52279">_author</link> (string val)</para>
+
+<para>Define o autor do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee">_pub_date</link> (<link linkend="_class_date">Date</link> *val)</para>
+
+<para>Define a data de publicação do item. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_item_1ab569a2cff4d5b31631fd03cc25b44db0">_available</link> (bool val)</para>
+
+<para>Define o estado de disponibilidade do item. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para>void <link linkend="_class_item_1a9e4b11a7dece84064b9d2cbe29656f19">g_editItem</link> ()</para>
+
+<para>Método template para editar um item. </para>
+</listitem>
+        </itemizedlist>
+Public Member Functions inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link> ()</para>
+
+<para>Construtor padrão da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>virtual <link linkend="_class_library_1a62120f28a9b50cc5b151d868e42ab936">~Library</link> ()</para>
+
+<para>Destrutor virtual da classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a1f86daa5c099a22342dd54204023d178">_s_l</link> ()</para>
+
+<para>Retorna a lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a7235187bf8a60ee1648f4b9aa6d254fa">_l_l</link> ()</para>
+
+<para>Retorna a lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a8558547b90e0b60f5c0e8df31984008b">_i_l</link> ()</para>
+
+<para>Retorna a lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f">_r_l</link> ()</para>
+
+<para>Retorna a lista de leitores. </para>
+</listitem>
+            <listitem><para>template&lt;class T&gt; </para><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ae75158f5b8c69822b9d942d23b7d9478">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para um tipo de leitor. </para>
+</listitem>
+            <listitem><para><link linkend="_class_settings">Settings</link> * <link linkend="_class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638">getReaderSettings</link> (<link linkend="_class_reader">Reader</link> *reader)</para>
+
+<para>Retorna as configurações para um leitor específico. </para>
+</listitem>
+            <listitem><para>void <link linkend="_class_library_1af79255475d968081209697762a7038ed">login</link> ()</para>
+
+<para>Realiza o login de um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>string <link linkend="_class_library_1a1aafa334faa9b6f808856cc37081f7a5">str_cin</link> (string question)</para>
+
+<para>Lê uma string da entrada do utilizador. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f">int_cin</link> (string question)</para>
+
+<para>Lê um inteiro da entrada do utilizador. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Static Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para>static <link linkend="_class_settings">Settings</link> * <link linkend="_class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed">_settings</link> ()</para>
+
+<para>Retorna as configurações específicas para jornais. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_newspaper_1aae203ea4d77b75adf57b0cbef6bf14c6">_settings</link> (<link linkend="_class_settings">Settings</link> *val)</para>
+
+<para>Define as configurações específicas para jornais. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+Static Public Member Functions inherited from <link linkend="_class_item">Item</link>        <itemizedlist>
+            <listitem><para>static int <link linkend="_class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b">_last_cod</link> ()</para>
+
+<para>Retorna o último código utilizado. </para>
+</listitem>
+            <listitem><para>static void <link linkend="_class_item_1a26ab70ab49ad40ae7643f46caf1d066b">_last_cod</link> (int val)</para>
+
+<para>Define o último código utilizado. </para>
+</listitem>
+        </itemizedlist>
+<simplesect>
+    <title>Additional Inherited Members    </title>
+Protected Attributes inherited from <link linkend="_class_library">Library</link>        <itemizedlist>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_settings">Settings</link> &gt; * <link linkend="_class_library_1a171241fb02fa019fe29ffcb794a5d99b">s_l</link></para>
+
+<para>Lista de configurações. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_loan">Loan</link> &gt; * <link linkend="_class_library_1a050273e3e151e272f9ecea8169781604">l_l</link></para>
+
+<para>Lista de empréstimos. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_item">Item</link> &gt; * <link linkend="_class_library_1a1c0dc7da92fa91f8a6428777fadcac0d">i_l</link></para>
+
+<para>Lista de itens. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reader">Reader</link> &gt; * <link linkend="_class_library_1afe742f244659125bb2a72d03ac57c72a">r_l</link></para>
+
+<para>Lista de leitores. </para>
+</listitem>
+            <listitem><para><link linkend="_class_g___list">G_List</link>&lt; <link linkend="_class_reservation">Reservation</link> &gt; * <link linkend="_class_library_1ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</link></para>
+
+<para>Lista de reservas. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Classe que representa um jornal numa biblioteca. </para>
+
+
+
+<para>A classe <link linkend="_class_newspaper">Newspaper</link> contém informações específicas sobre um jornal, como o ISSN, além das informações herdadas da classe <link linkend="_class_item">Item</link> (código, título, autor, etc.). </para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00024">24</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<section>
+<title>Constructor &amp; Destructor Documentation</title>
+<anchor xml:id="_class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e"/><section>
+    <title>Newspaper()<computeroutput>[1/4]</computeroutput></title>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<para><computeroutput>Newspaper::Newspaper (int _cod, string _title, string _author, string _pub_date, string _issn)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_newspaper">Newspaper</link> com todos os parâmetros. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_cod</entry><entry>
+<para>Código do jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_title</entry><entry>
+<para>Título do jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_author</entry><entry>
+<para>Autor do jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_pub_date</entry><entry>
+<para>Data de publicação do jornal (em formato de string). </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_issn</entry><entry>
+<para>Número de identificação único do jornal (ISSN). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00040">40</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1ab4d4ea8a05c96c60620f3ee0d6a93717"/><section>
+    <title>Newspaper()<computeroutput>[2/4]</computeroutput></title>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<para><computeroutput>Newspaper::Newspaper (string _title, string _author, string _pub_date, string _issn)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_newspaper">Newspaper</link> sem o código. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_title</entry><entry>
+<para>Título do jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_author</entry><entry>
+<para>Autor do jornal. </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_pub_date</entry><entry>
+<para>Data de publicação do jornal (em formato de string). </para>
+</entry>
+                            </row>
+                            <row>
+<entry>_issn</entry><entry>
+<para>Número de identificação único do jornal (ISSN). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00053">53</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a0811d3c98f8e6d0bf47cc3c49f38b648"/><section>
+    <title>Newspaper()<computeroutput>[3/4]</computeroutput></title>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<para><computeroutput>Newspaper::Newspaper (string _issn)</computeroutput></para><para>
+
+<para>Construtor da classe <link linkend="_class_newspaper">Newspaper</link> apenas com o ISSN. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_issn</entry><entry>
+<para>Número de identificação único do jornal (ISSN). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00041">41</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a25ca51099b565f2422ecc61f5ed1d8dd"/><section>
+    <title>Newspaper()<computeroutput>[4/4]</computeroutput></title>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<para><computeroutput>Newspaper::Newspaper ( )</computeroutput></para><para>
+
+<para>Construtor padrão da classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00049">49</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a753a0af66aab9a3c59d83e08c1a4813f"/><section>
+    <title>~Newspaper()</title>
+<indexterm><primary>~Newspaper</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>~Newspaper</secondary></indexterm>
+<para><computeroutput>Newspaper::~Newspaper ( )<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Destrutor da classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+</para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00073">73</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_newspaper_1ac857e827769b626e5935f5e93c5dcf65"/><section>
+    <title>_issn()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_issn</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>_issn</secondary></indexterm>
+<para><computeroutput>string Newspaper::_issn ( ) const<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Retorna o ISSN do jornal. </para>
+</para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00076">76</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a20b8444ce0d2d7e43206a40b267afe76"/><section>
+    <title>_issn()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_issn</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>_issn</secondary></indexterm>
+<para><computeroutput>void Newspaper::_issn (string val)<computeroutput>[inline]</computeroutput></computeroutput></para><para>
+
+<para>Define o ISSN do jornal. </para>
+</para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00077">77</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1ad415331f9afdac1a120d8997a23999e4"/><section>
+    <title>_menu()</title>
+<indexterm><primary>_menu</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>_menu</secondary></indexterm>
+<para><computeroutput>int Newspaper::_menu ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Método para exibir o menu de gestão de jornais. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Retorna o código da opção selecionada no menu.</para>
+
+<para>O código da opção selecionada no menu. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_item_1a207f1afe651804710d5a5689c1922eb5">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00056">56</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed"/><section>
+    <title>_settings()<computeroutput>[1/2]</computeroutput></title>
+<indexterm><primary>_settings</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>_settings</secondary></indexterm>
+<para><computeroutput>static <link linkend="_class_settings">Settings</link> * Newspaper::_settings ( )<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna as configurações específicas para jornais. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>Retorna um ponteiro para as configurações. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00084">84</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1aae203ea4d77b75adf57b0cbef6bf14c6"/><section>
+    <title>_settings()<computeroutput>[2/2]</computeroutput></title>
+<indexterm><primary>_settings</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>_settings</secondary></indexterm>
+<para><computeroutput>static void Newspaper::_settings (<link linkend="_class_settings">Settings</link> * val)<computeroutput>[inline]</computeroutput>, <computeroutput>[static]</computeroutput></computeroutput></para><para>
+
+<para>Define as configurações específicas para jornais. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>val</entry><entry>
+<para>Ponteiro para as configurações. </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00091">91</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a8fb94f76ef25c64573ff9194e9bba08d"/><section>
+    <title>addItem()</title>
+<indexterm><primary>addItem</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>addItem</secondary></indexterm>
+<para><computeroutput>void Newspaper::addItem ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Adiciona um jornal. </para>
+</para>
+
+<para>Adiciona um novo jornal à lista de itens. </para>
+<para>
+Reimplemented from <link linkend="_class_item_1ad33c5bc591b8dd865d9e431d5e048063">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00071">71</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09"/><section>
+    <title>file_data()</title>
+<indexterm><primary>file_data</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>file_data</secondary></indexterm>
+<para><computeroutput>string Newspaper::file_data ( ) const<computeroutput>[inline]</computeroutput>, <computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Retorna os dados do jornal em formato de string para armazenamento em ficheiro. </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>String com os dados do jornal separados por tabulações. </para>
+</formalpara>
+</para>
+<para>
+Reimplemented from <link linkend="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00098">98</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a4aa8b193131fef1046953ef2ff1c9b35"/><section>
+    <title>listItem()</title>
+<indexterm><primary>listItem</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>listItem</secondary></indexterm>
+<para><computeroutput>void Newspaper::listItem ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Lista os jornais. </para>
+</para>
+
+<para>Lista todos os jornais disponíveis. </para>
+<para>
+Reimplemented from <link linkend="_class_item_1a39b7c146849600f8ca400fd808882806">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00163">163</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1aac0abc8f18855a8d63ead50d0e6cdd0e"/><section>
+    <title>removeItem()</title>
+<indexterm><primary>removeItem</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>removeItem</secondary></indexterm>
+<para><computeroutput>void Newspaper::removeItem ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Remove um jornal. </para>
+</para>
+
+<para>Remove um jornal da lista de itens. </para>
+<para>
+Reimplemented from <link linkend="_class_item_1a6eb69782b50148c1c32b47afa364dbd5">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00085">85</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1ab03c3a08eee0c87a050b279a51aa406c"/><section>
+    <title>searchItem()</title>
+<indexterm><primary>searchItem</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>searchItem</secondary></indexterm>
+<para><computeroutput>void Newspaper::searchItem ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Pesquisa um jornal. </para>
+</para>
+
+<para>Pesquisa um jornal com base em um atributo específico. </para>
+<para>
+Reimplemented from <link linkend="_class_item_1a8812b971d37a358aea23dd89f3804de0">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00172">172</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9"/><section>
+    <title>show_data()</title>
+<indexterm><primary>show_data</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>show_data</secondary></indexterm>
+<para><computeroutput>void Newspaper::show_data (string data = <computeroutput>&quot;&quot;</computeroutput>
+) const<computeroutput>[inline]</computeroutput>, <computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Exibe os dados do jornal no ecrã. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>data</entry><entry>
+<para>Dados adicionais a serem exibidos (opcional). </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+<para>
+Reimplemented from <link linkend="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8h_source_1l00107">107</link> of file <link linkend="_newspaper_8h_source">newspaper.h</link>.</para>
+</section>
+<anchor xml:id="_class_newspaper_1a238b615b94a862bc37579eeb6a3f82a0"/><section>
+    <title>updateItem()</title>
+<indexterm><primary>updateItem</primary><secondary>Newspaper</secondary></indexterm>
+<indexterm><primary>Newspaper</primary><secondary>updateItem</secondary></indexterm>
+<para><computeroutput>void Newspaper::updateItem ( )<computeroutput>[override]</computeroutput>, <computeroutput>[virtual]</computeroutput></computeroutput></para><para>
+
+<para>Atualiza um jornal. </para>
+</para>
+
+<para>Atualiza os dados de um jornal existente. </para>
+<para>
+Reimplemented from <link linkend="_class_item_1ac9b498dd097f6ed506494af9d555889e">Item</link>.</para>
+<para>
+Definition at line <link linkend="_newspaper_8cpp_source_1l00147">147</link> of file <link linkend="_newspaper_8cpp_source">newspaper.cpp</link>.</para>
+</section>
+<para>
+The documentation for this class was generated from the following files:</para>
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/<link linkend="_newspaper_8h">newspaper.h</link>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/<link linkend="_newspaper_8cpp">newspaper.cpp</link></section>
+</section>

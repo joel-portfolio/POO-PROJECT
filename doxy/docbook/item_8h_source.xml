@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_item_8h_source" xml:lang="en-US">
+<title>item.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/item.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_item_8h_source_1l00001"/>00001 
+<anchor xml:id="_item_8h_source_1l00011"/>00011 
+<anchor xml:id="_item_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#ifndef&#32;ITEM_H</emphasis>
+<anchor xml:id="_item_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#define&#32;ITEM_H</emphasis>
+<anchor xml:id="_item_8h_source_1l00014"/>00014 
+<anchor xml:id="_item_8h_source_1l00015"/>00015 <emphasis role="preprocessor">#include&#32;&lt;functional&gt;</emphasis>
+<anchor xml:id="_item_8h_source_1l00016"/>00016 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_settings_8h">./settings.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8h_source_1l00017"/>00017 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_usefull_8h">./usefull.h</link>&quot;</emphasis>
+<anchor xml:id="_item_8h_source_1l00018"/>00018 
+<anchor xml:id="_item_8h_source_1l00019"/>00019 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_item_8h_source_1l00020"/>00020 
+<anchor xml:id="_item_8h_source_1l00029"/><link linkend="_class_item">00029</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_item_1af380456d00434fc74f5973beb8eb03bd">Item</link>&#32;:&#32;<emphasis role="keyword">public</emphasis>&#32;<link linkend="_class_library_1a82338219d8bf51962ff5f60a0db21b19">Library</link>
+<anchor xml:id="_item_8h_source_1l00030"/>00030 {
+<anchor xml:id="_item_8h_source_1l00031"/>00031 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_item_8h_source_1l00032"/>00032 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;cod;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00033"/>00033 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;title;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00034"/>00034 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;author;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00035"/>00035 &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;pub_date;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00036"/>00036 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;available;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00037"/>00037 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;last_cod;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00038"/>00038 
+<anchor xml:id="_item_8h_source_1l00039"/>00039 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_item_8h_source_1l00048"/>00048 &#32;&#32;&#32;&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>);
+<anchor xml:id="_item_8h_source_1l00049"/>00049 
+<anchor xml:id="_item_8h_source_1l00057"/>00057 &#32;&#32;&#32;&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>,&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>);
+<anchor xml:id="_item_8h_source_1l00058"/>00058 
+<anchor xml:id="_item_8h_source_1l00064"/>00064 &#32;&#32;&#32;&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>);
+<anchor xml:id="_item_8h_source_1l00065"/>00065 
+<anchor xml:id="_item_8h_source_1l00071"/>00071 &#32;&#32;&#32;&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>);
+<anchor xml:id="_item_8h_source_1l00072"/>00072 
+<anchor xml:id="_item_8h_source_1l00076"/>00076 &#32;&#32;&#32;&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>();
+<anchor xml:id="_item_8h_source_1l00077"/>00077 
+<anchor xml:id="_item_8h_source_1l00083"/>00083 &#32;&#32;&#32;&#32;<link linkend="_class_item_1a297720c02984eab37332ae795d22189d">Item</link>(<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>);
+<anchor xml:id="_item_8h_source_1l00084"/>00084 
+<anchor xml:id="_item_8h_source_1l00090"/><link linkend="_class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b">00090</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<link linkend="_class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b">~Item</link>()&#32;{
+<anchor xml:id="_item_8h_source_1l00091"/>00091 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keyword">delete</emphasis>&#32;pub_date;
+<anchor xml:id="_item_8h_source_1l00092"/>00092 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8h_source_1l00093"/>00093 
+<anchor xml:id="_item_8h_source_1l00099"/><link linkend="_class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7">00099</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<link linkend="_class_settings">Settings</link>*&#32;<link linkend="_class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7">_settings</link>()&#32;{
+<anchor xml:id="_item_8h_source_1l00100"/>00100 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cerr&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;No&#32;static&#32;func&#32;available!&quot;</emphasis>&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8h_source_1l00101"/>00101 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;NULL;
+<anchor xml:id="_item_8h_source_1l00102"/>00102 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8h_source_1l00103"/>00103 
+<anchor xml:id="_item_8h_source_1l00104"/>00104 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Getters</emphasis>
+<anchor xml:id="_item_8h_source_1l00105"/><link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">00105</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a3d9244d8854c1d623e5da26aba848b31">_cod</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;cod;&#32;}&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00106"/><link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">00106</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1aadd5a3b854b69fcfefd4b64638c20344">_title</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;title;&#32;}&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00107"/><link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">00107</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a7e21e5a9c742a31f86337c9e14b72b8b">_author</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;author;&#32;}&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00108"/><link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">00108</link> &#32;&#32;&#32;&#32;<link linkend="_class_date">Date</link>*&#32;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;pub_date;&#32;}&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00109"/><link linkend="_class_item_1a7c457e0701550211592c60add2d6665e">00109</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_item_1a7c457e0701550211592c60add2d6665e">_available</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{&#32;<emphasis role="keywordflow">return</emphasis>&#32;available;&#32;}&#32;
+<anchor xml:id="_item_8h_source_1l00110"/><link linkend="_class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b">00110</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b">_last_cod</link>()&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;last_cod;&#32;}&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00111"/>00111 
+<anchor xml:id="_item_8h_source_1l00112"/>00112 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Setters</emphasis>
+<anchor xml:id="_item_8h_source_1l00113"/><link linkend="_class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8">00113</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8">_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;cod&#32;=&#32;val;&#32;}&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00114"/><link linkend="_class_item_1a366c886c201df24eec7bf4c8907fbdf1">00114</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a366c886c201df24eec7bf4c8907fbdf1">_title</link>(<emphasis role="keywordtype">string</emphasis>&#32;val)&#32;{&#32;title&#32;=&#32;val;&#32;}&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00115"/><link linkend="_class_item_1a582513cb9b0d791d6a1076754df52279">00115</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a582513cb9b0d791d6a1076754df52279">_author</link>(<emphasis role="keywordtype">string</emphasis>&#32;val)&#32;{&#32;author&#32;=&#32;val;&#32;}&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00116"/><link linkend="_class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee">00116</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee">_pub_date</link>(<link linkend="_class_date">Date</link>*&#32;val)&#32;{&#32;pub_date&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_item_8h_source_1l00117"/><link linkend="_class_item_1ab569a2cff4d5b31631fd03cc25b44db0">00117</link> &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1ab569a2cff4d5b31631fd03cc25b44db0">_available</link>(<emphasis role="keywordtype">bool</emphasis>&#32;val)&#32;{&#32;available&#32;=&#32;val;&#32;}
+<anchor xml:id="_item_8h_source_1l00118"/><link linkend="_class_item_1a26ab70ab49ad40ae7643f46caf1d066b">00118</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a26ab70ab49ad40ae7643f46caf1d066b">_last_cod</link>(<emphasis role="keywordtype">int</emphasis>&#32;val)&#32;{&#32;last_cod&#32;=&#32;val;&#32;}&#32;
+<anchor xml:id="_item_8h_source_1l00119"/>00119 
+<anchor xml:id="_item_8h_source_1l00125"/><link linkend="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47">00125</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_item_1a8de933ee60a03e19ec2df5d653f9bc47">file_data</link>()<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_item_8h_source_1l00126"/>00126 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;to_string(cod)&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;title&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;author&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;pub_date-&gt;_date()&#32;+&#32;<emphasis role="charliteral">&apos;\t&apos;</emphasis>&#32;+&#32;to_string(available);
+<anchor xml:id="_item_8h_source_1l00127"/>00127 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8h_source_1l00128"/>00128 
+<anchor xml:id="_item_8h_source_1l00134"/><link linkend="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">00134</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">show_data</link>(<emphasis role="keywordtype">string</emphasis>&#32;data&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>)<emphasis role="keyword">&#32;const&#32;</emphasis>{
+<anchor xml:id="_item_8h_source_1l00135"/>00135 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;cout&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Item&#32;nº&#32;&quot;</emphasis>&#32;&lt;&lt;&#32;cod&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_item_8h_source_1l00136"/>00136 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Title:&quot;</emphasis>&#32;&lt;&lt;&#32;title&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_item_8h_source_1l00137"/>00137 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Author:&quot;</emphasis>&#32;&lt;&lt;&#32;author&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_item_8h_source_1l00138"/>00138 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Publication&#32;Date:&quot;</emphasis>&#32;&lt;&lt;&#32;pub_date&#32;&lt;&lt;&#32;<emphasis role="charliteral">&apos;\n&apos;</emphasis>
+<anchor xml:id="_item_8h_source_1l00139"/>00139 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;data
+<anchor xml:id="_item_8h_source_1l00140"/>00140 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&lt;&lt;&#32;<emphasis role="stringliteral">&quot;Available:&quot;</emphasis>&#32;&lt;&lt;&#32;(available&#32;?&#32;<emphasis role="stringliteral">&quot;Yes&quot;</emphasis>&#32;:&#32;<emphasis role="stringliteral">&quot;No&quot;</emphasis>)&#32;&lt;&lt;&#32;endl;
+<anchor xml:id="_item_8h_source_1l00141"/>00141 &#32;&#32;&#32;&#32;}
+<anchor xml:id="_item_8h_source_1l00142"/>00142 
+<anchor xml:id="_item_8h_source_1l00148"/>00148 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_item_1a207f1afe651804710d5a5689c1922eb5">_menu</link>()&#32;<emphasis role="keyword">override</emphasis>;
+<anchor xml:id="_item_8h_source_1l00149"/>00149 
+<anchor xml:id="_item_8h_source_1l00150"/>00150 &#32;&#32;&#32;&#32;<emphasis role="comment">//&#32;Métodos&#32;virtuais&#32;para&#32;gestão&#32;de&#32;itens</emphasis>
+<anchor xml:id="_item_8h_source_1l00151"/><link linkend="_class_item_1ad33c5bc591b8dd865d9e431d5e048063">00151</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1ad33c5bc591b8dd865d9e431d5e048063">addItem</link>()&#32;{}&#32;&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00152"/><link linkend="_class_item_1a6eb69782b50148c1c32b47afa364dbd5">00152</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a6eb69782b50148c1c32b47afa364dbd5">removeItem</link>()&#32;{}&#32;
+<anchor xml:id="_item_8h_source_1l00153"/><link linkend="_class_item_1a39b7c146849600f8ca400fd808882806">00153</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a39b7c146849600f8ca400fd808882806">listItem</link>()&#32;{}&#32;&#32;&#32;
+<anchor xml:id="_item_8h_source_1l00154"/><link linkend="_class_item_1a8812b971d37a358aea23dd89f3804de0">00154</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a8812b971d37a358aea23dd89f3804de0">searchItem</link>()&#32;{}&#32;
+<anchor xml:id="_item_8h_source_1l00155"/><link linkend="_class_item_1ac9b498dd097f6ed506494af9d555889e">00155</link> &#32;&#32;&#32;&#32;<emphasis role="keyword">virtual</emphasis>&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1ac9b498dd097f6ed506494af9d555889e">updateItem</link>()&#32;{}&#32;
+<anchor xml:id="_item_8h_source_1l00156"/>00156 
+<anchor xml:id="_item_8h_source_1l00162"/>00162 &#32;&#32;&#32;&#32;<emphasis role="keyword">template</emphasis>&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00163"/>00163 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_item_1a9e4b11a7dece84064b9d2cbe29656f19">g_editItem</link>();
+<anchor xml:id="_item_8h_source_1l00164"/>00164 };
+<anchor xml:id="_item_8h_source_1l00165"/>00165 
+<anchor xml:id="_item_8h_source_1l00166"/>00166 <emphasis role="preprocessor">#pragma&#32;region&#32;searchFuncs</emphasis><emphasis role="preprocessor"></emphasis>
+<anchor xml:id="_item_8h_source_1l00175"/>00175 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00176"/>00176 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1a90bf6ee2b13fdab496905231e8da92bd">cmpItemCod</link>(T*&#32;i1,&#32;T*&#32;i2);
+<anchor xml:id="_item_8h_source_1l00177"/>00177 
+<anchor xml:id="_item_8h_source_1l00186"/>00186 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00187"/>00187 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1aa12268281f91428b82dcd16feb0a6960">cmpItemTitle</link>(T*&#32;i1,&#32;T*&#32;i2);
+<anchor xml:id="_item_8h_source_1l00188"/>00188 
+<anchor xml:id="_item_8h_source_1l00197"/>00197 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00198"/>00198 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</link>(T*&#32;i1,&#32;T*&#32;i2);
+<anchor xml:id="_item_8h_source_1l00199"/>00199 
+<anchor xml:id="_item_8h_source_1l00208"/>00208 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00209"/><link linkend="_item_8h_1a6376edeb446b04f35446eef9bc733614">00209</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1a6376edeb446b04f35446eef9bc733614">cmpItemPubDate</link>(T*&#32;i1,&#32;T*&#32;i2)&#32;{&#32;<emphasis role="keywordflow">return</emphasis>&#32;1;&#32;}
+<anchor xml:id="_item_8h_source_1l00210"/>00210 
+<anchor xml:id="_item_8h_source_1l00219"/>00219 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00220"/><link linkend="_item_8h_1af388ca3f141e6c9cedaf9dadea591f03">00220</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1af388ca3f141e6c9cedaf9dadea591f03">countItembyAuthor</link>(T*&#32;i1,&#32;T*&#32;i2)&#32;{
+<anchor xml:id="_item_8h_source_1l00221"/>00221 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;author1&#32;=&#32;i1-&gt;_author();
+<anchor xml:id="_item_8h_source_1l00222"/>00222 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;author2&#32;=&#32;i2-&gt;_author();
+<anchor xml:id="_item_8h_source_1l00223"/>00223 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;notAuthor&#32;=&#32;<link linkend="_item_8h_1a1a1f2952ac86ba26e6f396bf3e8e33aa">cmpItemAuthor</link>(author1,&#32;author2);
+<anchor xml:id="_item_8h_source_1l00224"/>00224 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;notAuthor
+<anchor xml:id="_item_8h_source_1l00225"/>00225 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;?&#32;notAuthor
+<anchor xml:id="_item_8h_source_1l00226"/>00226 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;!(i2-&gt;_item()-&gt;_available());
+<anchor xml:id="_item_8h_source_1l00227"/>00227 }
+<anchor xml:id="_item_8h_source_1l00228"/>00228 
+<anchor xml:id="_item_8h_source_1l00237"/>00237 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00238"/>00238 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1a20a2339f2bccef277fbe3b30071c4b80">cmpPubDate</link>(T*&#32;i1,&#32;T*&#32;i2);
+<anchor xml:id="_item_8h_source_1l00239"/>00239 
+<anchor xml:id="_item_8h_source_1l00248"/>00248 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00249"/><link linkend="_item_8h_1ad0a3d7b870ddd8e99a8d9d7976054c24">00249</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1ad0a3d7b870ddd8e99a8d9d7976054c24">countItembyPubDate</link>(T*&#32;var1,&#32;T*&#32;var2)&#32;{
+<anchor xml:id="_item_8h_source_1l00250"/>00250 &#32;&#32;&#32;&#32;<link linkend="_class_item">Item</link>*&#32;i1&#32;=&#32;(<link linkend="_class_item">Item</link>*)var1,&#32;*&#32;i2&#32;=&#32;(<link linkend="_class_item">Item</link>*)var2;
+<anchor xml:id="_item_8h_source_1l00251"/>00251 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;notDate&#32;=&#32;(int)(i1-&gt;<link linkend="_class_item_1a3258f782c22e97ceb307619653d7a6da">_pub_date</link>()&#32;-&#32;i2-&gt;_pub_date());
+<anchor xml:id="_item_8h_source_1l00252"/>00252 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;notDate
+<anchor xml:id="_item_8h_source_1l00253"/>00253 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;?&#32;notDate
+<anchor xml:id="_item_8h_source_1l00254"/>00254 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;:&#32;!(i2-&gt;_available());
+<anchor xml:id="_item_8h_source_1l00255"/>00255 }
+<anchor xml:id="_item_8h_source_1l00256"/>00256 
+<anchor xml:id="_item_8h_source_1l00265"/>00265 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_item_8h_source_1l00266"/><link linkend="_item_8h_1a61b0149a4bc9f6a7e6f4c07c99b22e42">00266</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_item_8h_1a61b0149a4bc9f6a7e6f4c07c99b22e42">compareItens</link>(T*&#32;i1,&#32;T*&#32;i2)&#32;{
+<anchor xml:id="_item_8h_source_1l00267"/>00267 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;0;
+<anchor xml:id="_item_8h_source_1l00268"/>00268 }
+<anchor xml:id="_item_8h_source_1l00269"/>00269 <emphasis role="preprocessor">#pragma&#32;endregion</emphasis>
+<anchor xml:id="_item_8h_source_1l00270"/>00270 
+<anchor xml:id="_item_8h_source_1l00271"/>00271 <emphasis role="preprocessor">#endif</emphasis>
+</programlisting></section>

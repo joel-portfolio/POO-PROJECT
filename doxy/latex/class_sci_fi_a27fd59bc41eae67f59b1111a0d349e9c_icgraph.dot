@@ -1,0 +1,22 @@
+digraph "SciFi::SciFi"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="SciFi::SciFi",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor padrão da classe SciFi."];
+  Node1 -> Node2 [id="edge9_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="SciFi::addItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_sci_fi.html#a628dbd67b86a0d7091760c401635970c",tooltip="Adiciona um novo livro de ficção científica à lista de itens."];
+  Node2 -> Node3 [id="edge10_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="SciFi::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_sci_fi.html#a2c4e77b72d9b9a0cd6ffedcc3258157e",tooltip="Método para exibir o menu de gestão de livros de ficção científica."];
+  Node1 -> Node4 [id="edge11_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="SciFi::removeItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_sci_fi.html#a73a42780d174e8ee68ec240b5c7aaac6",tooltip="Remove um livro de ficção científica da lista de itens."];
+  Node4 -> Node3 [id="edge12_Node000004_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node5 [id="edge13_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="SciFi::searchItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_sci_fi.html#a5742bc81cb60fdd52dbf5754405b6c34",tooltip="Pesquisa um livro de ficção científica com base em um atributo específico."];
+  Node5 -> Node3 [id="edge14_Node000005_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node6 [id="edge15_Node000001_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="SciFi::updateItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_sci_fi.html#ae3b0a5d874d779f7d6c11d82f492b563",tooltip="Atualiza os dados de um livro de ficção científica existente."];
+  Node6 -> Node3 [id="edge16_Node000006_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

@@ -1,0 +1,228 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/usefull.cpp" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/usefull.cpp \- Implementação das funções e classes definidas em \fR\fBusefull\&.h\fP\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./usefull\&.h'\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fB_CRT_SECURE_NO_WARNINGS\fP"
+.br
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "bool \fBstob\fP (string &str)"
+.br
+.RI "Converte uma string para booleano\&. "
+.ti -1c
+.RI "fstream \fBopenRWFile\fP (const string &file_name, ios_base::openmode mode)"
+.br
+.RI "Abre um ficheiro para leitura/escrita\&. "
+.ti -1c
+.RI "template<typename T> bool \fB_getline\fP (T &input, string &str, char delim)"
+.br
+.RI "Lê uma linha de um input até um delimitador\&. "
+.ti -1c
+.RI "vector< string > \fB_scanline\fP (string &line, char delim)"
+.br
+.RI "Divide uma linha em substrings com base em um delimitador\&. "
+.ti -1c
+.RI "void \fBsetTextColor\fP (int color)"
+.br
+.RI "Define a cor do texto no console\&. "
+.ti -1c
+.RI "int \fBmenu\fP (vector< function< void()> > func_arr, vector< string > menu_opt, string menu_name)"
+.br
+.RI "Exibe um menu interativo\&. "
+.ti -1c
+.RI "int \fBopt_menu\fP (vector< string > menu_opt, string title)"
+.br
+.RI "Exibe um menu de opções\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Implementação das funções e classes definidas em \fR\fBusefull\&.h\fP\fP\&. 
+
+
+.PP
+\fBAuthor\fP
+.RS 4
+Joel Martins (pv28262) 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBusefull\&.cpp\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define _CRT_SECURE_NO_WARNINGS"
+
+.PP
+Definition at line \fB180\fP of file \fBusefull\&.cpp\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<typename T> bool _getline (T & input, string & str, char delim)"
+
+.PP
+Lê uma linha de um input até um delimitador\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo do input (pode ser \fRistream\fP ou \fRstring\fP)\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIinput\fP Input de onde a linha será lida\&. 
+.br
+\fIstr\fP String onde o conteúdo será armazenado\&. 
+.br
+\fIdelim\fP Delimitador (padrão: '
+.br
+')\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP se algo foi lido, \fRfalse\fP caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB42\fP of file \fBusefull\&.cpp\fP\&.
+.SS "vector< string > _scanline (string & line, char delim)"
+
+.PP
+Divide uma linha em substrings com base em um delimitador\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIline\fP Linha a ser dividida\&. 
+.br
+\fIdelim\fP Delimitador (padrão: '\\t')\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Vetor de substrings\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB69\fP of file \fBusefull\&.cpp\fP\&.
+.SS "int menu (vector< function< void()> > func_arr, vector< string > menu_opt, string menu_name)"
+
+.PP
+Exibe um menu interativo\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIfunc_arr\fP Vetor de funções a serem executadas para cada opção do menu\&. 
+.br
+\fImenu_opt\fP Vetor de strings com as opções do menu\&. 
+.br
+\fImenu_name\fP Nome do menu\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O índice da opção selecionada\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB95\fP of file \fBusefull\&.cpp\fP\&.
+.SS "fstream openRWFile (const string & file_name, ios_base::openmode mode)"
+
+.PP
+Abre um ficheiro para leitura/escrita\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIfile_name\fP Nome do ficheiro\&. 
+.br
+\fImode\fP Modo de abertura do ficheiro\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O ficheiro aberto\&. 
+.RE
+.PP
+\fBExceptions\fP
+.RS 4
+\fIruntime_error\fP Se o ficheiro não puder ser aberto\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB27\fP of file \fBusefull\&.cpp\fP\&.
+.SS "int opt_menu (vector< string > menu_opt, string title)"
+
+.PP
+Exibe um menu de opções\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fImenu_opt\fP Vetor de strings com as opções do menu\&. 
+.br
+\fItitle\fP Título do menu\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+O índice da opção selecionada\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB146\fP of file \fBusefull\&.cpp\fP\&.
+.SS "void setTextColor (int color)"
+
+.PP
+Define a cor do texto no console\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcolor\fP Código da cor a ser aplicada\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB84\fP of file \fBusefull\&.cpp\fP\&.
+.SS "bool stob (string & str)"
+
+.PP
+Converte uma string para booleano\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIstr\fP String a ser convertida\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP se a string for "true" ou "TRUE", \fRfalse\fP caso contrário\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB15\fP of file \fBusefull\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

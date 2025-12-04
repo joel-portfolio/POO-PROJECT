@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_senior_8cpp" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/senior.cpp File Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/senior.cpp</primary></indexterm>
+<para>
+
+<para>Implementação da classe <link linkend="_class_senior">Senior</link>. </para>
+ 
+</para>
+<programlisting linenumbering="unnumbered">#include &quot;./senior.h&quot;<?linebreak?>#include &quot;./settings.h&quot;<?linebreak?></programlisting><section>
+<title>Detailed Description</title>
+
+<para>Implementação da classe <link linkend="_class_senior">Senior</link>. </para>
+
+<para><formalpara><title>Author</title>
+
+<para>Tiago Xu (pvXXXXX) </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_senior_8cpp_source">senior.cpp</link>.</para>
+</section>
+</section>

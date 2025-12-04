@@ -1,0 +1,316 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>poo_project: Código-Fonte de C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/library.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">poo_project
+   </div>
+   <div id="projectbrief">Joel Martins - 28262 / Hugo Henrique Freitas - 23018 / Tiago Xu Liu - 22693</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('library_8cpp_source.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">library.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="library_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="common_8h.html">./common.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="senior_8h.html">./senior.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="student_8h.html">./student.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="teacher_8h.html">./teacher.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="magazine_8h.html">./magazine.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="educational_8h.html">./educational.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="scientific_8h.html">./scientific.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="scifi_8h.html">./scifi.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="newspaper_8h.html">./newspaper.h</a>&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="reservation_8h.html">./reservation.h</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="loan_8h.html">./loan.h</a>&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_library.html#a82338219d8bf51962ff5f60a0db21b19">   25</a></span><a class="code hl_function" href="class_library.html#a82338219d8bf51962ff5f60a0db21b19">Library::Library</a>() {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a> = <span class="keyword">new</span> <a class="code hl_class" href="class_g___list.html">G_List&lt;Settings&gt;</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a> = <span class="keyword">new</span> <a class="code hl_class" href="class_g___list.html">G_List&lt;Item&gt;</a>();</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a> = <span class="keyword">new</span> <a class="code hl_class" href="class_g___list.html">G_List&lt;Reader&gt;</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_variable" href="class_library.html#a050273e3e151e272f9ecea8169781604">l_l</a> = <span class="keyword">new</span> <a class="code hl_class" href="class_g___list.html">G_List&lt;Loan&gt;</a>();</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_variable" href="class_library.html#ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</a> = <span class="keyword">new</span> <a class="code hl_class" href="class_g___list.html">G_List&lt;Reservation&gt;</a>();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="comment">// Define as configurações para livros, revistas e jornais</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <a class="code hl_function" href="class_book.html#a4cb19d55bef76dac5e5ab0c56e5f3a0d">Book::_settings</a>(<a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(4), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data());</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_function" href="class_magazine.html#a7aab0ef3e683e73921a5650e2e626596">Magazine::_settings</a>(<a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(5), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data());</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <a class="code hl_function" href="class_newspaper.html#ac0ccbd13f2c50c242f7c2f3d3a5c50ed">Newspaper::_settings</a>(<a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(6), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data());</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_library.html#a62120f28a9b50cc5b151d868e42ab936">   42</a></span><a class="code hl_function" href="class_library.html#a62120f28a9b50cc5b151d868e42ab936">Library::~Library</a>() {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_function" href="class_book.html#a4cb19d55bef76dac5e5ab0c56e5f3a0d">Book::_settings</a>(NULL);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_function" href="class_magazine.html#a7aab0ef3e683e73921a5650e2e626596">Magazine::_settings</a>(NULL);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_function" href="class_newspaper.html#ac0ccbd13f2c50c242f7c2f3d3a5c50ed">Newspaper::_settings</a>(NULL);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="class_library.html#ac1721b07fd8bac80eab8bb1c53e2f580">reservation_l</a>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="class_library.html#a050273e3e151e272f9ecea8169781604">l_l</a>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">i_l</a>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>}</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="}">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="class_library.html#af79255475d968081209697762a7038ed">   59</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_library.html#af79255475d968081209697762a7038ed">Library::login</a>() {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordtype">string</span> name;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">do</span> {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        name = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        cout &lt;&lt; <span class="stringliteral">&quot;\nLogin:\n\tName:&quot;</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <a class="code hl_function" href="usefull_8h.html#ae7931f607a0b0355ffcd361c34fa8e40">_getline</a>(cin, name);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <a class="code hl_class" href="class_n_o_d_e.html">NODE&lt;Reader&gt;</a>* aux = <a class="code hl_variable" href="class_library.html#afe742f244659125bb2a72d03ac57c72a">r_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_reader.html">Reader</a>(name), <a class="code hl_function" href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a>);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">if</span> (aux) {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>            <a class="code hl_variable" href="current__reader_8h.html#a75ef23d4096a8c11858558b155efcba7">curr_reader</a> = aux-&gt;<a class="code hl_function" href="class_n_o_d_e.html#a0f459e290a942c62e9504478ccf86564">_data</a>();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        }</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            system(<span class="stringliteral">&quot;cls&quot;</span>);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>            cout &lt;&lt; <span class="stringliteral">&quot;No &quot;</span> &lt;&lt; name &lt;&lt; <span class="stringliteral">&quot; in our records!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        }</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    } <span class="keywordflow">while</span> (<span class="keyword">true</span>);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="current__reader_8h.html#a75ef23d4096a8c11858558b155efcba7">curr_reader</a>) exit(1);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="comment">// Verifica se o leitor tem empréstimos pendentes</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <a class="code hl_class" href="class_g___list.html">G_List&lt;Loan&gt;</a>* temp_list = <a class="code hl_variable" href="class_library.html#a050273e3e151e272f9ecea8169781604">l_l</a>-&gt;count(<span class="keyword">new</span> <a class="code hl_class" href="class_loan.html">Loan</a>(<a class="code hl_variable" href="current__reader_8h.html#a75ef23d4096a8c11858558b155efcba7">curr_reader</a>), <a class="code hl_function" href="loan_8h.html#ab192b0af83e532d4d95e55ee0358214b">countReaderLoan</a>);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordflow">if</span> (temp_list-&gt;<a class="code hl_function" href="class_g___list.html#a6d923a2a23f77f221790c0095b603c15">_size</a>()) {</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="class_library.html#ad9d2ac3f78ae5ef460a1b2c9183c9638">Library::getReaderSettings</a>(<a class="code hl_variable" href="current__reader_8h.html#a75ef23d4096a8c11858558b155efcba7">curr_reader</a>)-&gt;_can_prorrogation_reservation())</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            cout &lt;&lt; <span class="stringliteral">&quot;If you have any fine to pay, you can always do a prorrogation to extend your delivery date!&quot;</span> &lt;&lt; endl;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>            cout &lt;&lt; <span class="stringliteral">&quot;You have &quot;</span> &lt;&lt; temp_list-&gt;<a class="code hl_function" href="class_g___list.html#a6d923a2a23f77f221790c0095b603c15">_size</a>() &lt;&lt; <span class="stringliteral">&quot; Items to deliver!&quot;</span>;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    }</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <a class="code hl_function" href="class_library.html#a4aefefa65bc00e8aec744211da967509">_menu</a>();</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>}</div>
+</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span></div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_library.html#ad9d2ac3f78ae5ef460a1b2c9183c9638">   94</a></span><a class="code hl_class" href="class_settings.html">Settings</a>* <a class="code hl_function" href="class_library.html#ad9d2ac3f78ae5ef460a1b2c9183c9638">Library::getReaderSettings</a>(<a class="code hl_class" href="class_reader.html">Reader</a>* reader) {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordflow">if</span> (<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="class_student.html">Student</a>*<span class="keyword">&gt;</span>(reader))</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">Library::_settings&lt;Student&gt;</a>();</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="class_teacher.html">Teacher</a>*<span class="keyword">&gt;</span>(reader))</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">Library::_settings&lt;Teacher&gt;</a>();</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="class_common.html">Common</a>*<span class="keyword">&gt;</span>(reader))</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">Library::_settings&lt;Common&gt;</a>();</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="class_senior.html">Senior</a>*<span class="keyword">&gt;</span>(reader))</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">Library::_settings&lt;Senior&gt;</a>();</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keywordflow">else</span> <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>}</div>
+</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">  112</a></span><a class="code hl_class" href="class_settings.html">Settings</a>* <a class="code hl_function" href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">Library::_settings</a>() {</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keywordflow">if</span> (is_same&lt;T, Student&gt;::value)</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(0), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (is_same&lt;T, Teacher&gt;::value)</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(1), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (is_same&lt;T, Senior&gt;::value)</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(2), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (is_same&lt;T, Common&gt;::value)</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(3), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (is_same&lt;T, Educational&gt;::value || is_same&lt;T, Scientific&gt;::value || is_same&lt;T, SciFi&gt;::value)</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(4), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (is_same&lt;T, Magazine&gt;::value)</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(5), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (is_same&lt;T, Newspaper&gt;::value)</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">s_l</a>-&gt;find(<span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>(6), <a class="code hl_function" href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a>)-&gt;_data();</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>}</div>
+</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span></div>
+<div class="foldopen" id="foldopen00135" data-start="{" data-end="}">
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">  135</a></span><span class="keywordtype">string</span> <a class="code hl_function" href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">Library::str_cin</a>(<span class="keywordtype">string</span> question) {</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <span class="keywordtype">string</span> answer = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    cout &lt;&lt; <span class="charliteral">&#39;\n&#39;</span> &lt;&lt; question &lt;&lt; endl;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <a class="code hl_function" href="usefull_8h.html#ae7931f607a0b0355ffcd361c34fa8e40">_getline</a>(cin, answer);</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <span class="keywordflow">return</span> answer;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>}</div>
+</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span></div>
+<div class="foldopen" id="foldopen00147" data-start="{" data-end="}">
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno"><a class="line" href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">  147</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">Library::int_cin</a>(<span class="keywordtype">string</span> question) {</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <span class="keywordtype">int</span> answer = 0;</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    cout &lt;&lt; <span class="charliteral">&#39;\n&#39;</span> &lt;&lt; question &lt;&lt; endl;</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    cin &gt;&gt; answer;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <span class="keywordflow">return</span> answer;</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>}</div>
+</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span></div>
+<div class="foldopen" id="foldopen00158" data-start="{" data-end="}">
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno"><a class="line" href="class_library.html#a4aefefa65bc00e8aec744211da967509">  158</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_library.html#a4aefefa65bc00e8aec744211da967509">Library::_menu</a>() {</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    vector&lt;Library*&gt; items_arr = {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_item.html">Item</a>(),    <span class="comment">// Item � derivado de Library</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_reader.html">Reader</a>(),  <span class="comment">// Reader � derivado de Library</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_loan.html">Loan</a>(),    <span class="comment">// Loan � derivado de Library</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>        <span class="keyword">new</span> <a class="code hl_class" href="class_settings.html">Settings</a>() <span class="comment">// Settings � derivado de Library</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    };</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    vector&lt;function&lt;void()&gt;&gt; func_arr = {</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>        [items_arr]() { items_arr[0]-&gt;_menu(); },</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        [items_arr]() { items_arr[1]-&gt;_menu(); },</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        [items_arr]() { items_arr[2]-&gt;_menu(); },</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>        [items_arr]() { items_arr[3]-&gt;_menu(); }</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    };</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span> </div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    <span class="keywordtype">int</span> opt = <a class="code hl_function" href="usefull_8h.html#a34a01e53a778ee5f7c8278685aa46517">menu</a>(func_arr, { <span class="stringliteral">&quot;Item Management&quot;</span>, <span class="stringliteral">&quot;Reader Management&quot;</span>, <span class="stringliteral">&quot;Loan Management&quot;</span>, <span class="stringliteral">&quot;Setting Management&quot;</span> }, <span class="stringliteral">&quot;Main&quot;</span>);</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span> </div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    <span class="comment">// Libera a memória alocada para os itens do menu</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> item : items_arr) {</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>        <span class="keyword">delete</span> item;</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    }</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <span class="keywordflow">return</span> opt;</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>}</div>
+</div>
+<div class="ttc" id="aclass_book_html_a4cb19d55bef76dac5e5ab0c56e5f3a0d"><div class="ttname"><a href="class_book.html#a4cb19d55bef76dac5e5ab0c56e5f3a0d">Book::_settings</a></div><div class="ttdeci">static Settings * _settings()</div><div class="ttdoc">Retorna as configurações específicas para livros.</div><div class="ttdef"><b>Definição</b> <a href="book_8h_source.html#l00079">book.h:79</a></div></div>
+<div class="ttc" id="aclass_common_html"><div class="ttname"><a href="class_common.html">Common</a></div><div class="ttdoc">Classe que representa um leitor comum na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="common_8h_source.html#l00017">common.h:17</a></div></div>
+<div class="ttc" id="aclass_g___list_html"><div class="ttname"><a href="class_g___list.html">G_List</a></div><div class="ttdoc">Classe que representa uma lista genérica.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8h_source.html#l00057">gen_list.h:57</a></div></div>
+<div class="ttc" id="aclass_g___list_html_a6d923a2a23f77f221790c0095b603c15"><div class="ttname"><a href="class_g___list.html#a6d923a2a23f77f221790c0095b603c15">G_List::_size</a></div><div class="ttdeci">int _size()</div><div class="ttdoc">Retorna o tamanho da lista.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8cpp_source.html#l00284">gen_list.cpp:284</a></div></div>
+<div class="ttc" id="aclass_item_html"><div class="ttname"><a href="class_item.html">Item</a></div><div class="ttdoc">Classe que representa um item numa biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="item_8h_source.html#l00029">item.h:30</a></div></div>
+<div class="ttc" id="aclass_library_html_a050273e3e151e272f9ecea8169781604"><div class="ttname"><a href="class_library.html#a050273e3e151e272f9ecea8169781604">Library::l_l</a></div><div class="ttdeci">G_List&lt; Loan &gt; * l_l</div><div class="ttdoc">Lista de empréstimos.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00031">library.h:31</a></div></div>
+<div class="ttc" id="aclass_library_html_a171241fb02fa019fe29ffcb794a5d99b"><div class="ttname"><a href="class_library.html#a171241fb02fa019fe29ffcb794a5d99b">Library::s_l</a></div><div class="ttdeci">G_List&lt; Settings &gt; * s_l</div><div class="ttdoc">Lista de configurações.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00030">library.h:30</a></div></div>
+<div class="ttc" id="aclass_library_html_a1aafa334faa9b6f808856cc37081f7a5"><div class="ttname"><a href="class_library.html#a1aafa334faa9b6f808856cc37081f7a5">Library::str_cin</a></div><div class="ttdeci">string str_cin(string question)</div><div class="ttdoc">Lê uma string da entrada do utilizador.</div><div class="ttdef"><b>Definição</b> <a href="#l00135">library.cpp:135</a></div></div>
+<div class="ttc" id="aclass_library_html_a1c0dc7da92fa91f8a6428777fadcac0d"><div class="ttname"><a href="class_library.html#a1c0dc7da92fa91f8a6428777fadcac0d">Library::i_l</a></div><div class="ttdeci">G_List&lt; Item &gt; * i_l</div><div class="ttdoc">Lista de itens.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00032">library.h:32</a></div></div>
+<div class="ttc" id="aclass_library_html_a3c3531e6f42a11ce7c8a8b59bb05bd4f"><div class="ttname"><a href="class_library.html#a3c3531e6f42a11ce7c8a8b59bb05bd4f">Library::int_cin</a></div><div class="ttdeci">int int_cin(string question)</div><div class="ttdoc">Lê um inteiro da entrada do utilizador.</div><div class="ttdef"><b>Definição</b> <a href="#l00147">library.cpp:147</a></div></div>
+<div class="ttc" id="aclass_library_html_a4aefefa65bc00e8aec744211da967509"><div class="ttname"><a href="class_library.html#a4aefefa65bc00e8aec744211da967509">Library::_menu</a></div><div class="ttdeci">virtual int _menu()</div><div class="ttdoc">Exibe o menu principal da biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="#l00158">library.cpp:158</a></div></div>
+<div class="ttc" id="aclass_library_html_a62120f28a9b50cc5b151d868e42ab936"><div class="ttname"><a href="class_library.html#a62120f28a9b50cc5b151d868e42ab936">Library::~Library</a></div><div class="ttdeci">virtual ~Library()</div><div class="ttdoc">Destrutor virtual da classe Library.</div><div class="ttdef"><b>Definição</b> <a href="#l00042">library.cpp:42</a></div></div>
+<div class="ttc" id="aclass_library_html_a82338219d8bf51962ff5f60a0db21b19"><div class="ttname"><a href="class_library.html#a82338219d8bf51962ff5f60a0db21b19">Library::Library</a></div><div class="ttdeci">Library()</div><div class="ttdoc">Construtor padrão da classe Library.</div><div class="ttdef"><b>Definição</b> <a href="#l00025">library.cpp:25</a></div></div>
+<div class="ttc" id="aclass_library_html_ac1721b07fd8bac80eab8bb1c53e2f580"><div class="ttname"><a href="class_library.html#ac1721b07fd8bac80eab8bb1c53e2f580">Library::reservation_l</a></div><div class="ttdeci">G_List&lt; Reservation &gt; * reservation_l</div><div class="ttdoc">Lista de reservas.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00034">library.h:34</a></div></div>
+<div class="ttc" id="aclass_library_html_ad9d2ac3f78ae5ef460a1b2c9183c9638"><div class="ttname"><a href="class_library.html#ad9d2ac3f78ae5ef460a1b2c9183c9638">Library::getReaderSettings</a></div><div class="ttdeci">Settings * getReaderSettings(Reader *reader)</div><div class="ttdoc">Retorna as configurações para um leitor específico.</div><div class="ttdef"><b>Definição</b> <a href="#l00094">library.cpp:94</a></div></div>
+<div class="ttc" id="aclass_library_html_ae75158f5b8c69822b9d942d23b7d9478"><div class="ttname"><a href="class_library.html#ae75158f5b8c69822b9d942d23b7d9478">Library::_settings</a></div><div class="ttdeci">Settings * _settings()</div><div class="ttdoc">Retorna as configurações específicas para um tipo de leitor.</div><div class="ttdef"><b>Definição</b> <a href="#l00112">library.cpp:112</a></div></div>
+<div class="ttc" id="aclass_library_html_af79255475d968081209697762a7038ed"><div class="ttname"><a href="class_library.html#af79255475d968081209697762a7038ed">Library::login</a></div><div class="ttdeci">void login()</div><div class="ttdoc">Realiza o login de um leitor na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="#l00059">library.cpp:59</a></div></div>
+<div class="ttc" id="aclass_library_html_afe742f244659125bb2a72d03ac57c72a"><div class="ttname"><a href="class_library.html#afe742f244659125bb2a72d03ac57c72a">Library::r_l</a></div><div class="ttdeci">G_List&lt; Reader &gt; * r_l</div><div class="ttdoc">Lista de leitores.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00033">library.h:33</a></div></div>
+<div class="ttc" id="aclass_loan_html"><div class="ttname"><a href="class_loan.html">Loan</a></div><div class="ttdoc">Classe que representa um empréstimo na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="loan_8h_source.html#l00028">loan.h:28</a></div></div>
+<div class="ttc" id="aclass_magazine_html_a7aab0ef3e683e73921a5650e2e626596"><div class="ttname"><a href="class_magazine.html#a7aab0ef3e683e73921a5650e2e626596">Magazine::_settings</a></div><div class="ttdeci">static Settings * _settings()</div><div class="ttdoc">Retorna as configurações específicas para revistas.</div><div class="ttdef"><b>Definição</b> <a href="magazine_8h_source.html#l00095">magazine.h:95</a></div></div>
+<div class="ttc" id="aclass_n_o_d_e_html"><div class="ttname"><a href="class_n_o_d_e.html">NODE</a></div><div class="ttdoc">Classe que representa um nó de uma lista genérica.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8h_source.html#l00028">gen_list.h:28</a></div></div>
+<div class="ttc" id="aclass_n_o_d_e_html_a0f459e290a942c62e9504478ccf86564"><div class="ttname"><a href="class_n_o_d_e.html#a0f459e290a942c62e9504478ccf86564">NODE::_data</a></div><div class="ttdeci">T * _data()</div><div class="ttdoc">Retorna os dados armazenados no nó.</div><div class="ttdef"><b>Definição</b> <a href="gen__list_8cpp_source.html#l00091">gen_list.cpp:91</a></div></div>
+<div class="ttc" id="aclass_newspaper_html_ac0ccbd13f2c50c242f7c2f3d3a5c50ed"><div class="ttname"><a href="class_newspaper.html#ac0ccbd13f2c50c242f7c2f3d3a5c50ed">Newspaper::_settings</a></div><div class="ttdeci">static Settings * _settings()</div><div class="ttdoc">Retorna as configurações específicas para jornais.</div><div class="ttdef"><b>Definição</b> <a href="newspaper_8h_source.html#l00084">newspaper.h:84</a></div></div>
+<div class="ttc" id="aclass_reader_html"><div class="ttname"><a href="class_reader.html">Reader</a></div><div class="ttdoc">Classe que representa um leitor na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="reader_8h_source.html#l00020">reader.h:20</a></div></div>
+<div class="ttc" id="aclass_senior_html"><div class="ttname"><a href="class_senior.html">Senior</a></div><div class="ttdoc">Classe que representa um leitor sénior na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="senior_8h_source.html#l00017">senior.h:17</a></div></div>
+<div class="ttc" id="aclass_settings_html"><div class="ttname"><a href="class_settings.html">Settings</a></div><div class="ttdoc">Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores.</div><div class="ttdef"><b>Definição</b> <a href="settings_8h_source.html#l00023">settings.h:23</a></div></div>
+<div class="ttc" id="aclass_student_html"><div class="ttname"><a href="class_student.html">Student</a></div><div class="ttdoc">Classe que representa um leitor estudante na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="student_8h_source.html#l00017">student.h:17</a></div></div>
+<div class="ttc" id="aclass_teacher_html"><div class="ttname"><a href="class_teacher.html">Teacher</a></div><div class="ttdoc">Classe que representa um leitor professor na biblioteca.</div><div class="ttdef"><b>Definição</b> <a href="teacher_8h_source.html#l00017">teacher.h:17</a></div></div>
+<div class="ttc" id="acommon_8h_html"><div class="ttname"><a href="common_8h.html">common.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Common, que representa um leitor comum na biblioteca.</div></div>
+<div class="ttc" id="acurrent__reader_8h_html_a75ef23d4096a8c11858558b155efcba7"><div class="ttname"><a href="current__reader_8h.html#a75ef23d4096a8c11858558b155efcba7">curr_reader</a></div><div class="ttdeci">Reader * curr_reader</div><div class="ttdoc">Variável global que armazena o leitor atualmente autenticado.</div></div>
+<div class="ttc" id="aeducational_8h_html"><div class="ttname"><a href="educational_8h.html">educational.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Educational.</div></div>
+<div class="ttc" id="aloan_8h_html"><div class="ttname"><a href="loan_8h.html">loan.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Loan, que representa um empréstimo na biblioteca.</div></div>
+<div class="ttc" id="aloan_8h_html_ab192b0af83e532d4d95e55ee0358214b"><div class="ttname"><a href="loan_8h.html#ab192b0af83e532d4d95e55ee0358214b">countReaderLoan</a></div><div class="ttdeci">int countReaderLoan(T *l1, T *l2)</div><div class="ttdoc">Função de contagem de empréstimos por leitor.</div><div class="ttdef"><b>Definição</b> <a href="loan_8cpp_source.html#l00273">loan.cpp:273</a></div></div>
+<div class="ttc" id="amagazine_8h_html"><div class="ttname"><a href="magazine_8h.html">magazine.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Magazine.</div></div>
+<div class="ttc" id="anewspaper_8h_html"><div class="ttname"><a href="newspaper_8h.html">newspaper.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Newspaper.</div></div>
+<div class="ttc" id="areader_8h_html_a2a12d72e3ec4e44781770bebf41e19e1"><div class="ttname"><a href="reader_8h.html#a2a12d72e3ec4e44781770bebf41e19e1">cmpReaderName</a></div><div class="ttdeci">int cmpReaderName(T *aux1, T *aux2)</div><div class="ttdoc">Função de comparação para ordenar leitores por nome.</div><div class="ttdef"><b>Definição</b> <a href="reader_8cpp_source.html#l00095">reader.cpp:95</a></div></div>
+<div class="ttc" id="areservation_8h_html"><div class="ttname"><a href="reservation_8h.html">reservation.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Reservation, que representa uma reserva na biblioteca.</div></div>
+<div class="ttc" id="ascientific_8h_html"><div class="ttname"><a href="scientific_8h.html">scientific.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Scientific.</div></div>
+<div class="ttc" id="ascifi_8h_html"><div class="ttname"><a href="scifi_8h.html">scifi.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe SciFi.</div></div>
+<div class="ttc" id="asenior_8h_html"><div class="ttname"><a href="senior_8h.html">senior.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Senior, que representa um leitor sénior na biblioteca.</div></div>
+<div class="ttc" id="asettings_8h_html_a350702c9eb07a03267d88c1042c2e5ba"><div class="ttname"><a href="settings_8h.html#a350702c9eb07a03267d88c1042c2e5ba">cmpSettingsCod</a></div><div class="ttdeci">int cmpSettingsCod(T *aux1, T *aux2)</div><div class="ttdoc">Função de comparação para ordenar configurações por código.</div><div class="ttdef"><b>Definição</b> <a href="settings_8cpp_source.html#l00066">settings.cpp:66</a></div></div>
+<div class="ttc" id="astudent_8h_html"><div class="ttname"><a href="student_8h.html">student.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Student, que representa um leitor estudante na biblioteca.</div></div>
+<div class="ttc" id="ateacher_8h_html"><div class="ttname"><a href="teacher_8h.html">teacher.h</a></div><div class="ttdoc">Ficheiro de cabeçalho para a classe Teacher, que representa um leitor professor na biblioteca.</div></div>
+<div class="ttc" id="ausefull_8h_html_a34a01e53a778ee5f7c8278685aa46517"><div class="ttname"><a href="usefull_8h.html#a34a01e53a778ee5f7c8278685aa46517">menu</a></div><div class="ttdeci">int menu(vector&lt; function&lt; void()&gt; &gt; func_arr, vector&lt; string &gt; menu_opt, string menu_name)</div><div class="ttdoc">Exibe um menu interativo.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8cpp_source.html#l00095">usefull.cpp:95</a></div></div>
+<div class="ttc" id="ausefull_8h_html_ae7931f607a0b0355ffcd361c34fa8e40"><div class="ttname"><a href="usefull_8h.html#ae7931f607a0b0355ffcd361c34fa8e40">_getline</a></div><div class="ttdeci">bool _getline(T &amp;input, string &amp;str, char delim=&#39;\n&#39;)</div><div class="ttdoc">Lê uma linha de um input até um delimitador.</div><div class="ttdef"><b>Definição</b> <a href="usefull_8cpp_source.html#l00042">usefull.cpp:42</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d3e28cc1810185d93ff04124b2d556c6.html">OneDrive - ESTGV</a></li><li class="navelem"><a class="el" href="dir_a524d83aec94684447b1cf88cb70b214.html">E.I</a></li><li class="navelem"><a class="el" href="dir_27e60cc2d663ee4a26521778caf6b7ad.html">ANO_2</a></li><li class="navelem"><a class="el" href="dir_7008205f3c2c78649e1822cc28943f4c.html">P.O.O</a></li><li class="navelem"><a class="el" href="dir_c2229b6104a6252cda15d8ccfc5b04b4.html">poo_project</a></li><li class="navelem"><a class="el" href="dir_2573c1f96dcd91d49c8382d2bfbb47dc.html">files</a></li><li class="navelem"><a class="el" href="dir_0cc21616a9aa6c99775004ed7c09aea8.html">source</a></li><li class="navelem"><a class="el" href="library_8cpp.html">library.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

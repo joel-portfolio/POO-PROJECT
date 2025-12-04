@@ -1,0 +1,283 @@
+\doxysection{loan.\+cpp}
+\hypertarget{loan_8cpp_source}{}\label{loan_8cpp_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/loan.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/loan.cpp}}
+\mbox{\hyperlink{loan_8cpp}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{item_8h}{./item.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00009}00009\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{educational_8h}{./educational.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00010}00010\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{student_8h}{./student.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00011}00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{common_8h}{./common.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00012}00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{senior_8h}{./senior.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00013}00013\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{teacher_8h}{./teacher.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00014}00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{reservation_8h}{./reservation.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00015}00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{loan_8h}{./loan.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00017}00017\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{class_reader}{Reader}}*\ \mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}};\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00019}00019\ \textcolor{keywordtype}{int}\ Loan::last\_cod\ =\ 0;\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00021}00021\ \textcolor{preprocessor}{\#pragma\ region\ CLASS}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00022}00022\ \textcolor{preprocessor}{\#pragma\ region\ CONSTRUCTORS}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00023}00023\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00028}\mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{00028}}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan::Loan}}(\mbox{\hyperlink{class_item}{Item}}*\ \_i)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00029}00029\ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00030}00030\ \ \ \ \ item\ =\ \_i;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00031}00031\ \ \ \ \ reader\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00032}00032\ \ \ \ \ s\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00033}00033\ \ \ \ \ f\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00034}00034\ \ \ \ \ delivered\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00035}00035\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00042}\mbox{\hyperlink{class_loan_a4a0dd38423a33dfb660d5861a6de01c4}{00042}}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan::Loan}}(\mbox{\hyperlink{class_item}{Item}}*\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}},\ \mbox{\hyperlink{class_reader}{Reader}}*\ \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}})\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00043}00043\ \ \ \ \ cod\ =\ \mbox{\hyperlink{class_loan_abb3108f133614115efc07d22f2fa9591}{genCod}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00044}00044\ \ \ \ \ item\ =\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00045}00045\ \ \ \ \ reader\ =\ \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00046}00046\ \ \ \ \ s\_date\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_date}{Date}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00047}00047\ \ \ \ \ f\_date\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_date}{Date}}(\mbox{\hyperlink{class_library_ae75158f5b8c69822b9d942d23b7d9478}{Library::\_settings<Loan>}}()-\/>\_loan\_days()\ *\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}-\/>\_settings()-\/>\_loan\_days());}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00048}00048\ \ \ \ \ delivered\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00049}00049\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00055}\mbox{\hyperlink{class_loan_aa8b623a09a26a5e8bdcb78fb47a7d021}{00055}}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan::Loan}}(\mbox{\hyperlink{class_reader}{Reader}}*\ \_p)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00056}00056\ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00057}00057\ \ \ \ \ item\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00058}00058\ \ \ \ \ reader\ =\ \_p;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00059}00059\ \ \ \ \ s\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00060}00060\ \ \ \ \ f\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00061}00061\ \ \ \ \ delivered\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00062}00062\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00072}\mbox{\hyperlink{class_loan_ac3d98152dfdeb5d7f771a11dc711403f}{00072}}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan::Loan}}(\textcolor{keywordtype}{int}\ l\_cod,\ \mbox{\hyperlink{class_item}{Item}}*\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}},\ \mbox{\hyperlink{class_reader}{Reader}}*\ \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}},\ \mbox{\hyperlink{class_date}{Date}}*\ \mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}},\ \mbox{\hyperlink{class_date}{Date}}*\ \mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}})\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00073}00073\ \ \ \ \ cod\ =\ l\_cod;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00074}00074\ \ \ \ \ item\ =\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00075}00075\ \ \ \ \ reader\ =\ \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00076}00076\ \ \ \ \ s\_date\ =\ \mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00077}00077\ \ \ \ \ f\_date\ =\ \mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00078}00078\ \ \ \ \ delivered\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00079}00079\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00080}00080\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00090}\mbox{\hyperlink{class_loan_a851a439029cd28892b98cfeeb8c9e085}{00090}}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan::Loan}}(\textcolor{keywordtype}{int}\ l\_cod,\ \mbox{\hyperlink{class_item}{Item}}*\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}},\ \mbox{\hyperlink{class_reader}{Reader}}*\ \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}},\ \mbox{\hyperlink{class_date}{Date}}*\ \mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}},\ \mbox{\hyperlink{class_date}{Date}}*\ \mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}},\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}})\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00091}00091\ \ \ \ \ cod\ =\ l\_cod;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00092}00092\ \ \ \ \ item\ =\ \mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00093}00093\ \ \ \ \ reader\ =\ \mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00094}00094\ \ \ \ \ s\_date\ =\ \mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00095}00095\ \ \ \ \ f\_date\ =\ \mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00096}00096\ \ \ \ \ delivered\ =\ \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00097}00097\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00098}00098\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00103}\mbox{\hyperlink{class_loan_af9335b7d91302827cb031fd69fa6ef17}{00103}}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan::Loan}}(\textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}})\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00104}00104\ \ \ \ \ cod\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00105}00105\ \ \ \ \ item\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00106}00106\ \ \ \ \ reader\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00107}00107\ \ \ \ \ s\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00108}00108\ \ \ \ \ f\_date\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00109}00109\ \ \ \ \ delivered\ =\ \mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00110}00110\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00111}00111\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00112}00112\ \textcolor{preprocessor}{\#pragma\ endregion}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00113}00113\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00118}\mbox{\hyperlink{class_loan_afbc91b159c6bfd23442333cae09b8855}{00118}}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_loan_afbc91b159c6bfd23442333cae09b8855}{Loan::fine}}()\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00119}00119\ \ \ \ \ \mbox{\hyperlink{class_date}{Date}}\ actual\_date;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00120}00120\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{Library::getReaderSettings}}(reader)-\/>\mbox{\hyperlink{class_settings_ab3dff1ddda89e3f24ae161f7278ab35d}{\_discount}}()\ *\ ((actual\_date\ -\/\ *f\_date)\ *\ \mbox{\hyperlink{loan_8h_a9bd1635f6de34c0005f1beffe3b4cc22}{GEN\_FINE\_VAL\_P\_DAY}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00121}00121\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00122}00122\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00127}\mbox{\hyperlink{class_loan_ae41516bce00314e0501cfff16a95201b}{00127}}\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_loan_ae41516bce00314e0501cfff16a95201b}{Loan::file\_data}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00128}00128\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}l"{}}\ +\ to\_string(cod)\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00129}00129\ \ \ \ \ \ \ \ \ +\ to\_string(item-\/>\_cod())\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00130}00130\ \ \ \ \ \ \ \ \ +\ to\_string(reader-\/>\_cod())\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00131}00131\ \ \ \ \ \ \ \ \ +\ s\_date-\/>\_date()\ +\ \textcolor{stringliteral}{"{}\(\backslash\)t"{}}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00132}00132\ \ \ \ \ \ \ \ \ +\ f\_date-\/>\_date()\ +\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00133}00133\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00134}00134\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00138}\mbox{\hyperlink{class_loan_ae36fddb1675ec8b6dc21dbc6502c7417}{00138}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_ae36fddb1675ec8b6dc21dbc6502c7417}{Loan::show\_data}}()\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00139}00139\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Cod:\ "{}}\ <<\ cod\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00140}00140\ \ \ \ \ item-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00141}00141\ \ \ \ \ reader-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00142}00142\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}First\ day:\ "{}}\ <<\ s\_date-\/>\_date()\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00143}00143\ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Dead-\/line:\ "{}}\ <<\ f\_date-\/>\_date()\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00144}00144\ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Fine:\ "{}}\ <<\ \mbox{\hyperlink{class_loan_afbc91b159c6bfd23442333cae09b8855}{fine}}()\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00145}00145\ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Status:\ ["{}}\ <<\ (delivered\ ?\ \textcolor{stringliteral}{"{}Delivered"{}}\ :\ \textcolor{stringliteral}{"{}Not\ Delivered"{}})\ <<\ \textcolor{charliteral}{']'}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00146}00146\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00147}00147\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00152}\mbox{\hyperlink{class_loan_a9a458852504a8c577372fc963ff1b2f2}{00152}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_loan_a9a458852504a8c577372fc963ff1b2f2}{Loan::\_menu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00153}00153\ \ \ \ \ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}*\ temp\_l\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00154}00154\ \ \ \ \ vector<function<void()>>\ func\_arr\ =\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00155}00155\ \ \ \ \ \ \ \ \ [temp\_l]()\ \{\ temp\_l-\/>\mbox{\hyperlink{class_loan_a1928b12d57c28943ac5c4a723a4958d1}{registerLoan}}();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00156}00156\ \ \ \ \ \ \ \ \ [temp\_l]()\ \{\ temp\_l-\/>\mbox{\hyperlink{class_loan_abfb921358376bfa58ec6baae3320c770}{processItemReturn}}();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00157}00157\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>show\_data();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00158}00158\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>count(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}(),\ \mbox{\hyperlink{loan_8h_abfe1c1b374aecc9313429b1dee1261fc}{cmpLByF}})-\/>show\_data();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00159}00159\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>count(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}(\mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}}),\ \mbox{\hyperlink{loan_8h_a0214c5eabc2b3c6f193b836ce1afb91e}{countLoanByReaderName}})-\/>show\_data();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00160}00160\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>show\_filtered\_data();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00161}00161\ \ \ \ \ \ \ \ \ [temp\_l]()\ \{\ temp\_l-\/>\mbox{\hyperlink{class_loan_af7abb6f12158445f235a37ca3637f1a4}{searchLoan}}();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00162}00162\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>exportData();\ \},}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00163}00163\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>importData();\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00164}00164\ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00165}00165\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}{menu}}(func\_arr,\ \{\ \textcolor{stringliteral}{"{}Add\ Loan"{}},\ \textcolor{stringliteral}{"{}Return\ Loan"{}},\ \textcolor{stringliteral}{"{}List\ Loan"{}},\ \textcolor{stringliteral}{"{}List\ Loan\ By\ Pending\ Fines"{}},\ \textcolor{stringliteral}{"{}List\ Loan\ By\ Reader"{}},\ \textcolor{stringliteral}{"{}List\ Loan\ By\ Book"{}},\ \textcolor{stringliteral}{"{}Search\ Loan"{}},\ \textcolor{stringliteral}{"{}Export\ Loans"{}},\ \textcolor{stringliteral}{"{}Import\ Data"{}}\ \},\ \textcolor{stringliteral}{"{}Loan"{}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00166}00166\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00167}00167\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00172}\mbox{\hyperlink{class_loan_a1928b12d57c28943ac5c4a723a4958d1}{00172}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_loan_a1928b12d57c28943ac5c4a723a4958d1}{Loan::registerLoan}}()\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00173}00173\ \ \ \ \ \mbox{\hyperlink{class_settings}{Settings}}*\ curr\_set\ =\ \mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{Library::getReaderSettings}}(\mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00174}00174\ \ \ \ \ \textcolor{keywordtype}{string}\ var1;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00175}00175\ \ \ \ \ \textcolor{keywordtype}{bool}\ val\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00176}00176\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>count(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}(\mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}}),\ \mbox{\hyperlink{loan_8h_ab192b0af83e532d4d95e55ee0358214b}{countReaderLoan}})-\/>\_size()\ <\ curr\_set-\/>\mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{\_max\_books}}())\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00177}00177\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}ADD\ LOAN\(\backslash\)n\(\backslash\)tItem's\ Title:\(\backslash\)n\(\backslash\)t\(\backslash\)t\ |"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00178}00178\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{usefull_8h_ae7931f607a0b0355ffcd361c34fa8e40}{\_getline}}(cin,\ var1);}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00179}00179\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ temp\_i\_list\ =\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}}-\/>count(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_educational}{Educational}}(var1,\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{stringliteral}{"{}"{}},\ 0,\ \textcolor{stringliteral}{"{}"{}}),\ \mbox{\hyperlink{item_8h_aa12268281f91428b82dcd16feb0a6960}{cmpItemTitle}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00180}00180\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_item}{Item}}*\ temp\_i\ =\ NULL;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00181}00181\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\mbox{\hyperlink{class_n_o_d_e}{NODE<Item>}}*\ node\ =\ temp\_i\_list-\/>\mbox{\hyperlink{class_g___list_adfb4a6a2555e751971fa79b872a6a209}{\_start}}();\ node\ !=\ temp\_i\_list-\/>\mbox{\hyperlink{class_g___list_a5757487d670e575a29edbca99ff9a120}{\_end}}();\ node\ =\ node-\/>\_next())\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00182}00182\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (((\mbox{\hyperlink{class_item}{Item}}*)node-\/>\_data())-\/>\_available())\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00183}00183\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ temp\_i\ =\ (\mbox{\hyperlink{class_item}{Item}}*)node-\/>\_data();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00184}00184\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00185}00185\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00186}00186\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00187}00187\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_i)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00188}00188\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}*\ aux\_loan\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}(temp\_i,\ \mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00189}00189\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>\_push\_front(aux\_loan);}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00190}00190\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nDelivery\ date:"{}}\ <<\ aux\_loan-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}()-\/>\mbox{\hyperlink{class_date_a6836ebf599fcfde2c21068074995326c}{\_date}}()\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00191}00191\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00192}00192\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (curr\_set-\/>\mbox{\hyperlink{class_settings_a9a50106e67564c6bc04d5780296c5d0b}{\_can\_prorrogation\_reservation}}())\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00193}00193\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Reservation>}}*\ temp\_r\_l\ =\ \mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{reservation\_l}}-\/>count(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_reservation}{Reservation}}(\mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}}),\ \mbox{\hyperlink{reservation_8h_a98d15ac02309bae15faff82ca39b1fd1}{countReservReader}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00194}00194\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_r\_l-\/>\mbox{\hyperlink{class_g___list_a6d923a2a23f77f221790c0095b603c15}{\_size}}()\ <\ (curr\_set-\/>\mbox{\hyperlink{class_settings_aee46de02973c906a0f83f9c059afa2cf}{\_max\_books}}()\ -\/\ 2))\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00195}00195\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{reservation\_l}}-\/>\_push\_back(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_reservation}{Reservation}}(temp\_i\_list-\/>\mbox{\hyperlink{class_g___list_a524d08885c206623e345fcce63280b45}{get}}(0)-\/>\_data(),\ \mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}}));}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00196}00196\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ val\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00197}00197\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00198}00198\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00199}00199\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Wait\ until\ at\ least\ one\ item\ is\ available\ to\ make\ a\ new\ reservation!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00200}00200\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00201}00201\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00202}00202\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00203}00203\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}The\ selected\ item\ is\ unavailable\ or\ does\ not\ exist."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00204}00204\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00205}00205\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00206}00206\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00207}00207\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Return\ at\ least\ one\ borrowed\ item\ before\ creating\ a\ new\ loan!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00208}00208\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00209}00209\ \ \ \ \ \textcolor{keywordflow}{return}\ val;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00210}00210\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00211}00211\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00215}\mbox{\hyperlink{class_loan_abfb921358376bfa58ec6baae3320c770}{00215}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_abfb921358376bfa58ec6baae3320c770}{Loan::processItemReturn}}()\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00216}00216\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Loan>}}*\ tmp\_list\ =\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>count(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}(\mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}}),\ \mbox{\hyperlink{loan_8h_ab192b0af83e532d4d95e55ee0358214b}{countReaderLoan}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00217}00217\ \ \ \ \ vector<string>\ str\_vct;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00218}00218\ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Loan>}}*\ aux\ =\ tmp\_list-\/>\mbox{\hyperlink{class_g___list_adfb4a6a2555e751971fa79b872a6a209}{\_start}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00219}00219\ \ \ \ \ \textcolor{keywordflow}{while}\ (aux)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00220}00220\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}*\ data\ =\ aux-\/>\mbox{\hyperlink{class_n_o_d_e_a0f459e290a942c62e9504478ccf86564}{\_data}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00221}00221\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!data-\/>\mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}}())\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00222}00222\ \ \ \ \ \ \ \ \ \ \ \ \ str\_vct.push\_back(data-\/>\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}()-\/>\mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}()\ +\ \textcolor{stringliteral}{"{}("{}}\ +\ data-\/>\mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}}()-\/>\mbox{\hyperlink{class_date_a6836ebf599fcfde2c21068074995326c}{\_date}}()\ +\ \textcolor{stringliteral}{"{}\ -\/>\ "{}}\ +\ data-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}()-\/>\mbox{\hyperlink{class_date_a6836ebf599fcfde2c21068074995326c}{\_date}}()\ +\ \textcolor{stringliteral}{"{})"{}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00223}00223\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00224}00224\ \ \ \ \ \ \ \ \ aux\ =\ aux-\/>\mbox{\hyperlink{class_n_o_d_e_ad72ef78bb1be6d11e23ec587de351817}{\_next}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00225}00225\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00226}00226\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00227}00227\ \ \ \ \ \mbox{\hyperlink{class_loan_a6b8e32cc54487bc3e6d6e8a005723c9d}{Loan}}*\ l\_n\ =\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>get(\mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(str\_vct,\ \textcolor{stringliteral}{"{}Which\ item\ to\ return:"{}})\ -\/\ 1)-\/>\_data();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00228}00228\ \ \ \ \ \textcolor{keywordtype}{int}\ prorr\_days\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00229}00229\ \ \ \ \ \mbox{\hyperlink{class_date}{Date}}*\ curr\_date\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{class_date}{Date}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00230}00230\ \ \ \ \ \textcolor{keywordflow}{if}\ (l\_n)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00231}00231\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ days\_past\_dead\_line\ =\ curr\_date\ -\/\ l\_n-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00232}00232\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{Library::getReaderSettings}}(\mbox{\hyperlink{current__reader_8h_a75ef23d4096a8c11858558b155efcba7}{curr\_reader}})-\/>\_can\_prorrogation\_reservation())\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00233}00233\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}How\ many\ days\ you\ would\ like\ to\ prorrogue\ ur\ delivery?"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00234}00234\ \ \ \ \ \ \ \ \ \ \ \ \ cin\ >>\ prorr\_days;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00235}00235\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}The\ delivery\ will\ be\ prorroged\ "{}}\ <<\ days\_past\_dead\_line\ +\ prorr\_days\ <<\ \textcolor{stringliteral}{"{}days("{}}\ <<\ days\_past\_dead\_line\ <<\ \textcolor{stringliteral}{"{}\ +\ "{}}\ <<\ prorr\_days\ <<\ \textcolor{stringliteral}{"{})!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00236}00236\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ curr\_date;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00237}00237\ \ \ \ \ \ \ \ \ \ \ \ \ curr\_date\ =\ l\_n-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}()\ +\ (days\_past\_dead\_line\ +\ prorr\_days);}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00238}00238\ \ \ \ \ \ \ \ \ \ \ \ \ l\_n-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}(curr\_date);}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00239}00239\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00240}00240\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00241}00241\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ 99;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00242}00242\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (opt)\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}CONFIRM"{}},\ \textcolor{stringliteral}{"{}CANCEL"{}}\ \},\ \textcolor{stringliteral}{"{}Pay\ "{}}\ +\ to\_string(l\_n-\/>\mbox{\hyperlink{class_loan_afbc91b159c6bfd23442333cae09b8855}{fine}}())\ +\ \textcolor{stringliteral}{"{}\ euros\ for\ "{}}\ +\ to\_string(days\_past\_dead\_line)\ +\ \textcolor{stringliteral}{"{}\ days\ of\ late\ delivery!"{}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00243}00243\ \ \ \ \ \ \ \ \ \ \ \ \ l\_n-\/>\mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}}(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00244}00244\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00245}00245\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00246}00246\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00247}00247\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Invalid\ selection!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00248}00248\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00249}00249\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00250}00250\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00254}\mbox{\hyperlink{class_loan_af7abb6f12158445f235a37ca3637f1a4}{00254}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_af7abb6f12158445f235a37ca3637f1a4}{Loan::searchLoan}}()\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00255}00255\ \ \ \ \ \textcolor{keywordtype}{int}\ opt\ =\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}Item"{}},\ \textcolor{stringliteral}{"{}Reader\ Name"{}},\ \textcolor{stringliteral}{"{}Start\ Date"{}},\ \textcolor{stringliteral}{"{}Dead-\/Line"{}},\ \textcolor{stringliteral}{"{}Delivered"{}}\ \},\ \textcolor{stringliteral}{"{}Search\ Loan\ by:"{}})\ *\ 10;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00256}00256\ \ \ \ \ \textcolor{keywordflow}{if}\ (opt\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00257}00257\ \ \ \ \ \ \ \ \ opt\ +=\ \mbox{\hyperlink{usefull_8h_a172e51c8d0588d88e02656eaf3784350}{opt\_menu}}(\{\ \textcolor{stringliteral}{"{}Title"{}},\ \textcolor{stringliteral}{"{}Author"{}},\ \textcolor{stringliteral}{"{}Publication\ Date"{}}\ \},\ \textcolor{stringliteral}{"{}Select\ one\ option:"{}});}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00258}00258\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00259}00259\ \ \ \ \ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}}-\/>searchClassFunc(opt)-\/>show\_data();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00260}00260\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00261}00261\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00262}00262\ \textcolor{preprocessor}{\#pragma\ endregion}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00263}00263\ \textcolor{preprocessor}{\#pragma\ region\ HELPERS}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00264}00264\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00272}00272\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00273}\mbox{\hyperlink{loan_8h_ab192b0af83e532d4d95e55ee0358214b}{00273}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_ab192b0af83e532d4d95e55ee0358214b}{countReaderLoan}}(T*\ l1,\ T*\ l2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00274}00274\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ v1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)l1;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00275}00275\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ v2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)l2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00276}00276\ \ \ \ \ \mbox{\hyperlink{class_reader}{Reader}}*\ r1\ =\ v1-\/>\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00277}00277\ \ \ \ \ \mbox{\hyperlink{class_reader}{Reader}}*\ r2\ =\ v2-\/>\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00278}00278\ \ \ \ \ \textcolor{keywordtype}{int}\ notReader\ =\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}}(r1,\ r2);}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00279}00279\ \ \ \ \ \textcolor{keywordflow}{return}\ notReader\ ?\ notReader\ :\ !(v2-\/>\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}()-\/>\_available());}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00280}00280\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00281}00281\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00289}00289\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00290}\mbox{\hyperlink{loan_8h_a0214c5eabc2b3c6f193b836ce1afb91e}{00290}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_a0214c5eabc2b3c6f193b836ce1afb91e}{countLoanByReaderName}}(T*\ v1,\ T*\ v2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00291}00291\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)v1;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00292}00292\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)v2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00293}00293\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}}(l1-\/>\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}}(),\ l2-\/>\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}}());}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00294}00294\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00295}00295\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00296}00296\ \textcolor{preprocessor}{\#pragma\ region\ searchFuncs}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00297}00297\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00305}00305\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00306}\mbox{\hyperlink{loan_8h_a41af209d211f5cdd06847c1e1b50735a}{00306}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_a41af209d211f5cdd06847c1e1b50735a}{cmpLByC}}(T*\ l1,\ T*\ l2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00307}00307\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ v1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)l1;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00308}00308\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ v2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)l2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00309}00309\ \ \ \ \ \textcolor{keywordflow}{return}\ v1-\/>\mbox{\hyperlink{class_loan_a3bc4511d2e18c1a8d1b9ffb00c70ef26}{\_cod}}()\ -\/\ v2-\/>\mbox{\hyperlink{class_loan_a3bc4511d2e18c1a8d1b9ffb00c70ef26}{\_cod}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00310}00310\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00311}00311\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00319}00319\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00320}\mbox{\hyperlink{loan_8h_ade0f213ea6b2ace86aec325f366d9552}{00320}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_ade0f213ea6b2ace86aec325f366d9552}{cmpLByIT}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00321}00321\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00322}00322\ \ \ \ \ \textcolor{keywordflow}{return}\ l1-\/>\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}()-\/>\mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\_title}}().compare(l2-\/>\_item()-\/>\_title());}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00323}00323\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00324}00324\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00332}00332\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00333}\mbox{\hyperlink{loan_8h_a503e26f6fc29e00505800d7e5154be55}{00333}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_a503e26f6fc29e00505800d7e5154be55}{cmpLByIA}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00334}00334\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00335}00335\ \ \ \ \ \textcolor{keywordflow}{return}\ l2-\/>\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}()-\/>\mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}().compare(l1-\/>\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}()-\/>\mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\_author}}());}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00336}00336\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00337}00337\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00345}00345\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00346}\mbox{\hyperlink{loan_8h_ae1c46396618b5fa75c39818311e8ef71}{00346}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_ae1c46396618b5fa75c39818311e8ef71}{cmpLByIPd}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00347}00347\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00348}00348\ \ \ \ \ \textcolor{keywordflow}{return}\ l1-\/>\mbox{\hyperlink{class_loan_aab82c9674ab0bf71ff62e0b03742b213}{\_item}}()-\/>\mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\_pub\_date}}()\ -\/\ l2-\/>\_item()-\/>\_pub\_date();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00349}00349\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00350}00350\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00358}00358\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00359}\mbox{\hyperlink{loan_8h_aaf026f0724a19374df48c7d53facdb85}{00359}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_aaf026f0724a19374df48c7d53facdb85}{cmpLByRN}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00360}00360\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00361}00361\ \ \ \ \ \textcolor{keywordflow}{return}\ l1-\/>\mbox{\hyperlink{class_loan_af521004a6d979d3f6c9d93e2be397e2c}{\_reader}}()-\/>\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}().compare(l2-\/>\_reader()-\/>\_name());}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00362}00362\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00363}00363\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00371}00371\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00372}\mbox{\hyperlink{loan_8h_a05d7bb423d0743fd569efd03513f60bd}{00372}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_a05d7bb423d0743fd569efd03513f60bd}{cmpLBySD}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00373}00373\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00374}00374\ \ \ \ \ \textcolor{keywordflow}{return}\ l2-\/>\mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}}()\ -\/\ l1-\/>\mbox{\hyperlink{class_loan_aa6740ca20dbbad17c5f00b632a098716}{\_s\_date}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00375}00375\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00376}00376\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00384}00384\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00385}\mbox{\hyperlink{loan_8h_a71ba4c24defcf83316bab745f423ec5f}{00385}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_a71ba4c24defcf83316bab745f423ec5f}{cmpLByFD}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00386}00386\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00387}00387\ \ \ \ \ \textcolor{keywordflow}{return}\ l2-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}()\ -\/\ l1-\/>\mbox{\hyperlink{class_loan_aa4b98d825acabadf577bcc7bffa043f6}{\_f\_date}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00388}00388\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00389}00389\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00397}00397\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00398}\mbox{\hyperlink{loan_8h_a2a3d8f642d699a84e0d317b1738911ac}{00398}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_a2a3d8f642d699a84e0d317b1738911ac}{cmpLByD}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00399}00399\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var1,\ *\ l2\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00400}00400\ \ \ \ \ \textcolor{keywordflow}{return}\ l1-\/>\mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}}()\ !=\ l2-\/>\_delivered();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00401}00401\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00402}00402\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00410}00410\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00411}\mbox{\hyperlink{loan_8h_abfe1c1b374aecc9313429b1dee1261fc}{00411}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{loan_8cpp_abfe1c1b374aecc9313429b1dee1261fc}{cmpLByF}}(T*\ var1,\ T*\ var2)\ \{}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00412}00412\ \ \ \ \ \mbox{\hyperlink{class_loan}{Loan}}*\ l\_1\ =\ (\mbox{\hyperlink{class_loan}{Loan}}*)var2;}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00413}00413\ \ \ \ \ \textcolor{keywordflow}{return}\ l\_1-\/>\mbox{\hyperlink{class_loan_afbc91b159c6bfd23442333cae09b8855}{fine}}()\ \&\&\ !l\_1-\/>\mbox{\hyperlink{class_loan_a6220d9c17f9f1f4b8d729b4522742dd5}{\_delivered}}();}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00414}00414\ \}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00415}00415\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00416}00416\ \textcolor{preprocessor}{\#pragma\ endregion}}
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00417}00417\ }
+\DoxyCodeLine{\Hypertarget{loan_8cpp_source_l00418}00418\ \textcolor{preprocessor}{\#pragma\ endregion}}
+
+\end{DoxyCode}

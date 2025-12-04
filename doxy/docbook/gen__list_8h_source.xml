@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_gen__list_8h_source" xml:lang="en-US">
+<title>gen_list.h</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/gen_list.h</primary></indexterm>
+Go to the documentation of this file.<programlisting linenumbering="unnumbered"><anchor xml:id="_gen__list_8h_source_1l00001"/>00001 
+<anchor xml:id="_gen__list_8h_source_1l00007"/>00007 
+<anchor xml:id="_gen__list_8h_source_1l00008"/>00008 <emphasis role="preprocessor">#ifndef&#32;GEN_LIST_H</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00009"/>00009 <emphasis role="preprocessor">#define&#32;GEN_LIST_H</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00010"/>00010 
+<anchor xml:id="_gen__list_8h_source_1l00011"/>00011 <emphasis role="preprocessor">#include&#32;&lt;typeinfo&gt;</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00012"/>00012 <emphasis role="preprocessor">#include&#32;&lt;fstream&gt;</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00013"/>00013 <emphasis role="preprocessor">#include&#32;&lt;vector&gt;</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00014"/>00014 <emphasis role="preprocessor">#include&#32;&quot;<link linkend="_usefull_8h">./usefull.h</link>&quot;</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00015"/>00015 
+<anchor xml:id="_gen__list_8h_source_1l00016"/>00016 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_item">Item</link>;
+<anchor xml:id="_gen__list_8h_source_1l00017"/>00017 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_reader">Reader</link>;
+<anchor xml:id="_gen__list_8h_source_1l00018"/>00018 <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_loan">Loan</link>;
+<anchor xml:id="_gen__list_8h_source_1l00019"/>00019 
+<anchor xml:id="_gen__list_8h_source_1l00020"/>00020 <emphasis role="keyword">using&#32;namespace&#32;</emphasis>std;
+<anchor xml:id="_gen__list_8h_source_1l00021"/>00021 
+<anchor xml:id="_gen__list_8h_source_1l00027"/>00027 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_gen__list_8h_source_1l00028"/><link linkend="_class_n_o_d_e">00028</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE</link>&#32;{
+<anchor xml:id="_gen__list_8h_source_1l00029"/>00029 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_gen__list_8h_source_1l00030"/>00030 &#32;&#32;&#32;&#32;T*&#32;data;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_gen__list_8h_source_1l00031"/>00031 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*&#32;next;&#32;&#32;&#32;&#32;
+<anchor xml:id="_gen__list_8h_source_1l00032"/>00032 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*&#32;previous;
+<anchor xml:id="_gen__list_8h_source_1l00033"/>00033 
+<anchor xml:id="_gen__list_8h_source_1l00034"/>00034 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_gen__list_8h_source_1l00035"/>00035 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00036"/>00036 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE</link>(<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*,&#32;T*,&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00037"/>00037 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1aac843395e5d0294290bfa50a408e10a3">~NODE</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00038"/>00038 
+<anchor xml:id="_gen__list_8h_source_1l00039"/>00039 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*&#32;<link linkend="_class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817">_next</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00040"/>00040 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*&#32;<link linkend="_class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975">_previous</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00041"/>00041 &#32;&#32;&#32;&#32;T*&#32;<link linkend="_class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564">_data</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00042"/>00042 
+<anchor xml:id="_gen__list_8h_source_1l00043"/>00043 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_n_o_d_e_1ad72ef78bb1be6d11e23ec587de351817">_next</link>(<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*&#32;var);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00044"/>00044 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_n_o_d_e_1a677b19785f397512bd3f4deaeea04975">_previous</link>(<link linkend="_class_n_o_d_e_1a0e2813e5cda1f109851f3ea2cb45d9e0">NODE&lt;T&gt;</link>*&#32;var);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00045"/>00045 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_n_o_d_e_1a0f459e290a942c62e9504478ccf86564">_data</link>(T*&#32;var);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00046"/>00046 
+<anchor xml:id="_gen__list_8h_source_1l00047"/>00047 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_n_o_d_e_1a82914b86594c6dd0b778f203d155c4cc">show_data</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00048"/>00048 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">string</emphasis>&#32;<link linkend="_class_n_o_d_e_1ad9e0ffc4ef0efa21969fa812e943d8d6">file_data</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00049"/>00049 };
+<anchor xml:id="_gen__list_8h_source_1l00050"/>00050 
+<anchor xml:id="_gen__list_8h_source_1l00056"/>00056 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_gen__list_8h_source_1l00057"/><link linkend="_class_g___list">00057</link> <emphasis role="keyword">class&#32;</emphasis><link linkend="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90">G_List</link>&#32;{
+<anchor xml:id="_gen__list_8h_source_1l00058"/>00058 <emphasis role="keyword">private</emphasis>:
+<anchor xml:id="_gen__list_8h_source_1l00059"/>00059 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*&#32;start;&#32;
+<anchor xml:id="_gen__list_8h_source_1l00060"/>00060 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*&#32;end;&#32;&#32;&#32;
+<anchor xml:id="_gen__list_8h_source_1l00061"/>00061 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;size;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+<anchor xml:id="_gen__list_8h_source_1l00062"/>00062 
+<anchor xml:id="_gen__list_8h_source_1l00063"/>00063 <emphasis role="keyword">public</emphasis>:
+<anchor xml:id="_gen__list_8h_source_1l00064"/>00064 &#32;&#32;&#32;&#32;<link linkend="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90">G_List</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00065"/>00065 &#32;&#32;&#32;&#32;<link linkend="_class_g___list_1a4bc766c6b8c858ef95d6b6312b07cc56">~G_List</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00066"/>00066 
+<anchor xml:id="_gen__list_8h_source_1l00067"/>00067 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a239805a32a13f51bbc2d0e6a8f2a64b5">_push_front</link>(T*);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00068"/>00068 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a103f2f3a9a8b609be3a2378ddbae33bd">_push_back</link>(T*);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00069"/>00069 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1aebd2cd71f01f4776b7d8070db98661fe">push_sorted</link>(T*,&#32;<emphasis role="keywordtype">int</emphasis>&#32;(*_function)(T*,&#32;T*));&#32;
+<anchor xml:id="_gen__list_8h_source_1l00070"/>00070 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a2907fc370399459f70ed4d7c6e6ebed2">pop_front</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00071"/>00071 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a7d8ec98abda26ff9bc5bc70bda515eda">pop_back</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00072"/>00072 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_class_g___list_1a6d923a2a23f77f221790c0095b603c15">_size</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00073"/>00073 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">bool</emphasis>&#32;<link linkend="_class_g___list_1a658dfa54dd01c80a11cd04d737fd5c76">empty</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00074"/>00074 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1adfb4a6a2555e751971fa79b872a6a209">_start</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00075"/>00075 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1a5757487d670e575a29edbca99ff9a120">_end</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00076"/>00076 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a089a337bae1991d654b70c4cfbaf4116">remove</link>(T*,&#32;<emphasis role="keywordtype">int</emphasis>&#32;(*_function)(T*,&#32;T*));&#32;
+<anchor xml:id="_gen__list_8h_source_1l00077"/>00077 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a089a337bae1991d654b70c4cfbaf4116">remove</link>(<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00078"/>00078 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1a798d53de9b2986b985b6b132b46a7423">find</link>(T*,&#32;<emphasis role="keywordtype">int</emphasis>&#32;(*_function)(T*,&#32;T*));&#32;
+<anchor xml:id="_gen__list_8h_source_1l00079"/>00079 &#32;&#32;&#32;&#32;<link linkend="_class_n_o_d_e">NODE&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1a524d08885c206623e345fcce63280b45">get</link>(<emphasis role="keywordtype">int</emphasis>);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00080"/>00080 &#32;&#32;&#32;&#32;<link linkend="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90">G_List&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1ab0bb36cd25fc1dac2d246410522e09f5">count</link>(T*,&#32;<emphasis role="keywordtype">int</emphasis>&#32;(*_function)(T*,&#32;T*));&#32;
+<anchor xml:id="_gen__list_8h_source_1l00081"/>00081 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a164d784734b11669296fd1fa9c1d13cc">fetchData</link>(<emphasis role="keywordtype">string</emphasis>&#32;fname&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00082"/>00082 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a0945e86280e8197fc6c8e01a5cf7f486">storeData</link>(<emphasis role="keywordtype">string</emphasis>&#32;fname&#32;=&#32;<emphasis role="stringliteral">&quot;&quot;</emphasis>);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00083"/>00083 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1adea2d5988e0727b162e2f12aeb3a7098">exportData</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00084"/>00084 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1a7678c6974973fe65312c69b88d0b1676">importData</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00085"/>00085 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1abffe13155fb93f6a5debb3db9d7a0b40">show_data</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00086"/>00086 &#32;&#32;&#32;&#32;<emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5">show_filtered_data</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;99);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00087"/>00087 &#32;&#32;&#32;&#32;<link linkend="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90">G_List&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1a83010af9d7341a85d83d0ccf40e72153">filtered_list</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt&#32;=&#32;99);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00088"/>00088 &#32;&#32;&#32;&#32;vector&lt;T&gt;&#32;<link linkend="_class_g___list_1ab72916b0488ad40bc384b87446292fa3">to_vector</link>();&#32;
+<anchor xml:id="_gen__list_8h_source_1l00089"/><link linkend="_class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a">00089</link> &#32;&#32;&#32;&#32;<link linkend="_class_g___list_1a4a107ab5b3815c00ac82fd2c9a0e5b90">G_List&lt;T&gt;</link>*&#32;<link linkend="_class_g___list_1a7cf4675f8431faa07336e2a2e5b3db4a">searchClassFunc</link>(<emphasis role="keywordtype">int</emphasis>);&#32;
+<anchor xml:id="_gen__list_8h_source_1l00090"/>00090 };
+<anchor xml:id="_gen__list_8h_source_1l00091"/>00091 
+<anchor xml:id="_gen__list_8h_source_1l00092"/>00092 <emphasis role="comment">//&#32;Declarações&#32;explícitas&#32;para&#32;tipos&#32;específicos</emphasis>
+<anchor xml:id="_gen__list_8h_source_1l00093"/>00093 <link linkend="_class_g___list">G_List&lt;Item&gt;</link>*&#32;<link linkend="_class_g___list_1a83010af9d7341a85d83d0ccf40e72153">G_List&lt;Item&gt;::filtered_list</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt);
+<anchor xml:id="_gen__list_8h_source_1l00094"/>00094 <link linkend="_class_g___list">G_List&lt;Reader&gt;</link>*&#32;<link linkend="_class_g___list_1a83010af9d7341a85d83d0ccf40e72153">G_List&lt;Reader&gt;::filtered_list</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt);
+<anchor xml:id="_gen__list_8h_source_1l00095"/>00095 <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5">G_List&lt;Reader&gt;::show_filtered_data</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt);
+<anchor xml:id="_gen__list_8h_source_1l00096"/>00096 <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5">G_List&lt;Loan&gt;::show_filtered_data</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt);
+<anchor xml:id="_gen__list_8h_source_1l00097"/>00097 <emphasis role="keywordtype">void</emphasis>&#32;<link linkend="_class_g___list_1addb8e54f076dc87f65bd777e5f1ebfa5">G_List&lt;Item&gt;::show_filtered_data</link>(<emphasis role="keywordtype">int</emphasis>&#32;opt);
+<anchor xml:id="_gen__list_8h_source_1l00098"/>00098 
+<anchor xml:id="_gen__list_8h_source_1l00106"/>00106 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_gen__list_8h_source_1l00107"/><link linkend="_gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50">00107</link> <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_gen__list_8h_1a132ef796bf54280c0a717cee0c84cd50">checkType</link>(T*&#32;v1,&#32;T*&#32;v2)&#32;{
+<anchor xml:id="_gen__list_8h_source_1l00108"/>00108 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<emphasis role="keyword">typeid</emphasis>(v1)&#32;==&#32;<emphasis role="keyword">typeid</emphasis>(v2);
+<anchor xml:id="_gen__list_8h_source_1l00109"/>00109 }
+<anchor xml:id="_gen__list_8h_source_1l00110"/>00110 
+<anchor xml:id="_gen__list_8h_source_1l00118"/>00118 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_gen__list_8h_source_1l00119"/>00119 <emphasis role="keywordtype">int</emphasis>&#32;<link linkend="_gen__list_8h_1a3b8765b3120da222720d8897d3795eb6">checkItemLoanType</link>(T*,&#32;T*);
+<anchor xml:id="_gen__list_8h_source_1l00120"/>00120 
+<anchor xml:id="_gen__list_8h_source_1l00127"/>00127 <emphasis role="keyword">template</emphasis>&#32;&lt;<emphasis role="keyword">class</emphasis>&#32;T&gt;
+<anchor xml:id="_gen__list_8h_source_1l00128"/>00128 T*&#32;<link linkend="_gen__list_8h_1a273a7d3373124ea132d9147b30a0319f">getLineContent</link>(vector&lt;string&gt;);
+<anchor xml:id="_gen__list_8h_source_1l00129"/>00129 
+<anchor xml:id="_gen__list_8h_source_1l00130"/>00130 <emphasis role="preprocessor">#endif&#32;</emphasis><emphasis role="comment">//&#32;GEN_LIST_H</emphasis>
+</programlisting></section>

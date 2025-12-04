@@ -1,0 +1,487 @@
+\doxysection{ReferÃªncia Ã  classe Newspaper}
+\hypertarget{class_newspaper}{}\label{class_newspaper}\index{Newspaper@{Newspaper}}
+
+
+Classe que representa um jornal numa biblioteca.  
+
+
+
+
+{\ttfamily \#include $<$newspaper.\+h$>$}
+
+Diagrama de heranÃ§as da classe Newspaper\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_newspaper}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Membros pÃºblicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_newspaper_a46cf91e3fbc2314cbe47ba3539170d7e}{Newspaper}} (int \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\+\_\+cod}}, string \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\+\_\+title}}, string \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\+\_\+author}}, string \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\+\_\+pub\+\_\+date}}, string \mbox{\hyperlink{class_newspaper_ac857e827769b626e5935f5e93c5dcf65}{\+\_\+issn}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_newspaper}{Newspaper} com todos os parâmetros. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_newspaper_ab4d4ea8a05c96c60620f3ee0d6a93717}{Newspaper}} (string \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\+\_\+title}}, string \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\+\_\+author}}, string \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\+\_\+pub\+\_\+date}}, string \mbox{\hyperlink{class_newspaper_ac857e827769b626e5935f5e93c5dcf65}{\+\_\+issn}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_newspaper}{Newspaper} sem o código. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_newspaper_a0811d3c98f8e6d0bf47cc3c49f38b648}{Newspaper}} (string \mbox{\hyperlink{class_newspaper_ac857e827769b626e5935f5e93c5dcf65}{\+\_\+issn}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_newspaper}{Newspaper} apenas com o ISSN. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_newspaper_a25ca51099b565f2422ecc61f5ed1d8dd}{Newspaper}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_newspaper}{Newspaper}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_newspaper_a753a0af66aab9a3c59d83e08c1a4813f}{\texorpdfstring{$\sim$}{\string~}\+Newspaper}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor da classe \doxylink{class_newspaper}{Newspaper}. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_newspaper_ac857e827769b626e5935f5e93c5dcf65}{\+\_\+issn}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o ISSN do jornal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_a20b8444ce0d2d7e43206a40b267afe76}{\+\_\+issn}} (string val)
+\begin{DoxyCompactList}\small\item\em Define o ISSN do jornal. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_newspaper_a758c7b6fb30f087a15e5fe0dfa858e09}{file\+\_\+data}} () const override
+\begin{DoxyCompactList}\small\item\em Retorna os dados do jornal em formato de string para armazenamento em ficheiro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_aa6340ad9feaf87021cebb0bbb35d70a9}{show\+\_\+data}} (string data="{}"{}) const override
+\begin{DoxyCompactList}\small\item\em Exibe os dados do jornal no ecrã. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_newspaper_ad415331f9afdac1a120d8997a23999e4}{\+\_\+menu}} () override
+\begin{DoxyCompactList}\small\item\em Método para exibir o menu de gestão de jornais. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_a8fb94f76ef25c64573ff9194e9bba08d}{add\+Item}} () override
+\begin{DoxyCompactList}\small\item\em Adiciona um jornal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_aac0abc8f18855a8d63ead50d0e6cdd0e}{remove\+Item}} () override
+\begin{DoxyCompactList}\small\item\em Remove um jornal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_a238b615b94a862bc37579eeb6a3f82a0}{update\+Item}} () override
+\begin{DoxyCompactList}\small\item\em Atualiza um jornal. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_a4aa8b193131fef1046953ef2ff1c9b35}{list\+Item}} () override
+\begin{DoxyCompactList}\small\item\em Lista os jornais. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_newspaper_ab03c3a08eee0c87a050b279a51aa406c}{search\+Item}} () override
+\begin{DoxyCompactList}\small\item\em Pesquisa um jornal. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Membros pÃºblicos herdados de \mbox{\hyperlink{class_item}{Item}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_item_af380456d00434fc74f5973beb8eb03bd}{Item}} (int \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\+\_\+cod}}, string \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\+\_\+title}}, string \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\+\_\+author}}, string \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\+\_\+pub\+\_\+date}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_item}{Item} com todos os parâmetros. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_item_a76f42ac083956b9baa51f37e5204ca53}{Item}} (string \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\+\_\+title}}, string \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\+\_\+author}}, string \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\+\_\+pub\+\_\+date}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_item}{Item} sem o código. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_item_a2c7ca533a837ff8b4b0e50ef95bca408}{Item}} (\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\+\_\+pub\+\_\+date}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_item}{Item} apenas com a data de publicação. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_item_a685eefea26d4770e15b590c8cf21832f}{Item}} (int \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\+\_\+cod}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_item}{Item} apenas com o código. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_item_a297720c02984eab37332ae795d22189d}{Item}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_item}{Item}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_item_aa12a6d67599c4b1b687d885f389be392}{Item}} (string \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\+\_\+title}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{class_item}{Item} apenas com o título. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_item_a33cc9c0bc556b5a33a9d0d58d37c602b}{\texorpdfstring{$\sim$}{\string~}\+Item}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual da classe \doxylink{class_item}{Item}. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_item_a3d9244d8854c1d623e5da26aba848b31}{\+\_\+cod}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o código do item. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_item_aadd5a3b854b69fcfefd4b64638c20344}{\+\_\+title}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o título do item. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_item_a7e21e5a9c742a31f86337c9e14b72b8b}{\+\_\+author}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o autor do item. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_item_a3258f782c22e97ceb307619653d7a6da}{\+\_\+pub\+\_\+date}} () const
+\begin{DoxyCompactList}\small\item\em Retorna a data de publicação do item. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_item_a7c457e0701550211592c60add2d6665e}{\+\_\+available}} () const
+\begin{DoxyCompactList}\small\item\em Retorna o estado de disponibilidade do item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_item_aa83cc67a2f2fc5eb235c8acb4a071df8}{\+\_\+cod}} (int val)
+\begin{DoxyCompactList}\small\item\em Define o código do item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_item_a366c886c201df24eec7bf4c8907fbdf1}{\+\_\+title}} (string val)
+\begin{DoxyCompactList}\small\item\em Define o título do item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_item_a582513cb9b0d791d6a1076754df52279}{\+\_\+author}} (string val)
+\begin{DoxyCompactList}\small\item\em Define o autor do item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_item_ac6a5ec3b9c4651e4cb5b809882eb72ee}{\+\_\+pub\+\_\+date}} (\mbox{\hyperlink{class_date}{Date}} \texorpdfstring{$\ast$}{*}val)
+\begin{DoxyCompactList}\small\item\em Define a data de publicação do item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_item_ab569a2cff4d5b31631fd03cc25b44db0}{\+\_\+available}} (bool val)
+\begin{DoxyCompactList}\small\item\em Define o estado de disponibilidade do item. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\void \mbox{\hyperlink{class_item_a9e4b11a7dece84064b9d2cbe29656f19}{g\+\_\+edit\+Item}} ()
+\begin{DoxyCompactList}\small\item\em Método template para editar um item. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Membros pÃºblicos herdados de \mbox{\hyperlink{class_library}{Library}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{class_library}{Library}. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_library_a62120f28a9b50cc5b151d868e42ab936}{\texorpdfstring{$\sim$}{\string~}\+Library}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor virtual da classe \doxylink{class_library}{Library}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_settings}{Settings}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a1f86daa5c099a22342dd54204023d178}{\+\_\+s\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de configurações. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_loan}{Loan}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a7235187bf8a60ee1648f4b9aa6d254fa}{\+\_\+l\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de empréstimos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a8558547b90e0b60f5c0e8df31984008b}{\+\_\+i\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de itens. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reader}{Reader}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a301c2e5d0d6e643cbe0656a8ec266b2f}{\+\_\+r\+\_\+l}} ()
+\begin{DoxyCompactList}\small\item\em Retorna a lista de leitores. \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T$>$ }\\\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ae75158f5b8c69822b9d942d23b7d9478}{\+\_\+settings}} ()
+\begin{DoxyCompactList}\small\item\em Retorna as configurações específicas para um tipo de leitor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{get\+Reader\+Settings}} (\mbox{\hyperlink{class_reader}{Reader}} \texorpdfstring{$\ast$}{*}reader)
+\begin{DoxyCompactList}\small\item\em Retorna as configurações para um leitor específico. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_library_af79255475d968081209697762a7038ed}{login}} ()
+\begin{DoxyCompactList}\small\item\em Realiza o login de um leitor na biblioteca. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\+\_\+cin}} (string question)
+\begin{DoxyCompactList}\small\item\em Lê uma string da entrada do utilizador. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\+\_\+cin}} (string question)
+\begin{DoxyCompactList}\small\item\em Lê um inteiro da entrada do utilizador. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Membros pÃºblicos estÃ¡ticos}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_newspaper_ac0ccbd13f2c50c242f7c2f3d3a5c50ed}{\+\_\+settings}} ()
+\begin{DoxyCompactList}\small\item\em Retorna as configurações específicas para jornais. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_newspaper_aae203ea4d77b75adf57b0cbef6bf14c6}{\+\_\+settings}} (\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*}val)
+\begin{DoxyCompactList}\small\item\em Define as configurações específicas para jornais. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Membros pÃºblicos estÃ¡ticos herdados de \mbox{\hyperlink{class_item}{Item}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_item_a9a4f97bd29e4a5b7de000e5b0c60e01b}{\+\_\+last\+\_\+cod}} ()
+\begin{DoxyCompactList}\small\item\em Retorna o último código utilizado. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_item_a26ab70ab49ad40ae7643f46caf1d066b}{\+\_\+last\+\_\+cod}} (int val)
+\begin{DoxyCompactList}\small\item\em Define o último código utilizado. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Outros membros herdados}
+\doxysubsection*{Atributos Protegidos herdados de \mbox{\hyperlink{class_library}{Library}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_settings}{Settings}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a171241fb02fa019fe29ffcb794a5d99b}{s\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de configurações. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_loan}{Loan}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de empréstimos. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_item}{Item}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de itens. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reader}{Reader}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de leitores. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_g___list}{G\+\_\+\+List}}$<$ \mbox{\hyperlink{class_reservation}{Reservation}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{reservation\+\_\+l}}
+\begin{DoxyCompactList}\small\item\em Lista de reservas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Classe que representa um jornal numa biblioteca. 
+
+A classe \doxylink{class_newspaper}{Newspaper} contém informações específicas sobre um jornal, como o ISSN, além das informações herdadas da classe \doxylink{class_item}{Item} (código, título, autor, etc.). 
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00024}{24}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o dos Construtores \& Destrutor}
+\Hypertarget{class_newspaper_a46cf91e3fbc2314cbe47ba3539170d7e}\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{Newspaper()}{Newspaper()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily \label{class_newspaper_a46cf91e3fbc2314cbe47ba3539170d7e} 
+Newspaper\+::\+Newspaper (\begin{DoxyParamCaption}\item[{int}]{\+\_\+cod}{, }\item[{string}]{\+\_\+title}{, }\item[{string}]{\+\_\+author}{, }\item[{string}]{\+\_\+pub\+\_\+date}{, }\item[{string}]{\+\_\+issn}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor da classe \doxylink{class_newspaper}{Newspaper} com todos os parâmetros. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+cod} & Código do jornal. \\
+\hline
+{\em \+\_\+title} & Título do jornal. \\
+\hline
+{\em \+\_\+author} & Autor do jornal. \\
+\hline
+{\em \+\_\+pub\+\_\+date} & Data de publicação do jornal (em formato de string). \\
+\hline
+{\em \+\_\+issn} & Número de identificação único do jornal (ISSN). \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00040}{40}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_ab4d4ea8a05c96c60620f3ee0d6a93717}\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{Newspaper()}{Newspaper()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily \label{class_newspaper_ab4d4ea8a05c96c60620f3ee0d6a93717} 
+Newspaper\+::\+Newspaper (\begin{DoxyParamCaption}\item[{string}]{\+\_\+title}{, }\item[{string}]{\+\_\+author}{, }\item[{string}]{\+\_\+pub\+\_\+date}{, }\item[{string}]{\+\_\+issn}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor da classe \doxylink{class_newspaper}{Newspaper} sem o código. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+title} & Título do jornal. \\
+\hline
+{\em \+\_\+author} & Autor do jornal. \\
+\hline
+{\em \+\_\+pub\+\_\+date} & Data de publicação do jornal (em formato de string). \\
+\hline
+{\em \+\_\+issn} & Número de identificação único do jornal (ISSN). \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00053}{53}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_a0811d3c98f8e6d0bf47cc3c49f38b648}\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{Newspaper()}{Newspaper()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily \label{class_newspaper_a0811d3c98f8e6d0bf47cc3c49f38b648} 
+Newspaper\+::\+Newspaper (\begin{DoxyParamCaption}\item[{string}]{\+\_\+issn}{}\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{class_newspaper}{Newspaper} apenas com o ISSN. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em \+\_\+issn} & Número de identificação único do jornal (ISSN). \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00041}{41}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_a25ca51099b565f2422ecc61f5ed1d8dd}\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\index{Newspaper@{Newspaper}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{Newspaper()}{Newspaper()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily \label{class_newspaper_a25ca51099b565f2422ecc61f5ed1d8dd} 
+Newspaper\+::\+Newspaper (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Construtor padrão da classe \doxylink{class_newspaper}{Newspaper}. 
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00049}{49}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_a753a0af66aab9a3c59d83e08c1a4813f}\index{Newspaper@{Newspaper}!````~Newspaper@{\texorpdfstring{$\sim$}{\string~}Newspaper}}
+\index{````~Newspaper@{\texorpdfstring{$\sim$}{\string~}Newspaper}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Newspaper()}{\string~Newspaper()}}
+{\footnotesize\ttfamily \label{class_newspaper_a753a0af66aab9a3c59d83e08c1a4813f} 
+Newspaper\+::\texorpdfstring{$\sim$}{\string~}\+Newspaper (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Destrutor da classe \doxylink{class_newspaper}{Newspaper}. 
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00073}{73}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{class_newspaper_ac857e827769b626e5935f5e93c5dcf65}\index{Newspaper@{Newspaper}!\_issn@{\_issn}}
+\index{\_issn@{\_issn}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{\_issn()}{\_issn()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_newspaper_ac857e827769b626e5935f5e93c5dcf65} 
+string Newspaper\+::\+\_\+issn (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna o ISSN do jornal. 
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00076}{76}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_a20b8444ce0d2d7e43206a40b267afe76}\index{Newspaper@{Newspaper}!\_issn@{\_issn}}
+\index{\_issn@{\_issn}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{\_issn()}{\_issn()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_newspaper_a20b8444ce0d2d7e43206a40b267afe76} 
+void Newspaper\+::\+\_\+issn (\begin{DoxyParamCaption}\item[{string}]{val}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Define o ISSN do jornal. 
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00077}{77}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_ad415331f9afdac1a120d8997a23999e4}\index{Newspaper@{Newspaper}!\_menu@{\_menu}}
+\index{\_menu@{\_menu}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{\_menu()}{\_menu()}}
+{\footnotesize\ttfamily \label{class_newspaper_ad415331f9afdac1a120d8997a23999e4} 
+int Newspaper\+::\+\_\+menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Método para exibir o menu de gestão de jornais. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna o código da opção selecionada no menu.
+
+O código da opção selecionada no menu. 
+\end{DoxyReturn}
+
+
+Reimplementado de \mbox{\hyperlink{class_item_a207f1afe651804710d5a5689c1922eb5}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00056}{56}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_ac0ccbd13f2c50c242f7c2f3d3a5c50ed}\index{Newspaper@{Newspaper}!\_settings@{\_settings}}
+\index{\_settings@{\_settings}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{\_settings()}{\_settings()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_newspaper_ac0ccbd13f2c50c242f7c2f3d3a5c50ed} 
+static \mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*} Newspaper\+::\+\_\+settings (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}, {\ttfamily [virtual]}}
+
+
+
+Retorna as configurações específicas para jornais. 
+
+\begin{DoxyReturn}{Retorna}
+Retorna um ponteiro para as configurações. 
+\end{DoxyReturn}
+
+
+Reimplementado de \mbox{\hyperlink{class_item_ad7ddc0111bcd9c4dff47428035c9f2c7}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00084}{84}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_aae203ea4d77b75adf57b0cbef6bf14c6}\index{Newspaper@{Newspaper}!\_settings@{\_settings}}
+\index{\_settings@{\_settings}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{\_settings()}{\_settings()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_newspaper_aae203ea4d77b75adf57b0cbef6bf14c6} 
+static void Newspaper\+::\+\_\+settings (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_settings}{Settings}} \texorpdfstring{$\ast$}{*}}]{val}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Define as configurações específicas para jornais. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em val} & Ponteiro para as configurações. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00091}{91}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_a8fb94f76ef25c64573ff9194e9bba08d}\index{Newspaper@{Newspaper}!addItem@{addItem}}
+\index{addItem@{addItem}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{addItem()}{addItem()}}
+{\footnotesize\ttfamily \label{class_newspaper_a8fb94f76ef25c64573ff9194e9bba08d} 
+void Newspaper\+::add\+Item (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Adiciona um jornal. 
+
+Adiciona um novo jornal à lista de itens. 
+
+Reimplementado de \mbox{\hyperlink{class_item_ad33c5bc591b8dd865d9e431d5e048063}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00071}{71}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_a758c7b6fb30f087a15e5fe0dfa858e09}\index{Newspaper@{Newspaper}!file\_data@{file\_data}}
+\index{file\_data@{file\_data}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{file\_data()}{file\_data()}}
+{\footnotesize\ttfamily \label{class_newspaper_a758c7b6fb30f087a15e5fe0dfa858e09} 
+string Newspaper\+::file\+\_\+data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Retorna os dados do jornal em formato de string para armazenamento em ficheiro. 
+
+\begin{DoxyReturn}{Retorna}
+String com os dados do jornal separados por tabulações. 
+\end{DoxyReturn}
+
+
+Reimplementado de \mbox{\hyperlink{class_item_a8de933ee60a03e19ec2df5d653f9bc47}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00098}{98}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_a4aa8b193131fef1046953ef2ff1c9b35}\index{Newspaper@{Newspaper}!listItem@{listItem}}
+\index{listItem@{listItem}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{listItem()}{listItem()}}
+{\footnotesize\ttfamily \label{class_newspaper_a4aa8b193131fef1046953ef2ff1c9b35} 
+void Newspaper\+::list\+Item (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Lista os jornais. 
+
+Lista todos os jornais disponíveis. 
+
+Reimplementado de \mbox{\hyperlink{class_item_a39b7c146849600f8ca400fd808882806}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00163}{163}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_aac0abc8f18855a8d63ead50d0e6cdd0e}\index{Newspaper@{Newspaper}!removeItem@{removeItem}}
+\index{removeItem@{removeItem}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{removeItem()}{removeItem()}}
+{\footnotesize\ttfamily \label{class_newspaper_aac0abc8f18855a8d63ead50d0e6cdd0e} 
+void Newspaper\+::remove\+Item (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Remove um jornal. 
+
+Remove um jornal da lista de itens. 
+
+Reimplementado de \mbox{\hyperlink{class_item_a6eb69782b50148c1c32b47afa364dbd5}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00085}{85}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_ab03c3a08eee0c87a050b279a51aa406c}\index{Newspaper@{Newspaper}!searchItem@{searchItem}}
+\index{searchItem@{searchItem}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{searchItem()}{searchItem()}}
+{\footnotesize\ttfamily \label{class_newspaper_ab03c3a08eee0c87a050b279a51aa406c} 
+void Newspaper\+::search\+Item (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Pesquisa um jornal. 
+
+Pesquisa um jornal com base em um atributo específico. 
+
+Reimplementado de \mbox{\hyperlink{class_item_a8812b971d37a358aea23dd89f3804de0}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00172}{172}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+\Hypertarget{class_newspaper_aa6340ad9feaf87021cebb0bbb35d70a9}\index{Newspaper@{Newspaper}!show\_data@{show\_data}}
+\index{show\_data@{show\_data}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{show\_data()}{show\_data()}}
+{\footnotesize\ttfamily \label{class_newspaper_aa6340ad9feaf87021cebb0bbb35d70a9} 
+void Newspaper\+::show\+\_\+data (\begin{DoxyParamCaption}\item[{string}]{data}{ = {\ttfamily "{}"{}}}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Exibe os dados do jornal no ecrã. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em data} & Dados adicionais a serem exibidos (opcional). \\
+\hline
+\end{DoxyParams}
+
+
+Reimplementado de \mbox{\hyperlink{class_item_a334ae2ab0b3382f00de8d8b8cfacfe70}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8h_source_l00107}{107}} do ficheiro \mbox{\hyperlink{newspaper_8h_source}{newspaper.\+h}}.
+
+\Hypertarget{class_newspaper_a238b615b94a862bc37579eeb6a3f82a0}\index{Newspaper@{Newspaper}!updateItem@{updateItem}}
+\index{updateItem@{updateItem}!Newspaper@{Newspaper}}
+\doxysubsubsection{\texorpdfstring{updateItem()}{updateItem()}}
+{\footnotesize\ttfamily \label{class_newspaper_a238b615b94a862bc37579eeb6a3f82a0} 
+void Newspaper\+::update\+Item (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Atualiza um jornal. 
+
+Atualiza os dados de um jornal existente. 
+
+Reimplementado de \mbox{\hyperlink{class_item_ac9b498dd097f6ed506494af9d555889e}{Item}}.
+
+
+
+Definido na linha \mbox{\hyperlink{newspaper_8cpp_source_l00147}{147}} do ficheiro \mbox{\hyperlink{newspaper_8cpp_source}{newspaper.\+cpp}}.
+
+
+
+A documentaÃ§Ã£o para esta classe foi gerada a partir dos seguintes ficheiros\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/header/\mbox{\hyperlink{newspaper_8h}{newspaper.\+h}}\item 
+C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/\+E.\+I/\+ANO\+\_\+2/\+P.\+O.\+O/poo\+\_\+project/files/source/\mbox{\hyperlink{newspaper_8cpp}{newspaper.\+cpp}}\end{DoxyCompactItemize}

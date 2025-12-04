@@ -1,0 +1,459 @@
+.TH "Newspaper" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Newspaper \- Classe que representa um jornal numa biblioteca\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <newspaper\&.h>\fP
+.PP
+Inherits \fBItem\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBNewspaper\fP (int \fB_cod\fP, string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP, string \fB_issn\fP)"
+.br
+.RI "Construtor da classe \fBNewspaper\fP com todos os parâmetros\&. "
+.ti -1c
+.RI "\fBNewspaper\fP (string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP, string \fB_issn\fP)"
+.br
+.RI "Construtor da classe \fBNewspaper\fP sem o código\&. "
+.ti -1c
+.RI "\fBNewspaper\fP (string \fB_issn\fP)"
+.br
+.RI "Construtor da classe \fBNewspaper\fP apenas com o ISSN\&. "
+.ti -1c
+.RI "\fBNewspaper\fP ()"
+.br
+.RI "Construtor padrão da classe \fBNewspaper\fP\&. "
+.ti -1c
+.RI "\fB~Newspaper\fP ()"
+.br
+.RI "Destrutor da classe \fBNewspaper\fP\&. "
+.ti -1c
+.RI "string \fB_issn\fP () const"
+.br
+.RI "Retorna o ISSN do jornal\&. "
+.ti -1c
+.RI "void \fB_issn\fP (string val)"
+.br
+.RI "Define o ISSN do jornal\&. "
+.ti -1c
+.RI "string \fBfile_data\fP () const override"
+.br
+.RI "Retorna os dados do jornal em formato de string para armazenamento em ficheiro\&. "
+.ti -1c
+.RI "void \fBshow_data\fP (string data='') const override"
+.br
+.RI "Exibe os dados do jornal no ecrã\&. "
+.ti -1c
+.RI "int \fB_menu\fP () override"
+.br
+.RI "Método para exibir o menu de gestão de jornais\&. "
+.ti -1c
+.RI "void \fBaddItem\fP () override"
+.br
+.RI "Adiciona um jornal\&. "
+.ti -1c
+.RI "void \fBremoveItem\fP () override"
+.br
+.RI "Remove um jornal\&. "
+.ti -1c
+.RI "void \fBupdateItem\fP () override"
+.br
+.RI "Atualiza um jornal\&. "
+.ti -1c
+.RI "void \fBlistItem\fP () override"
+.br
+.RI "Lista os jornais\&. "
+.ti -1c
+.RI "void \fBsearchItem\fP () override"
+.br
+.RI "Pesquisa um jornal\&. "
+.in -1c
+
+Public Member Functions inherited from \fBItem\fP
+.in +1c
+.ti -1c
+.RI "\fBItem\fP (int \fB_cod\fP, string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP com todos os parâmetros\&. "
+.ti -1c
+.RI "\fBItem\fP (string \fB_title\fP, string \fB_author\fP, string \fB_pub_date\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP sem o código\&. "
+.ti -1c
+.RI "\fBItem\fP (\fBDate\fP *\fB_pub_date\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP apenas com a data de publicação\&. "
+.ti -1c
+.RI "\fBItem\fP (int \fB_cod\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP apenas com o código\&. "
+.ti -1c
+.RI "\fBItem\fP ()"
+.br
+.RI "Construtor padrão da classe \fBItem\fP\&. "
+.ti -1c
+.RI "\fBItem\fP (string \fB_title\fP)"
+.br
+.RI "Construtor da classe \fBItem\fP apenas com o título\&. "
+.ti -1c
+.RI "virtual \fB~Item\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBItem\fP\&. "
+.ti -1c
+.RI "int \fB_cod\fP () const"
+.br
+.RI "Retorna o código do item\&. "
+.ti -1c
+.RI "string \fB_title\fP () const"
+.br
+.RI "Retorna o título do item\&. "
+.ti -1c
+.RI "string \fB_author\fP () const"
+.br
+.RI "Retorna o autor do item\&. "
+.ti -1c
+.RI "\fBDate\fP * \fB_pub_date\fP () const"
+.br
+.RI "Retorna a data de publicação do item\&. "
+.ti -1c
+.RI "bool \fB_available\fP () const"
+.br
+.RI "Retorna o estado de disponibilidade do item\&. "
+.ti -1c
+.RI "void \fB_cod\fP (int val)"
+.br
+.RI "Define o código do item\&. "
+.ti -1c
+.RI "void \fB_title\fP (string val)"
+.br
+.RI "Define o título do item\&. "
+.ti -1c
+.RI "void \fB_author\fP (string val)"
+.br
+.RI "Define o autor do item\&. "
+.ti -1c
+.RI "void \fB_pub_date\fP (\fBDate\fP *val)"
+.br
+.RI "Define a data de publicação do item\&. "
+.ti -1c
+.RI "void \fB_available\fP (bool val)"
+.br
+.RI "Define o estado de disponibilidade do item\&. "
+.ti -1c
+.RI "template<class T> void \fBg_editItem\fP ()"
+.br
+.RI "Método template para editar um item\&. "
+.in -1c
+
+Public Member Functions inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP ()"
+.br
+.RI "Construtor padrão da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "virtual \fB~Library\fP ()"
+.br
+.RI "Destrutor virtual da classe \fBLibrary\fP\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fB_s_l\fP ()"
+.br
+.RI "Retorna a lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fB_l_l\fP ()"
+.br
+.RI "Retorna a lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fB_i_l\fP ()"
+.br
+.RI "Retorna a lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fB_r_l\fP ()"
+.br
+.RI "Retorna a lista de leitores\&. "
+.ti -1c
+.RI "template<class T> \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para um tipo de leitor\&. "
+.ti -1c
+.RI "\fBSettings\fP * \fBgetReaderSettings\fP (\fBReader\fP *reader)"
+.br
+.RI "Retorna as configurações para um leitor específico\&. "
+.ti -1c
+.RI "void \fBlogin\fP ()"
+.br
+.RI "Realiza o login de um leitor na biblioteca\&. "
+.ti -1c
+.RI "string \fBstr_cin\fP (string question)"
+.br
+.RI "Lê uma string da entrada do utilizador\&. "
+.ti -1c
+.RI "int \fBint_cin\fP (string question)"
+.br
+.RI "Lê um inteiro da entrada do utilizador\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static \fBSettings\fP * \fB_settings\fP ()"
+.br
+.RI "Retorna as configurações específicas para jornais\&. "
+.ti -1c
+.RI "static void \fB_settings\fP (\fBSettings\fP *val)"
+.br
+.RI "Define as configurações específicas para jornais\&. "
+.in -1c
+
+Static Public Member Functions inherited from \fBItem\fP
+.in +1c
+.ti -1c
+.RI "static int \fB_last_cod\fP ()"
+.br
+.RI "Retorna o último código utilizado\&. "
+.ti -1c
+.RI "static void \fB_last_cod\fP (int val)"
+.br
+.RI "Define o último código utilizado\&. "
+.in -1c
+.SS "Additional Inherited Members"
+
+
+Protected Attributes inherited from \fBLibrary\fP
+.in +1c
+.ti -1c
+.RI "\fBG_List\fP< \fBSettings\fP > * \fBs_l\fP"
+.br
+.RI "Lista de configurações\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBLoan\fP > * \fBl_l\fP"
+.br
+.RI "Lista de empréstimos\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBItem\fP > * \fBi_l\fP"
+.br
+.RI "Lista de itens\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReader\fP > * \fBr_l\fP"
+.br
+.RI "Lista de leitores\&. "
+.ti -1c
+.RI "\fBG_List\fP< \fBReservation\fP > * \fBreservation_l\fP"
+.br
+.RI "Lista de reservas\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Classe que representa um jornal numa biblioteca\&. 
+
+A classe \fBNewspaper\fP contém informações específicas sobre um jornal, como o ISSN, além das informações herdadas da classe \fBItem\fP (código, título, autor, etc\&.)\&. 
+.PP
+Definition at line \fB24\fP of file \fBnewspaper\&.h\fP\&.
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "Newspaper::Newspaper (int _cod, string _title, string _author, string _pub_date, string _issn)\fR [inline]\fP"
+
+.PP
+Construtor da classe \fBNewspaper\fP com todos os parâmetros\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_cod\fP Código do jornal\&. 
+.br
+\fI_title\fP Título do jornal\&. 
+.br
+\fI_author\fP Autor do jornal\&. 
+.br
+\fI_pub_date\fP Data de publicação do jornal (em formato de string)\&. 
+.br
+\fI_issn\fP Número de identificação único do jornal (ISSN)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB40\fP of file \fBnewspaper\&.h\fP\&.
+.SS "Newspaper::Newspaper (string _title, string _author, string _pub_date, string _issn)\fR [inline]\fP"
+
+.PP
+Construtor da classe \fBNewspaper\fP sem o código\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_title\fP Título do jornal\&. 
+.br
+\fI_author\fP Autor do jornal\&. 
+.br
+\fI_pub_date\fP Data de publicação do jornal (em formato de string)\&. 
+.br
+\fI_issn\fP Número de identificação único do jornal (ISSN)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB53\fP of file \fBnewspaper\&.h\fP\&.
+.SS "Newspaper::Newspaper (string _issn)"
+
+.PP
+Construtor da classe \fBNewspaper\fP apenas com o ISSN\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_issn\fP Número de identificação único do jornal (ISSN)\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB41\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "Newspaper::Newspaper ()"
+
+.PP
+Construtor padrão da classe \fBNewspaper\fP\&. 
+.PP
+Definition at line \fB49\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "Newspaper::~Newspaper ()\fR [inline]\fP"
+
+.PP
+Destrutor da classe \fBNewspaper\fP\&. 
+.PP
+Definition at line \fB73\fP of file \fBnewspaper\&.h\fP\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "string Newspaper::_issn () const\fR [inline]\fP"
+
+.PP
+Retorna o ISSN do jornal\&. 
+.PP
+Definition at line \fB76\fP of file \fBnewspaper\&.h\fP\&.
+.SS "void Newspaper::_issn (string val)\fR [inline]\fP"
+
+.PP
+Define o ISSN do jornal\&. 
+.PP
+Definition at line \fB77\fP of file \fBnewspaper\&.h\fP\&.
+.SS "int Newspaper::_menu ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Método para exibir o menu de gestão de jornais\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Retorna o código da opção selecionada no menu\&.
+
+.PP
+O código da opção selecionada no menu\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB56\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "static \fBSettings\fP * Newspaper::_settings ()\fR [inline]\fP, \fR [static]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna as configurações específicas para jornais\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Retorna um ponteiro para as configurações\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB84\fP of file \fBnewspaper\&.h\fP\&.
+.SS "static void Newspaper::_settings (\fBSettings\fP * val)\fR [inline]\fP, \fR [static]\fP"
+
+.PP
+Define as configurações específicas para jornais\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIval\fP Ponteiro para as configurações\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB91\fP of file \fBnewspaper\&.h\fP\&.
+.SS "void Newspaper::addItem ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Adiciona um jornal\&. Adiciona um novo jornal à lista de itens\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB71\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "string Newspaper::file_data () const\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Retorna os dados do jornal em formato de string para armazenamento em ficheiro\&. 
+.PP
+\fBReturns\fP
+.RS 4
+String com os dados do jornal separados por tabulações\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB98\fP of file \fBnewspaper\&.h\fP\&.
+.SS "void Newspaper::listItem ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Lista os jornais\&. Lista todos os jornais disponíveis\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB163\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "void Newspaper::removeItem ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Remove um jornal\&. Remove um jornal da lista de itens\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB85\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "void Newspaper::searchItem ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Pesquisa um jornal\&. Pesquisa um jornal com base em um atributo específico\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB172\fP of file \fBnewspaper\&.cpp\fP\&.
+.SS "void Newspaper::show_data (string data = \fR''\fP) const\fR [inline]\fP, \fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Exibe os dados do jornal no ecrã\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIdata\fP Dados adicionais a serem exibidos (opcional)\&. 
+.RE
+.PP
+
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB107\fP of file \fBnewspaper\&.h\fP\&.
+.SS "void Newspaper::updateItem ()\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Atualiza um jornal\&. Atualiza os dados de um jornal existente\&. 
+.PP
+Reimplemented from \fBItem\fP\&.
+.PP
+Definition at line \fB147\fP of file \fBnewspaper\&.cpp\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.

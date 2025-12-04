@@ -1,0 +1,238 @@
+\doxysection{ReferÃªncia ao ficheiro C\+:/\+Users/joelt/\+One\+Drive -\/ ESTGV/E.I/\+ANO\+\_\+2/P.O.\+O/poo\+\_\+project/files/source/usefull.cpp}
+\hypertarget{usefull_8cpp}{}\label{usefull_8cpp}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/usefull.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/usefull.cpp}}
+
+
+Implementação das funções e classes definidas em {\ttfamily \doxylink{usefull_8h}{usefull.\+h}}.  
+
+
+{\ttfamily \#include "{}./usefull.\+h"{}}\newline
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{usefull_8cpp_af08ec37a8c99d747fb60fa15bc28678b}{\+\_\+\+CRT\+\_\+\+SECURE\+\_\+\+NO\+\_\+\+WARNINGS}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{FunÃ§Ãµes}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{usefull_8cpp_a4c6e52e08cf51924f5b35db9b24bf57c}{stob}} (string \&str)
+\begin{DoxyCompactList}\small\item\em Converte uma string para booleano. \end{DoxyCompactList}\item 
+fstream \mbox{\hyperlink{usefull_8cpp_a62c44c2fae1ac24046c34e339daee3c9}{open\+RWFile}} (const string \&file\+\_\+name, ios\+\_\+base\+::openmode mode)
+\begin{DoxyCompactList}\small\item\em Abre um ficheiro para leitura/escrita. \end{DoxyCompactList}\item 
+{\footnotesize template$<$typename T$>$ }\\bool \mbox{\hyperlink{usefull_8cpp_a02adc2f958f7713a7f3a05b7f4080500}{\+\_\+getline}} (T \&input, string \&str, char delim)
+\begin{DoxyCompactList}\small\item\em Lê uma linha de um input até um delimitador. \end{DoxyCompactList}\item 
+vector$<$ string $>$ \mbox{\hyperlink{usefull_8cpp_a581bf3f1c0a66256cdede455b2b6a36e}{\+\_\+scanline}} (string \&line, char delim)
+\begin{DoxyCompactList}\small\item\em Divide uma linha em substrings com base em um delimitador. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{usefull_8cpp_a0354430e86a2aa2578a1934e8d8c08bd}{set\+Text\+Color}} (int color)
+\begin{DoxyCompactList}\small\item\em Define a cor do texto no console. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{usefull_8cpp_a34a01e53a778ee5f7c8278685aa46517}{menu}} (vector$<$ function$<$ void()$>$ $>$ func\+\_\+arr, vector$<$ string $>$ menu\+\_\+opt, string menu\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Exibe um menu interativo. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{usefull_8cpp_a172e51c8d0588d88e02656eaf3784350}{opt\+\_\+menu}} (vector$<$ string $>$ menu\+\_\+opt, string title)
+\begin{DoxyCompactList}\small\item\em Exibe um menu de opções. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{DescriÃ§Ã£o detalhada}
+Implementação das funções e classes definidas em {\ttfamily \doxylink{usefull_8h}{usefull.\+h}}. 
+
+\begin{DoxyAuthor}{Autor}
+Joel Martins (pv28262) 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{VersÃ£o}
+1.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das macros}
+\Hypertarget{usefull_8cpp_af08ec37a8c99d747fb60fa15bc28678b}\index{usefull.cpp@{usefull.cpp}!\_CRT\_SECURE\_NO\_WARNINGS@{\_CRT\_SECURE\_NO\_WARNINGS}}
+\index{\_CRT\_SECURE\_NO\_WARNINGS@{\_CRT\_SECURE\_NO\_WARNINGS}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{\_CRT\_SECURE\_NO\_WARNINGS}{\_CRT\_SECURE\_NO\_WARNINGS}}
+{\footnotesize\ttfamily \label{usefull_8cpp_af08ec37a8c99d747fb60fa15bc28678b} 
+\#define \+\_\+\+CRT\+\_\+\+SECURE\+\_\+\+NO\+\_\+\+WARNINGS}
+
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00180}{180}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+
+
+\doxysubsection{DocumentaÃ§Ã£o das funÃ§Ãµes}
+\Hypertarget{usefull_8cpp_a02adc2f958f7713a7f3a05b7f4080500}\index{usefull.cpp@{usefull.cpp}!\_getline@{\_getline}}
+\index{\_getline@{\_getline}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{\_getline()}{\_getline()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a02adc2f958f7713a7f3a05b7f4080500} 
+template$<$typename T$>$ \\
+bool \+\_\+getline (\begin{DoxyParamCaption}\item[{T \&}]{input}{, }\item[{string \&}]{str}{, }\item[{char}]{delim}{}\end{DoxyParamCaption})}
+
+
+
+Lê uma linha de um input até um delimitador. 
+
+
+\begin{DoxyTemplParams}{ParÃ¢metros de template}
+{\em T} & Tipo do input (pode ser {\ttfamily istream} ou {\ttfamily string}). \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em input} & Input de onde a linha será lida. \\
+\hline
+{\em str} & String onde o conteúdo será armazenado. \\
+\hline
+{\em delim} & Delimitador (padrão\+: \textquotesingle{}~\newline
+\textquotesingle{}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+{\ttfamily true} se algo foi lido, {\ttfamily false} caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00042}{42}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8cpp_a581bf3f1c0a66256cdede455b2b6a36e}\index{usefull.cpp@{usefull.cpp}!\_scanline@{\_scanline}}
+\index{\_scanline@{\_scanline}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{\_scanline()}{\_scanline()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a581bf3f1c0a66256cdede455b2b6a36e} 
+vector$<$ string $>$ \+\_\+scanline (\begin{DoxyParamCaption}\item[{string \&}]{line}{, }\item[{char}]{delim}{}\end{DoxyParamCaption})}
+
+
+
+Divide uma linha em substrings com base em um delimitador. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em line} & Linha a ser dividida. \\
+\hline
+{\em delim} & Delimitador (padrão\+: \textquotesingle{}\textbackslash{}t\textquotesingle{}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Vetor de substrings. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00069}{69}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8cpp_a34a01e53a778ee5f7c8278685aa46517}\index{usefull.cpp@{usefull.cpp}!menu@{menu}}
+\index{menu@{menu}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{menu()}{menu()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a34a01e53a778ee5f7c8278685aa46517} 
+int menu (\begin{DoxyParamCaption}\item[{vector$<$ function$<$ void()$>$ $>$}]{func\+\_\+arr}{, }\item[{vector$<$ string $>$}]{menu\+\_\+opt}{, }\item[{string}]{menu\+\_\+name}{}\end{DoxyParamCaption})}
+
+
+
+Exibe um menu interativo. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em func\+\_\+arr} & Vetor de funções a serem executadas para cada opção do menu. \\
+\hline
+{\em menu\+\_\+opt} & Vetor de strings com as opções do menu. \\
+\hline
+{\em menu\+\_\+name} & Nome do menu. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O índice da opção selecionada. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00095}{95}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8cpp_a62c44c2fae1ac24046c34e339daee3c9}\index{usefull.cpp@{usefull.cpp}!openRWFile@{openRWFile}}
+\index{openRWFile@{openRWFile}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{openRWFile()}{openRWFile()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a62c44c2fae1ac24046c34e339daee3c9} 
+fstream open\+RWFile (\begin{DoxyParamCaption}\item[{const string \&}]{file\+\_\+name}{, }\item[{ios\+\_\+base\+::openmode}]{mode}{}\end{DoxyParamCaption})}
+
+
+
+Abre um ficheiro para leitura/escrita. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em file\+\_\+name} & Nome do ficheiro. \\
+\hline
+{\em mode} & Modo de abertura do ficheiro. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O ficheiro aberto. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{ExcepÃ§Ãµes}
+{\em runtime\+\_\+error} & Se o ficheiro não puder ser aberto. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00027}{27}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8cpp_a172e51c8d0588d88e02656eaf3784350}\index{usefull.cpp@{usefull.cpp}!opt\_menu@{opt\_menu}}
+\index{opt\_menu@{opt\_menu}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{opt\_menu()}{opt\_menu()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a172e51c8d0588d88e02656eaf3784350} 
+int opt\+\_\+menu (\begin{DoxyParamCaption}\item[{vector$<$ string $>$}]{menu\+\_\+opt}{, }\item[{string}]{title}{}\end{DoxyParamCaption})}
+
+
+
+Exibe um menu de opções. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em menu\+\_\+opt} & Vetor de strings com as opções do menu. \\
+\hline
+{\em title} & Título do menu. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O índice da opção selecionada. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00146}{146}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8cpp_a0354430e86a2aa2578a1934e8d8c08bd}\index{usefull.cpp@{usefull.cpp}!setTextColor@{setTextColor}}
+\index{setTextColor@{setTextColor}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{setTextColor()}{setTextColor()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a0354430e86a2aa2578a1934e8d8c08bd} 
+void set\+Text\+Color (\begin{DoxyParamCaption}\item[{int}]{color}{}\end{DoxyParamCaption})}
+
+
+
+Define a cor do texto no console. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em color} & Código da cor a ser aplicada. \\
+\hline
+\end{DoxyParams}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00084}{84}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+
+\Hypertarget{usefull_8cpp_a4c6e52e08cf51924f5b35db9b24bf57c}\index{usefull.cpp@{usefull.cpp}!stob@{stob}}
+\index{stob@{stob}!usefull.cpp@{usefull.cpp}}
+\doxysubsubsection{\texorpdfstring{stob()}{stob()}}
+{\footnotesize\ttfamily \label{usefull_8cpp_a4c6e52e08cf51924f5b35db9b24bf57c} 
+bool stob (\begin{DoxyParamCaption}\item[{string \&}]{str}{}\end{DoxyParamCaption})}
+
+
+
+Converte uma string para booleano. 
+
+
+\begin{DoxyParams}{ParÃ¢metros}
+{\em str} & String a ser convertida. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+{\ttfamily true} se a string for "{}true"{} ou "{}\+TRUE"{}, {\ttfamily false} caso contrário. 
+\end{DoxyReturn}
+
+
+Definido na linha \mbox{\hyperlink{usefull_8cpp_source_l00015}{15}} do ficheiro \mbox{\hyperlink{usefull_8cpp_source}{usefull.\+cpp}}.
+

@@ -1,0 +1,90 @@
+\doxysection{teacher.\+cpp}
+\hypertarget{teacher_8cpp_source}{}\label{teacher_8cpp_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/teacher.cpp@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/source/teacher.cpp}}
+\mbox{\hyperlink{teacher_8cpp}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{teacher_8h}{./teacher.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00009}00009\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{settings_8h}{./settings.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00011}00011\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{class_g___list}{G\_List<Settings>}}*\ \mbox{\hyperlink{settings_8cpp_a6134b40b301799c9f9f31c77ae713793}{s\_l}};}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00016}\mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{00016}}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher::Teacher}}()\ :\ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}()\ \{\}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00017}00017\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00022}\mbox{\hyperlink{class_teacher_a8938f8dae808585432cad356130f9837}{00022}}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher::Teacher}}(\textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}})\ :\ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}(\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}})\ \{\}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00023}00023\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00029}\mbox{\hyperlink{class_teacher_a80470af2deb3b37b415bf2c8c74944fe}{00029}}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher::Teacher}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\_cod}},\ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}})\ :\ \mbox{\hyperlink{class_reader_adcda31b507720ab44044d7a21686fba2}{Reader}}(\mbox{\hyperlink{class_reader_ae70311d7f71e92415ed28e9bb8afbd5f}{\_cod}},\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}})\ \{\}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00035}\mbox{\hyperlink{class_teacher_a4a9b26584ba2f63355ab8828806f9b50}{00035}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_teacher_a4a9b26584ba2f63355ab8828806f9b50}{Teacher::\_menu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00036}00036\ \ \ \ \ vector<function<void()>>\ func\_arr\ =\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00037}00037\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_teacher_aecd762edd165b44612d1fdc3d7f1f990}{addReader}}();\ \},}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00038}00038\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_teacher_a62b9e3847b6a5581bd24c834c4475b67}{removeReader}}();\ \},}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00039}00039\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_teacher_a3885e9d226ae7efd6849a9c757ce9a35}{updateReader}}();\ \},}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00040}00040\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_teacher_a4b740eb4e682aa9494acf7b2c95d60ef}{listReader}}();\ \},}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00041}00041\ \ \ \ \ \ \ \ \ [\textcolor{keyword}{this}]()\ \{\ \mbox{\hyperlink{class_teacher_aaa0e9f3ca454159b806a1844b9c6b0f4}{searchReader}}();\ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00042}00042\ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00043}00043\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{usefull_8h_a34a01e53a778ee5f7c8278685aa46517}{menu}}(func\_arr,\ \{\ \textcolor{stringliteral}{"{}Add\ Teacher"{}},\ \textcolor{stringliteral}{"{}Remove\ Teacher"{}},\ \textcolor{stringliteral}{"{}Update\ Teacher"{}},\ \textcolor{stringliteral}{"{}List\ Teacher"{}},\ \textcolor{stringliteral}{"{}Search\ Teacher"{}}\ \},\ \textcolor{stringliteral}{"{}Teacher\ Readers"{}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00044}00044\ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00049}\mbox{\hyperlink{class_teacher_a3885e9d226ae7efd6849a9c757ce9a35}{00049}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_teacher_a3885e9d226ae7efd6849a9c757ce9a35}{Teacher::updateReader}}()\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00050}00050\ \ \ \ \ \textcolor{keywordtype}{string}\ \_old\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Actual\ name:"{}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00051}00051\ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Reader>}}*\ temp\_node\ =\ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>filtered\_list(0)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}(\_old),\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00052}00052\ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00053}00053\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}*\ temp\_reader\ =\ (\mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}*)temp\_node-\/>\mbox{\hyperlink{class_n_o_d_e_a0f459e290a942c62e9504478ccf86564}{\_data}}();}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00054}00054\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{string}\ \_new\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Actual\ Name:\ "{}}\ +\ temp\_reader-\/>\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}()\ +\ \textcolor{stringliteral}{"{}\(\backslash\)n\ New\ Name:\ "{}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00055}00055\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!\mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>filtered\_list(0)-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}(\_new),\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}}))\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ temp\_reader-\/>\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}(\_new);}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Name\ updated\ successfully\ from\ "{}}\ <<\ \_old\ <<\ \textcolor{stringliteral}{"{}\ -\/>\ "{}}\ <<\ \_new\ <<\ \textcolor{stringliteral}{"{}!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00058}00058\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00059}00059\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00060}00060\ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ \_new\ <<\ \textcolor{stringliteral}{"{}\ already\ in\ use,\ try\ a\ different\ one\ please!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00061}00061\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00062}00062\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00063}00063\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00064}00064\ \ \ \ \ \ \ \ \ cout\ <<\ \_old\ <<\ \textcolor{stringliteral}{"{}\ does\ not\ exist\ in\ the\ system!\ Try\ other\ name."{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00065}00065\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00066}00066\ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00071}\mbox{\hyperlink{class_teacher_aecd762edd165b44612d1fdc3d7f1f990}{00071}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_teacher_aecd762edd165b44612d1fdc3d7f1f990}{Teacher::addReader}}()\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00072}00072\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}=====Add\ Teacher's\ Reader====="{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00073}00073\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Teacher's\ Reader\ name:"{}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00074}00074\ \ \ \ \ \textcolor{keywordflow}{if}\ (!\mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}(\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}),\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}}))\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00075}00075\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>\_push\_back(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}(\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}));}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00076}00076\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ <<\ \textcolor{stringliteral}{"{}\ added\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00077}00077\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00078}00078\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00079}00079\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ <<\ \textcolor{stringliteral}{"{}\ already\ in\ use,\ please\ try\ a\ different\ one!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00080}00080\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00081}00081\ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00086}\mbox{\hyperlink{class_teacher_a62b9e3847b6a5581bd24c834c4475b67}{00086}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_teacher_a62b9e3847b6a5581bd24c834c4475b67}{Teacher::removeReader}}()\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00087}00087\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}=====Remove\ Teacher's\ Reader====="{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00088}00088\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Teacher's\ Reader\ name:"{}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00089}00089\ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Reader>}}*\ temp\_node\ =\ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}(\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}),\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00090}00090\ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00091}00091\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>remove(temp\_node);}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00092}00092\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ <<\ \textcolor{stringliteral}{"{}\ removed\ successfully!"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00093}00093\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00094}00094\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00095}00095\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ <<\ \textcolor{stringliteral}{"{}\ not\ found,\ please\ try\ a\ different\ one!\(\backslash\)n"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00096}00096\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00097}00097\ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00098}00098\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00102}\mbox{\hyperlink{class_teacher_a4b740eb4e682aa9494acf7b2c95d60ef}{00102}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_teacher_a4b740eb4e682aa9494acf7b2c95d60ef}{Teacher::listReader}}()\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00103}00103\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}=====List\ Teacher's\ Reader's====="{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00104}00104\ \ \ \ \ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>show\_filtered\_data(2);}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00105}00105\ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00106}00106\ }
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00110}\mbox{\hyperlink{class_teacher_aaa0e9f3ca454159b806a1844b9c6b0f4}{00110}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_teacher_aaa0e9f3ca454159b806a1844b9c6b0f4}{Teacher::searchReader}}()\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00111}00111\ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}=====List\ Teacher's\ Reader====="{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00112}00112\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ =\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{stringliteral}{"{}Teacher's\ Reader\ name:"{}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00113}00113\ \ \ \ \ \mbox{\hyperlink{class_n_o_d_e}{NODE<Reader>}}*\ temp\_node\ =\ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}}-\/>find(\textcolor{keyword}{new}\ \mbox{\hyperlink{class_teacher_a0d09b151c46e2abb647a2ae40cc5510c}{Teacher}}(\mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}),\ \mbox{\hyperlink{reader_8h_a2a12d72e3ec4e44781770bebf41e19e1}{cmpReaderName}});}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00114}00114\ \ \ \ \ \textcolor{keywordflow}{if}\ (temp\_node)\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00115}00115\ \ \ \ \ \ \ \ \ temp\_node-\/>\mbox{\hyperlink{class_n_o_d_e_a82914b86594c6dd0b778f203d155c4cc}{show\_data}}();}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00116}00116\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00117}00117\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00118}00118\ \ \ \ \ \ \ \ \ cout\ <<\ \mbox{\hyperlink{class_reader_ae1ac7673a0dfdf402cb2752c9fb35c5c}{\_name}}\ <<\ \textcolor{stringliteral}{"{}\ not\ found,\ please\ try\ a\ different\ one!\(\backslash\)n"{}}\ <<\ endl;}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00119}00119\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{teacher_8cpp_source_l00120}00120\ \}}
+
+\end{DoxyCode}

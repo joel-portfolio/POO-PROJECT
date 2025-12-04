@@ -1,0 +1,59 @@
+\doxysection{library.\+h}
+\hypertarget{library_8h_source}{}\label{library_8h_source}\index{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/library.h@{C:/Users/joelt/OneDrive -\/ ESTGV/E.I/ANO\_2/P.O.O/poo\_project/files/header/library.h}}
+\mbox{\hyperlink{library_8h}{Ir para a documentaÃ§Ã£o deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00008}00008\ \textcolor{preprocessor}{\#ifndef\ LIBRARY\_H}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00009}00009\ \textcolor{preprocessor}{\#define\ LIBRARY\_H}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00011}00011\ \textcolor{preprocessor}{\#include\ <type\_traits>}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00012}00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{gen__list_8h}{./gen\_list.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00014}00014\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00016}00016\ \textcolor{comment}{//\ Declarações\ antecipadas\ das\ classes}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00017}00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_settings}{Settings}};}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00018}00018\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_loan}{Loan}};}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00019}00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_item}{Item}};}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00020}00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_reader}{Reader}};}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00021}00021\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_reservation}{Reservation}};}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00028}\mbox{\hyperlink{class_library}{00028}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}}\ \{}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00029}00029\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00030}\mbox{\hyperlink{class_library_a171241fb02fa019fe29ffcb794a5d99b}{00030}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Settings>}}*\ \mbox{\hyperlink{class_library_a171241fb02fa019fe29ffcb794a5d99b}{s\_l}};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00031}\mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{00031}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Loan>}}*\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00032}\mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{00032}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00033}\mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{00033}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Reader>}}*\ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00034}\mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{00034}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Reservation>}}*\ \mbox{\hyperlink{class_library_ac1721b07fd8bac80eab8bb1c53e2f580}{reservation\_l}};\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00036}00036\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00040}00040\ \ \ \ \ \mbox{\hyperlink{class_library_a82338219d8bf51962ff5f60a0db21b19}{Library}}();}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00045}00045\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{class_library_a62120f28a9b50cc5b151d868e42ab936}{\string~Library}}();}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00051}\mbox{\hyperlink{class_library_a1f86daa5c099a22342dd54204023d178}{00051}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Settings>}}*\ \mbox{\hyperlink{class_library_a1f86daa5c099a22342dd54204023d178}{\_s\_l}}()\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_library_a171241fb02fa019fe29ffcb794a5d99b}{s\_l}};\ \}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00057}\mbox{\hyperlink{class_library_a7235187bf8a60ee1648f4b9aa6d254fa}{00057}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Loan>}}*\ \mbox{\hyperlink{class_library_a7235187bf8a60ee1648f4b9aa6d254fa}{\_l\_l}}()\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_library_a050273e3e151e272f9ecea8169781604}{l\_l}};\ \}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00063}\mbox{\hyperlink{class_library_a8558547b90e0b60f5c0e8df31984008b}{00063}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Item>}}*\ \mbox{\hyperlink{class_library_a8558547b90e0b60f5c0e8df31984008b}{\_i\_l}}()\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_library_a1c0dc7da92fa91f8a6428777fadcac0d}{i\_l}};\ \}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00069}\mbox{\hyperlink{class_library_a301c2e5d0d6e643cbe0656a8ec266b2f}{00069}}\ \ \ \ \ \mbox{\hyperlink{class_g___list}{G\_List<Reader>}}*\ \mbox{\hyperlink{class_library_a301c2e5d0d6e643cbe0656a8ec266b2f}{\_r\_l}}()\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_library_afe742f244659125bb2a72d03ac57c72a}{r\_l}};\ \}}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00076}00076\ \ \ \ \ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00077}00077\ \ \ \ \ \mbox{\hyperlink{class_settings}{Settings}}*\ \mbox{\hyperlink{class_library_ae75158f5b8c69822b9d942d23b7d9478}{\_settings}}();}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00084}00084\ \ \ \ \ \mbox{\hyperlink{class_settings}{Settings}}*\ \mbox{\hyperlink{class_library_ad9d2ac3f78ae5ef460a1b2c9183c9638}{getReaderSettings}}(\mbox{\hyperlink{class_reader}{Reader}}*\ reader);}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00089}00089\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_library_af79255475d968081209697762a7038ed}{login}}();}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00096}00096\ \ \ \ \ \textcolor{keywordtype}{string}\ \mbox{\hyperlink{class_library_a1aafa334faa9b6f808856cc37081f7a5}{str\_cin}}(\textcolor{keywordtype}{string}\ question);}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00097}00097\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00103}00103\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_library_a3c3531e6f42a11ce7c8a8b59bb05bd4f}{int\_cin}}(\textcolor{keywordtype}{string}\ question);}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00104}00104\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00109}00109\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_library_a4aefefa65bc00e8aec744211da967509}{\_menu}}();}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00110}00110\ \};}
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00111}00111\ }
+\DoxyCodeLine{\Hypertarget{library_8h_source_l00112}00112\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ LIBRARY\_H}}
+
+\end{DoxyCode}

@@ -1,0 +1,606 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_settings" kind="class" language="C++" prot="public">
+    <compoundname>Settings</compoundname>
+    <basecompoundref refid="class_library" prot="public" virt="non-virtual">Library</basecompoundref>
+    <includes refid="settings_8h" local="no">settings.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_settings_1a69dfc58bed232df08573d2b3b37f6dcd" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int Settings::cod</definition>
+        <argsstring></argsstring>
+        <name>cod</name>
+        <qualifiedname>Settings::cod</qualifiedname>
+        <briefdescription>
+<para>Código único para as configurações. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="25" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_settings_1aefa44537a004641b9ff554be756e56d3" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float Settings::loan_days</definition>
+        <argsstring></argsstring>
+        <name>loan_days</name>
+        <qualifiedname>Settings::loan_days</qualifiedname>
+        <briefdescription>
+<para>Número de dias permitidos para empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="26" column="11" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_settings_1a48ff0a826e9dd60d97a3de7e63011d31" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int Settings::max_books</definition>
+        <argsstring></argsstring>
+        <name>max_books</name>
+        <qualifiedname>Settings::max_books</qualifiedname>
+        <briefdescription>
+<para>Número máximo de livros que um utilizador pode requisitar. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="27" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_settings_1aebd2801f363d61951a74a748fb9cfa06" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float Settings::discount</definition>
+        <argsstring></argsstring>
+        <name>discount</name>
+        <qualifiedname>Settings::discount</qualifiedname>
+        <briefdescription>
+<para>Desconto aplicável a multas. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="28" column="11" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_settings_1a8690e9d1dd5157213f6f342c96ec1b50" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool Settings::can_prorrogation_reservation</definition>
+        <argsstring></argsstring>
+        <name>can_prorrogation_reservation</name>
+        <qualifiedname>Settings::can_prorrogation_reservation</qualifiedname>
+        <briefdescription>
+<para>Indica se a prorrogação de reservas é permitida. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="29" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="class_settings_1acdc629c2374fab92d161f0afe56566a5" prot="private" static="yes" mutable="no">
+        <type>int</type>
+        <definition>int Settings::last_cod</definition>
+        <argsstring></argsstring>
+        <name>last_cod</name>
+        <qualifiedname>Settings::last_cod</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Último código utilizado para gerar novos códigos de configuração. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Inicialização do último código utilizado. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="30" column="16" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_settings_1a7b31fdcf128f1370b1c05b0da92dce1f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Settings::Settings</definition>
+        <argsstring>(int _cod, float _loan_days, int _max_books, float _discount, bool _can_prorrogation_reservation)</argsstring>
+        <name>Settings</name>
+        <qualifiedname>Settings::Settings</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>_loan_days</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>_max_books</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>_discount</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>_can_prorrogation_reservation</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_settings" kindref="compound">Settings</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código das configurações. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_loan_days</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Dias de empréstimo permitidos. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_max_books</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número máximo de livros que podem ser requisitados. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_discount</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Desconto aplicável a multas. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_can_prorrogation_reservation</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Permite prorrogação de reservas. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="41" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp" bodystart="21" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a8fd036a8b3afacdbbcd109366c885b6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Settings::Settings</definition>
+        <argsstring>(int _cod)</argsstring>
+        <name>Settings</name>
+        <qualifiedname>Settings::Settings</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_settings" kindref="compound">Settings</ref> com apenas o código. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código das configurações. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="47" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp" bodystart="33" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1ab7169a6eefce79566dd07db3b1e5e967" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Settings::Settings</definition>
+        <argsstring>()</argsstring>
+        <name>Settings</name>
+        <qualifiedname>Settings::Settings</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_settings" kindref="compound">Settings</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Inicializa todos os valores com zero ou falso. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="53" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="53" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a4a65be5921dfc9fddc476e5320541d89" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Settings::~Settings</definition>
+        <argsstring>()</argsstring>
+        <name>~Settings</name>
+        <qualifiedname>Settings::~Settings</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_settings" kindref="compound">Settings</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="64" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp" bodystart="43" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Settings::_cod</definition>
+        <argsstring>(int val)</argsstring>
+        <name>_cod</name>
+        <qualifiedname>Settings::_cod</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o código das configurações. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="67" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Settings::_loan_days</definition>
+        <argsstring>(float val)</argsstring>
+        <name>_loan_days</name>
+        <qualifiedname>Settings::_loan_days</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define os dias de empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="68" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="68" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1aee46de02973c906a0f83f9c059afa2cf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Settings::_max_books</definition>
+        <argsstring>(int val)</argsstring>
+        <name>_max_books</name>
+        <qualifiedname>Settings::_max_books</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o número máximo de livros. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="69" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="69" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Settings::_discount</definition>
+        <argsstring>(float val)</argsstring>
+        <name>_discount</name>
+        <qualifiedname>Settings::_discount</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o desconto aplicável. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="70" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="70" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a9a50106e67564c6bc04d5780296c5d0b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Settings::_can_prorrogation_reservation</definition>
+        <argsstring>(bool val)</argsstring>
+        <name>_can_prorrogation_reservation</name>
+        <qualifiedname>Settings::_can_prorrogation_reservation</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define se a prorrogação é permitida. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="71" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="71" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1aa504e46a081af983efb61e34cfb1b576" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int Settings::_cod</definition>
+        <argsstring>() const</argsstring>
+        <name>_cod</name>
+        <qualifiedname>Settings::_cod</qualifiedname>
+        <briefdescription>
+<para>Retorna o código das configurações. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="75" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="75" bodyend="72"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a78646badae49dda60172aae635188f6f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float Settings::_loan_days</definition>
+        <argsstring>() const</argsstring>
+        <name>_loan_days</name>
+        <qualifiedname>Settings::_loan_days</qualifiedname>
+        <briefdescription>
+<para>Retorna os dias de empréstimo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="76" column="11" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="76" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a5a5262e0f94384c44a2606998190ccca" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int Settings::_max_books</definition>
+        <argsstring>() const</argsstring>
+        <name>_max_books</name>
+        <qualifiedname>Settings::_max_books</qualifiedname>
+        <briefdescription>
+<para>Retorna o número máximo de livros. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="77" column="9" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="77" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a9f01cc6cb9c0b2a1f47b6617b7850d65" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float Settings::_discount</definition>
+        <argsstring>() const</argsstring>
+        <name>_discount</name>
+        <qualifiedname>Settings::_discount</qualifiedname>
+        <briefdescription>
+<para>Retorna o desconto aplicável. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="78" column="11" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="78" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a71455e28b7da469aabba214c7aa42552" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool Settings::_can_prorrogation_reservation</definition>
+        <argsstring>() const</argsstring>
+        <name>_can_prorrogation_reservation</name>
+        <qualifiedname>Settings::_can_prorrogation_reservation</qualifiedname>
+        <briefdescription>
+<para>Retorna se a prorrogação é permitida. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="79" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="79" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1aa396303930b4c2ef21c9ddc56754ddac" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>string</type>
+        <definition>string Settings::file_data</definition>
+        <argsstring>() const</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Settings::file_data</qualifiedname>
+        <briefdescription>
+<para>Retorna os dados das configurações num formato adequado para ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados formatados. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="86" column="20" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/settings.cpp" bodystart="50" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1a8692209eb152d7c8779c6fe0bdc95470" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Settings::show_data</definition>
+        <argsstring>(bool onlySettings=false) const</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Settings::show_data</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>onlySettings</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados das configurações. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>onlySettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Se verdadeiro, exibe apenas o código das configurações. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="92" column="10" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="92" bodyend="98"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_settings_1a5fd3f8b6ab4e108ec4a66803588a4850" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void Settings::_last_cod</definition>
+        <argsstring>(int val)</argsstring>
+        <name>_last_cod</name>
+        <qualifiedname>Settings::_last_cod</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o último código utilizado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="72" column="17" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="72" bodyend="71"/>
+      </memberdef>
+      <memberdef kind="function" id="class_settings_1ab880015b096f938348a5a8b52a234090" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int Settings::_last_cod</definition>
+        <argsstring>()</argsstring>
+        <name>_last_cod</name>
+        <qualifiedname>Settings::_last_cod</qualifiedname>
+        <briefdescription>
+<para>Retorna o último código utilizado. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="80" column="16" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="80" bodyend="79"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que define as configurações de empréstimos e descontos para diferentes tipos de utilizadores. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Esta classe armazena informações como dias de empréstimo, número máximo de livros, descontos e permissões de prorrogação. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="1">
+        <label>Settings</label>
+        <link refid="class_settings"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="4">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="6">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="3">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="2">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Settings</label>
+        <link refid="class_settings"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" line="23" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/settings.h" bodystart="23" bodyend="99"/>
+    <listofallmembers>
+      <member refid="class_settings_1a9a50106e67564c6bc04d5780296c5d0b" prot="public" virt="non-virtual"><scope>Settings</scope><name>_can_prorrogation_reservation</name></member>
+      <member refid="class_settings_1a71455e28b7da469aabba214c7aa42552" prot="public" virt="non-virtual"><scope>Settings</scope><name>_can_prorrogation_reservation</name></member>
+      <member refid="class_settings_1a8a411fde5b2bcf0b7f47e302b79d2589" prot="public" virt="non-virtual"><scope>Settings</scope><name>_cod</name></member>
+      <member refid="class_settings_1aa504e46a081af983efb61e34cfb1b576" prot="public" virt="non-virtual"><scope>Settings</scope><name>_cod</name></member>
+      <member refid="class_settings_1ab3dff1ddda89e3f24ae161f7278ab35d" prot="public" virt="non-virtual"><scope>Settings</scope><name>_discount</name></member>
+      <member refid="class_settings_1a9f01cc6cb9c0b2a1f47b6617b7850d65" prot="public" virt="non-virtual"><scope>Settings</scope><name>_discount</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Settings</scope><name>_i_l</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Settings</scope><name>_l_l</name></member>
+      <member refid="class_settings_1a5fd3f8b6ab4e108ec4a66803588a4850" prot="public" virt="non-virtual"><scope>Settings</scope><name>_last_cod</name></member>
+      <member refid="class_settings_1ab880015b096f938348a5a8b52a234090" prot="public" virt="non-virtual"><scope>Settings</scope><name>_last_cod</name></member>
+      <member refid="class_settings_1aeb5fa75803ebfe1248dad67dd0a604b3" prot="public" virt="non-virtual"><scope>Settings</scope><name>_loan_days</name></member>
+      <member refid="class_settings_1a78646badae49dda60172aae635188f6f" prot="public" virt="non-virtual"><scope>Settings</scope><name>_loan_days</name></member>
+      <member refid="class_settings_1aee46de02973c906a0f83f9c059afa2cf" prot="public" virt="non-virtual"><scope>Settings</scope><name>_max_books</name></member>
+      <member refid="class_settings_1a5a5262e0f94384c44a2606998190ccca" prot="public" virt="non-virtual"><scope>Settings</scope><name>_max_books</name></member>
+      <member refid="class_library_1a4aefefa65bc00e8aec744211da967509" prot="public" virt="virtual"><scope>Settings</scope><name>_menu</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Settings</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Settings</scope><name>_s_l</name></member>
+      <member refid="class_library_1ae75158f5b8c69822b9d942d23b7d9478" prot="public" virt="non-virtual"><scope>Settings</scope><name>_settings</name></member>
+      <member refid="class_settings_1a8690e9d1dd5157213f6f342c96ec1b50" prot="private" virt="non-virtual"><scope>Settings</scope><name>can_prorrogation_reservation</name></member>
+      <member refid="class_settings_1a69dfc58bed232df08573d2b3b37f6dcd" prot="private" virt="non-virtual"><scope>Settings</scope><name>cod</name></member>
+      <member refid="class_settings_1aebd2801f363d61951a74a748fb9cfa06" prot="private" virt="non-virtual"><scope>Settings</scope><name>discount</name></member>
+      <member refid="class_settings_1aa396303930b4c2ef21c9ddc56754ddac" prot="public" virt="virtual"><scope>Settings</scope><name>file_data</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Settings</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Settings</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Settings</scope><name>int_cin</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Settings</scope><name>l_l</name></member>
+      <member refid="class_settings_1acdc629c2374fab92d161f0afe56566a5" prot="private" virt="non-virtual"><scope>Settings</scope><name>last_cod</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Settings</scope><name>Library</name></member>
+      <member refid="class_settings_1aefa44537a004641b9ff554be756e56d3" prot="private" virt="non-virtual"><scope>Settings</scope><name>loan_days</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Settings</scope><name>login</name></member>
+      <member refid="class_settings_1a48ff0a826e9dd60d97a3de7e63011d31" prot="private" virt="non-virtual"><scope>Settings</scope><name>max_books</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Settings</scope><name>r_l</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Settings</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Settings</scope><name>s_l</name></member>
+      <member refid="class_settings_1a7b31fdcf128f1370b1c05b0da92dce1f" prot="public" virt="non-virtual"><scope>Settings</scope><name>Settings</name></member>
+      <member refid="class_settings_1a8fd036a8b3afacdbbcd109366c885b6d" prot="public" virt="non-virtual"><scope>Settings</scope><name>Settings</name></member>
+      <member refid="class_settings_1ab7169a6eefce79566dd07db3b1e5e967" prot="public" virt="non-virtual"><scope>Settings</scope><name>Settings</name></member>
+      <member refid="class_settings_1a8692209eb152d7c8779c6fe0bdc95470" prot="public" virt="non-virtual"><scope>Settings</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Settings</scope><name>str_cin</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Settings</scope><name>~Library</name></member>
+      <member refid="class_settings_1a4a65be5921dfc9fddc476e5320541d89" prot="public" virt="non-virtual"><scope>Settings</scope><name>~Settings</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

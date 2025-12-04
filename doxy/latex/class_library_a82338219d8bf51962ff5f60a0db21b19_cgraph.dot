@@ -1,0 +1,19 @@
+digraph "Library::Library"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="Library::Library",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor padrão da classe Library."];
+  Node1 -> Node2 [id="edge6_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Book::_settings",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_book.html#a4cb19d55bef76dac5e5ab0c56e5f3a0d",tooltip="Retorna as configurações específicas para livros."];
+  Node1 -> Node3 [id="edge7_Node000001_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Magazine::_settings",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_magazine.html#a7aab0ef3e683e73921a5650e2e626596",tooltip="Retorna as configurações específicas para revistas."];
+  Node1 -> Node4 [id="edge8_Node000001_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Newspaper::_settings",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#ac0ccbd13f2c50c242f7c2f3d3a5c50ed",tooltip="Retorna as configurações específicas para jornais."];
+  Node1 -> Node5 [id="edge9_Node000001_Node000005",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="cmpSettingsCod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$settings_8cpp.html#a350702c9eb07a03267d88c1042c2e5ba",tooltip="Função de comparação para ordenar configurações por código."];
+  Node5 -> Node6 [id="edge10_Node000005_Node000006",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="Settings::_cod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_settings.html#a8a411fde5b2bcf0b7f47e302b79d2589",tooltip="Define o código das configurações."];
+}

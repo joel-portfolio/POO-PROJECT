@@ -1,0 +1,22 @@
+digraph "Newspaper::Newspaper"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Newspaper::Newspaper",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Construtor padrão da classe Newspaper."];
+  Node1 -> Node2 [id="edge9_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Newspaper::addItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#a8fb94f76ef25c64573ff9194e9bba08d",tooltip="Adiciona um jornal."];
+  Node2 -> Node3 [id="edge10_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Newspaper::_menu",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#ad415331f9afdac1a120d8997a23999e4",tooltip="Método para exibir o menu de gestão de jornais."];
+  Node1 -> Node4 [id="edge11_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="Newspaper::removeItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#aac0abc8f18855a8d63ead50d0e6cdd0e",tooltip="Remove um jornal."];
+  Node4 -> Node3 [id="edge12_Node000004_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node5 [id="edge13_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="Newspaper::searchItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#ab03c3a08eee0c87a050b279a51aa406c",tooltip="Pesquisa um jornal."];
+  Node5 -> Node3 [id="edge14_Node000005_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node6 [id="edge15_Node000001_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="Newspaper::updateItem",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_newspaper.html#a238b615b94a862bc37579eeb6a3f82a0",tooltip="Atualiza um jornal."];
+  Node6 -> Node3 [id="edge16_Node000006_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

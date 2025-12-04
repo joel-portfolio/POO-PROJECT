@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_dir_fb5dfe41965ad978f5bc313805e6b8f9" xml:lang="en-US">
+<title>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header Directory Reference</title>
+<indexterm><primary>C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header Directory Reference</primary></indexterm>
+<simplesect>
+    <title>Files    </title>
+        <itemizedlist>
+            <listitem><para>file <link linkend="_book_8h">book.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_book">Book</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_common_8h">common.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_common">Common</link>, que representa um leitor comum na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_current__reader_8h">current_reader.h</link></para>
+
+<para>Ficheiro de cabeçalho para a variável global <computeroutput>curr_reader</computeroutput>, que armazena o leitor atualmente autenticado. </para>
+</listitem>
+            <listitem><para>file <link linkend="_educational_8h">educational.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_educational">Educational</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_gen__list_8h">gen_list.h</link></para>
+
+<para>Ficheiro de cabeÃ§alho para a implementaÃ§Ã£o de uma lista genÃ©rica. </para>
+</listitem>
+            <listitem><para>file <link linkend="_item_8h">item.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_item">Item</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_library_8h">library.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_library">Library</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_loan_8h">loan.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_loan">Loan</link>, que representa um empréstimo na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_magazine_8h">magazine.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_magazine">Magazine</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_main_8h">main.h</link></para>
+</listitem>
+            <listitem><para>file <link linkend="_newspaper_8h">newspaper.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_newspaper">Newspaper</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_reader_8h">reader.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_reader">Reader</link>, que representa um leitor na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_reservation_8h">reservation.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_reservation">Reservation</link>, que representa uma reserva na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_scientific_8h">scientific.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_scientific">Scientific</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_scifi_8h">scifi.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_sci_fi">SciFi</link>. </para>
+</listitem>
+            <listitem><para>file <link linkend="_senior_8h">senior.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_senior">Senior</link>, que representa um leitor sénior na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_settings_8h">settings.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_settings">Settings</link>, que define configurações de empréstimos e descontos. </para>
+</listitem>
+            <listitem><para>file <link linkend="_student_8h">student.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_student">Student</link>, que representa um leitor estudante na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_teacher_8h">teacher.h</link></para>
+
+<para>Ficheiro de cabeçalho para a classe <link linkend="_class_teacher">Teacher</link>, que representa um leitor professor na biblioteca. </para>
+</listitem>
+            <listitem><para>file <link linkend="_usefull_8h">usefull.h</link></para>
+
+<para>Ficheiro de cabeçalho que contém funções e classes utilitárias para o projeto. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+</section>

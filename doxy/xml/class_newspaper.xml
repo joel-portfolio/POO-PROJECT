@@ -1,0 +1,621 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="class_newspaper" kind="class" language="C++" prot="public">
+    <compoundname>Newspaper</compoundname>
+    <basecompoundref refid="class_item" prot="public" virt="non-virtual">Item</basecompoundref>
+    <includes refid="newspaper_8h" local="no">newspaper.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_newspaper_1af3b99b2948390b8b41a70c8611bcba2e" prot="private" static="no" mutable="no">
+        <type>string</type>
+        <definition>string Newspaper::issn</definition>
+        <argsstring></argsstring>
+        <name>issn</name>
+        <qualifiedname>Newspaper::issn</qualifiedname>
+        <briefdescription>
+<para>Número de identificação único do jornal (ISSN). Formato XXXX-XXXX (X= int || char). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="27" column="8" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="class_newspaper_1aed45087847a74782769afbfe1be22aaa" prot="private" static="yes" mutable="no">
+        <type><ref refid="class_settings" kindref="compound">Settings</ref> *</type>
+        <definition>Settings * Newspaper::settings</definition>
+        <argsstring></argsstring>
+        <name>settings</name>
+        <qualifiedname>Newspaper::settings</qualifiedname>
+        <initializer>= NULL</initializer>
+        <briefdescription>
+<para>Configurações específicas para jornais. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Inicialização das configurações específicas para jornais. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="28" column="17" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Newspaper::Newspaper</definition>
+        <argsstring>(int _cod, string _title, string _author, string _pub_date, string _issn)</argsstring>
+        <name>Newspaper</name>
+        <qualifiedname>Newspaper::Newspaper</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>_cod</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_title</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_author</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_pub_date</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_issn</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_newspaper" kindref="compound">Newspaper</ref> com todos os parâmetros. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_cod</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Código do jornal. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Título do jornal. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_author</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Autor do jornal. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_pub_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de publicação do jornal (em formato de string). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_issn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do jornal (ISSN). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="40" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="40" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1ab4d4ea8a05c96c60620f3ee0d6a93717" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Newspaper::Newspaper</definition>
+        <argsstring>(string _title, string _author, string _pub_date, string _issn)</argsstring>
+        <name>Newspaper</name>
+        <qualifiedname>Newspaper::Newspaper</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_title</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_author</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_pub_date</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_issn</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_newspaper" kindref="compound">Newspaper</ref> sem o código. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Título do jornal. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_author</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Autor do jornal. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_pub_date</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data de publicação do jornal (em formato de string). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>_issn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do jornal (ISSN). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="53" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="53" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a0811d3c98f8e6d0bf47cc3c49f38b648" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Newspaper::Newspaper</definition>
+        <argsstring>(string _issn)</argsstring>
+        <name>Newspaper</name>
+        <qualifiedname>Newspaper::Newspaper</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>_issn</declname>
+        </param>
+        <briefdescription>
+<para>Construtor da classe <ref refid="class_newspaper" kindref="compound">Newspaper</ref> apenas com o ISSN. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_issn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Número de identificação único do jornal (ISSN). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="63" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="41" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a25ca51099b565f2422ecc61f5ed1d8dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Newspaper::Newspaper</definition>
+        <argsstring>()</argsstring>
+        <name>Newspaper</name>
+        <qualifiedname>Newspaper::Newspaper</qualifiedname>
+        <briefdescription>
+<para>Construtor padrão da classe <ref refid="class_newspaper" kindref="compound">Newspaper</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="68" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="49" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a753a0af66aab9a3c59d83e08c1a4813f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>Newspaper::~Newspaper</definition>
+        <argsstring>()</argsstring>
+        <name>~Newspaper</name>
+        <qualifiedname>Newspaper::~Newspaper</qualifiedname>
+        <briefdescription>
+<para>Destrutor da classe <ref refid="class_newspaper" kindref="compound">Newspaper</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="73" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="73" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1ac857e827769b626e5935f5e93c5dcf65" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>string</type>
+        <definition>string Newspaper::_issn</definition>
+        <argsstring>() const</argsstring>
+        <name>_issn</name>
+        <qualifiedname>Newspaper::_issn</qualifiedname>
+        <briefdescription>
+<para>Retorna o ISSN do jornal. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="76" column="8" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a20b8444ce0d2d7e43206a40b267afe76" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Newspaper::_issn</definition>
+        <argsstring>(string val)</argsstring>
+        <name>_issn</name>
+        <qualifiedname>Newspaper::_issn</qualifiedname>
+        <param>
+          <type>string</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define o ISSN do jornal. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="77" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="77" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>string</type>
+        <definition>string Newspaper::file_data</definition>
+        <argsstring>() const override</argsstring>
+        <name>file_data</name>
+        <qualifiedname>Newspaper::file_data</qualifiedname>
+        <reimplements refid="class_item_1a8de933ee60a03e19ec2df5d653f9bc47">file_data</reimplements>
+        <briefdescription>
+<para>Retorna os dados do jornal em formato de string para armazenamento em ficheiro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>String com os dados do jornal separados por tabulações. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="98" column="8" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="98" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>void</type>
+        <definition>void Newspaper::show_data</definition>
+        <argsstring>(string data=&quot;&quot;) const override</argsstring>
+        <name>show_data</name>
+        <qualifiedname>Newspaper::show_data</qualifiedname>
+        <reimplements refid="class_item_1a334ae2ab0b3382f00de8d8b8cfacfe70">show_data</reimplements>
+        <param>
+          <type>string</type>
+          <declname>data</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Exibe os dados do jornal no ecrã. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Dados adicionais a serem exibidos (opcional). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="107" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="107" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1ad415331f9afdac1a120d8997a23999e4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>int</type>
+        <definition>int Newspaper::_menu</definition>
+        <argsstring>() override</argsstring>
+        <name>_menu</name>
+        <qualifiedname>Newspaper::_menu</qualifiedname>
+        <reimplements refid="class_item_1a207f1afe651804710d5a5689c1922eb5">_menu</reimplements>
+        <briefdescription>
+<para>Método para exibir o menu de gestão de jornais. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Retorna o código da opção selecionada no menu.</para>
+</simplesect>
+<simplesect kind="return"><para>O código da opção selecionada no menu. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="116" column="5" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="56" bodyend="66"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a8fb94f76ef25c64573ff9194e9bba08d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Newspaper::addItem</definition>
+        <argsstring>() override</argsstring>
+        <name>addItem</name>
+        <qualifiedname>Newspaper::addItem</qualifiedname>
+        <reimplements refid="class_item_1ad33c5bc591b8dd865d9e431d5e048063">addItem</reimplements>
+        <briefdescription>
+<para>Adiciona um jornal. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Adiciona um novo jornal à lista de itens. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="119" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="71" bodyend="80"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1aac0abc8f18855a8d63ead50d0e6cdd0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Newspaper::removeItem</definition>
+        <argsstring>() override</argsstring>
+        <name>removeItem</name>
+        <qualifiedname>Newspaper::removeItem</qualifiedname>
+        <reimplements refid="class_item_1a6eb69782b50148c1c32b47afa364dbd5">removeItem</reimplements>
+        <briefdescription>
+<para>Remove um jornal. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Remove um jornal da lista de itens. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="120" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="85" bodyend="142"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a238b615b94a862bc37579eeb6a3f82a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Newspaper::updateItem</definition>
+        <argsstring>() override</argsstring>
+        <name>updateItem</name>
+        <qualifiedname>Newspaper::updateItem</qualifiedname>
+        <reimplements refid="class_item_1ac9b498dd097f6ed506494af9d555889e">updateItem</reimplements>
+        <briefdescription>
+<para>Atualiza um jornal. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Atualiza os dados de um jornal existente. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="121" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="147" bodyend="158"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1a4aa8b193131fef1046953ef2ff1c9b35" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Newspaper::listItem</definition>
+        <argsstring>() override</argsstring>
+        <name>listItem</name>
+        <qualifiedname>Newspaper::listItem</qualifiedname>
+        <reimplements refid="class_item_1a39b7c146849600f8ca400fd808882806">listItem</reimplements>
+        <briefdescription>
+<para>Lista os jornais. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Lista todos os jornais disponíveis. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="122" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="163" bodyend="167"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1ab03c3a08eee0c87a050b279a51aa406c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void Newspaper::searchItem</definition>
+        <argsstring>() override</argsstring>
+        <name>searchItem</name>
+        <qualifiedname>Newspaper::searchItem</qualifiedname>
+        <reimplements refid="class_item_1a8812b971d37a358aea23dd89f3804de0">searchItem</reimplements>
+        <briefdescription>
+<para>Pesquisa um jornal. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Pesquisa um jornal com base em um atributo específico. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="123" column="6" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/newspaper.cpp" bodystart="172" bodyend="230"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="virtual">
+        <type><ref refid="class_settings" kindref="compound">Settings</ref> *</type>
+        <definition>static Settings * Newspaper::_settings</definition>
+        <argsstring>()</argsstring>
+        <name>_settings</name>
+        <qualifiedname>Newspaper::_settings</qualifiedname>
+        <reimplements refid="class_item_1ad7ddc0111bcd9c4dff47428035c9f2c7">_settings</reimplements>
+        <briefdescription>
+<para>Retorna as configurações específicas para jornais. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Retorna um ponteiro para as configurações. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="84" column="17" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="class_newspaper_1aae203ea4d77b75adf57b0cbef6bf14c6" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void Newspaper::_settings</definition>
+        <argsstring>(Settings *val)</argsstring>
+        <name>_settings</name>
+        <qualifiedname>Newspaper::_settings</qualifiedname>
+        <param>
+          <type><ref refid="class_settings" kindref="compound">Settings</ref> *</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Define as configurações específicas para jornais. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>val</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ponteiro para as configurações. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="91" column="13" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="91" bodyend="91"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe que representa um jornal numa biblioteca. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>A classe <ref refid="class_newspaper" kindref="compound">Newspaper</ref> contém informações específicas sobre um jornal, como o ISSN, além das informações herdadas da classe <ref refid="class_item" kindref="compound">Item</ref> (código, título, autor, etc.). </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Library</label>
+        <link refid="class_library"/>
+      </node>
+      <node id="1">
+        <label>Newspaper</label>
+        <link refid="class_newspaper"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="6">
+        <label>G_List&lt; Item &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="5">
+        <label>G_List&lt; Loan &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="7">
+        <label>G_List&lt; Reader &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="8">
+        <label>G_List&lt; Reservation &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="4">
+        <label>G_List&lt; Settings &gt;</label>
+        <link refid="class_g___list"/>
+      </node>
+      <node id="2">
+        <label>Item</label>
+        <link refid="class_item"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Library</label>
+        <link refid="class_library"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>s_l</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>l_l</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>i_l</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>r_l</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>reservation_l</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>Newspaper</label>
+        <link refid="class_newspaper"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" line="24" column="1" bodyfile="C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/header/newspaper.h" bodystart="25" bodyend="124"/>
+    <listofallmembers>
+      <member refid="class_item_1a7e21e5a9c742a31f86337c9e14b72b8b" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_author</name></member>
+      <member refid="class_item_1a582513cb9b0d791d6a1076754df52279" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_author</name></member>
+      <member refid="class_item_1a7c457e0701550211592c60add2d6665e" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_available</name></member>
+      <member refid="class_item_1ab569a2cff4d5b31631fd03cc25b44db0" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_available</name></member>
+      <member refid="class_item_1a3d9244d8854c1d623e5da26aba848b31" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_cod</name></member>
+      <member refid="class_item_1aa83cc67a2f2fc5eb235c8acb4a071df8" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_cod</name></member>
+      <member refid="class_library_1a8558547b90e0b60f5c0e8df31984008b" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_i_l</name></member>
+      <member refid="class_newspaper_1ac857e827769b626e5935f5e93c5dcf65" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_issn</name></member>
+      <member refid="class_newspaper_1a20b8444ce0d2d7e43206a40b267afe76" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_issn</name></member>
+      <member refid="class_library_1a7235187bf8a60ee1648f4b9aa6d254fa" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_l_l</name></member>
+      <member refid="class_item_1a9a4f97bd29e4a5b7de000e5b0c60e01b" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_last_cod</name></member>
+      <member refid="class_item_1a26ab70ab49ad40ae7643f46caf1d066b" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_last_cod</name></member>
+      <member refid="class_newspaper_1ad415331f9afdac1a120d8997a23999e4" prot="public" virt="virtual"><scope>Newspaper</scope><name>_menu</name></member>
+      <member refid="class_item_1a3258f782c22e97ceb307619653d7a6da" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_pub_date</name></member>
+      <member refid="class_item_1ac6a5ec3b9c4651e4cb5b809882eb72ee" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_pub_date</name></member>
+      <member refid="class_library_1a301c2e5d0d6e643cbe0656a8ec266b2f" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_r_l</name></member>
+      <member refid="class_library_1a1f86daa5c099a22342dd54204023d178" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_s_l</name></member>
+      <member refid="class_newspaper_1ac0ccbd13f2c50c242f7c2f3d3a5c50ed" prot="public" virt="virtual"><scope>Newspaper</scope><name>_settings</name></member>
+      <member refid="class_newspaper_1aae203ea4d77b75adf57b0cbef6bf14c6" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_settings</name></member>
+      <member refid="class_item_1aadd5a3b854b69fcfefd4b64638c20344" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_title</name></member>
+      <member refid="class_item_1a366c886c201df24eec7bf4c8907fbdf1" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>_title</name></member>
+      <member refid="class_newspaper_1a8fb94f76ef25c64573ff9194e9bba08d" prot="public" virt="virtual"><scope>Newspaper</scope><name>addItem</name></member>
+      <member refid="class_newspaper_1a758c7b6fb30f087a15e5fe0dfa858e09" prot="public" virt="virtual"><scope>Newspaper</scope><name>file_data</name></member>
+      <member refid="class_item_1a9e4b11a7dece84064b9d2cbe29656f19" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>g_editItem</name></member>
+      <member refid="class_library_1ad9d2ac3f78ae5ef460a1b2c9183c9638" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>getReaderSettings</name></member>
+      <member refid="class_library_1a1c0dc7da92fa91f8a6428777fadcac0d" prot="protected" virt="non-virtual"><scope>Newspaper</scope><name>i_l</name></member>
+      <member refid="class_library_1a3c3531e6f42a11ce7c8a8b59bb05bd4f" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>int_cin</name></member>
+      <member refid="class_newspaper_1af3b99b2948390b8b41a70c8611bcba2e" prot="private" virt="non-virtual"><scope>Newspaper</scope><name>issn</name></member>
+      <member refid="class_item_1af380456d00434fc74f5973beb8eb03bd" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Item</name></member>
+      <member refid="class_item_1a76f42ac083956b9baa51f37e5204ca53" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Item</name></member>
+      <member refid="class_item_1a2c7ca533a837ff8b4b0e50ef95bca408" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Item</name></member>
+      <member refid="class_item_1a685eefea26d4770e15b590c8cf21832f" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Item</name></member>
+      <member refid="class_item_1a297720c02984eab37332ae795d22189d" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Item</name></member>
+      <member refid="class_item_1aa12a6d67599c4b1b687d885f389be392" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Item</name></member>
+      <member refid="class_library_1a050273e3e151e272f9ecea8169781604" prot="protected" virt="non-virtual"><scope>Newspaper</scope><name>l_l</name></member>
+      <member refid="class_library_1a82338219d8bf51962ff5f60a0db21b19" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Library</name></member>
+      <member refid="class_newspaper_1a4aa8b193131fef1046953ef2ff1c9b35" prot="public" virt="virtual"><scope>Newspaper</scope><name>listItem</name></member>
+      <member refid="class_library_1af79255475d968081209697762a7038ed" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>login</name></member>
+      <member refid="class_newspaper_1a46cf91e3fbc2314cbe47ba3539170d7e" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Newspaper</name></member>
+      <member refid="class_newspaper_1ab4d4ea8a05c96c60620f3ee0d6a93717" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Newspaper</name></member>
+      <member refid="class_newspaper_1a0811d3c98f8e6d0bf47cc3c49f38b648" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Newspaper</name></member>
+      <member refid="class_newspaper_1a25ca51099b565f2422ecc61f5ed1d8dd" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>Newspaper</name></member>
+      <member refid="class_library_1afe742f244659125bb2a72d03ac57c72a" prot="protected" virt="non-virtual"><scope>Newspaper</scope><name>r_l</name></member>
+      <member refid="class_newspaper_1aac0abc8f18855a8d63ead50d0e6cdd0e" prot="public" virt="virtual"><scope>Newspaper</scope><name>removeItem</name></member>
+      <member refid="class_library_1ac1721b07fd8bac80eab8bb1c53e2f580" prot="protected" virt="non-virtual"><scope>Newspaper</scope><name>reservation_l</name></member>
+      <member refid="class_library_1a171241fb02fa019fe29ffcb794a5d99b" prot="protected" virt="non-virtual"><scope>Newspaper</scope><name>s_l</name></member>
+      <member refid="class_newspaper_1ab03c3a08eee0c87a050b279a51aa406c" prot="public" virt="virtual"><scope>Newspaper</scope><name>searchItem</name></member>
+      <member refid="class_newspaper_1aed45087847a74782769afbfe1be22aaa" prot="private" virt="non-virtual"><scope>Newspaper</scope><name>settings</name></member>
+      <member refid="class_newspaper_1aa6340ad9feaf87021cebb0bbb35d70a9" prot="public" virt="virtual"><scope>Newspaper</scope><name>show_data</name></member>
+      <member refid="class_library_1a1aafa334faa9b6f808856cc37081f7a5" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>str_cin</name></member>
+      <member refid="class_newspaper_1a238b615b94a862bc37579eeb6a3f82a0" prot="public" virt="virtual"><scope>Newspaper</scope><name>updateItem</name></member>
+      <member refid="class_item_1a33cc9c0bc556b5a33a9d0d58d37c602b" prot="public" virt="virtual"><scope>Newspaper</scope><name>~Item</name></member>
+      <member refid="class_library_1a62120f28a9b50cc5b151d868e42ab936" prot="public" virt="virtual"><scope>Newspaper</scope><name>~Library</name></member>
+      <member refid="class_newspaper_1a753a0af66aab9a3c59d83e08c1a4813f" prot="public" virt="non-virtual"><scope>Newspaper</scope><name>~Newspaper</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

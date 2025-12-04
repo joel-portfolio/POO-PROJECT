@@ -1,0 +1,11 @@
+digraph "Reservation::genCod"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Reservation::genCod",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Gera um novo código de reserva."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Reservation::Reservation",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_reservation.html#a238a0d2c7d8ad38265a765521caba995",tooltip="Construtor da classe Reservation com item e leitor."];
+}

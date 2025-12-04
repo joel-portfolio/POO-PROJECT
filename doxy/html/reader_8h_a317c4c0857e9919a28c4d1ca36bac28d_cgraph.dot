@@ -1,0 +1,11 @@
+digraph "cmpReaderCod"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="cmpReaderCod",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Função de comparação para ordenar leitores por código."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Reader::_cod",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$class_reader.html#ae70311d7f71e92415ed28e9bb8afbd5f",tooltip="Retorna o código do leitor."];
+}

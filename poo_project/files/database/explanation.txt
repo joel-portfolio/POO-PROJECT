@@ -1,0 +1,13 @@
+MAIN MENU
+	READERS MENU
+		ADICIONA
+		BACK
+MAIN MENU
+
+
+
+
+
+tit auth data issn
+
+newspaper(tit, auth, data, issn)

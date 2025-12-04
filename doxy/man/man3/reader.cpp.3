@@ -1,0 +1,124 @@
+.TH "C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reader.cpp" 3 "poo_project" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+C:/Users/joelt/OneDrive - ESTGV/E.I/ANO_2/P.O.O/poo_project/files/source/reader.cpp \- Implementação da classe \fBReader\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include '\&./common\&.h'\fP
+.br
+\fR#include '\&./senior\&.h'\fP
+.br
+\fR#include '\&./student\&.h'\fP
+.br
+\fR#include '\&./teacher\&.h'\fP
+.br
+\fR#include '\&./gen_list\&.h'\fP
+.br
+\fR#include '\&./settings\&.h'\fP
+.br
+
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "template<class T> int \fBcmpReaderCod\fP (T *aux1, T *aux2)"
+.br
+.RI "Função de comparação para ordenar leitores por código\&. "
+.ti -1c
+.RI "template<class T> int \fBcmpReaderName\fP (T *aux1, T *aux2)"
+.br
+.RI "Função de comparação para ordenar leitores por nome\&. "
+.in -1c
+.SS "Variables"
+
+.in +1c
+.ti -1c
+.RI "\fBLibrary\fP * \fBlibrary\fP"
+.br
+.RI "Variável global que representa a instância da biblioteca\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Implementação da classe \fBReader\fP\&. 
+
+
+.PP
+\fBAuthor\fP
+.RS 4
+Tiago Xu (pvXXXXX) 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBreader\&.cpp\fP\&.
+.SH "Function Documentation"
+.PP 
+.SS "template<class T> int cmpReaderCod (T * aux1, T * aux2)"
+
+.PP
+Função de comparação para ordenar leitores por código\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIaux1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIaux2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Diferença entre os códigos dos leitores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB81\fP of file \fBreader\&.cpp\fP\&.
+.SS "template<class T> int cmpReaderName (T * aux1, T * aux2)"
+
+.PP
+Função de comparação para ordenar leitores por nome\&. 
+.PP
+\fBTemplate Parameters\fP
+.RS 4
+\fIT\fP Tipo genérico\&. 
+.RE
+.PP
+\fBParameters\fP
+.RS 4
+\fIaux1\fP Primeiro objeto a ser comparado\&. 
+.br
+\fIaux2\fP Segundo objeto a ser comparado\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+Resultado da comparação entre os nomes dos leitores\&. 
+.RE
+.PP
+
+.PP
+Definition at line \fB95\fP of file \fBreader\&.cpp\fP\&.
+.SH "Variable Documentation"
+.PP 
+.SS "\fBLibrary\fP* library\fR [extern]\fP"
+
+.PP
+Variável global que representa a instância da biblioteca\&. Esta variável é utilizada para acessar e gerenciar todas as funcionalidades da biblioteca\&. 
+.PP
+Definition at line \fB16\fP of file \fBmain\&.cpp\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for poo_project from the source code\&.
